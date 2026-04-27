@@ -1,0 +1,1558 @@
+{
+    "module_id": "core_dictionary_v1",
+    "version": 1.2,
+    "total_words": 46,
+    "entries": [
+        {
+            "id": "dict_ib",
+            "kln": "Ib",
+            "eng": "To carry",
+            "phon": "Eeb",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ip"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Ibu mzigo.",
+                    "eng": "Carry the luggage."
+                },
+                {
+                    "kln": "Kaib lakwet.",
+                    "eng": "He carried the child."
+                },
+                {
+                    "kln": "Mache aib.",
+                    "eng": "I want to carry."
+                }
+            ]
+        },
+        {
+            "id": "dict_igochi",
+            "kln": "Igochi",
+            "eng": "To give (to someone)",
+            "phon": "E-go-chi",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_koochi",
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ko",
+                "dict_ko"
+            ],
+            "ant_ids": [
+                "dict_nam"
+            ],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Igochi lakwet kimyet.",
+                    "eng": "Give the child food."
+                },
+                {
+                    "kln": "Igochi chi.",
+                    "eng": "Give it to the person."
+                },
+                {
+                    "kln": "Kaigochi.",
+                    "eng": "He gave it to him."
+                }
+            ]
+        },
+        {
+            "id": "dict_ilet",
+            "kln": "Ilet",
+            "eng": "Lightning / Thunder",
+            "phon": "E-let",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": "Ileis",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_nature",
+                "topic_weather"
+            ],
+            "cult_id": "cult_ilet",
+            "ex": [
+                {
+                    "kln": "Lali ilet.",
+                    "eng": "Lightning is striking/flashing."
+                },
+                {
+                    "kln": "Iywei ilet.",
+                    "eng": "Fear the lightning."
+                },
+                {
+                    "kln": "Ng'urur ilet.",
+                    "eng": "Thunder is rumbling."
+                }
+            ]
+        },
+        {
+            "id": "dict_im",
+            "kln": "Im",
+            "eng": "To refuse / Deny",
+            "phon": "Eem",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_beso"
+            ],
+            "ant_ids": [
+                "dict_cham"
+            ],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kaim.",
+                    "eng": "He refused."
+                },
+                {
+                    "kln": "Im achicha.",
+                    "eng": "Refuse (say no)."
+                }
+            ]
+        },
+        {
+            "id": "dict_ima",
+            "kln": "Ima",
+            "eng": "To plant / Sow",
+            "phon": "E-ma",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_kol",
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_kol"
+            ],
+            "ant_ids": [
+                "dict_kei"
+            ],
+            "topic_ids": [
+                "topic_farm",
+                "topic_actions"
+            ],
+            "cult_id": "cult_agriculture",
+            "ex": [
+                {
+                    "kln": "Ima bandek.",
+                    "eng": "Plant maize."
+                },
+                {
+                    "kln": "Ima keet.",
+                    "eng": "Plant a tree."
+                }
+            ]
+        },
+        {
+            "id": "dict_iman",
+            "kln": "Iman",
+            "eng": "Truth / Truly / Amen",
+            "phon": "E-man",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [
+                "dict_lembech"
+            ],
+            "topic_ids": [
+                "topic_virtues",
+                "topic_religion"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Mwa iman.",
+                    "eng": "Speak the truth."
+                },
+                {
+                    "kln": "Imanit.",
+                    "eng": "The truth."
+                },
+                {
+                    "kln": "Iman!",
+                    "eng": "Amen (Truly)!"
+                }
+            ]
+        },
+        {
+            "id": "dict_imbaret",
+            "kln": "Imbaret",
+            "eng": "Farm / Garden",
+            "phon": "Im-ba-ret",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": "Imbarenik",
+            "syn_ids": [
+                "dict_hama"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_farm",
+                "topic_places"
+            ],
+            "cult_id": "cult_agriculture",
+            "ex": [
+                {
+                    "kln": "Kwo imbaret.",
+                    "eng": "He went to the farm."
+                },
+                {
+                    "kln": "Imbaret ab chai.",
+                    "eng": "Tea farm."
+                },
+                {
+                    "kln": "Imbaret ne oo.",
+                    "eng": "A big farm."
+                }
+            ]
+        },
+        {
+            "id": "dict_imeny",
+            "kln": "Imeny",
+            "eng": "To live / Dwell",
+            "phon": "E-meny",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_te"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_life",
+                "topic_home"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Imeny yu.",
+                    "eng": "Live here."
+                },
+                {
+                    "kln": "Amenye Nairobi.",
+                    "eng": "I live in Nairobi."
+                },
+                {
+                    "kln": "Imenye igo?",
+                    "eng": "Where do you live?"
+                }
+            ]
+        },
+        {
+            "id": "dict_imu",
+            "kln": "Imu",
+            "eng": "To be able / Can",
+            "phon": "E-mu",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Imu keyai.",
+                    "eng": "You can do it."
+                },
+                {
+                    "kln": "Amuche.",
+                    "eng": "I can / I am able."
+                }
+            ]
+        },
+        {
+            "id": "dict_imut",
+            "kln": "Imut",
+            "eng": "To take / Lead someone",
+            "phon": "E-mut",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Imut lakwet.",
+                    "eng": "Take the child."
+                },
+                {
+                    "kln": "Imuta.",
+                    "eng": "Take me."
+                },
+                {
+                    "kln": "Kaimut teta.",
+                    "eng": "He led the cow."
+                }
+            ]
+        },
+        {
+            "id": "dict_indo",
+            "kln": "Indo",
+            "eng": "Wealth / Cattle (Collective)",
+            "phon": "In-do",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_tuga",
+                "dict_mooreneet"
+            ],
+            "ant_ids": [
+                "dict_banan"
+            ],
+            "topic_ids": [
+                "topic_money",
+                "topic_animals"
+            ],
+            "cult_id": "cult_wealth",
+            "ex": [
+                {
+                    "kln": "Tinye indo.",
+                    "eng": "He has wealth (cattle)."
+                },
+                {
+                    "kln": "Indo che chang.",
+                    "eng": "Much wealth."
+                }
+            ]
+        },
+        {
+            "id": "dict_ingat",
+            "kln": "Ing'at",
+            "eng": "To command / Order",
+            "phon": "Ing-at",
+            "pos": "verb",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions",
+                "topic_law"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Ing'at bik.",
+                    "eng": "Command the people."
+                },
+                {
+                    "kln": "Kaing'at.",
+                    "eng": "He commanded."
+                }
+            ]
+        },
+        {
+            "id": "dict_ingok",
+            "kln": "Ing'ok",
+            "eng": "Chickens / Hens (Plural)",
+            "phon": "Ing-ok",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": "dict_ngoket",
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_animals",
+                "topic_farm"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Ing'ok ab kogo.",
+                    "eng": "Grandmother's chickens."
+                },
+                {
+                    "kln": "Goochi ing'ok kimyet.",
+                    "eng": "Feed the chickens."
+                }
+            ]
+        },
+        {
+            "id": "dict_ingot",
+            "kln": "Ing'ot",
+            "eng": "If",
+            "phon": "Ing-ot",
+            "pos": "conjunction",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ngo",
+                "dict_angot"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Ing'ot iwo.",
+                    "eng": "If you go."
+                },
+                {
+                    "kln": "Ing'ot ichame.",
+                    "eng": "If you like."
+                }
+            ]
+        },
+        {
+            "id": "dict_inguni",
+            "kln": "Inguni",
+            "eng": "Now",
+            "phon": "In-gu-ni",
+            "pos": "adverb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_sa",
+                "dict_enguni"
+            ],
+            "ant_ids": [
+                "dict_tun"
+            ],
+            "topic_ids": [
+                "topic_time"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Nyo inguni.",
+                    "eng": "Come now."
+                },
+                {
+                    "kln": "Yai inguni.",
+                    "eng": "Do it now."
+                },
+                {
+                    "kln": "Inguni kityo.",
+                    "eng": "Right now / Just now."
+                }
+            ]
+        },
+        {
+            "id": "dict_inye",
+            "kln": "Inye",
+            "eng": "You (Singular)",
+            "phon": "In-ye",
+            "pos": "pronoun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": "Okwek",
+            "syn_ids": [],
+            "ant_ids": [
+                "dict_ane"
+            ],
+            "topic_ids": [
+                "topic_people",
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Inye ng'o?",
+                    "eng": "Who are you?"
+                },
+                {
+                    "kln": "Inye ak ane.",
+                    "eng": "You and me."
+                },
+                {
+                    "kln": "Bo inye.",
+                    "eng": "It is yours."
+                }
+            ]
+        },
+        {
+            "id": "dict_ip",
+            "kln": "Ip",
+            "eng": "To carry (Variant of Ib)",
+            "phon": "Eep",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_ib",
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ib"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Ip guni.",
+                    "eng": "Carry the sack."
+                },
+                {
+                    "kln": "Ip lakwet.",
+                    "eng": "Carry the child."
+                }
+            ]
+        },
+        {
+            "id": "dict_iri",
+            "kln": "Iri",
+            "eng": "To break / Crush / Grind",
+            "phon": "E-ree",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_but"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Iri bandek.",
+                    "eng": "Grind the maize."
+                },
+                {
+                    "kln": "Kairi.",
+                    "eng": "He crushed it."
+                }
+            ]
+        },
+        {
+            "id": "dict_iru",
+            "kln": "Iru",
+            "eng": "To sleep",
+            "phon": "E-ru",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": "Ruis",
+            "syn_ids": [],
+            "ant_ids": [
+                "dict_nget"
+            ],
+            "topic_ids": [
+                "topic_actions",
+                "topic_health"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Iru mising.",
+                    "eng": "Sleep well (Sleep a lot)."
+                },
+                {
+                    "kln": "We iru.",
+                    "eng": "Go to sleep."
+                },
+                {
+                    "kln": "Kairu.",
+                    "eng": "He has slept."
+                }
+            ]
+        },
+        {
+            "id": "dict_is",
+            "kln": "Is",
+            "eng": "To finish",
+            "phon": "Ees",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_subai"
+            ],
+            "ant_ids": [
+                "dict_to"
+            ],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Is baisio.",
+                    "eng": "Finish the work."
+                },
+                {
+                    "kln": "Kais.",
+                    "eng": "He has finished."
+                }
+            ]
+        },
+        {
+            "id": "dict_isis",
+            "kln": "Isis",
+            "eng": "To be quiet / Silence",
+            "phon": "E-sis",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [
+                "dict_bol"
+            ],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Isis!",
+                    "eng": "Be quiet!"
+                },
+                {
+                    "kln": "Isis kura.",
+                    "eng": "Be quiet for a while."
+                }
+            ]
+        },
+        {
+            "id": "dict_isub",
+            "kln": "Isub",
+            "eng": "To follow",
+            "phon": "E-sub",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_rup"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions",
+                "topic_movement"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Isub aret.",
+                    "eng": "Follow the path."
+                },
+                {
+                    "kln": "Isuba.",
+                    "eng": "Follow me."
+                }
+            ]
+        },
+        {
+            "id": "dict_it",
+            "kln": "It",
+            "eng": "To arrive / To reach",
+            "phon": "Eet",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_movement"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kait.",
+                    "eng": "He has arrived."
+                },
+                {
+                    "kln": "Kait gaa.",
+                    "eng": "He arrived home."
+                },
+                {
+                    "kln": "It yu.",
+                    "eng": "Reach here."
+                }
+            ]
+        },
+        {
+            "id": "dict_itit",
+            "kln": "Itit",
+            "eng": "Ear",
+            "phon": "E-tit",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": "Itik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_body"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Itit ne oo.",
+                    "eng": "Big ear."
+                },
+                {
+                    "kln": "Name itit.",
+                    "eng": "My ear hurts."
+                },
+                {
+                    "kln": "Cham itik.",
+                    "eng": "He loves ears (listening)."
+                }
+            ]
+        },
+        {
+            "id": "dict_itok",
+            "kln": "Itok",
+            "eng": "Bed",
+            "phon": "E-tok",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": "Itogenik",
+            "syn_ids": [
+                "dict_kitanda"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_home",
+                "topic_furniture"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Ru itok.",
+                    "eng": "Sleep on the bed."
+                },
+                {
+                    "kln": "Chop itok.",
+                    "eng": "Make the bed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ityi",
+            "kln": "Ityi",
+            "eng": "To reach / Arrive at",
+            "phon": "It-yi",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": "dict_it",
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_movement"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Ityi kurgat.",
+                    "eng": "Reach the door."
+                },
+                {
+                    "kln": "Kaityi.",
+                    "eng": "He reached it."
+                }
+            ]
+        },
+        {
+            "id": "dict_iun",
+            "kln": "Iun",
+            "eng": "To wash (something)",
+            "phon": "E-wun",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ilet"
+            ],
+            "ant_ids": [
+                "dict_nore"
+            ],
+            "topic_ids": [
+                "topic_actions",
+                "topic_household"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Iun sahani.",
+                    "eng": "Wash the plate."
+                },
+                {
+                    "kln": "Iun enek.",
+                    "eng": "Wash your hands."
+                },
+                {
+                    "kln": "Kaiun ng'oroik.",
+                    "eng": "He washed the clothes."
+                }
+            ]
+        },
+        {
+            "id": "dict_iyet",
+            "kln": "Iyet",
+            "eng": "Smoke",
+            "phon": "E-yet",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_nature",
+                "topic_fire"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Iyet ab maat.",
+                    "eng": "Smoke of the fire."
+                },
+                {
+                    "kln": "Iyet ne chang.",
+                    "eng": "Much smoke."
+                }
+            ]
+        },
+        {
+            "id": "dict_iyok",
+            "kln": "Iyok",
+            "eng": "To send",
+            "phon": "E-yok",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions",
+                "topic_communication"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Iyok lakwet.",
+                    "eng": "Send the child."
+                },
+                {
+                    "kln": "Iyok baruet.",
+                    "eng": "Send a letter."
+                },
+                {
+                    "kln": "Kaiyok.",
+                    "eng": "He sent it."
+                }
+            ]
+        },
+        {
+            "id": "dict_iywei",
+            "kln": "Iywei",
+            "eng": "To fear",
+            "phon": "E-ywei",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [
+                "dict_nygan"
+            ],
+            "topic_ids": [
+                "topic_emotions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Iywei tiondo.",
+                    "eng": "Fear the animal."
+                },
+                {
+                    "kln": "Kaiywei.",
+                    "eng": "He feared."
+                }
+            ]
+        },
+        {
+            "id": "dict_ibin",
+            "kln": "Ibin",
+            "eng": "A term meaning age-set",
+            "phon": "Ibin",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ibin eng' yuto.",
+                    "eng": "There is age-set over there."
+                },
+                {
+                    "kln": "Tos igoochech Ibin.",
+                    "eng": "Please give us the age-set."
+                },
+                {
+                    "kln": "Machei Ibin nguno.",
+                    "eng": "He wants age-set now."
+                }
+            ]
+        },
+        {
+            "id": "dict_ibinwa",
+            "kln": "Ibinwa",
+            "eng": "A term meaning age-sets",
+            "phon": "Ibinwa",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": "dict_ibin",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ibin"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Ibinwa amut.",
+                    "eng": "We saw age-sets yesterday."
+                },
+                {
+                    "kln": "Machei Ibinwa nguno.",
+                    "eng": "He wants age-sets now."
+                },
+                {
+                    "kln": "Miite Ibinwa eng' yuto.",
+                    "eng": "There is age-sets over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_iitiin",
+            "kln": "Iitiin",
+            "eng": "Refers to an idler who goes into peoples houses",
+            "phon": "Iitiin",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Iitiin amut.",
+                    "eng": "We saw idler who goes into peoples houses yesterday."
+                },
+                {
+                    "kln": "Kagibun Iitiin missing.",
+                    "eng": "The idler who goes into peoples houses was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Iitiin.",
+                    "eng": "Please give us the idler who goes into peoples houses."
+                }
+            ]
+        },
+        {
+            "id": "dict_iil",
+            "kln": "Iil",
+            "eng": "Refers to annoint for service",
+            "phon": "Iil",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_iitiin"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Iil eng' yuto.",
+                    "eng": "There is annoint for service over there."
+                },
+                {
+                    "kln": "Machei Iil nguno.",
+                    "eng": "He wants annoint for service now."
+                },
+                {
+                    "kln": "Tos igoochech Iil.",
+                    "eng": "Please give us the annoint for service."
+                }
+            ]
+        },
+        {
+            "id": "dict_iiten",
+            "kln": "Iiten",
+            "eng": "Refers to answer a call",
+            "phon": "Iiten",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_iil",
+                "dict_iitiin"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Iiten.",
+                    "eng": "Please give us the answer a call."
+                },
+                {
+                    "kln": "Machei Iiten nguno.",
+                    "eng": "He wants answer a call now."
+                },
+                {
+                    "kln": "Kigeero Iiten amut.",
+                    "eng": "We saw answer a call yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_ituyit",
+            "kln": "Itu. Yit",
+            "eng": "Refers to arrive at",
+            "phon": "Itu. Yit",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ityi",
+                "dict_itchi"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Itu.",
+                    "eng": "Please give us the arrive at."
+                },
+                {
+                    "kln": "Kigeero Itu amut.",
+                    "eng": "We saw arrive at yesterday."
+                },
+                {
+                    "kln": "Kagibun Itu missing.",
+                    "eng": "The arrive at was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_itchi",
+            "kln": "Itchi",
+            "eng": "Refers to arrive or reach at",
+            "phon": "Itchi",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ityi",
+                "dict_iiten"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Itchi nguno.",
+                    "eng": "He wants arrive or reach at now."
+                },
+                {
+                    "kln": "Kigeero Itchi amut.",
+                    "eng": "We saw arrive or reach at yesterday."
+                },
+                {
+                    "kln": "Miite Itchi eng' yuto.",
+                    "eng": "There is arrive or reach at over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_isenkeetsenke",
+            "kln": "Isenkeet. Senke",
+            "eng": "A term meaning aunt",
+            "phon": "Isenkeet. Senke",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ibin",
+                "dict_ibinwa"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Isenkeet.",
+                    "eng": "Please give us the aunt."
+                },
+                {
+                    "kln": "Machei Isenkeet nguno.",
+                    "eng": "He wants aunt now."
+                },
+                {
+                    "kln": "Kagibun Isenkeet missing.",
+                    "eng": "The aunt was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_isenkeenisenkeenik",
+            "kln": "Isenkeen. Isenkeenik",
+            "eng": "Refers to aunties",
+            "phon": "Isenkeen. Isenkeenik",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_itchi",
+                "dict_iiten"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Isenkeen amut.",
+                    "eng": "We saw aunties yesterday."
+                },
+                {
+                    "kln": "Miite Isenkeen eng' yuto.",
+                    "eng": "There is aunties over there."
+                },
+                {
+                    "kln": "Tos igoochech Isenkeen.",
+                    "eng": "Please give us the aunties."
+                }
+            ]
+        },
+        {
+            "id": "dict_imn",
+            "kln": "Im\u0113n",
+            "eng": "Refers to become dark late in the evening",
+            "phon": "Im\u0113n",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_isenkeenisenkeenik",
+                "dict_itchi"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Im\u0113n.",
+                    "eng": "Please give us the become dark late in the evening."
+                },
+                {
+                    "kln": "Kigeero Im\u0113n amut.",
+                    "eng": "We saw become dark late in the evening yesterday."
+                },
+                {
+                    "kln": "Miite Im\u0113n eng' yuto.",
+                    "eng": "There is become dark late in the evening over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_itu",
+            "kln": "Itu",
+            "eng": "Refers to become responsible",
+            "phon": "Itu",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_isenkeenisenkeenik",
+                "dict_itchi"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Itu nguno.",
+                    "eng": "He wants become responsible now."
+                },
+                {
+                    "kln": "Tos igoochech Itu.",
+                    "eng": "Please give us the become responsible."
+                },
+                {
+                    "kln": "Miite Itu eng' yuto.",
+                    "eng": "There is become responsible over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_itookitookuut",
+            "kln": "Itook. Itookuut.",
+            "eng": "A term meaning bed",
+            "phon": "Itook. Itookuut.",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": "dict_itookitookuut_1",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ibin",
+                "dict_ibinwa"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Itook missing.",
+                    "eng": "The bed was greatly needed."
+                },
+                {
+                    "kln": "Machei Itook nguno.",
+                    "eng": "He wants bed now."
+                },
+                {
+                    "kln": "Miite Itook eng' yuto.",
+                    "eng": "There is bed over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_itookitookuut_1",
+            "kln": "Itook. Itookuut",
+            "eng": "A term meaning bedroom",
+            "phon": "Itook. Itookuut",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ibin",
+                "dict_ibinwa"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Itook missing.",
+                    "eng": "The bedroom was greatly needed."
+                },
+                {
+                    "kln": "Miite Itook eng' yuto.",
+                    "eng": "There is bedroom over there."
+                },
+                {
+                    "kln": "Kigeero Itook amut.",
+                    "eng": "We saw bedroom yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_imeeneen",
+            "kln": "Imeeneen",
+            "eng": "A term meaning blurred",
+            "phon": "Imeeneen",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ibin",
+                "dict_itookitookuut_1"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Imeeneen amut.",
+                    "eng": "We saw blurred yesterday."
+                },
+                {
+                    "kln": "Tos igoochech Imeeneen.",
+                    "eng": "Please give us the blurred."
+                },
+                {
+                    "kln": "Miite Imeeneen eng' yuto.",
+                    "eng": "There is blurred over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_ilngtilnyiistiltuyyyyii",
+            "kln": "Il. Ng'\u0113til. Ny'iis. Til. Tuy. Yy\u0113yii",
+            "eng": "A term meaning break",
+            "phon": "Il. Ng'\u0113til. Ny'iis. Til. Tuy. Yy\u0113yii",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ibin",
+                "dict_itookitookuut_1"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Il eng' yuto.",
+                    "eng": "There is break over there."
+                },
+                {
+                    "kln": "Tos igoochech Il.",
+                    "eng": "Please give us the break."
+                },
+                {
+                    "kln": "Kigeero Il amut.",
+                    "eng": "We saw break yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_iitiiten",
+            "kln": "Iitiiten",
+            "eng": "Refers to call out loudly",
+            "phon": "Iitiiten",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": "dict_iiten",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_isenkeenisenkeenik",
+                "dict_itchi"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Iitiiten nguno.",
+                    "eng": "He wants call out loudly now."
+                },
+                {
+                    "kln": "Kagibun Iitiiten missing.",
+                    "eng": "The call out loudly was greatly needed."
+                },
+                {
+                    "kln": "Miite Iitiiten eng' yuto.",
+                    "eng": "There is call out loudly over there."
+                }
+            ]
+        }
+    ]
+}

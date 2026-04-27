@@ -1,0 +1,1086 @@
+{
+    "module_id": "core_dictionary_v1",
+    "version": 1.3,
+    "total_words": 28,
+    "entries": [
+        {
+            "id": "dict_habari",
+            "kln": "Habari",
+            "eng": "Refers to news / how are you? (loan - swa)",
+            "phon": "Ha-ba-ri",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_hawa",
+                "dict_hela"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_greetings"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Habari amut.",
+                    "eng": "We saw news / how are you? (loan - swa) yesterday."
+                },
+                {
+                    "kln": "Tos igoochech Habari.",
+                    "eng": "Please give us the news / how are you? (loan - swa)."
+                },
+                {
+                    "kln": "Kagibun Habari missing.",
+                    "eng": "The news / how are you? (loan - swa) was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_hai",
+            "kln": "Hai",
+            "eng": "Refers to hi / hello (loan - eng)",
+            "phon": "Hai",
+            "pos": "greeting",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_hawa",
+                "dict_hela"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_greetings"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Hai.",
+                    "eng": "Please give us the hi / hello (loan - eng)."
+                },
+                {
+                    "kln": "Kigeero Hai amut.",
+                    "eng": "We saw hi / hello (loan - eng) yesterday."
+                },
+                {
+                    "kln": "Miite Hai eng' yuto.",
+                    "eng": "There is hi / hello (loan - eng) over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_haki",
+            "kln": "Haki",
+            "eng": "Refers to right / justice (loan - swa)",
+            "phon": "Ha-ki",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_hawa",
+                "dict_hela"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_law"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Haki eng' yuto.",
+                    "eng": "There is right / justice (loan - swa) over there."
+                },
+                {
+                    "kln": "Tos igoochech Haki.",
+                    "eng": "Please give us the right / justice (loan - swa)."
+                },
+                {
+                    "kln": "Kigeero Haki amut.",
+                    "eng": "We saw right / justice (loan - swa) yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_hama",
+            "kln": "Hama",
+            "eng": "Refers to move / migrate (loan - swa)",
+            "phon": "Ha-ma",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_hawa",
+                "dict_hela"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_movement"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Hama nguno.",
+                    "eng": "He wants move / migrate (loan - swa) now."
+                },
+                {
+                    "kln": "Kagibun Hama missing.",
+                    "eng": "The move / migrate (loan - swa) was greatly needed."
+                },
+                {
+                    "kln": "Miite Hama eng' yuto.",
+                    "eng": "There is move / migrate (loan - swa) over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_harambee",
+            "kln": "Harambee",
+            "eng": "Refers to fundraising / pulling together (loan - swa)",
+            "phon": "Ha-ram-bee",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_hawa",
+                "dict_hela"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_community",
+                "topic_money"
+            ],
+            "cult_id": "cult_harambee",
+            "ex": [
+                {
+                    "kln": "Kagibun Harambee missing.",
+                    "eng": "The fundraising / pulling together (loan - swa) was greatly needed."
+                },
+                {
+                    "kln": "Miite Harambee eng' yuto.",
+                    "eng": "There is fundraising / pulling together (loan - swa) over there."
+                },
+                {
+                    "kln": "Machei Harambee nguno.",
+                    "eng": "He wants fundraising / pulling together (loan - swa) now."
+                }
+            ]
+        },
+        {
+            "id": "dict_harusi",
+            "kln": "Harusi",
+            "eng": "Refers to wedding (loan - swa)",
+            "phon": "Ha-ru-si",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Harusis",
+            "syn_ids": [
+                "dict_hawa",
+                "dict_hela"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_celebration",
+                "topic_family"
+            ],
+            "cult_id": "cult_wedding",
+            "ex": [
+                {
+                    "kln": "Kigeero Harusi amut.",
+                    "eng": "We saw wedding (loan - swa) yesterday."
+                },
+                {
+                    "kln": "Tos igoochech Harusi.",
+                    "eng": "Please give us the wedding (loan - swa)."
+                },
+                {
+                    "kln": "Miite Harusi eng' yuto.",
+                    "eng": "There is wedding (loan - swa) over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_hasara",
+            "kln": "Hasara",
+            "eng": "Refers to loss (loan - swa)",
+            "phon": "Ha-sa-ra",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_hawa",
+                "dict_hela"
+            ],
+            "ant_ids": [
+                "dict_faida"
+            ],
+            "topic_ids": [
+                "topic_commerce"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Hasara amut.",
+                    "eng": "We saw loss (loan - swa) yesterday."
+                },
+                {
+                    "kln": "Machei Hasara nguno.",
+                    "eng": "He wants loss (loan - swa) now."
+                },
+                {
+                    "kln": "Tos igoochech Hasara.",
+                    "eng": "Please give us the loss (loan - swa)."
+                }
+            ]
+        },
+        {
+            "id": "dict_hata",
+            "kln": "Hata",
+            "eng": "Refers to even / until (loan - swa)",
+            "phon": "Ha-ta",
+            "pos": "conjunction",
+            "lvl": 2,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_hawa",
+                "dict_hela"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Hata eng' yuto.",
+                    "eng": "There is even / until (loan - swa) over there."
+                },
+                {
+                    "kln": "Kagibun Hata missing.",
+                    "eng": "The even / until (loan - swa) was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Hata.",
+                    "eng": "Please give us the even / until (loan - swa)."
+                }
+            ]
+        },
+        {
+            "id": "dict_hatari",
+            "kln": "Hatari",
+            "eng": "Refers to danger (loan - swa)",
+            "phon": "Ha-ta-ri",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": "dict_hata",
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_hawa",
+                "dict_hela"
+            ],
+            "ant_ids": [
+                "dict_salama"
+            ],
+            "topic_ids": [
+                "topic_states"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Hatari nguno.",
+                    "eng": "He wants danger (loan - swa) now."
+                },
+                {
+                    "kln": "Tos igoochech Hatari.",
+                    "eng": "Please give us the danger (loan - swa)."
+                },
+                {
+                    "kln": "Miite Hatari eng' yuto.",
+                    "eng": "There is danger (loan - swa) over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_hati",
+            "kln": "Hati",
+            "eng": "Refers to title deed / certificate (loan - swa)",
+            "phon": "Ha-ti",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Hatis",
+            "syn_ids": [
+                "dict_hawa",
+                "dict_hela"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_law",
+                "topic_land"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Hati amut.",
+                    "eng": "We saw title deed / certificate (loan - swa) yesterday."
+                },
+                {
+                    "kln": "Tos igoochech Hati.",
+                    "eng": "Please give us the title deed / certificate (loan - swa)."
+                },
+                {
+                    "kln": "Kagibun Hati missing.",
+                    "eng": "The title deed / certificate (loan - swa) was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_hawa",
+            "kln": "Hawa",
+            "eng": "Refers to air / weather (loan - swa)",
+            "phon": "Ha-wa",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_hela",
+                "dict_hai"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_nature"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Hawa nguno.",
+                    "eng": "He wants air / weather (loan - swa) now."
+                },
+                {
+                    "kln": "Kagibun Hawa missing.",
+                    "eng": "The air / weather (loan - swa) was greatly needed."
+                },
+                {
+                    "kln": "Miite Hawa eng' yuto.",
+                    "eng": "There is air / weather (loan - swa) over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_hekalu",
+            "kln": "Hekalu",
+            "eng": "Refers to temple (loan - biblical)",
+            "phon": "He-ka-lu",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_hawa",
+                "dict_hela"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_religion"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Hekalu.",
+                    "eng": "Please give us the temple (loan - biblical)."
+                },
+                {
+                    "kln": "Kagibun Hekalu missing.",
+                    "eng": "The temple (loan - biblical) was greatly needed."
+                },
+                {
+                    "kln": "Kigeero Hekalu amut.",
+                    "eng": "We saw temple (loan - biblical) yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_hela",
+            "kln": "Hela",
+            "eng": "Refers to money (loan - swa)",
+            "phon": "He-la",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Helas",
+            "syn_ids": [
+                "dict_hawa",
+                "dict_hai"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_money"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Hela nguno.",
+                    "eng": "He wants money (loan - swa) now."
+                },
+                {
+                    "kln": "Miite Hela eng' yuto.",
+                    "eng": "There is money (loan - swa) over there."
+                },
+                {
+                    "kln": "Tos igoochech Hela.",
+                    "eng": "Please give us the money (loan - swa)."
+                }
+            ]
+        },
+        {
+            "id": "dict_hema",
+            "kln": "Hema",
+            "eng": "Refers to tent (loan - swa)",
+            "phon": "He-ma",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Hemas",
+            "syn_ids": [
+                "dict_hawa",
+                "dict_hela"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_objects"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Hema amut.",
+                    "eng": "We saw tent (loan - swa) yesterday."
+                },
+                {
+                    "kln": "Machei Hema nguno.",
+                    "eng": "He wants tent (loan - swa) now."
+                },
+                {
+                    "kln": "Kagibun Hema missing.",
+                    "eng": "The tent (loan - swa) was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_hesabu",
+            "kln": "Hesabu",
+            "eng": "Refers to mathematics / count (loan - swa)",
+            "phon": "He-sa-bu",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_hawa",
+                "dict_hela"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_school",
+                "topic_numbers"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Hesabu eng' yuto.",
+                    "eng": "There is mathematics / count (loan - swa) over there."
+                },
+                {
+                    "kln": "Kigeero Hesabu amut.",
+                    "eng": "We saw mathematics / count (loan - swa) yesterday."
+                },
+                {
+                    "kln": "Tos igoochech Hesabu.",
+                    "eng": "Please give us the mathematics / count (loan - swa)."
+                }
+            ]
+        },
+        {
+            "id": "dict_heshima",
+            "kln": "Heshima",
+            "eng": "Refers to respect (loan - swa)",
+            "phon": "He-shi-ma",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_hawa",
+                "dict_hela"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_emotions",
+                "topic_virtues"
+            ],
+            "cult_id": "cult_respect",
+            "ex": [
+                {
+                    "kln": "Miite Heshima eng' yuto.",
+                    "eng": "There is respect (loan - swa) over there."
+                },
+                {
+                    "kln": "Tos igoochech Heshima.",
+                    "eng": "Please give us the respect (loan - swa)."
+                },
+                {
+                    "kln": "Kagibun Heshima missing.",
+                    "eng": "The respect (loan - swa) was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_historia",
+            "kln": "Historia",
+            "eng": "Refers to history (loan - eng)",
+            "phon": "His-to-ri-a",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_hawa",
+                "dict_hela"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_school",
+                "topic_time"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Historia.",
+                    "eng": "Please give us the history (loan - eng)."
+                },
+                {
+                    "kln": "Miite Historia eng' yuto.",
+                    "eng": "There is history (loan - eng) over there."
+                },
+                {
+                    "kln": "Machei Historia nguno.",
+                    "eng": "He wants history (loan - eng) now."
+                }
+            ]
+        },
+        {
+            "id": "dict_hodari",
+            "kln": "Hodari",
+            "eng": "Refers to brave / skilled / hardworking (loan - swa)",
+            "phon": "Ho-da-ri",
+            "pos": "adjective",
+            "lvl": 2,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_hawa",
+                "dict_hela"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_descriptors"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Hodari nguno.",
+                    "eng": "He wants brave / skilled / hardworking (loan - swa) now."
+                },
+                {
+                    "kln": "Tos igoochech Hodari.",
+                    "eng": "Please give us the brave / skilled / hardworking (loan - swa)."
+                },
+                {
+                    "kln": "Miite Hodari eng' yuto.",
+                    "eng": "There is brave / skilled / hardworking (loan - swa) over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_hoi",
+            "kln": "Hoi",
+            "eng": "Refers to weak / tired (loan - swa slang)",
+            "phon": "Hoi",
+            "pos": "adjective",
+            "lvl": 3,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_hawa",
+                "dict_hela"
+            ],
+            "ant_ids": [
+                "dict_kim"
+            ],
+            "topic_ids": [
+                "topic_states"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Hoi nguno.",
+                    "eng": "He wants weak / tired (loan - swa slang) now."
+                },
+                {
+                    "kln": "Tos igoochech Hoi.",
+                    "eng": "Please give us the weak / tired (loan - swa slang)."
+                },
+                {
+                    "kln": "Kagibun Hoi missing.",
+                    "eng": "The weak / tired (loan - swa slang) was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_hol",
+            "kln": "Hol",
+            "eng": "Refers to hall (loan - eng)",
+            "phon": "Hol",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Hols",
+            "syn_ids": [
+                "dict_hawa",
+                "dict_hela"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_places"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Hol nguno.",
+                    "eng": "He wants hall (loan - eng) now."
+                },
+                {
+                    "kln": "Kigeero Hol amut.",
+                    "eng": "We saw hall (loan - eng) yesterday."
+                },
+                {
+                    "kln": "Kagibun Hol missing.",
+                    "eng": "The hall (loan - eng) was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_homa",
+            "kln": "Homa",
+            "eng": "Refers to fever / flu (loan - swa)",
+            "phon": "Ho-ma",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_hawa",
+                "dict_hela"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_health"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Homa nguno.",
+                    "eng": "He wants fever / flu (loan - swa) now."
+                },
+                {
+                    "kln": "Miite Homa eng' yuto.",
+                    "eng": "There is fever / flu (loan - swa) over there."
+                },
+                {
+                    "kln": "Tos igoochech Homa.",
+                    "eng": "Please give us the fever / flu (loan - swa)."
+                }
+            ]
+        },
+        {
+            "id": "dict_hongera",
+            "kln": "Hongera",
+            "eng": "Refers to congratulations (loan - swa)",
+            "phon": "Hon-ge-ra",
+            "pos": "interjection",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_hawa",
+                "dict_hela"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_celebration"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Hongera nguno.",
+                    "eng": "He wants congratulations (loan - swa) now."
+                },
+                {
+                    "kln": "Kagibun Hongera missing.",
+                    "eng": "The congratulations (loan - swa) was greatly needed."
+                },
+                {
+                    "kln": "Miite Hongera eng' yuto.",
+                    "eng": "There is congratulations (loan - swa) over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_hospital",
+            "kln": "Hospital",
+            "eng": "Refers to hospital (loan - eng)",
+            "phon": "Hos-pi-tal",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Hospitals",
+            "syn_ids": [
+                "dict_hawa",
+                "dict_hela"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_places",
+                "topic_health"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Hospital amut.",
+                    "eng": "We saw hospital (loan - eng) yesterday."
+                },
+                {
+                    "kln": "Kagibun Hospital missing.",
+                    "eng": "The hospital (loan - eng) was greatly needed."
+                },
+                {
+                    "kln": "Machei Hospital nguno.",
+                    "eng": "He wants hospital (loan - eng) now."
+                }
+            ]
+        },
+        {
+            "id": "dict_hoteli",
+            "kln": "Hoteli",
+            "eng": "Refers to hotel / restaurant (loan - eng/swa)",
+            "phon": "Ho-te-li",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Hotelis",
+            "syn_ids": [
+                "dict_hawa",
+                "dict_hela"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_places",
+                "topic_food"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Hoteli missing.",
+                    "eng": "The hotel / restaurant (loan - eng/swa) was greatly needed."
+                },
+                {
+                    "kln": "Kigeero Hoteli amut.",
+                    "eng": "We saw hotel / restaurant (loan - eng/swa) yesterday."
+                },
+                {
+                    "kln": "Miite Hoteli eng' yuto.",
+                    "eng": "There is hotel / restaurant (loan - eng/swa) over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_huduma",
+            "kln": "Huduma",
+            "eng": "Refers to service (loan - swa)",
+            "phon": "Hu-du-ma",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_hawa",
+                "dict_hela"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_work"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Huduma amut.",
+                    "eng": "We saw service (loan - swa) yesterday."
+                },
+                {
+                    "kln": "Miite Huduma eng' yuto.",
+                    "eng": "There is service (loan - swa) over there."
+                },
+                {
+                    "kln": "Tos igoochech Huduma.",
+                    "eng": "Please give us the service (loan - swa)."
+                }
+            ]
+        },
+        {
+            "id": "dict_hukumu",
+            "kln": "Hukumu",
+            "eng": "Refers to judgment (loan - swa)",
+            "phon": "Hu-ku-mu",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_hawa",
+                "dict_hela"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_law"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Hukumu amut.",
+                    "eng": "We saw judgment (loan - swa) yesterday."
+                },
+                {
+                    "kln": "Kagibun Hukumu missing.",
+                    "eng": "The judgment (loan - swa) was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Hukumu.",
+                    "eng": "Please give us the judgment (loan - swa)."
+                }
+            ]
+        },
+        {
+            "id": "dict_huru",
+            "kln": "Huru",
+            "eng": "Refers to free (loan - swa)",
+            "phon": "Hu-ru",
+            "pos": "adjective",
+            "lvl": 2,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_hawa",
+                "dict_hela"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_states"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Huru missing.",
+                    "eng": "The free (loan - swa) was greatly needed."
+                },
+                {
+                    "kln": "Miite Huru eng' yuto.",
+                    "eng": "There is free (loan - swa) over there."
+                },
+                {
+                    "kln": "Machei Huru nguno.",
+                    "eng": "He wants free (loan - swa) now."
+                }
+            ]
+        },
+        {
+            "id": "dict_huruma",
+            "kln": "Huruma",
+            "eng": "Refers to mercy / pity (loan - swa)",
+            "phon": "Hu-ru-ma",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": "dict_huru",
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_hawa",
+                "dict_hela"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_emotions",
+                "topic_virtues"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Huruma amut.",
+                    "eng": "We saw mercy / pity (loan - swa) yesterday."
+                },
+                {
+                    "kln": "Kagibun Huruma missing.",
+                    "eng": "The mercy / pity (loan - swa) was greatly needed."
+                },
+                {
+                    "kln": "Machei Huruma nguno.",
+                    "eng": "He wants mercy / pity (loan - swa) now."
+                }
+            ]
+        }
+    ]
+}

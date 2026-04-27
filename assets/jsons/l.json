@@ -1,0 +1,5893 @@
+{
+    "module_id": "core_dictionary_v1",
+    "version": 2.0,
+    "total_words": 162,
+    "entries": [
+        {
+            "id": "dict_labat",
+            "kln": "Labat",
+            "eng": "The act of run",
+            "phon": "La-bat",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_kwong"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions",
+                "topic_sports"
+            ],
+            "cult_id": "cult_running",
+            "ex": [
+                {
+                    "kln": "Machei Labat nguno.",
+                    "eng": "He wants run now."
+                },
+                {
+                    "kln": "Miite Labat eng' yuto.",
+                    "eng": "There is run over there."
+                },
+                {
+                    "kln": "Kagibun Labat missing.",
+                    "eng": "The run was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_labatet",
+            "kln": "Labatet",
+            "eng": "A term for lake",
+            "phon": "La-ba-tet",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": "dict_labat",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Labatosiek",
+            "syn_ids": [
+                "dict_nyanja"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_nature",
+                "topic_places"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Labatet eng' yuto.",
+                    "eng": "There is lake over there."
+                },
+                {
+                    "kln": "Kigeero Labatet amut.",
+                    "eng": "We saw lake yesterday."
+                },
+                {
+                    "kln": "Tos igoochech Labatet.",
+                    "eng": "Please give us the lake."
+                }
+            ]
+        },
+        {
+            "id": "dict_lach",
+            "kln": "Lach",
+            "eng": "The act of wear / put on clothes",
+            "phon": "Lach",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_luch",
+                "dict_laay"
+            ],
+            "ant_ids": [
+                "dict_luch"
+            ],
+            "topic_ids": [
+                "topic_clothing",
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Lach.",
+                    "eng": "Please give us the wear / put on clothes."
+                },
+                {
+                    "kln": "Miite Lach eng' yuto.",
+                    "eng": "There is wear / put on clothes over there."
+                },
+                {
+                    "kln": "Kagibun Lach missing.",
+                    "eng": "The wear / put on clothes was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_lagat",
+            "kln": "Lagat",
+            "eng": "Refers to evening / night",
+            "phon": "La-gat",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_le",
+                "dict_lut"
+            ],
+            "ant_ids": [
+                "dict_betut"
+            ],
+            "topic_ids": [
+                "topic_time"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Lagat amut.",
+                    "eng": "We saw evening / night yesterday."
+                },
+                {
+                    "kln": "Tos igoochech Lagat.",
+                    "eng": "Please give us the evening / night."
+                },
+                {
+                    "kln": "Miite Lagat eng' yuto.",
+                    "eng": "There is evening / night over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_lagok",
+            "kln": "Lagok",
+            "eng": "A term meaning children",
+            "phon": "La-gok",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": "dict_lakwet",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_labatet"
+            ],
+            "ant_ids": [
+                "dict_bik"
+            ],
+            "topic_ids": [
+                "topic_family"
+            ],
+            "cult_id": "cult_children",
+            "ex": [
+                {
+                    "kln": "Machei Lagok nguno.",
+                    "eng": "He wants children now."
+                },
+                {
+                    "kln": "Miite Lagok eng' yuto.",
+                    "eng": "There is children over there."
+                },
+                {
+                    "kln": "Kigeero Lagok amut.",
+                    "eng": "We saw children yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_lai",
+            "kln": "Lai",
+            "eng": "The act of burn (intransitive)",
+            "phon": "Lai",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_lach",
+                "dict_labat"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_fire"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Lai missing.",
+                    "eng": "The burn (intransitive) was greatly needed."
+                },
+                {
+                    "kln": "Kigeero Lai amut.",
+                    "eng": "We saw burn (intransitive) yesterday."
+                },
+                {
+                    "kln": "Miite Lai eng' yuto.",
+                    "eng": "There is burn (intransitive) over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_laitoriat",
+            "kln": "Laitoriat",
+            "eng": "Refers to ruler / lord / leader",
+            "phon": "Lai-to-ri-at",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": "dict_laitornat",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Laitorinik",
+            "syn_ids": [
+                "dict_le",
+                "dict_lut"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_religion",
+                "topic_politics"
+            ],
+            "cult_id": "cult_leadership",
+            "ex": [
+                {
+                    "kln": "Miite Laitoriat eng' yuto.",
+                    "eng": "There is ruler / lord / leader over there."
+                },
+                {
+                    "kln": "Tos igoochech Laitoriat.",
+                    "eng": "Please give us the ruler / lord / leader."
+                },
+                {
+                    "kln": "Machei Laitoriat nguno.",
+                    "eng": "He wants ruler / lord / leader now."
+                }
+            ]
+        },
+        {
+            "id": "dict_lakat",
+            "kln": "Lakat",
+            "eng": "A term meaning thorn",
+            "phon": "La-kat",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Lakatik",
+            "syn_ids": [
+                "dict_labatet",
+                "dict_lagok"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_nature"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Lakat amut.",
+                    "eng": "We saw thorn yesterday."
+                },
+                {
+                    "kln": "Miite Lakat eng' yuto.",
+                    "eng": "There is thorn over there."
+                },
+                {
+                    "kln": "Kagibun Lakat missing.",
+                    "eng": "The thorn was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_lakwet",
+            "kln": "Lakwet",
+            "eng": "A term for child",
+            "phon": "Lak-wet",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Lagok",
+            "syn_ids": [
+                "dict_labatet",
+                "dict_lagok"
+            ],
+            "ant_ids": [
+                "dict_chi"
+            ],
+            "topic_ids": [
+                "topic_family"
+            ],
+            "cult_id": "cult_naming",
+            "ex": [
+                {
+                    "kln": "Machei Lakwet nguno.",
+                    "eng": "He wants child now."
+                },
+                {
+                    "kln": "Kigeero Lakwet amut.",
+                    "eng": "We saw child yesterday."
+                },
+                {
+                    "kln": "Tos igoochech Lakwet.",
+                    "eng": "Please give us the child."
+                }
+            ]
+        },
+        {
+            "id": "dict_lal",
+            "kln": "Lal",
+            "eng": "The act of light (fire) / to burn (transitive)",
+            "phon": "Lal",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_le",
+                "dict_lut"
+            ],
+            "ant_ids": [
+                "dict_mi"
+            ],
+            "topic_ids": [
+                "topic_fire",
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Lal amut.",
+                    "eng": "We saw light (fire) / to burn (transitive) yesterday."
+                },
+                {
+                    "kln": "Kagibun Lal missing.",
+                    "eng": "The light (fire) / to burn (transitive) was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Lal.",
+                    "eng": "Please give us the light (fire) / to burn (transitive)."
+                }
+            ]
+        },
+        {
+            "id": "dict_lalang",
+            "kln": "Lalang",
+            "eng": "Refers to warm / hot",
+            "phon": "La-lang",
+            "pos": "adjective",
+            "lvl": 1,
+            "root_id": "dict_lang",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_le",
+                "dict_lut"
+            ],
+            "ant_ids": [
+                "dict_kaitit"
+            ],
+            "topic_ids": [
+                "topic_weather",
+                "topic_senses"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Lalang.",
+                    "eng": "Please give us the warm / hot."
+                },
+                {
+                    "kln": "Miite Lalang eng' yuto.",
+                    "eng": "There is warm / hot over there."
+                },
+                {
+                    "kln": "Kagibun Lalang missing.",
+                    "eng": "The warm / hot was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_lalit",
+            "kln": "Lalit",
+            "eng": "A term meaning cough",
+            "phon": "La-lit",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_lakat",
+                "dict_lagok"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_health"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Lalit eng' yuto.",
+                    "eng": "There is cough over there."
+                },
+                {
+                    "kln": "Machei Lalit nguno.",
+                    "eng": "He wants cough now."
+                },
+                {
+                    "kln": "Tos igoochech Lalit.",
+                    "eng": "Please give us the cough."
+                }
+            ]
+        },
+        {
+            "id": "dict_lalu",
+            "kln": "Lalu",
+            "eng": "The act of cough",
+            "phon": "La-lu",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": "dict_lalit",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_lal",
+                "dict_lai"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_health"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Lalu eng' yuto.",
+                    "eng": "There is cough over there."
+                },
+                {
+                    "kln": "Kagibun Lalu missing.",
+                    "eng": "The cough was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Lalu.",
+                    "eng": "Please give us the cough."
+                }
+            ]
+        },
+        {
+            "id": "dict_lalwa",
+            "kln": "Lalwa",
+            "eng": "Refers to river (large) / stream",
+            "phon": "Lal-wa",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Lalwek",
+            "syn_ids": [
+                "dict_le",
+                "dict_lut"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_nature",
+                "topic_geography"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Lalwa amut.",
+                    "eng": "We saw river (large) / stream yesterday."
+                },
+                {
+                    "kln": "Kagibun Lalwa missing.",
+                    "eng": "The river (large) / stream was greatly needed."
+                },
+                {
+                    "kln": "Miite Lalwa eng' yuto.",
+                    "eng": "There is river (large) / stream over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_lam",
+            "kln": "Lam",
+            "eng": "The act of pray / ask",
+            "phon": "Lam",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_lalu",
+                "dict_lal"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_religion",
+                "topic_actions"
+            ],
+            "cult_id": "cult_prayer",
+            "ex": [
+                {
+                    "kln": "Tos igoochech Lam.",
+                    "eng": "Please give us the pray / ask."
+                },
+                {
+                    "kln": "Miite Lam eng' yuto.",
+                    "eng": "There is pray / ask over there."
+                },
+                {
+                    "kln": "Kigeero Lam amut.",
+                    "eng": "We saw pray / ask yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_lamba",
+            "kln": "Lamba",
+            "eng": "A term meaning lick",
+            "phon": "Lam-ba",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": "dict_lemb",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_lakat",
+                "dict_lalit"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Lamba.",
+                    "eng": "Please give us the lick."
+                },
+                {
+                    "kln": "Kagibun Lamba missing.",
+                    "eng": "The lick was greatly needed."
+                },
+                {
+                    "kln": "Miite Lamba eng' yuto.",
+                    "eng": "There is lick over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_lang",
+            "kln": "Lang",
+            "eng": "The act of cross (river/road)",
+            "phon": "Lang",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_lalu",
+                "dict_lal"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_movement"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Lang eng' yuto.",
+                    "eng": "There is cross (river/road) over there."
+                },
+                {
+                    "kln": "Machei Lang nguno.",
+                    "eng": "He wants cross (river/road) now."
+                },
+                {
+                    "kln": "Tos igoochech Lang.",
+                    "eng": "Please give us the cross (river/road)."
+                }
+            ]
+        },
+        {
+            "id": "dict_langat",
+            "kln": "Lang'at",
+            "eng": "A term meaning evening",
+            "phon": "Lang-at",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": "dict_lang",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_lakat",
+                "dict_lalit"
+            ],
+            "ant_ids": [
+                "dict_kye"
+            ],
+            "topic_ids": [
+                "topic_time"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Lang'at nguno.",
+                    "eng": "He wants evening now."
+                },
+                {
+                    "kln": "Miite Lang'at eng' yuto.",
+                    "eng": "There is evening over there."
+                },
+                {
+                    "kln": "Kagibun Lang'at missing.",
+                    "eng": "The evening was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_lany",
+            "kln": "Lany",
+            "eng": "The act of climb",
+            "phon": "Lany",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_lalu",
+                "dict_lal"
+            ],
+            "ant_ids": [
+                "dict_chorwet"
+            ],
+            "topic_ids": [
+                "topic_actions",
+                "topic_movement"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Lany eng' yuto.",
+                    "eng": "There is climb over there."
+                },
+                {
+                    "kln": "Machei Lany nguno.",
+                    "eng": "He wants climb now."
+                },
+                {
+                    "kln": "Kigeero Lany amut.",
+                    "eng": "We saw climb yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_lap",
+            "kln": "Lap",
+            "eng": "The act of wash (body/hands)",
+            "phon": "Lap",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_lalu",
+                "dict_lal"
+            ],
+            "ant_ids": [
+                "dict_nore"
+            ],
+            "topic_ids": [
+                "topic_actions",
+                "topic_hygiene"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Lap missing.",
+                    "eng": "The wash (body/hands) was greatly needed."
+                },
+                {
+                    "kln": "Machei Lap nguno.",
+                    "eng": "He wants wash (body/hands) now."
+                },
+                {
+                    "kln": "Tos igoochech Lap.",
+                    "eng": "Please give us the wash (body/hands)."
+                }
+            ]
+        },
+        {
+            "id": "dict_lapkei",
+            "kln": "Lapkei",
+            "eng": "The act of wash oneself / bathe",
+            "phon": "Lap-kei",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_lap",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_lalu",
+                "dict_lal"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_hygiene"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Lapkei missing.",
+                    "eng": "The wash oneself / bathe was greatly needed."
+                },
+                {
+                    "kln": "Machei Lapkei nguno.",
+                    "eng": "He wants wash oneself / bathe now."
+                },
+                {
+                    "kln": "Tos igoochech Lapkei.",
+                    "eng": "Please give us the wash oneself / bathe."
+                }
+            ]
+        },
+        {
+            "id": "dict_lat",
+            "kln": "Lat",
+            "eng": "A term meaning castrate",
+            "phon": "Lat",
+            "pos": "verb",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_lakat",
+                "dict_lalit"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_farm",
+                "topic_animals"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Lat amut.",
+                    "eng": "We saw castrate yesterday."
+                },
+                {
+                    "kln": "Tos igoochech Lat.",
+                    "eng": "Please give us the castrate."
+                },
+                {
+                    "kln": "Kagibun Lat missing.",
+                    "eng": "The castrate was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_le",
+            "kln": "Le",
+            "eng": "The act of say / to tell",
+            "phon": "Le",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_lalwa",
+                "dict_lut"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_communication"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Le amut.",
+                    "eng": "We saw say / to tell yesterday."
+                },
+                {
+                    "kln": "Machei Le nguno.",
+                    "eng": "He wants say / to tell now."
+                },
+                {
+                    "kln": "Miite Le eng' yuto.",
+                    "eng": "There is say / to tell over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_leb_2",
+            "kln": "Leb",
+            "eng": "A term meaning tongue",
+            "phon": "Leb",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Leboi",
+            "syn_ids": [
+                "dict_lakat",
+                "dict_lalit"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_body"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Leb.",
+                    "eng": "Please give us the tongue."
+                },
+                {
+                    "kln": "Kagibun Leb missing.",
+                    "eng": "The tongue was greatly needed."
+                },
+                {
+                    "kln": "Miite Leb eng' yuto.",
+                    "eng": "There is tongue over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_lebe",
+            "kln": "Lebe",
+            "eng": "The act of milk",
+            "phon": "Le-be",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_le",
+                "dict_lalu"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_farm",
+                "topic_actions"
+            ],
+            "cult_id": "cult_cattle",
+            "ex": [
+                {
+                    "kln": "Miite Lebe eng' yuto.",
+                    "eng": "There is milk over there."
+                },
+                {
+                    "kln": "Kigeero Lebe amut.",
+                    "eng": "We saw milk yesterday."
+                },
+                {
+                    "kln": "Kagibun Lebe missing.",
+                    "eng": "The milk was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_lebet",
+            "kln": "Lebet",
+            "eng": "Describes udder",
+            "phon": "Le-bet",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": "dict_lebe",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Lebetosiek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_animals",
+                "topic_body"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Lebet missing.",
+                    "eng": "The udder was greatly needed."
+                },
+                {
+                    "kln": "Miite Lebet eng' yuto.",
+                    "eng": "There is udder over there."
+                },
+                {
+                    "kln": "Machei Lebet nguno.",
+                    "eng": "He wants udder now."
+                }
+            ]
+        },
+        {
+            "id": "dict_leel",
+            "kln": "Leel",
+            "eng": "Refers to white (plural)",
+            "phon": "Le-el",
+            "pos": "adjective",
+            "lvl": 2,
+            "root_id": "dict_lel",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_lalwa",
+                "dict_laitoriat"
+            ],
+            "ant_ids": [
+                "dict_tui"
+            ],
+            "topic_ids": [
+                "topic_colors"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Leel eng' yuto.",
+                    "eng": "There is white (plural) over there."
+                },
+                {
+                    "kln": "Kagibun Leel missing.",
+                    "eng": "The white (plural) was greatly needed."
+                },
+                {
+                    "kln": "Kigeero Leel amut.",
+                    "eng": "We saw white (plural) yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_legem",
+            "kln": "Legem",
+            "eng": "A term meaning cheek",
+            "phon": "Le-gem",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Legemet",
+            "syn_ids": [
+                "dict_lakat",
+                "dict_lalit"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_body"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Legem amut.",
+                    "eng": "We saw cheek yesterday."
+                },
+                {
+                    "kln": "Tos igoochech Legem.",
+                    "eng": "Please give us the cheek."
+                },
+                {
+                    "kln": "Kagibun Legem missing.",
+                    "eng": "The cheek was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_lel",
+            "kln": "Lel",
+            "eng": "Refers to white / new (singular)",
+            "phon": "Lel",
+            "pos": "adjective",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Leel",
+            "syn_ids": [
+                "dict_le",
+                "dict_lalwa"
+            ],
+            "ant_ids": [
+                "dict_tui"
+            ],
+            "topic_ids": [
+                "topic_colors",
+                "topic_descriptors"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Lel eng' yuto.",
+                    "eng": "There is white / new (singular) over there."
+                },
+                {
+                    "kln": "Kigeero Lel amut.",
+                    "eng": "We saw white / new (singular) yesterday."
+                },
+                {
+                    "kln": "Machei Lel nguno.",
+                    "eng": "He wants white / new (singular) now."
+                }
+            ]
+        },
+        {
+            "id": "dict_lelut",
+            "kln": "Lelut",
+            "eng": "Refers to mistake / sin / error",
+            "phon": "Le-lut",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Lelutiek",
+            "syn_ids": [
+                "dict_le",
+                "dict_lalwa"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_virtues",
+                "topic_religion"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Lelut eng' yuto.",
+                    "eng": "There is mistake / sin / error over there."
+                },
+                {
+                    "kln": "Machei Lelut nguno.",
+                    "eng": "He wants mistake / sin / error now."
+                },
+                {
+                    "kln": "Kagibun Lelut missing.",
+                    "eng": "The mistake / sin / error was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_lem_2",
+            "kln": "Lem",
+            "eng": "The act of refuse",
+            "phon": "Lem",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_es",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Kilem",
+            "syn_ids": [
+                "dict_le",
+                "dict_lebe"
+            ],
+            "ant_ids": [
+                "dict_cham"
+            ],
+            "topic_ids": [
+                "topic_action"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Lem.",
+                    "eng": "Please give us the refuse."
+                },
+                {
+                    "kln": "Kagibun Lem missing.",
+                    "eng": "The refuse was greatly needed."
+                },
+                {
+                    "kln": "Machei Lem nguno.",
+                    "eng": "He wants refuse now."
+                }
+            ]
+        },
+        {
+            "id": "dict_lemb",
+            "kln": "Lemb",
+            "eng": "The act of lick",
+            "phon": "Lem-b",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_lamba",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Kilemb",
+            "syn_ids": [
+                "dict_le",
+                "dict_lem_2"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_action"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Lemb.",
+                    "eng": "Please give us the lick."
+                },
+                {
+                    "kln": "Miite Lemb eng' yuto.",
+                    "eng": "There is lick over there."
+                },
+                {
+                    "kln": "Kigeero Lemb amut.",
+                    "eng": "We saw lick yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_lembech",
+            "kln": "Lembech",
+            "eng": "Refers to lie / falsehood",
+            "phon": "Lem-bech",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": "dict_lemb",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_le",
+                "dict_lalwa"
+            ],
+            "ant_ids": [
+                "dict_iman"
+            ],
+            "topic_ids": [
+                "topic_communication",
+                "topic_virtues"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Lembech missing.",
+                    "eng": "The lie / falsehood was greatly needed."
+                },
+                {
+                    "kln": "Machei Lembech nguno.",
+                    "eng": "He wants lie / falsehood now."
+                },
+                {
+                    "kln": "Miite Lembech eng' yuto.",
+                    "eng": "There is lie / falsehood over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_lenda",
+            "kln": "Lenda",
+            "eng": "Refers to soft / tender",
+            "phon": "Len-da",
+            "pos": "adjective",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_le",
+                "dict_lalwa"
+            ],
+            "ant_ids": [
+                "dict_kim"
+            ],
+            "topic_ids": [
+                "topic_descriptors",
+                "topic_touch"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Lenda.",
+                    "eng": "Please give us the soft / tender."
+                },
+                {
+                    "kln": "Miite Lenda eng' yuto.",
+                    "eng": "There is soft / tender over there."
+                },
+                {
+                    "kln": "Kagibun Lenda missing.",
+                    "eng": "The soft / tender was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_lengung",
+            "kln": "Leng'ung'",
+            "eng": "Refers to yours (possessive)",
+            "phon": "Leng-ung",
+            "pos": "pronoun",
+            "lvl": 1,
+            "root_id": "dict_leng",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Lokwuk",
+            "syn_ids": [
+                "dict_lalwa",
+                "dict_lembech"
+            ],
+            "ant_ids": [
+                "dict_nenyu"
+            ],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Leng'ung' nguno.",
+                    "eng": "He wants yours (possessive) now."
+                },
+                {
+                    "kln": "Kagibun Leng'ung' missing.",
+                    "eng": "The yours (possessive) was greatly needed."
+                },
+                {
+                    "kln": "Kigeero Leng'ung' amut.",
+                    "eng": "We saw yours (possessive) yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_lenyu",
+            "kln": "Lenyu",
+            "eng": "Refers to mine (possessive)",
+            "phon": "Len-yu",
+            "pos": "pronoun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Lonye",
+            "syn_ids": [
+                "dict_lalwa",
+                "dict_lembech"
+            ],
+            "ant_ids": [
+                "dict_lengung"
+            ],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Lenyu missing.",
+                    "eng": "The mine (possessive) was greatly needed."
+                },
+                {
+                    "kln": "Miite Lenyu eng' yuto.",
+                    "eng": "There is mine (possessive) over there."
+                },
+                {
+                    "kln": "Kigeero Lenyu amut.",
+                    "eng": "We saw mine (possessive) yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_let",
+            "kln": "Let",
+            "eng": "Denotes behind / back / future",
+            "phon": "Let",
+            "pos": "adverb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [
+                "dict_tai"
+            ],
+            "topic_ids": [
+                "topic_direction",
+                "topic_time"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Let missing.",
+                    "eng": "The behind / back / future was greatly needed."
+                },
+                {
+                    "kln": "Kigeero Let amut.",
+                    "eng": "We saw behind / back / future yesterday."
+                },
+                {
+                    "kln": "Tos igoochech Let.",
+                    "eng": "Please give us the behind / back / future."
+                }
+            ]
+        },
+        {
+            "id": "dict_liin",
+            "kln": "Liin",
+            "eng": "The act of wait for (someone)",
+            "phon": "Liin",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_le",
+                "dict_lem_2"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Liin nguno.",
+                    "eng": "He wants wait for (someone) now."
+                },
+                {
+                    "kln": "Miite Liin eng' yuto.",
+                    "eng": "There is wait for (someone) over there."
+                },
+                {
+                    "kln": "Tos igoochech Liin.",
+                    "eng": "Please give us the wait for (someone)."
+                }
+            ]
+        },
+        {
+            "id": "dict_liit",
+            "kln": "Liit",
+            "eng": "A term meaning sharpen",
+            "phon": "Liit",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_lit",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Kiliit",
+            "syn_ids": [
+                "dict_lakat",
+                "dict_lalit"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_action"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Liit nguno.",
+                    "eng": "He wants sharpen now."
+                },
+                {
+                    "kln": "Kigeero Liit amut.",
+                    "eng": "We saw sharpen yesterday."
+                },
+                {
+                    "kln": "Miite Liit eng' yuto.",
+                    "eng": "There is sharpen over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_lil",
+            "kln": "Lil",
+            "eng": "A term meaning never",
+            "phon": "Lil",
+            "pos": "adverb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_lakat",
+                "dict_lalit"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_time"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Lil amut.",
+                    "eng": "We saw never yesterday."
+                },
+                {
+                    "kln": "Machei Lil nguno.",
+                    "eng": "He wants never now."
+                },
+                {
+                    "kln": "Miite Lil eng' yuto.",
+                    "eng": "There is never over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_lim",
+            "kln": "Lim",
+            "eng": "The act of visit (herding context)",
+            "phon": "Lim",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_le",
+                "dict_lem_2"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions",
+                "topic_farm"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Lim eng' yuto.",
+                    "eng": "There is visit (herding context) over there."
+                },
+                {
+                    "kln": "Machei Lim nguno.",
+                    "eng": "He wants visit (herding context) now."
+                },
+                {
+                    "kln": "Kagibun Lim missing.",
+                    "eng": "The visit (herding context) was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_lio",
+            "kln": "Lio",
+            "eng": "Refers to traditional beer",
+            "phon": "Li-o",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_lalwa",
+                "dict_lembech"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_food",
+                "topic_culture"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Lio missing.",
+                    "eng": "The traditional beer was greatly needed."
+                },
+                {
+                    "kln": "Machei Lio nguno.",
+                    "eng": "He wants traditional beer now."
+                },
+                {
+                    "kln": "Kigeero Lio amut.",
+                    "eng": "We saw traditional beer yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_lit",
+            "kln": "Lit",
+            "eng": "The act of sharpen",
+            "phon": "Lit",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_le",
+                "dict_lem_2"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions",
+                "topic_tools"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Lit eng' yuto.",
+                    "eng": "There is sharpen over there."
+                },
+                {
+                    "kln": "Kagibun Lit missing.",
+                    "eng": "The sharpen was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Lit.",
+                    "eng": "Please give us the sharpen."
+                }
+            ]
+        },
+        {
+            "id": "dict_lo",
+            "kln": "Lo",
+            "eng": "The act of outrun / defeat",
+            "phon": "Lo",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_le",
+                "dict_lem_2"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions",
+                "topic_sports"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Lo nguno.",
+                    "eng": "He wants outrun / defeat now."
+                },
+                {
+                    "kln": "Tos igoochech Lo.",
+                    "eng": "Please give us the outrun / defeat."
+                },
+                {
+                    "kln": "Kigeero Lo amut.",
+                    "eng": "We saw outrun / defeat yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_lochet",
+            "kln": "Lochet",
+            "eng": "Describes strap / belt",
+            "phon": "Lo-chet",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Lochetik",
+            "syn_ids": [
+                "dict_mwekeliet"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_clothing"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Lochet missing.",
+                    "eng": "The strap / belt was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Lochet.",
+                    "eng": "Please give us the strap / belt."
+                },
+                {
+                    "kln": "Miite Lochet eng' yuto.",
+                    "eng": "There is strap / belt over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_loget",
+            "kln": "Loget",
+            "eng": "A term for fruit",
+            "phon": "Lo-get",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Logek",
+            "syn_ids": [
+                "dict_lakat",
+                "dict_lalit"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_food",
+                "topic_nature"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Loget amut.",
+                    "eng": "We saw fruit yesterday."
+                },
+                {
+                    "kln": "Machei Loget nguno.",
+                    "eng": "He wants fruit now."
+                },
+                {
+                    "kln": "Kagibun Loget missing.",
+                    "eng": "The fruit was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_logoi",
+            "kln": "Logoi",
+            "eng": "Refers to news / information",
+            "phon": "Lo-goi",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_le",
+                "dict_lalwa"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_communication"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Logoi nguno.",
+                    "eng": "He wants news / information now."
+                },
+                {
+                    "kln": "Miite Logoi eng' yuto.",
+                    "eng": "There is news / information over there."
+                },
+                {
+                    "kln": "Kagibun Logoi missing.",
+                    "eng": "The news / information was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_logoiya",
+            "kln": "Logoiya",
+            "eng": "Refers to fruit (specific)",
+            "phon": "Lo-goi-ya",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": "dict_logoi",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Logoi",
+            "syn_ids": [
+                "dict_lalwa",
+                "dict_lembech"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_food",
+                "topic_nature"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Logoiya amut.",
+                    "eng": "We saw fruit (specific) yesterday."
+                },
+                {
+                    "kln": "Kagibun Logoiya missing.",
+                    "eng": "The fruit (specific) was greatly needed."
+                },
+                {
+                    "kln": "Machei Logoiya nguno.",
+                    "eng": "He wants fruit (specific) now."
+                }
+            ]
+        },
+        {
+            "id": "dict_lok_1",
+            "kln": "Lok",
+            "eng": "The act of tie / bind",
+            "phon": "Lok",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_rat",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Kilok",
+            "syn_ids": [
+                "dict_le",
+                "dict_lem_2"
+            ],
+            "ant_ids": [
+                "dict_it"
+            ],
+            "topic_ids": [
+                "topic_action"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Lok.",
+                    "eng": "Please give us the tie / bind."
+                },
+                {
+                    "kln": "Kagibun Lok missing.",
+                    "eng": "The tie / bind was greatly needed."
+                },
+                {
+                    "kln": "Kigeero Lok amut.",
+                    "eng": "We saw tie / bind yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_longet",
+            "kln": "Long'et",
+            "eng": "A term for shield",
+            "phon": "Long-et",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Long'oi",
+            "syn_ids": [
+                "dict_lakat",
+                "dict_lalit"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_history",
+                "topic_war"
+            ],
+            "cult_id": "cult_warfare",
+            "ex": [
+                {
+                    "kln": "Kigeero Long'et amut.",
+                    "eng": "We saw shield yesterday."
+                },
+                {
+                    "kln": "Tos igoochech Long'et.",
+                    "eng": "Please give us the shield."
+                },
+                {
+                    "kln": "Kagibun Long'et missing.",
+                    "eng": "The shield was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_loo",
+            "kln": "Loo",
+            "eng": "Refers to far / distant",
+            "phon": "Loo",
+            "pos": "adjective",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_le",
+                "dict_lalwa"
+            ],
+            "ant_ids": [
+                "dict_negit"
+            ],
+            "topic_ids": [
+                "topic_descriptors",
+                "topic_distance"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Loo.",
+                    "eng": "Please give us the far / distant."
+                },
+                {
+                    "kln": "Machei Loo nguno.",
+                    "eng": "He wants far / distant now."
+                },
+                {
+                    "kln": "Kagibun Loo missing.",
+                    "eng": "The far / distant was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_lool",
+            "kln": "Lool",
+            "eng": "The act of roll",
+            "phon": "Lo-ol",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_le",
+                "dict_liin"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Lool amut.",
+                    "eng": "We saw roll yesterday."
+                },
+                {
+                    "kln": "Tos igoochech Lool.",
+                    "eng": "Please give us the roll."
+                },
+                {
+                    "kln": "Miite Lool eng' yuto.",
+                    "eng": "There is roll over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_loong",
+            "kln": "Loong'",
+            "eng": "Refers to shield (variant)",
+            "phon": "Loong",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": "dict_longet",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Loong'ik",
+            "syn_ids": [
+                "dict_lalwa",
+                "dict_lembech"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_warfare"
+            ],
+            "cult_id": "cult_warfare",
+            "ex": [
+                {
+                    "kln": "Miite Loong' eng' yuto.",
+                    "eng": "There is shield (variant) over there."
+                },
+                {
+                    "kln": "Machei Loong' nguno.",
+                    "eng": "He wants shield (variant) now."
+                },
+                {
+                    "kln": "Kigeero Loong' amut.",
+                    "eng": "We saw shield (variant) yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_lop_2",
+            "kln": "Lop",
+            "eng": "A term meaning soil",
+            "phon": "Lop",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": "dict_ngung",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Lopiek",
+            "syn_ids": [
+                "dict_lakat",
+                "dict_lalit"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_nature"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Lop eng' yuto.",
+                    "eng": "There is soil over there."
+                },
+                {
+                    "kln": "Kagibun Lop missing.",
+                    "eng": "The soil was greatly needed."
+                },
+                {
+                    "kln": "Kigeero Lop amut.",
+                    "eng": "We saw soil yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_lose",
+            "kln": "Lose",
+            "eng": "Refers to dirt / soil",
+            "phon": "Lo-se",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Losek",
+            "syn_ids": [
+                "dict_le",
+                "dict_lalwa"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_nature"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Lose missing.",
+                    "eng": "The dirt / soil was greatly needed."
+                },
+                {
+                    "kln": "Miite Lose eng' yuto.",
+                    "eng": "There is dirt / soil over there."
+                },
+                {
+                    "kln": "Tos igoochech Lose.",
+                    "eng": "Please give us the dirt / soil."
+                }
+            ]
+        },
+        {
+            "id": "dict_losol",
+            "kln": "Losol",
+            "eng": "The act of speak / talk",
+            "phon": "Lo-sol",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_le",
+                "dict_liin"
+            ],
+            "ant_ids": [
+                "dict_sis"
+            ],
+            "topic_ids": [
+                "topic_communication"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Losol missing.",
+                    "eng": "The speak / talk was greatly needed."
+                },
+                {
+                    "kln": "Machei Losol nguno.",
+                    "eng": "He wants speak / talk now."
+                },
+                {
+                    "kln": "Tos igoochech Losol.",
+                    "eng": "Please give us the speak / talk."
+                }
+            ]
+        },
+        {
+            "id": "dict_lu",
+            "kln": "Lu",
+            "eng": "The act of drink",
+            "phon": "Lu",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_le",
+                "dict_liin"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_food",
+                "topic_actions"
+            ],
+            "cult_id": "cult_mursik",
+            "ex": [
+                {
+                    "kln": "Kigeero Lu amut.",
+                    "eng": "We saw drink yesterday."
+                },
+                {
+                    "kln": "Machei Lu nguno.",
+                    "eng": "He wants drink now."
+                },
+                {
+                    "kln": "Miite Lu eng' yuto.",
+                    "eng": "There is drink over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_luch",
+            "kln": "Luch",
+            "eng": "The act of strike / wear (clothes)",
+            "phon": "Luch",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_le",
+                "dict_liin"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions",
+                "topic_clothing"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Luch amut.",
+                    "eng": "We saw strike / wear (clothes) yesterday."
+                },
+                {
+                    "kln": "Tos igoochech Luch.",
+                    "eng": "Please give us the strike / wear (clothes)."
+                },
+                {
+                    "kln": "Miite Luch eng' yuto.",
+                    "eng": "There is strike / wear (clothes) over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_lugel",
+            "kln": "Lugel",
+            "eng": "Refers to cheek bone",
+            "phon": "Lu-gel",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Lugelik",
+            "syn_ids": [
+                "dict_lalwa",
+                "dict_lembech"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_body"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Lugel missing.",
+                    "eng": "The cheek bone was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Lugel.",
+                    "eng": "Please give us the cheek bone."
+                },
+                {
+                    "kln": "Machei Lugel nguno.",
+                    "eng": "He wants cheek bone now."
+                }
+            ]
+        },
+        {
+            "id": "dict_luget",
+            "kln": "Luget",
+            "eng": "A term for war / raid",
+            "phon": "Lu-get",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Lugosiek",
+            "syn_ids": [
+                "dict_lakat",
+                "dict_lalit"
+            ],
+            "ant_ids": [
+                "dict_kalyet"
+            ],
+            "topic_ids": [
+                "topic_war",
+                "topic_history"
+            ],
+            "cult_id": "cult_warfare",
+            "ex": [
+                {
+                    "kln": "Tos igoochech Luget.",
+                    "eng": "Please give us the war / raid."
+                },
+                {
+                    "kln": "Miite Luget eng' yuto.",
+                    "eng": "There is war / raid over there."
+                },
+                {
+                    "kln": "Kagibun Luget missing.",
+                    "eng": "The war / raid was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_luk",
+            "kln": "Luk",
+            "eng": "The act of fold",
+            "phon": "Luk",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_le",
+                "dict_liin"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Luk missing.",
+                    "eng": "The fold was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Luk.",
+                    "eng": "Please give us the fold."
+                },
+                {
+                    "kln": "Kigeero Luk amut.",
+                    "eng": "We saw fold yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_lukui",
+            "kln": "Lukui",
+            "eng": "The act of fall (items)",
+            "phon": "Lu-kui",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_lul",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Kilukui",
+            "syn_ids": [
+                "dict_le",
+                "dict_liin"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_action"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Lukui nguno.",
+                    "eng": "He wants fall (items) now."
+                },
+                {
+                    "kln": "Miite Lukui eng' yuto.",
+                    "eng": "There is fall (items) over there."
+                },
+                {
+                    "kln": "Kigeero Lukui amut.",
+                    "eng": "We saw fall (items) yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_lul",
+            "kln": "Lul",
+            "eng": "The act of fall / to be new",
+            "phon": "Lul",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_le",
+                "dict_lalwa"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions",
+                "topic_descriptors"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Lul nguno.",
+                    "eng": "He wants fall / to be new now."
+                },
+                {
+                    "kln": "Miite Lul eng' yuto.",
+                    "eng": "There is fall / to be new over there."
+                },
+                {
+                    "kln": "Kagibun Lul missing.",
+                    "eng": "The fall / to be new was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_lum",
+            "kln": "Lum",
+            "eng": "The act of bite (insect)",
+            "phon": "Lum",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Kilum",
+            "syn_ids": [
+                "dict_le",
+                "dict_liin"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_action",
+                "topic_insects"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Lum eng' yuto.",
+                    "eng": "There is bite (insect) over there."
+                },
+                {
+                    "kln": "Kigeero Lum amut.",
+                    "eng": "We saw bite (insect) yesterday."
+                },
+                {
+                    "kln": "Tos igoochech Lum.",
+                    "eng": "Please give us the bite (insect)."
+                }
+            ]
+        },
+        {
+            "id": "dict_lun",
+            "kln": "Lun",
+            "eng": "The act of fold / bend",
+            "phon": "Lun",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_le",
+                "dict_liin"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Lun amut.",
+                    "eng": "We saw fold / bend yesterday."
+                },
+                {
+                    "kln": "Kagibun Lun missing.",
+                    "eng": "The fold / bend was greatly needed."
+                },
+                {
+                    "kln": "Miite Lun eng' yuto.",
+                    "eng": "There is fold / bend over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_lung",
+            "kln": "Lung",
+            "eng": "The act of stoop / bend down",
+            "phon": "Lung",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Kilung",
+            "syn_ids": [
+                "dict_le",
+                "dict_liin"
+            ],
+            "ant_ids": [
+                "dict_tonon"
+            ],
+            "topic_ids": [
+                "topic_movement"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Lung eng' yuto.",
+                    "eng": "There is stoop / bend down over there."
+                },
+                {
+                    "kln": "Machei Lung nguno.",
+                    "eng": "He wants stoop / bend down now."
+                },
+                {
+                    "kln": "Kigeero Lung amut.",
+                    "eng": "We saw stoop / bend down yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_lup",
+            "kln": "Lup",
+            "eng": "The act of curse",
+            "phon": "Lup",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_chub",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Kilup",
+            "syn_ids": [
+                "dict_le",
+                "dict_liin"
+            ],
+            "ant_ids": [
+                "dict_ber"
+            ],
+            "topic_ids": [
+                "topic_action",
+                "topic_culture"
+            ],
+            "cult_id": "cult_curses",
+            "ex": [
+                {
+                    "kln": "Tos igoochech Lup.",
+                    "eng": "Please give us the curse."
+                },
+                {
+                    "kln": "Kagibun Lup missing.",
+                    "eng": "The curse was greatly needed."
+                },
+                {
+                    "kln": "Machei Lup nguno.",
+                    "eng": "He wants curse now."
+                }
+            ]
+        },
+        {
+            "id": "dict_lus",
+            "kln": "Lus",
+            "eng": "Refers to wind (passing)",
+            "phon": "Lus",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Lusek",
+            "syn_ids": [
+                "dict_lalwa",
+                "dict_lembech"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_weather"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Lus missing.",
+                    "eng": "The wind (passing) was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Lus.",
+                    "eng": "Please give us the wind (passing)."
+                },
+                {
+                    "kln": "Miite Lus eng' yuto.",
+                    "eng": "There is wind (passing) over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_lut",
+            "kln": "Lut",
+            "eng": "The act of dip / immerse",
+            "phon": "Lut",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_le",
+                "dict_liin"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions",
+                "topic_cooking"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Lut eng' yuto.",
+                    "eng": "There is dip / immerse over there."
+                },
+                {
+                    "kln": "Tos igoochech Lut.",
+                    "eng": "Please give us the dip / immerse."
+                },
+                {
+                    "kln": "Machei Lut nguno.",
+                    "eng": "He wants dip / immerse now."
+                }
+            ]
+        },
+        {
+            "id": "dict_luu",
+            "kln": "Luu",
+            "eng": "The act of drink (milk/water)",
+            "phon": "Luu",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_lu",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Kiluu",
+            "syn_ids": [
+                "dict_le",
+                "dict_liin"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_action",
+                "topic_food"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Luu eng' yuto.",
+                    "eng": "There is drink (milk/water) over there."
+                },
+                {
+                    "kln": "Machei Luu nguno.",
+                    "eng": "He wants drink (milk/water) now."
+                },
+                {
+                    "kln": "Kigeero Luu amut.",
+                    "eng": "We saw drink (milk/water) yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_lyong",
+            "kln": "Lyong'",
+            "eng": "Refers to wet / moist",
+            "phon": "Lyong",
+            "pos": "adjective",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_le",
+                "dict_lalwa"
+            ],
+            "ant_ids": [
+                "dict_yam"
+            ],
+            "topic_ids": [
+                "topic_descriptors",
+                "topic_weather"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Lyong'.",
+                    "eng": "Please give us the wet / moist."
+                },
+                {
+                    "kln": "Kagibun Lyong' missing.",
+                    "eng": "The wet / moist was greatly needed."
+                },
+                {
+                    "kln": "Miite Lyong' eng' yuto.",
+                    "eng": "There is wet / moist over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_lab",
+            "kln": "Lab",
+            "eng": "The act of strip (leaves)",
+            "phon": "Lab",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Kilab",
+            "syn_ids": [
+                "dict_le",
+                "dict_liin"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_farming"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Lab missing.",
+                    "eng": "The strip (leaves) was greatly needed."
+                },
+                {
+                    "kln": "Miite Lab eng' yuto.",
+                    "eng": "There is strip (leaves) over there."
+                },
+                {
+                    "kln": "Machei Lab nguno.",
+                    "eng": "He wants strip (leaves) now."
+                }
+            ]
+        },
+        {
+            "id": "dict_lak",
+            "kln": "Lak",
+            "eng": "The act of loosen / untie",
+            "phon": "Lak",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_ityach",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Kilak",
+            "syn_ids": [
+                "dict_le",
+                "dict_liin"
+            ],
+            "ant_ids": [
+                "dict_rat"
+            ],
+            "topic_ids": [
+                "topic_action"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Lak nguno.",
+                    "eng": "He wants loosen / untie now."
+                },
+                {
+                    "kln": "Tos igoochech Lak.",
+                    "eng": "Please give us the loosen / untie."
+                },
+                {
+                    "kln": "Kagibun Lak missing.",
+                    "eng": "The loosen / untie was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_lama",
+            "kln": "Lama",
+            "eng": "A term meaning lamp",
+            "phon": "La-ma",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Lamaisiek",
+            "syn_ids": [
+                "dict_lakat",
+                "dict_luget"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_household"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Lama nguno.",
+                    "eng": "He wants lamp now."
+                },
+                {
+                    "kln": "Kagibun Lama missing.",
+                    "eng": "The lamp was greatly needed."
+                },
+                {
+                    "kln": "Miite Lama eng' yuto.",
+                    "eng": "There is lamp over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_lay",
+            "kln": "Lay",
+            "eng": "The act of curse",
+            "phon": "Lay",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_chub",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Kilay",
+            "syn_ids": [
+                "dict_le",
+                "dict_liin"
+            ],
+            "ant_ids": [
+                "dict_ber"
+            ],
+            "topic_ids": [
+                "topic_culture"
+            ],
+            "cult_id": "cult_curses",
+            "ex": [
+                {
+                    "kln": "Kagibun Lay missing.",
+                    "eng": "The curse was greatly needed."
+                },
+                {
+                    "kln": "Kigeero Lay amut.",
+                    "eng": "We saw curse yesterday."
+                },
+                {
+                    "kln": "Machei Lay nguno.",
+                    "eng": "He wants curse now."
+                }
+            ]
+        },
+        {
+            "id": "dict_lek",
+            "kln": "Lek",
+            "eng": "The act of cheat",
+            "phon": "Lek",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Kilek",
+            "syn_ids": [
+                "dict_le",
+                "dict_liin"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_action"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Lek amut.",
+                    "eng": "We saw cheat yesterday."
+                },
+                {
+                    "kln": "Machei Lek nguno.",
+                    "eng": "He wants cheat now."
+                },
+                {
+                    "kln": "Miite Lek eng' yuto.",
+                    "eng": "There is cheat over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_leng",
+            "kln": "Leng",
+            "eng": "Refers to very / much",
+            "phon": "Leng",
+            "pos": "adverb",
+            "lvl": 1,
+            "root_id": "dict_mising",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_le",
+                "dict_lalwa"
+            ],
+            "ant_ids": [
+                "dict_kit"
+            ],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Leng.",
+                    "eng": "Please give us the very / much."
+                },
+                {
+                    "kln": "Kagibun Leng missing.",
+                    "eng": "The very / much was greatly needed."
+                },
+                {
+                    "kln": "Miite Leng eng' yuto.",
+                    "eng": "There is very / much over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_lep",
+            "kln": "Lep",
+            "eng": "The act of pick / pluck",
+            "phon": "Lep",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Kilep",
+            "syn_ids": [
+                "dict_le",
+                "dict_liin"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_farming"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Lep nguno.",
+                    "eng": "He wants pick / pluck now."
+                },
+                {
+                    "kln": "Miite Lep eng' yuto.",
+                    "eng": "There is pick / pluck over there."
+                },
+                {
+                    "kln": "Kigeero Lep amut.",
+                    "eng": "We saw pick / pluck yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_li",
+            "kln": "Li",
+            "eng": "The act of sharpen",
+            "phon": "Li",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_lit",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Kili",
+            "syn_ids": [
+                "dict_le",
+                "dict_liin"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_action"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Li.",
+                    "eng": "Please give us the sharpen."
+                },
+                {
+                    "kln": "Kagibun Li missing.",
+                    "eng": "The sharpen was greatly needed."
+                },
+                {
+                    "kln": "Machei Li nguno.",
+                    "eng": "He wants sharpen now."
+                }
+            ]
+        },
+        {
+            "id": "dict_lib",
+            "kln": "Lib",
+            "eng": "The act of follow",
+            "phon": "Lib",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_isup",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Kilib",
+            "syn_ids": [
+                "dict_le",
+                "dict_liin"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_action"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Lib.",
+                    "eng": "Please give us the follow."
+                },
+                {
+                    "kln": "Machei Lib nguno.",
+                    "eng": "He wants follow now."
+                },
+                {
+                    "kln": "Kagibun Lib missing.",
+                    "eng": "The follow was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_lin",
+            "kln": "Lin",
+            "eng": "The act of wait",
+            "phon": "Lin",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_kany",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Kilin",
+            "syn_ids": [
+                "dict_le",
+                "dict_liin"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_action"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Lin nguno.",
+                    "eng": "He wants wait now."
+                },
+                {
+                    "kln": "Miite Lin eng' yuto.",
+                    "eng": "There is wait over there."
+                },
+                {
+                    "kln": "Kigeero Lin amut.",
+                    "eng": "We saw wait yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_lis",
+            "kln": "Lis",
+            "eng": "The act of finish",
+            "phon": "Lis",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Kilis",
+            "syn_ids": [
+                "dict_le",
+                "dict_liin"
+            ],
+            "ant_ids": [
+                "dict_toi"
+            ],
+            "topic_ids": [
+                "topic_action"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Lis nguno.",
+                    "eng": "He wants finish now."
+                },
+                {
+                    "kln": "Tos igoochech Lis.",
+                    "eng": "Please give us the finish."
+                },
+                {
+                    "kln": "Kagibun Lis missing.",
+                    "eng": "The finish was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_log",
+            "kln": "Log",
+            "eng": "A term meaning fruit",
+            "phon": "Log",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": "dict_loguet",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Logoi",
+            "syn_ids": [
+                "dict_lakat",
+                "dict_luget"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_food",
+                "topic_nature"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Log missing.",
+                    "eng": "The fruit was greatly needed."
+                },
+                {
+                    "kln": "Machei Log nguno.",
+                    "eng": "He wants fruit now."
+                },
+                {
+                    "kln": "Tos igoochech Log.",
+                    "eng": "Please give us the fruit."
+                }
+            ]
+        },
+        {
+            "id": "dict_lol",
+            "kln": "Lol",
+            "eng": "The act of say",
+            "phon": "Lol",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_mwa",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Kilol",
+            "syn_ids": [
+                "dict_le",
+                "dict_liin"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_communication"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Lol nguno.",
+                    "eng": "He wants say now."
+                },
+                {
+                    "kln": "Miite Lol eng' yuto.",
+                    "eng": "There is say over there."
+                },
+                {
+                    "kln": "Kigeero Lol amut.",
+                    "eng": "We saw say yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_lon",
+            "kln": "Lon",
+            "eng": "The act of exchange",
+            "phon": "Lon",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_wal",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Kilon",
+            "syn_ids": [
+                "dict_le",
+                "dict_liin"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_trade"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Lon.",
+                    "eng": "Please give us the exchange."
+                },
+                {
+                    "kln": "Kigeero Lon amut.",
+                    "eng": "We saw exchange yesterday."
+                },
+                {
+                    "kln": "Machei Lon nguno.",
+                    "eng": "He wants exchange now."
+                }
+            ]
+        },
+        {
+            "id": "dict_los",
+            "kln": "Los",
+            "eng": "A term meaning dirt",
+            "phon": "Los",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": "dict_sime",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_lakat",
+                "dict_luget"
+            ],
+            "ant_ids": [
+                "dict_ti"
+            ],
+            "topic_ids": [
+                "topic_hygiene"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Los missing.",
+                    "eng": "The dirt was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Los.",
+                    "eng": "Please give us the dirt."
+                },
+                {
+                    "kln": "Kigeero Los amut.",
+                    "eng": "We saw dirt yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_lokobeet",
+            "kln": "Lokobeet",
+            "eng": "Refers to adam's apple",
+            "phon": "Lokobeet",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_lalwa",
+                "dict_lembech"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Lokobeet.",
+                    "eng": "Please give us the adam's apple."
+                },
+                {
+                    "kln": "Machei Lokobeet nguno.",
+                    "eng": "He wants adam's apple now."
+                },
+                {
+                    "kln": "Kigeero Lokobeet amut.",
+                    "eng": "We saw adam's apple yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_lakan",
+            "kln": "Lakan",
+            "eng": "Refers to add another on top",
+            "phon": "Lakan",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_lalwa",
+                "dict_lembech"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Lakan missing.",
+                    "eng": "The add another on top was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Lakan.",
+                    "eng": "Please give us the add another on top."
+                },
+                {
+                    "kln": "Machei Lakan nguno.",
+                    "eng": "He wants add another on top now."
+                }
+            ]
+        },
+        {
+            "id": "dict_luulenik",
+            "kln": "Luulenik",
+            "eng": "Describes adopted people",
+            "phon": "Luulenik",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Luulenik nguno.",
+                    "eng": "He wants adopted people now."
+                },
+                {
+                    "kln": "Miite Luulenik eng' yuto.",
+                    "eng": "There is adopted people over there."
+                },
+                {
+                    "kln": "Tos igoochech Luulenik.",
+                    "eng": "Please give us the adopted people."
+                }
+            ]
+        },
+        {
+            "id": "dict_lelesta",
+            "kln": "Lelesta",
+            "eng": "Adornment (also known as luxury)",
+            "phon": "Lelesta",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Lelesta nguno.",
+                    "eng": "He wants adornment now."
+                },
+                {
+                    "kln": "Tos igoochech Lelesta.",
+                    "eng": "Please give us the adornment."
+                },
+                {
+                    "kln": "Miite Lelesta eng' yuto.",
+                    "eng": "There is adornment over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_lelesan",
+            "kln": "Lelesan",
+            "eng": "Refers to adorn the body or something",
+            "phon": "Lelesan",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_le",
+                "dict_lalwa"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Lelesan eng' yuto.",
+                    "eng": "There is adorn the body or something over there."
+                },
+                {
+                    "kln": "Kigeero Lelesan amut.",
+                    "eng": "We saw adorn the body or something yesterday."
+                },
+                {
+                    "kln": "Tos igoochech Lelesan.",
+                    "eng": "Please give us the adorn the body or something."
+                }
+            ]
+        },
+        {
+            "id": "dict_llng",
+            "kln": "L\u0101l\u0101ng'",
+            "eng": "A term meaning affectionate",
+            "phon": "L\u0101l\u0101ng'",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_lakat",
+                "dict_log"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei L\u0101l\u0101ng' nguno.",
+                    "eng": "He wants affectionate now."
+                },
+                {
+                    "kln": "Kigeero L\u0101l\u0101ng' amut.",
+                    "eng": "We saw affectionate yesterday."
+                },
+                {
+                    "kln": "Tos igoochech L\u0101l\u0101ng'.",
+                    "eng": "Please give us the affectionate."
+                }
+            ]
+        },
+        {
+            "id": "dict_lot",
+            "kln": "Lot",
+            "eng": "A term meaning alert",
+            "phon": "Lot",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_lakat",
+                "dict_log"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Lot missing.",
+                    "eng": "The alert was greatly needed."
+                },
+                {
+                    "kln": "Miite Lot eng' yuto.",
+                    "eng": "There is alert over there."
+                },
+                {
+                    "kln": "Machei Lot nguno.",
+                    "eng": "He wants alert now."
+                }
+            ]
+        },
+        {
+            "id": "dict_liich",
+            "kln": "Liich",
+            "eng": "Refers to always come",
+            "phon": "Liich",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_lalwa",
+                "dict_lembech"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Liich nguno.",
+                    "eng": "He wants always come now."
+                },
+                {
+                    "kln": "Kagibun Liich missing.",
+                    "eng": "The always come was greatly needed."
+                },
+                {
+                    "kln": "Miite Liich eng' yuto.",
+                    "eng": "There is always come over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_laal",
+            "kln": "Laal",
+            "eng": "Refers to a cough",
+            "phon": "Laal",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_lalwa",
+                "dict_lembech"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Laal amut.",
+                    "eng": "We saw cough yesterday."
+                },
+                {
+                    "kln": "Miite Laal eng' yuto.",
+                    "eng": "There is cough over there."
+                },
+                {
+                    "kln": "Kagibun Laal missing.",
+                    "eng": "The cough was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_lobotiinwiisiintt",
+            "kln": "Lobotiin. Wiisiint\u0113t",
+            "eng": "Refers to an athlete",
+            "phon": "Lobotiin. Wiisiint\u0113t",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_lalwa",
+                "dict_lembech"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Lobotiin eng' yuto.",
+                    "eng": "There is athlete over there."
+                },
+                {
+                    "kln": "Tos igoochech Lobotiin.",
+                    "eng": "Please give us the athlete."
+                },
+                {
+                    "kln": "Kigeero Lobotiin amut.",
+                    "eng": "We saw athlete yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_leelista",
+            "kln": "Leelista",
+            "eng": "Refers to an error",
+            "phon": "Leelista",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": "dict_leel",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_lalwa",
+                "dict_lembech"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Leelista missing.",
+                    "eng": "The error was greatly needed."
+                },
+                {
+                    "kln": "Miite Leelista eng' yuto.",
+                    "eng": "There is error over there."
+                },
+                {
+                    "kln": "Machei Leelista nguno.",
+                    "eng": "He wants error now."
+                }
+            ]
+        },
+        {
+            "id": "dict_lakateet",
+            "kln": "Lakateet",
+            "eng": "Refers to a shrub",
+            "phon": "Lakateet",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": "dict_lakat",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_lalwa",
+                "dict_lembech"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Lakateet amut.",
+                    "eng": "We saw shrub yesterday."
+                },
+                {
+                    "kln": "Tos igoochech Lakateet.",
+                    "eng": "Please give us the shrub."
+                },
+                {
+                    "kln": "Machei Lakateet nguno.",
+                    "eng": "He wants shrub now."
+                }
+            ]
+        },
+        {
+            "id": "dict_lyeeb",
+            "kln": "Lyeeb",
+            "eng": "Assess (also known as appraise)",
+            "phon": "Lyeeb",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_lelesta"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Lyeeb eng' yuto.",
+                    "eng": "There is assess over there."
+                },
+                {
+                    "kln": "Machei Lyeeb nguno.",
+                    "eng": "He wants assess now."
+                },
+                {
+                    "kln": "Tos igoochech Lyeeb.",
+                    "eng": "Please give us the assess."
+                }
+            ]
+        },
+        {
+            "id": "dict_lobotiikwiisiik",
+            "kln": "Lobotiik. Wiisiik",
+            "eng": "Denotes athletes",
+            "phon": "Lobotiik. Wiisiik",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Lobotiik.",
+                    "eng": "Please give us the athletes."
+                },
+                {
+                    "kln": "Kagibun Lobotiik missing.",
+                    "eng": "The athletes was greatly needed."
+                },
+                {
+                    "kln": "Kigeero Lobotiik amut.",
+                    "eng": "We saw athletes yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_lyl",
+            "kln": "Ly\u0113l",
+            "eng": "A term meaning avoid",
+            "phon": "Ly\u0113l",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_lakat",
+                "dict_log"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Ly\u0113l amut.",
+                    "eng": "We saw avoid yesterday."
+                },
+                {
+                    "kln": "Machei Ly\u0113l nguno.",
+                    "eng": "He wants avoid now."
+                },
+                {
+                    "kln": "Tos igoochech Ly\u0113l.",
+                    "eng": "Please give us the avoid."
+                }
+            ]
+        },
+        {
+            "id": "dict_laallaaleetnooneet",
+            "kln": "Laal. Laaleet. Nooneet",
+            "eng": "Describes bag",
+            "phon": "Laal. Laaleet. Nooneet",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": "dict_laal",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Laal eng' yuto.",
+                    "eng": "There is bag over there."
+                },
+                {
+                    "kln": "Tos igoochech Laal.",
+                    "eng": "Please give us the bag."
+                },
+                {
+                    "kln": "Kigeero Laal amut.",
+                    "eng": "We saw bag yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_lltinwalltinwk",
+            "kln": "L\u0101\u0101l\u0101\u0101tinwa. L\u0101\u0101l\u0101\u0101tinw\u0113\u0113k",
+            "eng": "A term meaning bags",
+            "phon": "L\u0101\u0101l\u0101\u0101tinwa. L\u0101\u0101l\u0101\u0101tinw\u0113\u0113k",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_lakat",
+                "dict_log"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero L\u0101\u0101l\u0101\u0101tinwa amut.",
+                    "eng": "We saw bags yesterday."
+                },
+                {
+                    "kln": "Kagibun L\u0101\u0101l\u0101\u0101tinwa missing.",
+                    "eng": "The bags was greatly needed."
+                },
+                {
+                    "kln": "Machei L\u0101\u0101l\u0101\u0101tinwa nguno.",
+                    "eng": "He wants bags now."
+                }
+            ]
+        },
+        {
+            "id": "dict_lilaan",
+            "kln": "Lilaan",
+            "eng": "Refers to be afraid",
+            "phon": "Lilaan",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_lalwa",
+                "dict_lembech"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Lilaan nguno.",
+                    "eng": "He wants be afraid now."
+                },
+                {
+                    "kln": "Kagibun Lilaan missing.",
+                    "eng": "The be afraid was greatly needed."
+                },
+                {
+                    "kln": "Kigeero Lilaan amut.",
+                    "eng": "We saw be afraid yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_leeween",
+            "kln": "Leeween",
+            "eng": "Refers to beat around the bush",
+            "phon": "Leeween",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_le",
+                "dict_lalwa"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Leeween amut.",
+                    "eng": "We saw beat around the bush yesterday."
+                },
+                {
+                    "kln": "Machei Leeween nguno.",
+                    "eng": "He wants beat around the bush now."
+                },
+                {
+                    "kln": "Kagibun Leeween missing.",
+                    "eng": "The beat around the bush was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_linysankatan",
+            "kln": "Liny'. Sankatan",
+            "eng": "Refers to beat thoroughly",
+            "phon": "Liny'. Sankatan",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": "dict_liny",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_lalwa",
+                "dict_lembech"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Liny' amut.",
+                    "eng": "We saw beat thoroughly yesterday."
+                },
+                {
+                    "kln": "Miite Liny' eng' yuto.",
+                    "eng": "There is beat thoroughly over there."
+                },
+                {
+                    "kln": "Machei Liny' nguno.",
+                    "eng": "He wants beat thoroughly now."
+                }
+            ]
+        },
+        {
+            "id": "dict_labchi",
+            "kln": "Labchi",
+            "eng": "Refers to be cleansed",
+            "phon": "Labchi",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_lalwa",
+                "dict_lembech"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Labchi eng' yuto.",
+                    "eng": "There is be cleansed over there."
+                },
+                {
+                    "kln": "Machei Labchi nguno.",
+                    "eng": "He wants be cleansed now."
+                },
+                {
+                    "kln": "Kagibun Labchi missing.",
+                    "eng": "The be cleansed was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_luuk",
+            "kln": "Luuk",
+            "eng": "Refers to become angry",
+            "phon": "Luuk",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_lalwa",
+                "dict_lembech"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Luuk eng' yuto.",
+                    "eng": "There is become angry over there."
+                },
+                {
+                    "kln": "Kagibun Luuk missing.",
+                    "eng": "The become angry was greatly needed."
+                },
+                {
+                    "kln": "Machei Luuk nguno.",
+                    "eng": "He wants become angry now."
+                }
+            ]
+        },
+        {
+            "id": "dict_looyiit",
+            "kln": "Looyiit",
+            "eng": "Refers to become far",
+            "phon": "Looyiit",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_lalwa",
+                "dict_lembech"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Looyiit missing.",
+                    "eng": "The become far was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Looyiit.",
+                    "eng": "Please give us the become far."
+                },
+                {
+                    "kln": "Kigeero Looyiit amut.",
+                    "eng": "We saw become far yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_lebleb",
+            "kln": "Lebleb",
+            "eng": "Refers to become less strong",
+            "phon": "Lebleb",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_lalwa",
+                "dict_lembech"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Lebleb nguno.",
+                    "eng": "He wants become less strong now."
+                },
+                {
+                    "kln": "Kagibun Lebleb missing.",
+                    "eng": "The become less strong was greatly needed."
+                },
+                {
+                    "kln": "Miite Lebleb eng' yuto.",
+                    "eng": "There is become less strong over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_laamnte",
+            "kln": "Laamnte",
+            "eng": "Refers to be fertilised",
+            "phon": "Laamnte",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_lalwa",
+                "dict_lembech"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Laamnte amut.",
+                    "eng": "We saw be fertilised yesterday."
+                },
+                {
+                    "kln": "Miite Laamnte eng' yuto.",
+                    "eng": "There is be fertilised over there."
+                },
+                {
+                    "kln": "Tos igoochech Laamnte.",
+                    "eng": "Please give us the be fertilised."
+                }
+            ]
+        },
+        {
+            "id": "dict_letletuut",
+            "kln": "Let. Letuut",
+            "eng": "A term meaning behind",
+            "phon": "Let. Letuut",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_lakat",
+                "dict_log"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Let missing.",
+                    "eng": "The behind was greatly needed."
+                },
+                {
+                    "kln": "Miite Let eng' yuto.",
+                    "eng": "There is behind over there."
+                },
+                {
+                    "kln": "Kigeero Let amut.",
+                    "eng": "We saw behind yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_lyy",
+            "kln": "L\u0113yy\u0113",
+            "eng": "A term meaning behold",
+            "phon": "L\u0113yy\u0113",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_lakat",
+                "dict_log"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun L\u0113yy\u0113 missing.",
+                    "eng": "The behold was greatly needed."
+                },
+                {
+                    "kln": "Kigeero L\u0113yy\u0113 amut.",
+                    "eng": "We saw behold yesterday."
+                },
+                {
+                    "kln": "Tos igoochech L\u0113yy\u0113.",
+                    "eng": "Please give us the behold."
+                }
+            ]
+        },
+        {
+            "id": "dict_lekesees",
+            "kln": "Lekesees",
+            "eng": "Refers to be huge, weak and flabby",
+            "phon": "Lekesees",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": "dict_leke",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_lalwa",
+                "dict_lembech"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Lekesees missing.",
+                    "eng": "The be huge, weak and flabby was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Lekesees.",
+                    "eng": "Please give us the be huge, weak and flabby."
+                },
+                {
+                    "kln": "Machei Lekesees nguno.",
+                    "eng": "He wants be huge, weak and flabby now."
+                }
+            ]
+        },
+        {
+            "id": "dict_leekitee",
+            "kln": "Leekitee",
+            "eng": "Refers to be near to",
+            "phon": "Leekitee",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_lalwa",
+                "dict_lembech"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Leekitee nguno.",
+                    "eng": "He wants be near to now."
+                },
+                {
+                    "kln": "Tos igoochech Leekitee.",
+                    "eng": "Please give us the be near to."
+                },
+                {
+                    "kln": "Miite Leekitee eng' yuto.",
+                    "eng": "There is be near to over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_laatinweek",
+            "kln": "Laatinweek",
+            "eng": "Describes bits",
+            "phon": "Laatinweek",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Laatinweek missing.",
+                    "eng": "The bits was greatly needed."
+                },
+                {
+                    "kln": "Kigeero Laatinweek amut.",
+                    "eng": "We saw bits yesterday."
+                },
+                {
+                    "kln": "Tos igoochech Laatinweek.",
+                    "eng": "Please give us the bits."
+                }
+            ]
+        },
+        {
+            "id": "dict_lalaay",
+            "kln": "Lalaay",
+            "eng": "Refers to bleed profusely",
+            "phon": "Lalaay",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": "dict_laay",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_lalwa",
+                "dict_lembech"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Lalaay eng' yuto.",
+                    "eng": "There is bleed profusely over there."
+                },
+                {
+                    "kln": "Machei Lalaay nguno.",
+                    "eng": "He wants bleed profusely now."
+                },
+                {
+                    "kln": "Tos igoochech Lalaay.",
+                    "eng": "Please give us the bleed profusely."
+                }
+            ]
+        },
+        {
+            "id": "dict_laakik",
+            "kln": "Laakik",
+            "eng": "Describes blubbers",
+            "phon": "Laakik",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Laakik amut.",
+                    "eng": "We saw blubbers yesterday."
+                },
+                {
+                    "kln": "Miite Laakik eng' yuto.",
+                    "eng": "There is blubbers over there."
+                },
+                {
+                    "kln": "Machei Laakik nguno.",
+                    "eng": "He wants blubbers now."
+                }
+            ]
+        },
+        {
+            "id": "dict_liiltaliilteet",
+            "kln": "Liilta. Liilteet",
+            "eng": "Describes bony",
+            "phon": "Liilta. Liilteet",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Liilta eng' yuto.",
+                    "eng": "There is bony over there."
+                },
+                {
+                    "kln": "Kagibun Liilta missing.",
+                    "eng": "The bony was greatly needed."
+                },
+                {
+                    "kln": "Kigeero Liilta amut.",
+                    "eng": "We saw bony yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_leekwaantiit",
+            "kln": "Leekwaantiit",
+            "eng": "A term meaning boyish",
+            "phon": "Leekwaantiit",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": "dict_leekwaanti",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_lakat",
+                "dict_log"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Leekwaantiit nguno.",
+                    "eng": "He wants boyish now."
+                },
+                {
+                    "kln": "Kagibun Leekwaantiit missing.",
+                    "eng": "The boyish was greatly needed."
+                },
+                {
+                    "kln": "Miite Leekwaantiit eng' yuto.",
+                    "eng": "There is boyish over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_leet",
+            "kln": "Leet",
+            "eng": "A term for braid hair",
+            "phon": "Leet",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_lakat",
+                "dict_log"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Leet amut.",
+                    "eng": "We saw braid hair yesterday."
+                },
+                {
+                    "kln": "Kagibun Leet missing.",
+                    "eng": "The braid hair was greatly needed."
+                },
+                {
+                    "kln": "Miite Leet eng' yuto.",
+                    "eng": "There is braid hair over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_lyaach",
+            "kln": "Lyaach",
+            "eng": "Refers to brandish knife or sword",
+            "phon": "Lyaach",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_lalwa",
+                "dict_lembech"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Lyaach nguno.",
+                    "eng": "He wants brandish knife or sword now."
+                },
+                {
+                    "kln": "Tos igoochech Lyaach.",
+                    "eng": "Please give us the brandish knife or sword."
+                },
+                {
+                    "kln": "Kigeero Lyaach amut.",
+                    "eng": "We saw brandish knife or sword yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_leekweet",
+            "kln": "Leekweet",
+            "eng": "Denotes brat",
+            "phon": "Leekweet",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Leekweet.",
+                    "eng": "Please give us the brat."
+                },
+                {
+                    "kln": "Miite Leekweet eng' yuto.",
+                    "eng": "There is brat over there."
+                },
+                {
+                    "kln": "Kagibun Leekweet missing.",
+                    "eng": "The brat was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_labkeeyeetlebkeeyyeet",
+            "kln": "Labkeeyeet. Lebkeeyyeet",
+            "eng": "Denotes brightness",
+            "phon": "Labkeeyeet. Lebkeeyyeet",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Labkeeyeet nguno.",
+                    "eng": "He wants brightness now."
+                },
+                {
+                    "kln": "Miite Labkeeyeet eng' yuto.",
+                    "eng": "There is brightness over there."
+                },
+                {
+                    "kln": "Kigeero Labkeeyeet amut.",
+                    "eng": "We saw brightness yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_laang",
+            "kln": "Laang'",
+            "eng": "Refers to bring across a river",
+            "phon": "Laang'",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_lalwa",
+                "dict_lembech"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Laang' missing.",
+                    "eng": "The bring across a river was greatly needed."
+                },
+                {
+                    "kln": "Machei Laang' nguno.",
+                    "eng": "He wants bring across a river now."
+                },
+                {
+                    "kln": "Tos igoochech Laang'.",
+                    "eng": "Please give us the bring across a river."
+                }
+            ]
+        },
+        {
+            "id": "dict_leeliit",
+            "kln": "Leeliit",
+            "eng": "Refers to bring up to date",
+            "phon": "Leeliit",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": "dict_leel",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_lalwa",
+                "dict_lembech"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Leeliit.",
+                    "eng": "Please give us the bring up to date."
+                },
+                {
+                    "kln": "Machei Leeliit nguno.",
+                    "eng": "He wants bring up to date now."
+                },
+                {
+                    "kln": "Kagibun Leeliit missing.",
+                    "eng": "The bring up to date was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_lebeelintatbsintobaraayint",
+            "kln": "Lebeelinta. T\u0113b\u0113\u0113sinto. Baraayint\u0101",
+            "eng": "A term meaning broadness",
+            "phon": "Lebeelinta. T\u0113b\u0113\u0113sinto. Baraayint\u0101",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": "dict_lebe",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_lakat",
+                "dict_log"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Lebeelinta.",
+                    "eng": "Please give us the broadness."
+                },
+                {
+                    "kln": "Kigeero Lebeelinta amut.",
+                    "eng": "We saw broadness yesterday."
+                },
+                {
+                    "kln": "Miite Lebeelinta eng' yuto.",
+                    "eng": "There is broadness over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_laktelelekta",
+            "kln": "Lakte. Lelekta",
+            "eng": "Refers to brush off",
+            "phon": "Lakte. Lelekta",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_lalwa",
+                "dict_lembech"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Lakte amut.",
+                    "eng": "We saw brush off yesterday."
+                },
+                {
+                    "kln": "Tos igoochech Lakte.",
+                    "eng": "Please give us the brush off."
+                },
+                {
+                    "kln": "Machei Lakte nguno.",
+                    "eng": "He wants brush off now."
+                }
+            ]
+        },
+        {
+            "id": "dict_loklokan",
+            "kln": "Loklokan",
+            "eng": "Bubble (also known as boiling)",
+            "phon": "Loklokan",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_lyeeb",
+                "dict_lelesta"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Loklokan missing.",
+                    "eng": "The bubble was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Loklokan.",
+                    "eng": "Please give us the bubble."
+                },
+                {
+                    "kln": "Kigeero Loklokan amut.",
+                    "eng": "We saw bubble yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_laach",
+            "kln": "Laach",
+            "eng": "Refers to burn something",
+            "phon": "Laach",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_lalwa",
+                "dict_lembech"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Laach missing.",
+                    "eng": "The burn something was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Laach.",
+                    "eng": "Please give us the burn something."
+                },
+                {
+                    "kln": "Miite Laach eng' yuto.",
+                    "eng": "There is burn something over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_les",
+            "kln": "Les",
+            "eng": "Refers to calm down",
+            "phon": "Les",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_lalwa",
+                "dict_lembech"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Les nguno.",
+                    "eng": "He wants calm down now."
+                },
+                {
+                    "kln": "Miite Les eng' yuto.",
+                    "eng": "There is calm down over there."
+                },
+                {
+                    "kln": "Tos igoochech Les.",
+                    "eng": "Please give us the calm down."
+                }
+            ]
+        },
+        {
+            "id": "dict_laay",
+            "kln": "Laay",
+            "eng": "Refers to carry on the back heavy things",
+            "phon": "Laay",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_le",
+                "dict_lalwa"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Laay missing.",
+                    "eng": "The carry on the back heavy things was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Laay.",
+                    "eng": "Please give us the carry on the back heavy things."
+                },
+                {
+                    "kln": "Kigeero Laay amut.",
+                    "eng": "We saw carry on the back heavy things yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_la",
+            "kln": "La",
+            "eng": "Refers to carry something on back",
+            "phon": "La",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_lalwa",
+                "dict_lembech"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech La.",
+                    "eng": "Please give us the carry something on back."
+                },
+                {
+                    "kln": "Machei La nguno.",
+                    "eng": "He wants carry something on back now."
+                },
+                {
+                    "kln": "Kigeero La amut.",
+                    "eng": "We saw carry something on back yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_luluut",
+            "kln": "Luluut",
+            "eng": "Refers to cast off",
+            "phon": "Luluut",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_lalwa",
+                "dict_lembech"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Luluut eng' yuto.",
+                    "eng": "There is cast off over there."
+                },
+                {
+                    "kln": "Machei Luluut nguno.",
+                    "eng": "He wants cast off now."
+                },
+                {
+                    "kln": "Kagibun Luluut missing.",
+                    "eng": "The cast off was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_latmoolnat",
+            "kln": "Lat. Mool. Nat",
+            "eng": "A term meaning castrate",
+            "phon": "Lat. Mool. Nat",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_lakat",
+                "dict_log"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Lat amut.",
+                    "eng": "We saw castrate yesterday."
+                },
+                {
+                    "kln": "Tos igoochech Lat.",
+                    "eng": "Please give us the castrate."
+                },
+                {
+                    "kln": "Miite Lat eng' yuto.",
+                    "eng": "There is castrate over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_lateetlatonato",
+            "kln": "Lateet. Lato. Nato",
+            "eng": "A term meaning castration",
+            "phon": "Lateet. Lato. Nato",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_lakat",
+                "dict_log"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Lateet nguno.",
+                    "eng": "He wants castration now."
+                },
+                {
+                    "kln": "Miite Lateet eng' yuto.",
+                    "eng": "There is castration over there."
+                },
+                {
+                    "kln": "Tos igoochech Lateet.",
+                    "eng": "Please give us the castration."
+                }
+            ]
+        },
+        {
+            "id": "dict_liimeet",
+            "kln": "Liimeet",
+            "eng": "Refers to cattle grazing ground",
+            "phon": "Liimeet",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_lalwa",
+                "dict_lembech"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Liimeet missing.",
+                    "eng": "The cattle grazing ground was greatly needed."
+                },
+                {
+                    "kln": "Kigeero Liimeet amut.",
+                    "eng": "We saw cattle grazing ground yesterday."
+                },
+                {
+                    "kln": "Tos igoochech Liimeet.",
+                    "eng": "Please give us the cattle grazing ground."
+                }
+            ]
+        },
+        {
+            "id": "dict_leke",
+            "kln": "Leke",
+            "eng": "Refers to cause itching or rash",
+            "phon": "Leke",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_lalwa",
+                "dict_lembech"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Leke.",
+                    "eng": "Please give us the cause itching or rash."
+                },
+                {
+                    "kln": "Kigeero Leke amut.",
+                    "eng": "We saw cause itching or rash yesterday."
+                },
+                {
+                    "kln": "Machei Leke nguno.",
+                    "eng": "He wants cause itching or rash now."
+                }
+            ]
+        },
+        {
+            "id": "dict_ltu",
+            "kln": "L\u0101tu",
+            "eng": "Refers to cheat on someone",
+            "phon": "L\u0101tu",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_lalwa",
+                "dict_lembech"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun L\u0101tu missing.",
+                    "eng": "The cheat on someone was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech L\u0101tu.",
+                    "eng": "Please give us the cheat on someone."
+                },
+                {
+                    "kln": "Kigeero L\u0101tu amut.",
+                    "eng": "We saw cheat on someone yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_leeb",
+            "kln": "Leeb",
+            "eng": "Refers to cheat shrewdly",
+            "phon": "Leeb",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_lalwa",
+                "dict_lembech"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Leeb.",
+                    "eng": "Please give us the cheat shrewdly."
+                },
+                {
+                    "kln": "Miite Leeb eng' yuto.",
+                    "eng": "There is cheat shrewdly over there."
+                },
+                {
+                    "kln": "Machei Leeb nguno.",
+                    "eng": "He wants cheat shrewdly now."
+                }
+            ]
+        },
+        {
+            "id": "dict_laakwalaakweetleekweetneekweet",
+            "kln": "Laakwa. Laakweet. Leekweet. Neekweet",
+            "eng": "Describes child",
+            "phon": "Laakwa. Laakweet. Leekweet. Neekweet",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": "dict_leekweet",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Laakwa eng' yuto.",
+                    "eng": "There is child over there."
+                },
+                {
+                    "kln": "Kagibun Laakwa missing.",
+                    "eng": "The child was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Laakwa.",
+                    "eng": "Please give us the child."
+                }
+            ]
+        },
+        {
+            "id": "dict_laakwaantiitneekwaantiit",
+            "kln": "Laakwaantiit. Neekwaantiit",
+            "eng": "A term meaning childhood",
+            "phon": "Laakwaantiit. Neekwaantiit",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": "dict_laakwaantiit",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_lakat",
+                "dict_log"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Laakwaantiit eng' yuto.",
+                    "eng": "There is childhood over there."
+                },
+                {
+                    "kln": "Machei Laakwaantiit nguno.",
+                    "eng": "He wants childhood now."
+                },
+                {
+                    "kln": "Kigeero Laakwaantiit amut.",
+                    "eng": "We saw childhood yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_leekwaanti",
+            "kln": "Leekwaanti",
+            "eng": "Childhood (also known as boy or girl hood)",
+            "phon": "Leekwaanti",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_lyeeb",
+                "dict_loklokan"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Leekwaanti nguno.",
+                    "eng": "He wants childhood now."
+                },
+                {
+                    "kln": "Kigeero Leekwaanti amut.",
+                    "eng": "We saw childhood yesterday."
+                },
+                {
+                    "kln": "Tos igoochech Leekwaanti.",
+                    "eng": "Please give us the childhood."
+                }
+            ]
+        },
+        {
+            "id": "dict_laakwaantiit",
+            "kln": "Laakwaantiit",
+            "eng": "A term meaning childishness",
+            "phon": "Laakwaantiit",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_lakat",
+                "dict_log"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Laakwaantiit amut.",
+                    "eng": "We saw childishness yesterday."
+                },
+                {
+                    "kln": "Miite Laakwaantiit eng' yuto.",
+                    "eng": "There is childishness over there."
+                },
+                {
+                    "kln": "Tos igoochech Laakwaantiit.",
+                    "eng": "Please give us the childishness."
+                }
+            ]
+        },
+        {
+            "id": "dict_laakooklaaklaakooyneekook",
+            "kln": "Laakook. Laak. Laakooy. Neekook",
+            "eng": "A term meaning children",
+            "phon": "Laakook. Laak. Laakooy. Neekook",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_lakat",
+                "dict_log"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Laakook.",
+                    "eng": "Please give us the children."
+                },
+                {
+                    "kln": "Miite Laakook eng' yuto.",
+                    "eng": "There is children over there."
+                },
+                {
+                    "kln": "Kagibun Laakook missing.",
+                    "eng": "The children was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_laylaytalaywa",
+            "kln": "Lay. Layta. Laywa",
+            "eng": "A term meaning chisel",
+            "phon": "Lay. Layta. Laywa",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_lakat",
+                "dict_log"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Lay nguno.",
+                    "eng": "He wants chisel now."
+                },
+                {
+                    "kln": "Tos igoochech Lay.",
+                    "eng": "Please give us the chisel."
+                },
+                {
+                    "kln": "Kagibun Lay missing.",
+                    "eng": "The chisel was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_layweek",
+            "kln": "Layweek",
+            "eng": "A term for chisels",
+            "phon": "Layweek",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_lakat",
+                "dict_log"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Layweek missing.",
+                    "eng": "The chisels was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Layweek.",
+                    "eng": "Please give us the chisels."
+                },
+                {
+                    "kln": "Kigeero Layweek amut.",
+                    "eng": "We saw chisels yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_liny",
+            "kln": "Liny'",
+            "eng": "Choke (also known as smother)",
+            "phon": "Liny'",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_lyeeb",
+                "dict_leekwaanti"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Liny' amut.",
+                    "eng": "We saw choke yesterday."
+                },
+                {
+                    "kln": "Kagibun Liny' missing.",
+                    "eng": "The choke was greatly needed."
+                },
+                {
+                    "kln": "Miite Liny' eng' yuto.",
+                    "eng": "There is choke over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_letyeykweyleewenlkwl",
+            "kln": "Letyey. Kwey. Leewen. L\u0113kw\u0113l",
+            "eng": "A term meaning choose",
+            "phon": "Letyey. Kwey. Leewen. L\u0113kw\u0113l",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_lakat",
+                "dict_log"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Letyey eng' yuto.",
+                    "eng": "There is choose over there."
+                },
+                {
+                    "kln": "Kigeero Letyey amut.",
+                    "eng": "We saw choose yesterday."
+                },
+                {
+                    "kln": "Machei Letyey nguno.",
+                    "eng": "He wants choose now."
+                }
+            ]
+        },
+        {
+            "id": "dict_labchaameneetmenoonmenoonik",
+            "kln": "Labchaa. Meneet. Menoon. Menoonik",
+            "eng": "Describes clay",
+            "phon": "Labchaa. Meneet. Menoon. Menoonik",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Labchaa eng' yuto.",
+                    "eng": "There is clay over there."
+                },
+                {
+                    "kln": "Machei Labchaa nguno.",
+                    "eng": "He wants clay now."
+                },
+                {
+                    "kln": "Tos igoochech Labchaa.",
+                    "eng": "Please give us the clay."
+                }
+            ]
+        },
+        {
+            "id": "dict_labchaat",
+            "kln": "Labchaat",
+            "eng": "A term meaning clayey",
+            "phon": "Labchaat",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_lakat",
+                "dict_log"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Labchaat eng' yuto.",
+                    "eng": "There is clayey over there."
+                },
+                {
+                    "kln": "Kagibun Labchaat missing.",
+                    "eng": "The clayey was greatly needed."
+                },
+                {
+                    "kln": "Machei Labchaat nguno.",
+                    "eng": "He wants clayey now."
+                }
+            ]
+        },
+        {
+            "id": "dict_labeywoonteet",
+            "kln": "Labeywoonteet",
+            "eng": "Describes cleansing event",
+            "phon": "Labeywoonteet",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Labeywoonteet eng' yuto.",
+                    "eng": "There is cleansing event over there."
+                },
+                {
+                    "kln": "Tos igoochech Labeywoonteet.",
+                    "eng": "Please give us the cleansing event."
+                },
+                {
+                    "kln": "Machei Labeywoonteet nguno.",
+                    "eng": "He wants cleansing event now."
+                }
+            ]
+        },
+        {
+            "id": "dict_labeyweek",
+            "kln": "Labeyweek",
+            "eng": "Denotes cleansing items",
+            "phon": "Labeyweek",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Labeyweek eng' yuto.",
+                    "eng": "There is cleansing items over there."
+                },
+                {
+                    "kln": "Tos igoochech Labeyweek.",
+                    "eng": "Please give us the cleansing items."
+                },
+                {
+                    "kln": "Machei Labeyweek nguno.",
+                    "eng": "He wants cleansing items now."
+                }
+            ]
+        },
+        {
+            "id": "dict_laangtoowuutyet",
+            "kln": "Laang'toowuutyet",
+            "eng": "Refers to climbing place",
+            "phon": "Laang'toowuutyet",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": "dict_laang",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_lalwa",
+                "dict_lembech"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Laang'toowuutyet missing.",
+                    "eng": "The climbing place was greatly needed."
+                },
+                {
+                    "kln": "Kigeero Laang'toowuutyet amut.",
+                    "eng": "We saw climbing place yesterday."
+                },
+                {
+                    "kln": "Tos igoochech Laang'toowuutyet.",
+                    "eng": "Please give us the climbing place."
+                }
+            ]
+        },
+        {
+            "id": "dict_laanynaany",
+            "kln": "Laany'. Naany'",
+            "eng": "Refers to climb inti or up",
+            "phon": "Laany'. Naany'",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_lalwa",
+                "dict_lembech"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Laany'.",
+                    "eng": "Please give us the climb inti or up."
+                },
+                {
+                    "kln": "Miite Laany' eng' yuto.",
+                    "eng": "There is climb inti or up over there."
+                },
+                {
+                    "kln": "Machei Laany' nguno.",
+                    "eng": "He wants climb inti or up now."
+                }
+            ]
+        },
+        {
+            "id": "dict_laangee",
+            "kln": "Laang'ee",
+            "eng": "Refers to climb with",
+            "phon": "Laang'ee",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": "dict_laang",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_lalwa",
+                "dict_lembech"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Laang'ee eng' yuto.",
+                    "eng": "There is climb with over there."
+                },
+                {
+                    "kln": "Kigeero Laang'ee amut.",
+                    "eng": "We saw climb with yesterday."
+                },
+                {
+                    "kln": "Kagibun Laang'ee missing.",
+                    "eng": "The climb with was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_lumsyaar",
+            "kln": "Lum. Syaar",
+            "eng": "A term meaning clobber",
+            "phon": "Lum. Syaar",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_lakat",
+                "dict_log"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Lum amut.",
+                    "eng": "We saw clobber yesterday."
+                },
+                {
+                    "kln": "Miite Lum eng' yuto.",
+                    "eng": "There is clobber over there."
+                },
+                {
+                    "kln": "Kagibun Lum missing.",
+                    "eng": "The clobber was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_lwely",
+            "kln": "Lwely\u0101",
+            "eng": "Coagulate (also known as clot)",
+            "phon": "Lwely\u0101",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_leekwaanti",
+                "dict_lyeeb"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Lwely\u0101 nguno.",
+                    "eng": "He wants coagulate now."
+                },
+                {
+                    "kln": "Miite Lwely\u0101 eng' yuto.",
+                    "eng": "There is coagulate over there."
+                },
+                {
+                    "kln": "Kigeero Lwely\u0101 amut.",
+                    "eng": "We saw coagulate yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_lwelnlwelniknaykeetnaykeetook",
+            "kln": "Lwel\u014dn. Lwel\u014dnik. Naykeet. Naykeetook",
+            "eng": "Refers to coagulated blood",
+            "phon": "Lwel\u014dn. Lwel\u014dnik. Naykeet. Naykeetook",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_lalwa",
+                "dict_lembech"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Lwel\u014dn missing.",
+                    "eng": "The coagulated blood was greatly needed."
+                },
+                {
+                    "kln": "Miite Lwel\u014dn eng' yuto.",
+                    "eng": "There is coagulated blood over there."
+                },
+                {
+                    "kln": "Tos igoochech Lwel\u014dn.",
+                    "eng": "Please give us the coagulated blood."
+                }
+            ]
+        },
+        {
+            "id": "dict_lekecheechan",
+            "kln": "Lekecheechan",
+            "eng": "Refers to colour in stripped",
+            "phon": "Lekecheechan",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": "dict_leke",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_lalwa",
+                "dict_lembech"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Lekecheechan amut.",
+                    "eng": "We saw colour in stripped yesterday."
+                },
+                {
+                    "kln": "Miite Lekecheechan eng' yuto.",
+                    "eng": "There is colour in stripped over there."
+                },
+                {
+                    "kln": "Machei Lekecheechan nguno.",
+                    "eng": "He wants colour in stripped now."
+                }
+            ]
+        },
+        {
+            "id": "dict_lng",
+            "kln": "L\u0101\u0101ng'",
+            "eng": "Refers to come across water",
+            "phon": "L\u0101\u0101ng'",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_lalwa",
+                "dict_lembech"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei L\u0101\u0101ng' nguno.",
+                    "eng": "He wants come across water now."
+                },
+                {
+                    "kln": "Miite L\u0101\u0101ng' eng' yuto.",
+                    "eng": "There is come across water over there."
+                },
+                {
+                    "kln": "Kigeero L\u0101\u0101ng' amut.",
+                    "eng": "We saw come across water yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_letnetuu",
+            "kln": "Let. Netuu",
+            "eng": "Refers to come last",
+            "phon": "Let. Netuu",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_lalwa",
+                "dict_lembech"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Let nguno.",
+                    "eng": "He wants come last now."
+                },
+                {
+                    "kln": "Tos igoochech Let.",
+                    "eng": "Please give us the come last."
+                },
+                {
+                    "kln": "Miite Let eng' yuto.",
+                    "eng": "There is come last over there."
+                }
+            ]
+        }
+    ]
+}

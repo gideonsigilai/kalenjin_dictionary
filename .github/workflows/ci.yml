@@ -1,0 +1,32 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  test:
+    name: Test (Bun)
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Bun
+        uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: latest
+
+      - name: Verify database file exists
+        run: |
+          if [ ! -f "assets/database_conv/kale_dictionary.db" ]; then
+            echo "ERROR: kale_dictionary.db not found in assets/database_conv/"
+            exit 1
+          fi
+          echo "Database found: $(du -sh assets/database_conv/kale_dictionary.db)"
+
+      - name: Run tests
+        run: bun test

@@ -1,0 +1,3884 @@
+{
+    "module_id": "core_dictionary_v1",
+    "version": 2.0,
+    "total_words": 105,
+    "entries": [
+        {
+            "id": "dict_wa",
+            "kln": "Wa",
+            "eng": "Refers to be (plural)",
+            "phon": "Wa",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Wa eng' yuto.",
+                    "eng": "There is be (plural) over there."
+                },
+                {
+                    "kln": "Kagibun Wa missing.",
+                    "eng": "The be (plural) was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Wa.",
+                    "eng": "Please give us the be (plural)."
+                }
+            ]
+        },
+        {
+            "id": "dict_wach",
+            "kln": "Wach",
+            "eng": "Refers to shout / scream",
+            "phon": "Wach",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_wa",
+                "dict_wok"
+            ],
+            "ant_ids": [
+                "dict_sis"
+            ],
+            "topic_ids": [
+                "topic_actions",
+                "topic_sound"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Wach missing.",
+                    "eng": "The shout / scream was greatly needed."
+                },
+                {
+                    "kln": "Miite Wach eng' yuto.",
+                    "eng": "There is shout / scream over there."
+                },
+                {
+                    "kln": "Tos igoochech Wach.",
+                    "eng": "Please give us the shout / scream."
+                }
+            ]
+        },
+        {
+            "id": "dict_wae",
+            "kln": "Wae",
+            "eng": "Refers to answer (call)",
+            "phon": "Wa-e",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_wa",
+                "dict_wach"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_communication"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Wae amut.",
+                    "eng": "We saw answer (call) yesterday."
+                },
+                {
+                    "kln": "Machei Wae nguno.",
+                    "eng": "He wants answer (call) now."
+                },
+                {
+                    "kln": "Miite Wae eng' yuto.",
+                    "eng": "There is answer (call) over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_wageni",
+            "kln": "Wageni",
+            "eng": "Refers to guests (loan - swa)",
+            "phon": "Wa-ge-ni",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_wakat",
+                "dict_wali"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_people",
+                "topic_social"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Wageni missing.",
+                    "eng": "The guests (loan - swa) was greatly needed."
+                },
+                {
+                    "kln": "Kigeero Wageni amut.",
+                    "eng": "We saw guests (loan - swa) yesterday."
+                },
+                {
+                    "kln": "Tos igoochech Wageni.",
+                    "eng": "Please give us the guests (loan - swa)."
+                }
+            ]
+        },
+        {
+            "id": "dict_wakat",
+            "kln": "Wakat",
+            "eng": "Refers to time (loan - swa)",
+            "phon": "Wa-kat",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": "dict_waka",
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_wali",
+                "dict_waya"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_time"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Wakat amut.",
+                    "eng": "We saw time (loan - swa) yesterday."
+                },
+                {
+                    "kln": "Kagibun Wakat missing.",
+                    "eng": "The time (loan - swa) was greatly needed."
+                },
+                {
+                    "kln": "Miite Wakat eng' yuto.",
+                    "eng": "There is time (loan - swa) over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_waki",
+            "kln": "Waki",
+            "eng": "Refers to builder / mason (loan - swa)",
+            "phon": "Wa-ki",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_wakat",
+                "dict_wali"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_jobs",
+                "topic_construction"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Waki nguno.",
+                    "eng": "He wants builder / mason (loan - swa) now."
+                },
+                {
+                    "kln": "Kigeero Waki amut.",
+                    "eng": "We saw builder / mason (loan - swa) yesterday."
+                },
+                {
+                    "kln": "Kagibun Waki missing.",
+                    "eng": "The builder / mason (loan - swa) was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_wal",
+            "kln": "Wal",
+            "eng": "Refers to reply / answer / change / exchange",
+            "phon": "Wal",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_wakat",
+                "dict_wolut"
+            ],
+            "ant_ids": [
+                "dict_teb"
+            ],
+            "topic_ids": [
+                "topic_communication",
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Wal eng' yuto.",
+                    "eng": "There is reply / answer / change / exchange over there."
+                },
+                {
+                    "kln": "Machei Wal nguno.",
+                    "eng": "He wants reply / answer / change / exchange now."
+                },
+                {
+                    "kln": "Tos igoochech Wal.",
+                    "eng": "Please give us the reply / answer / change / exchange."
+                }
+            ]
+        },
+        {
+            "id": "dict_wala",
+            "kln": "Wala",
+            "eng": "Refers to or / otherwise",
+            "phon": "Wa-la",
+            "pos": "conjunction",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_wal",
+                "dict_wakat"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Wala.",
+                    "eng": "Please give us the or / otherwise."
+                },
+                {
+                    "kln": "Kagibun Wala missing.",
+                    "eng": "The or / otherwise was greatly needed."
+                },
+                {
+                    "kln": "Miite Wala eng' yuto.",
+                    "eng": "There is or / otherwise over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_wali",
+            "kln": "Wali",
+            "eng": "Refers to cooked rice (loan - swa)",
+            "phon": "Wa-li",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_wal",
+                "dict_wakat"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_food"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Wali.",
+                    "eng": "Please give us the cooked rice (loan - swa)."
+                },
+                {
+                    "kln": "Kagibun Wali missing.",
+                    "eng": "The cooked rice (loan - swa) was greatly needed."
+                },
+                {
+                    "kln": "Machei Wali nguno.",
+                    "eng": "He wants cooked rice (loan - swa) now."
+                }
+            ]
+        },
+        {
+            "id": "dict_walut",
+            "kln": "Walut",
+            "eng": "Refers to answer / reply (noun)",
+            "phon": "Wa-lut",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": "dict_wal",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Walutik",
+            "syn_ids": [
+                "dict_wal",
+                "dict_wakat"
+            ],
+            "ant_ids": [
+                "dict_te"
+            ],
+            "topic_ids": [
+                "topic_communication"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Walut nguno.",
+                    "eng": "He wants answer / reply (noun) now."
+                },
+                {
+                    "kln": "Kigeero Walut amut.",
+                    "eng": "We saw answer / reply (noun) yesterday."
+                },
+                {
+                    "kln": "Miite Walut eng' yuto.",
+                    "eng": "There is answer / reply (noun) over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_wan_choose",
+            "kln": "Wan",
+            "eng": "Refers to choose / select",
+            "phon": "Wan",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_wal",
+                "dict_wakat"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Wan nguno.",
+                    "eng": "He wants choose / select now."
+                },
+                {
+                    "kln": "Tos igoochech Wan.",
+                    "eng": "Please give us the choose / select."
+                },
+                {
+                    "kln": "Miite Wan eng' yuto.",
+                    "eng": "There is choose / select over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_wanda",
+            "kln": "Wanda",
+            "eng": "Refers to road / journey",
+            "phon": "Wan-da",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Wandabit",
+            "syn_ids": [
+                "dict_wal",
+                "dict_wakat"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_travel",
+                "topic_infrastructure"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Wanda nguno.",
+                    "eng": "He wants road / journey now."
+                },
+                {
+                    "kln": "Kagibun Wanda missing.",
+                    "eng": "The road / journey was greatly needed."
+                },
+                {
+                    "kln": "Miite Wanda eng' yuto.",
+                    "eng": "There is road / journey over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_wany",
+            "kln": "Wany",
+            "eng": "Refers to finish / complete",
+            "phon": "Wany",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_wal",
+                "dict_wakat"
+            ],
+            "ant_ids": [
+                "dict_to"
+            ],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Wany.",
+                    "eng": "Please give us the finish / complete."
+                },
+                {
+                    "kln": "Kigeero Wany amut.",
+                    "eng": "We saw finish / complete yesterday."
+                },
+                {
+                    "kln": "Machei Wany nguno.",
+                    "eng": "He wants finish / complete now."
+                }
+            ]
+        },
+        {
+            "id": "dict_war_peel",
+            "kln": "War",
+            "eng": "A term meaning peel",
+            "phon": "War",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_cooking"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei War nguno.",
+                    "eng": "He wants peel now."
+                },
+                {
+                    "kln": "Kigeero War amut.",
+                    "eng": "We saw peel yesterday."
+                },
+                {
+                    "kln": "Miite War eng' yuto.",
+                    "eng": "There is peel over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_wari",
+            "kln": "Wari",
+            "eng": "Refers to worry (loan - eng)",
+            "phon": "Wa-ri",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_wal",
+                "dict_wakat"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_feelings"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Wari missing.",
+                    "eng": "The worry (loan - eng) was greatly needed."
+                },
+                {
+                    "kln": "Miite Wari eng' yuto.",
+                    "eng": "There is worry (loan - eng) over there."
+                },
+                {
+                    "kln": "Tos igoochech Wari.",
+                    "eng": "Please give us the worry (loan - eng)."
+                }
+            ]
+        },
+        {
+            "id": "dict_wat_whip",
+            "kln": "Wat",
+            "eng": "Refers to whip / lash",
+            "phon": "Wat",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_wal",
+                "dict_wakat"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Wat missing.",
+                    "eng": "The whip / lash was greatly needed."
+                },
+                {
+                    "kln": "Miite Wat eng' yuto.",
+                    "eng": "There is whip / lash over there."
+                },
+                {
+                    "kln": "Machei Wat nguno.",
+                    "eng": "He wants whip / lash now."
+                }
+            ]
+        },
+        {
+            "id": "dict_waya",
+            "kln": "Waya",
+            "eng": "Refers to wire (loan - eng)",
+            "phon": "Wa-ya",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_wal",
+                "dict_wakat"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_objects",
+                "topic_materials"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Waya amut.",
+                    "eng": "We saw wire (loan - eng) yesterday."
+                },
+                {
+                    "kln": "Machei Waya nguno.",
+                    "eng": "He wants wire (loan - eng) now."
+                },
+                {
+                    "kln": "Miite Waya eng' yuto.",
+                    "eng": "There is wire (loan - eng) over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_we",
+            "kln": "We",
+            "eng": "Refers to you (singular - informal)",
+            "phon": "We",
+            "pos": "pronoun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Okweek",
+            "syn_ids": [
+                "dict_wal",
+                "dict_wakat"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar",
+                "topic_pronouns"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun We missing.",
+                    "eng": "The you (singular - informal) was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech We.",
+                    "eng": "Please give us the you (singular - informal)."
+                },
+                {
+                    "kln": "Machei We nguno.",
+                    "eng": "He wants you (singular - informal) now."
+                }
+            ]
+        },
+        {
+            "id": "dict_wech_turn",
+            "kln": "Wech",
+            "eng": "Refers to turn (direction)",
+            "phon": "Wech",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_wal",
+                "dict_wakat"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_movement"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Wech nguno.",
+                    "eng": "He wants turn (direction) now."
+                },
+                {
+                    "kln": "Tos igoochech Wech.",
+                    "eng": "Please give us the turn (direction)."
+                },
+                {
+                    "kln": "Kagibun Wech missing.",
+                    "eng": "The turn (direction) was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_wei_truly",
+            "kln": "Wei",
+            "eng": "Refers to truly / truth",
+            "phon": "Wei",
+            "pos": "adverb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_wali",
+                "dict_wil"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_truth"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Wei nguno.",
+                    "eng": "He wants truly / truth now."
+                },
+                {
+                    "kln": "Miite Wei eng' yuto.",
+                    "eng": "There is truly / truth over there."
+                },
+                {
+                    "kln": "Kagibun Wei missing.",
+                    "eng": "The truly / truth was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_wek",
+            "kln": "Wek",
+            "eng": "Refers to return / come back",
+            "phon": "Wek",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_wali",
+                "dict_wil"
+            ],
+            "ant_ids": [
+                "dict_wo_go"
+            ],
+            "topic_ids": [
+                "topic_movement"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Wek eng' yuto.",
+                    "eng": "There is return / come back over there."
+                },
+                {
+                    "kln": "Machei Wek nguno.",
+                    "eng": "He wants return / come back now."
+                },
+                {
+                    "kln": "Kagibun Wek missing.",
+                    "eng": "The return / come back was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_wekyigei",
+            "kln": "Wekyigei",
+            "eng": "Refers to return yourself / go back",
+            "phon": "Wek-yi-gei",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_wek",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_wali",
+                "dict_wil"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_movement"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Wekyigei.",
+                    "eng": "Please give us the return yourself / go back."
+                },
+                {
+                    "kln": "Kagibun Wekyigei missing.",
+                    "eng": "The return yourself / go back was greatly needed."
+                },
+                {
+                    "kln": "Miite Wekyigei eng' yuto.",
+                    "eng": "There is return yourself / go back over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_wele",
+            "kln": "Wele",
+            "eng": "Refers to turn over / change side",
+            "phon": "We-le",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_wali",
+                "dict_wil"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Wele eng' yuto.",
+                    "eng": "There is turn over / change side over there."
+                },
+                {
+                    "kln": "Kagibun Wele missing.",
+                    "eng": "The turn over / change side was greatly needed."
+                },
+                {
+                    "kln": "Machei Wele nguno.",
+                    "eng": "He wants turn over / change side now."
+                }
+            ]
+        },
+        {
+            "id": "dict_wem",
+            "kln": "Wem",
+            "eng": "Refers to graze (variant)",
+            "phon": "Wem",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_wali",
+                "dict_wan_choose"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_farming"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Wem.",
+                    "eng": "Please give us the graze (variant)."
+                },
+                {
+                    "kln": "Machei Wem nguno.",
+                    "eng": "He wants graze (variant) now."
+                },
+                {
+                    "kln": "Kagibun Wem missing.",
+                    "eng": "The graze (variant) was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_wenda",
+            "kln": "Wenda",
+            "eng": "Refers to journey / walk",
+            "phon": "Wen-da",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": "dict_wend",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_wali",
+                "dict_wendot"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_travel"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Wenda.",
+                    "eng": "Please give us the journey / walk."
+                },
+                {
+                    "kln": "Kigeero Wenda amut.",
+                    "eng": "We saw journey / walk yesterday."
+                },
+                {
+                    "kln": "Kagibun Wenda missing.",
+                    "eng": "The journey / walk was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_wendi",
+            "kln": "Wendi",
+            "eng": "Refers to going (he/she is going)",
+            "phon": "Wen-di",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_wend",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Bendi",
+            "syn_ids": [
+                "dict_wali",
+                "dict_wan_choose"
+            ],
+            "ant_ids": [
+                "dict_nyone"
+            ],
+            "topic_ids": [
+                "topic_movement"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Wendi.",
+                    "eng": "Please give us the going (he/she is going)."
+                },
+                {
+                    "kln": "Miite Wendi eng' yuto.",
+                    "eng": "There is going (he/she is going) over there."
+                },
+                {
+                    "kln": "Kagibun Wendi missing.",
+                    "eng": "The going (he/she is going) was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_wendot",
+            "kln": "Wendot",
+            "eng": "Refers to walk / stroll",
+            "phon": "Wen-dot",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_wend",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_wali",
+                "dict_wil"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_movement"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Wendot missing.",
+                    "eng": "The walk / stroll was greatly needed."
+                },
+                {
+                    "kln": "Machei Wendot nguno.",
+                    "eng": "He wants walk / stroll now."
+                },
+                {
+                    "kln": "Kigeero Wendot amut.",
+                    "eng": "We saw walk / stroll yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_weri",
+            "kln": "Weri",
+            "eng": "Refers to son / boy (address)",
+            "phon": "We-ri",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Werik",
+            "syn_ids": [
+                "dict_werit",
+                "dict_wali"
+            ],
+            "ant_ids": [
+                "dict_chepto"
+            ],
+            "topic_ids": [
+                "topic_family",
+                "topic_people"
+            ],
+            "cult_id": "cult_initiation",
+            "ex": [
+                {
+                    "kln": "Machei Weri nguno.",
+                    "eng": "He wants son / boy (address) now."
+                },
+                {
+                    "kln": "Kigeero Weri amut.",
+                    "eng": "We saw son / boy (address) yesterday."
+                },
+                {
+                    "kln": "Kagibun Weri missing.",
+                    "eng": "The son / boy (address) was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_werit",
+            "kln": "Werit",
+            "eng": "Refers to the son / the boy",
+            "phon": "We-rit",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": "dict_weri",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Werik",
+            "syn_ids": [
+                "dict_wali",
+                "dict_wendot"
+            ],
+            "ant_ids": [
+                "dict_chepto"
+            ],
+            "topic_ids": [
+                "topic_family"
+            ],
+            "cult_id": "cult_initiation",
+            "ex": [
+                {
+                    "kln": "Kigeero Werit amut.",
+                    "eng": "We saw the son / the boy yesterday."
+                },
+                {
+                    "kln": "Kagibun Werit missing.",
+                    "eng": "The the son / the boy was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Werit.",
+                    "eng": "Please give us the the son / the boy."
+                }
+            ]
+        },
+        {
+            "id": "dict_wese",
+            "kln": "Wese",
+            "eng": "Refers to ewes / female sheep",
+            "phon": "We-se",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_werit",
+                "dict_wali"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_animals",
+                "topic_farming"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Wese.",
+                    "eng": "Please give us the ewes / female sheep."
+                },
+                {
+                    "kln": "Kagibun Wese missing.",
+                    "eng": "The ewes / female sheep was greatly needed."
+                },
+                {
+                    "kln": "Miite Wese eng' yuto.",
+                    "eng": "There is ewes / female sheep over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_wesi_swim",
+            "kln": "Wesi",
+            "eng": "A term meaning swim",
+            "phon": "We-si",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_war_peel"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions",
+                "topic_sports"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Wesi eng' yuto.",
+                    "eng": "There is swim over there."
+                },
+                {
+                    "kln": "Machei Wesi nguno.",
+                    "eng": "He wants swim now."
+                },
+                {
+                    "kln": "Tos igoochech Wesi.",
+                    "eng": "Please give us the swim."
+                }
+            ]
+        },
+        {
+            "id": "dict_wet_throw",
+            "kln": "Wet",
+            "eng": "Denotes throw (variant)",
+            "phon": "Wet",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_wir"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Wet missing.",
+                    "eng": "The throw (variant) was greatly needed."
+                },
+                {
+                    "kln": "Machei Wet nguno.",
+                    "eng": "He wants throw (variant) now."
+                },
+                {
+                    "kln": "Kigeero Wet amut.",
+                    "eng": "We saw throw (variant) yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_wewa",
+            "kln": "Wewa",
+            "eng": "Refers to move / shift",
+            "phon": "We-wa",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_werit",
+                "dict_wali"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_movement",
+                "topic_home"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Wewa eng' yuto.",
+                    "eng": "There is move / shift over there."
+                },
+                {
+                    "kln": "Kigeero Wewa amut.",
+                    "eng": "We saw move / shift yesterday."
+                },
+                {
+                    "kln": "Tos igoochech Wewa.",
+                    "eng": "Please give us the move / shift."
+                }
+            ]
+        },
+        {
+            "id": "dict_wi",
+            "kln": "Wi",
+            "eng": "Refers to finish (variant)",
+            "phon": "Wi",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_werit",
+                "dict_wali"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Wi eng' yuto.",
+                    "eng": "There is finish (variant) over there."
+                },
+                {
+                    "kln": "Kigeero Wi amut.",
+                    "eng": "We saw finish (variant) yesterday."
+                },
+                {
+                    "kln": "Tos igoochech Wi.",
+                    "eng": "Please give us the finish (variant)."
+                }
+            ]
+        },
+        {
+            "id": "dict_wiki",
+            "kln": "Wiki",
+            "eng": "Refers to week (loan - eng)",
+            "phon": "Wi-ki",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_werit",
+                "dict_wali"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_time"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Wiki nguno.",
+                    "eng": "He wants week (loan - eng) now."
+                },
+                {
+                    "kln": "Miite Wiki eng' yuto.",
+                    "eng": "There is week (loan - eng) over there."
+                },
+                {
+                    "kln": "Kagibun Wiki missing.",
+                    "eng": "The week (loan - eng) was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_win_help",
+            "kln": "Win",
+            "eng": "Refers to help (variant)",
+            "phon": "Win",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_werit",
+                "dict_wali"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Win eng' yuto.",
+                    "eng": "There is help (variant) over there."
+                },
+                {
+                    "kln": "Kigeero Win amut.",
+                    "eng": "We saw help (variant) yesterday."
+                },
+                {
+                    "kln": "Tos igoochech Win.",
+                    "eng": "Please give us the help (variant)."
+                }
+            ]
+        },
+        {
+            "id": "dict_wir",
+            "kln": "Wir",
+            "eng": "Refers to throw / cast",
+            "phon": "Wir",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_werit",
+                "dict_wali"
+            ],
+            "ant_ids": [
+                "dict_nam"
+            ],
+            "topic_ids": [
+                "topic_actions",
+                "topic_sports"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Wir nguno.",
+                    "eng": "He wants throw / cast now."
+                },
+                {
+                    "kln": "Tos igoochech Wir.",
+                    "eng": "Please give us the throw / cast."
+                },
+                {
+                    "kln": "Miite Wir eng' yuto.",
+                    "eng": "There is throw / cast over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_wirta",
+            "kln": "Wirta",
+            "eng": "Refers to throw away",
+            "phon": "Wir-ta",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_wir",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_werit",
+                "dict_wali"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Wirta amut.",
+                    "eng": "We saw throw away yesterday."
+                },
+                {
+                    "kln": "Machei Wirta nguno.",
+                    "eng": "He wants throw away now."
+                },
+                {
+                    "kln": "Kagibun Wirta missing.",
+                    "eng": "The throw away was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_wis",
+            "kln": "Wis",
+            "eng": "Refers to flow (river)",
+            "phon": "Wis",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_werit",
+                "dict_wali"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_nature"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Wis amut.",
+                    "eng": "We saw flow (river) yesterday."
+                },
+                {
+                    "kln": "Tos igoochech Wis.",
+                    "eng": "Please give us the flow (river)."
+                },
+                {
+                    "kln": "Miite Wis eng' yuto.",
+                    "eng": "There is flow (river) over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_wit",
+            "kln": "Wit",
+            "eng": "A term meaning sharpen",
+            "phon": "Wit",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_wesi_swim",
+                "dict_war_peel"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Wit nguno.",
+                    "eng": "He wants sharpen now."
+                },
+                {
+                    "kln": "Tos igoochech Wit.",
+                    "eng": "Please give us the sharpen."
+                },
+                {
+                    "kln": "Miite Wit eng' yuto.",
+                    "eng": "There is sharpen over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_wo_go",
+            "kln": "Wo",
+            "eng": "The act of go",
+            "phon": "Wo",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Bendi",
+            "syn_ids": [
+                "dict_wendi"
+            ],
+            "ant_ids": [
+                "dict_nyone"
+            ],
+            "topic_ids": [
+                "topic_movement"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Wo.",
+                    "eng": "Please give us the go."
+                },
+                {
+                    "kln": "Kigeero Wo amut.",
+                    "eng": "We saw go yesterday."
+                },
+                {
+                    "kln": "Kagibun Wo missing.",
+                    "eng": "The go was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_woi",
+            "kln": "Woi",
+            "eng": "Refers to oh! (exclamation)",
+            "phon": "Woi",
+            "pos": "interjection",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_werit",
+                "dict_wali"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_communication"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Woi eng' yuto.",
+                    "eng": "There is oh! (exclamation) over there."
+                },
+                {
+                    "kln": "Kigeero Woi amut.",
+                    "eng": "We saw oh! (exclamation) yesterday."
+                },
+                {
+                    "kln": "Machei Woi nguno.",
+                    "eng": "He wants oh! (exclamation) now."
+                }
+            ]
+        },
+        {
+            "id": "dict_wok",
+            "kln": "Wok",
+            "eng": "Refers to bark / shout",
+            "phon": "Wok",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_werit",
+                "dict_wali"
+            ],
+            "ant_ids": [
+                "dict_sis"
+            ],
+            "topic_ids": [
+                "topic_sound",
+                "topic_animals"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Wok missing.",
+                    "eng": "The bark / shout was greatly needed."
+                },
+                {
+                    "kln": "Kigeero Wok amut.",
+                    "eng": "We saw bark / shout yesterday."
+                },
+                {
+                    "kln": "Miite Wok eng' yuto.",
+                    "eng": "There is bark / shout over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_wol",
+            "kln": "Wol",
+            "eng": "Refers to answer / reply",
+            "phon": "Wol",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_werit",
+                "dict_wali"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_communication"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Wol missing.",
+                    "eng": "The answer / reply was greatly needed."
+                },
+                {
+                    "kln": "Miite Wol eng' yuto.",
+                    "eng": "There is answer / reply over there."
+                },
+                {
+                    "kln": "Tos igoochech Wol.",
+                    "eng": "Please give us the answer / reply."
+                }
+            ]
+        },
+        {
+            "id": "dict_wolut",
+            "kln": "Wolut",
+            "eng": "Refers to answer / result",
+            "phon": "Wo-lut",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": "dict_wol",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Wolutik",
+            "syn_ids": [
+                "dict_werit",
+                "dict_wali"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_communication"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Wolut nguno.",
+                    "eng": "He wants answer / result now."
+                },
+                {
+                    "kln": "Miite Wolut eng' yuto.",
+                    "eng": "There is answer / result over there."
+                },
+                {
+                    "kln": "Kigeero Wolut amut.",
+                    "eng": "We saw answer / result yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_wong",
+            "kln": "Wong",
+            "eng": "Refers to take / receive (variant)",
+            "phon": "Wong",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_werit",
+                "dict_wali"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Wong missing.",
+                    "eng": "The take / receive (variant) was greatly needed."
+                },
+                {
+                    "kln": "Kigeero Wong amut.",
+                    "eng": "We saw take / receive (variant) yesterday."
+                },
+                {
+                    "kln": "Miite Wong eng' yuto.",
+                    "eng": "There is take / receive (variant) over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_wote",
+            "kln": "Wote",
+            "eng": "Refers to all (loan - swa)",
+            "phon": "Wo-te",
+            "pos": "adjective",
+            "lvl": 2,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_werit",
+                "dict_wali"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_quantity"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Wote.",
+                    "eng": "Please give us the all (loan - swa)."
+                },
+                {
+                    "kln": "Kigeero Wote amut.",
+                    "eng": "We saw all (loan - swa) yesterday."
+                },
+                {
+                    "kln": "Kagibun Wote missing.",
+                    "eng": "The all (loan - swa) was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_woto",
+            "kln": "Woto",
+            "eng": "Refers to there / that place",
+            "phon": "Wo-to",
+            "pos": "adverb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_werit",
+                "dict_wali"
+            ],
+            "ant_ids": [
+                "dict_yu"
+            ],
+            "topic_ids": [
+                "topic_place"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Woto nguno.",
+                    "eng": "He wants there / that place now."
+                },
+                {
+                    "kln": "Kagibun Woto missing.",
+                    "eng": "The there / that place was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Woto.",
+                    "eng": "Please give us the there / that place."
+                }
+            ]
+        },
+        {
+            "id": "dict_wui",
+            "kln": "Wui",
+            "eng": "Refers to hard / difficult",
+            "phon": "Wui",
+            "pos": "adjective",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_werit",
+                "dict_wali"
+            ],
+            "ant_ids": [
+                "dict_nyul"
+            ],
+            "topic_ids": [
+                "topic_description"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Wui eng' yuto.",
+                    "eng": "There is hard / difficult over there."
+                },
+                {
+                    "kln": "Kagibun Wui missing.",
+                    "eng": "The hard / difficult was greatly needed."
+                },
+                {
+                    "kln": "Machei Wui nguno.",
+                    "eng": "He wants hard / difficult now."
+                }
+            ]
+        },
+        {
+            "id": "dict_wus",
+            "kln": "Wus",
+            "eng": "Refers to blow (wind/air)",
+            "phon": "Wus",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_werit",
+                "dict_wali"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_nature",
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Wus nguno.",
+                    "eng": "He wants blow (wind/air) now."
+                },
+                {
+                    "kln": "Miite Wus eng' yuto.",
+                    "eng": "There is blow (wind/air) over there."
+                },
+                {
+                    "kln": "Tos igoochech Wus.",
+                    "eng": "Please give us the blow (wind/air)."
+                }
+            ]
+        },
+        {
+            "id": "dict_wut",
+            "kln": "Wut",
+            "eng": "Refers to pierce / stab",
+            "phon": "Wut",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_werit",
+                "dict_wali"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions",
+                "topic_conflict"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Wut amut.",
+                    "eng": "We saw pierce / stab yesterday."
+                },
+                {
+                    "kln": "Machei Wut nguno.",
+                    "eng": "He wants pierce / stab now."
+                },
+                {
+                    "kln": "Miite Wut eng' yuto.",
+                    "eng": "There is pierce / stab over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_wai",
+            "kln": "Wai",
+            "eng": "Refers to moan / lament",
+            "phon": "Wai",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_werit",
+                "dict_wali"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions",
+                "topic_feelings"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Wai.",
+                    "eng": "Please give us the moan / lament."
+                },
+                {
+                    "kln": "Machei Wai nguno.",
+                    "eng": "He wants moan / lament now."
+                },
+                {
+                    "kln": "Miite Wai eng' yuto.",
+                    "eng": "There is moan / lament over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_wak",
+            "kln": "Wak",
+            "eng": "Refers to build (construct)",
+            "phon": "Wak",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_werit",
+                "dict_wali"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions",
+                "topic_construction"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Wak amut.",
+                    "eng": "We saw build (construct) yesterday."
+                },
+                {
+                    "kln": "Miite Wak eng' yuto.",
+                    "eng": "There is build (construct) over there."
+                },
+                {
+                    "kln": "Machei Wak nguno.",
+                    "eng": "He wants build (construct) now."
+                }
+            ]
+        },
+        {
+            "id": "dict_waka",
+            "kln": "Waka",
+            "eng": "Refers to shine / brighten",
+            "phon": "Wa-ka",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_werit",
+                "dict_wali"
+            ],
+            "ant_ids": [
+                "dict_me"
+            ],
+            "topic_ids": [
+                "topic_nature"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Waka eng' yuto.",
+                    "eng": "There is shine / brighten over there."
+                },
+                {
+                    "kln": "Kagibun Waka missing.",
+                    "eng": "The shine / brighten was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Waka.",
+                    "eng": "Please give us the shine / brighten."
+                }
+            ]
+        },
+        {
+            "id": "dict_wana",
+            "kln": "Wana",
+            "eng": "Refers to who (variant)",
+            "phon": "Wa-na",
+            "pos": "pronoun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_werit",
+                "dict_wali"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Wana missing.",
+                    "eng": "The who (variant) was greatly needed."
+                },
+                {
+                    "kln": "Machei Wana nguno.",
+                    "eng": "He wants who (variant) now."
+                },
+                {
+                    "kln": "Tos igoochech Wana.",
+                    "eng": "Please give us the who (variant)."
+                }
+            ]
+        },
+        {
+            "id": "dict_wang",
+            "kln": "Wang",
+            "eng": "Refers to eye (variant)",
+            "phon": "Wang",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Wanda",
+            "syn_ids": [
+                "dict_werit",
+                "dict_wali"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_body"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Wang nguno.",
+                    "eng": "He wants eye (variant) now."
+                },
+                {
+                    "kln": "Miite Wang eng' yuto.",
+                    "eng": "There is eye (variant) over there."
+                },
+                {
+                    "kln": "Kagibun Wang missing.",
+                    "eng": "The eye (variant) was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_wara",
+            "kln": "Wara",
+            "eng": "Refers to rescue / save",
+            "phon": "Wa-ra",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_werit",
+                "dict_wali"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Wara eng' yuto.",
+                    "eng": "There is rescue / save over there."
+                },
+                {
+                    "kln": "Kigeero Wara amut.",
+                    "eng": "We saw rescue / save yesterday."
+                },
+                {
+                    "kln": "Kagibun Wara missing.",
+                    "eng": "The rescue / save was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_wek_v2",
+            "kln": "Wek",
+            "eng": "Denotes return / come back",
+            "phon": "Wek",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_wekyigei",
+                "dict_woolu"
+            ],
+            "ant_ids": [
+                "dict_wo_go"
+            ],
+            "topic_ids": [
+                "topic_movement"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Wek eng' yuto.",
+                    "eng": "There is return / come back over there."
+                },
+                {
+                    "kln": "Tos igoochech Wek.",
+                    "eng": "Please give us the return / come back."
+                },
+                {
+                    "kln": "Kigeero Wek amut.",
+                    "eng": "We saw return / come back yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_wel",
+            "kln": "Wel",
+            "eng": "Refers to roll / turn",
+            "phon": "Wel",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_werit",
+                "dict_wali"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Wel missing.",
+                    "eng": "The roll / turn was greatly needed."
+                },
+                {
+                    "kln": "Kigeero Wel amut.",
+                    "eng": "We saw roll / turn yesterday."
+                },
+                {
+                    "kln": "Miite Wel eng' yuto.",
+                    "eng": "There is roll / turn over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_wen",
+            "kln": "Wen",
+            "eng": "Refers to wander / roam",
+            "phon": "Wen",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_werit",
+                "dict_wali"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_movement"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Wen amut.",
+                    "eng": "We saw wander / roam yesterday."
+                },
+                {
+                    "kln": "Kagibun Wen missing.",
+                    "eng": "The wander / roam was greatly needed."
+                },
+                {
+                    "kln": "Machei Wen nguno.",
+                    "eng": "He wants wander / roam now."
+                }
+            ]
+        },
+        {
+            "id": "dict_wend",
+            "kln": "Wend",
+            "eng": "Refers to go (variant)",
+            "phon": "Wend",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": "dict_wo",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_werit",
+                "dict_wali"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_movement"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Wend missing.",
+                    "eng": "The go (variant) was greatly needed."
+                },
+                {
+                    "kln": "Miite Wend eng' yuto.",
+                    "eng": "There is go (variant) over there."
+                },
+                {
+                    "kln": "Tos igoochech Wend.",
+                    "eng": "Please give us the go (variant)."
+                }
+            ]
+        },
+        {
+            "id": "dict_weng",
+            "kln": "Weng",
+            "eng": "Refers to ripen (fruit)",
+            "phon": "Weng",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_werit",
+                "dict_wali"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_plants",
+                "topic_food"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Weng nguno.",
+                    "eng": "He wants ripen (fruit) now."
+                },
+                {
+                    "kln": "Tos igoochech Weng.",
+                    "eng": "Please give us the ripen (fruit)."
+                },
+                {
+                    "kln": "Kagibun Weng missing.",
+                    "eng": "The ripen (fruit) was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_wer",
+            "kln": "Wer",
+            "eng": "Refers to sing (variant)",
+            "phon": "Wer",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": "dict_tien",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_werit",
+                "dict_wali"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_music"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Wer amut.",
+                    "eng": "We saw sing (variant) yesterday."
+                },
+                {
+                    "kln": "Machei Wer nguno.",
+                    "eng": "He wants sing (variant) now."
+                },
+                {
+                    "kln": "Miite Wer eng' yuto.",
+                    "eng": "There is sing (variant) over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_wet_throw_v2",
+            "kln": "Wet",
+            "eng": "Refers to throw (variant)",
+            "phon": "Wet",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_werit",
+                "dict_wali"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Wet.",
+                    "eng": "Please give us the throw (variant)."
+                },
+                {
+                    "kln": "Kigeero Wet amut.",
+                    "eng": "We saw throw (variant) yesterday."
+                },
+                {
+                    "kln": "Miite Wet eng' yuto.",
+                    "eng": "There is throw (variant) over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_wik",
+            "kln": "Wik",
+            "eng": "Describes carry (heavy load)",
+            "phon": "Wik",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ip"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Wik missing.",
+                    "eng": "The carry (heavy load) was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Wik.",
+                    "eng": "Please give us the carry (heavy load)."
+                },
+                {
+                    "kln": "Machei Wik nguno.",
+                    "eng": "He wants carry (heavy load) now."
+                }
+            ]
+        },
+        {
+            "id": "dict_wil",
+            "kln": "Wil",
+            "eng": "The act of oil / anoint",
+            "phon": "Wil",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_werit",
+                "dict_wo_go"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions",
+                "topic_culture"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Wil missing.",
+                    "eng": "The oil / anoint was greatly needed."
+                },
+                {
+                    "kln": "Machei Wil nguno.",
+                    "eng": "He wants oil / anoint now."
+                },
+                {
+                    "kln": "Kigeero Wil amut.",
+                    "eng": "We saw oil / anoint yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_won",
+            "kln": "Won",
+            "eng": "Refers to come (variant)",
+            "phon": "Won",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": "dict_nyo",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_werit",
+                "dict_wali"
+            ],
+            "ant_ids": [
+                "dict_wo_go",
+                "dict_we"
+            ],
+            "topic_ids": [
+                "topic_movement"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Won amut.",
+                    "eng": "We saw come (variant) yesterday."
+                },
+                {
+                    "kln": "Machei Won nguno.",
+                    "eng": "He wants come (variant) now."
+                },
+                {
+                    "kln": "Miite Won eng' yuto.",
+                    "eng": "There is come (variant) over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_wor",
+            "kln": "Wor",
+            "eng": "Refers to cut (variant)",
+            "phon": "Wor",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_werit",
+                "dict_wali"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Wor missing.",
+                    "eng": "The cut (variant) was greatly needed."
+                },
+                {
+                    "kln": "Machei Wor nguno.",
+                    "eng": "He wants cut (variant) now."
+                },
+                {
+                    "kln": "Miite Wor eng' yuto.",
+                    "eng": "There is cut (variant) over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_wot",
+            "kln": "Wot",
+            "eng": "Refers to stride / step over",
+            "phon": "Wot",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_werit",
+                "dict_wali"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_movement"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Wot.",
+                    "eng": "Please give us the stride / step over."
+                },
+                {
+                    "kln": "Machei Wot nguno.",
+                    "eng": "He wants stride / step over now."
+                },
+                {
+                    "kln": "Kigeero Wot amut.",
+                    "eng": "We saw stride / step over yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_wu",
+            "kln": "Wu",
+            "eng": "Refers to drink (variant)",
+            "phon": "Wu",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": "dict_ie",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_werit",
+                "dict_wali"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_food"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Wu amut.",
+                    "eng": "We saw drink (variant) yesterday."
+                },
+                {
+                    "kln": "Tos igoochech Wu.",
+                    "eng": "Please give us the drink (variant)."
+                },
+                {
+                    "kln": "Miite Wu eng' yuto.",
+                    "eng": "There is drink (variant) over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_wul",
+            "kln": "Wul",
+            "eng": "Refers to fight (variant)",
+            "phon": "Wul",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": "dict_barge",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_werit",
+                "dict_wali"
+            ],
+            "ant_ids": [
+                "dict_tiliet"
+            ],
+            "topic_ids": [
+                "topic_conflict"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Wul.",
+                    "eng": "Please give us the fight (variant)."
+                },
+                {
+                    "kln": "Kigeero Wul amut.",
+                    "eng": "We saw fight (variant) yesterday."
+                },
+                {
+                    "kln": "Machei Wul nguno.",
+                    "eng": "He wants fight (variant) now."
+                }
+            ]
+        },
+        {
+            "id": "dict_wun",
+            "kln": "Wun",
+            "eng": "Refers to wash (objects)",
+            "phon": "Wun",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_werit",
+                "dict_wali"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_hygiene",
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Wun amut.",
+                    "eng": "We saw wash (objects) yesterday."
+                },
+                {
+                    "kln": "Kagibun Wun missing.",
+                    "eng": "The wash (objects) was greatly needed."
+                },
+                {
+                    "kln": "Machei Wun nguno.",
+                    "eng": "He wants wash (objects) now."
+                }
+            ]
+        },
+        {
+            "id": "dict_wup",
+            "kln": "Wup",
+            "eng": "A term meaning bless",
+            "phon": "Wup",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_wesi_swim",
+                "dict_war_peel"
+            ],
+            "ant_ids": [
+                "dict_chupmornyeemseessuluumus"
+            ],
+            "topic_ids": [
+                "topic_religion",
+                "topic_culture"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Wup amut.",
+                    "eng": "We saw bless yesterday."
+                },
+                {
+                    "kln": "Kagibun Wup missing.",
+                    "eng": "The bless was greatly needed."
+                },
+                {
+                    "kln": "Machei Wup nguno.",
+                    "eng": "He wants bless now."
+                }
+            ]
+        },
+        {
+            "id": "dict_wur",
+            "kln": "Wur",
+            "eng": "Refers to shade / shadow",
+            "phon": "Wur",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Wurenik",
+            "syn_ids": [
+                "dict_werit",
+                "dict_wali"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_nature"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Wur eng' yuto.",
+                    "eng": "There is shade / shadow over there."
+                },
+                {
+                    "kln": "Machei Wur nguno.",
+                    "eng": "He wants shade / shadow now."
+                },
+                {
+                    "kln": "Tos igoochech Wur.",
+                    "eng": "Please give us the shade / shadow."
+                }
+            ]
+        },
+        {
+            "id": "dict_wye",
+            "kln": "Wye",
+            "eng": "Refers to breathe (variant)",
+            "phon": "Wye",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_werit",
+                "dict_wali"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_body"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Wye nguno.",
+                    "eng": "He wants breathe (variant) now."
+                },
+                {
+                    "kln": "Kagibun Wye missing.",
+                    "eng": "The breathe (variant) was greatly needed."
+                },
+                {
+                    "kln": "Kigeero Wye amut.",
+                    "eng": "We saw breathe (variant) yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_wyo",
+            "kln": "Wyo",
+            "eng": "Refers to arrive (variant)",
+            "phon": "Wyo",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": "dict_it",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_werit",
+                "dict_wali"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_movement"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Wyo missing.",
+                    "eng": "The arrive (variant) was greatly needed."
+                },
+                {
+                    "kln": "Machei Wyo nguno.",
+                    "eng": "He wants arrive (variant) now."
+                },
+                {
+                    "kln": "Tos igoochech Wyo.",
+                    "eng": "Please give us the arrive (variant)."
+                }
+            ]
+        },
+        {
+            "id": "dict_wyok",
+            "kln": "Wyok",
+            "eng": "Refers to run (variant)",
+            "phon": "Wyok",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": "dict_labat",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_werit",
+                "dict_wali"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions",
+                "topic_movement"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Wyok eng' yuto.",
+                    "eng": "There is run (variant) over there."
+                },
+                {
+                    "kln": "Kagibun Wyok missing.",
+                    "eng": "The run (variant) was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Wyok.",
+                    "eng": "Please give us the run (variant)."
+                }
+            ]
+        },
+        {
+            "id": "dict_wsunt",
+            "kln": "W\u014d\u014dsun\u0113t",
+            "eng": "A term meaning abortion",
+            "phon": "W\u014d\u014dsun\u0113t",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_wesi_swim",
+                "dict_war_peel"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei W\u014d\u014dsun\u0113t nguno.",
+                    "eng": "He wants abortion now."
+                },
+                {
+                    "kln": "Miite W\u014d\u014dsun\u0113t eng' yuto.",
+                    "eng": "There is abortion over there."
+                },
+                {
+                    "kln": "Tos igoochech W\u014d\u014dsun\u0113t.",
+                    "eng": "Please give us the abortion."
+                }
+            ]
+        },
+        {
+            "id": "dict_wyiis",
+            "kln": "W\u0101yiis",
+            "eng": "Refers to affirming expression",
+            "phon": "W\u0101yiis",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_werit",
+                "dict_wali"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun W\u0101yiis missing.",
+                    "eng": "The affirming expression was greatly needed."
+                },
+                {
+                    "kln": "Miite W\u0101yiis eng' yuto.",
+                    "eng": "There is affirming expression over there."
+                },
+                {
+                    "kln": "Machei W\u0101yiis nguno.",
+                    "eng": "He wants affirming expression now."
+                }
+            ]
+        },
+        {
+            "id": "dict_wook",
+            "kln": "Wook",
+            "eng": "A term meaning alternatives",
+            "phon": "Wook",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_wesi_swim",
+                "dict_wit"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Wook eng' yuto.",
+                    "eng": "There is alternatives over there."
+                },
+                {
+                    "kln": "Kagibun Wook missing.",
+                    "eng": "The alternatives was greatly needed."
+                },
+                {
+                    "kln": "Kigeero Wook amut.",
+                    "eng": "We saw alternatives yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_wluutwluutyt",
+            "kln": "W\u0101luut. W\u0101luuty\u0113t",
+            "eng": "Refers to an answer",
+            "phon": "W\u0101luut. W\u0101luuty\u0113t",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_werit",
+                "dict_wali"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech W\u0101luut.",
+                    "eng": "Please give us the answer."
+                },
+                {
+                    "kln": "Miite W\u0101luut eng' yuto.",
+                    "eng": "There is answer over there."
+                },
+                {
+                    "kln": "Kigeero W\u0101luut amut.",
+                    "eng": "We saw answer yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_wl",
+            "kln": "W\u0101l",
+            "eng": "A term meaning answer",
+            "phon": "W\u0101l",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_wesi_swim",
+                "dict_wit"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun W\u0101l missing.",
+                    "eng": "The answer was greatly needed."
+                },
+                {
+                    "kln": "Miite W\u0101l eng' yuto.",
+                    "eng": "There is answer over there."
+                },
+                {
+                    "kln": "Machei W\u0101l nguno.",
+                    "eng": "He wants answer now."
+                }
+            ]
+        },
+        {
+            "id": "dict_wluutik",
+            "kln": "W\u0101luutik",
+            "eng": "A term for answers",
+            "phon": "W\u0101luutik",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_wesi_swim",
+                "dict_wit"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech W\u0101luutik.",
+                    "eng": "Please give us the answers."
+                },
+                {
+                    "kln": "Miite W\u0101luutik eng' yuto.",
+                    "eng": "There is answers over there."
+                },
+                {
+                    "kln": "Kigeero W\u0101luutik amut.",
+                    "eng": "We saw answers yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_wiiseet",
+            "kln": "Wiiseet",
+            "eng": "Refers to a run",
+            "phon": "Wiiseet",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_werit",
+                "dict_wali"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Wiiseet missing.",
+                    "eng": "The run was greatly needed."
+                },
+                {
+                    "kln": "Kigeero Wiiseet amut.",
+                    "eng": "We saw run yesterday."
+                },
+                {
+                    "kln": "Tos igoochech Wiiseet.",
+                    "eng": "Please give us the run."
+                }
+            ]
+        },
+        {
+            "id": "dict_wiisiin",
+            "kln": "Wiisiin",
+            "eng": "A term meaning athlete",
+            "phon": "Wiisiin",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_wesi_swim",
+                "dict_wit"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Wiisiin eng' yuto.",
+                    "eng": "There is athlete over there."
+                },
+                {
+                    "kln": "Machei Wiisiin nguno.",
+                    "eng": "He wants athlete now."
+                },
+                {
+                    "kln": "Kagibun Wiisiin missing.",
+                    "eng": "The athlete was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_wiirn",
+            "kln": "Wiir\u0113n",
+            "eng": "Refers to be inflated",
+            "phon": "Wiir\u0113n",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_werit",
+                "dict_wali"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Wiir\u0113n missing.",
+                    "eng": "The be inflated was greatly needed."
+                },
+                {
+                    "kln": "Kigeero Wiir\u0113n amut.",
+                    "eng": "We saw be inflated yesterday."
+                },
+                {
+                    "kln": "Tos igoochech Wiir\u0113n.",
+                    "eng": "Please give us the be inflated."
+                }
+            ]
+        },
+        {
+            "id": "dict_wuu",
+            "kln": "Wuu",
+            "eng": "Refers to be like in quality and actions",
+            "phon": "Wuu",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_werit",
+                "dict_wali"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Wuu missing.",
+                    "eng": "The be like in quality and actions was greatly needed."
+                },
+                {
+                    "kln": "Machei Wuu nguno.",
+                    "eng": "He wants be like in quality and actions now."
+                },
+                {
+                    "kln": "Kigeero Wuu amut.",
+                    "eng": "We saw be like in quality and actions yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_wukan",
+            "kln": "Wukan",
+            "eng": "Refers to be surprised",
+            "phon": "Wukan",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_werit",
+                "dict_wali"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Wukan eng' yuto.",
+                    "eng": "There is be surprised over there."
+                },
+                {
+                    "kln": "Kagibun Wukan missing.",
+                    "eng": "The be surprised was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Wukan.",
+                    "eng": "Please give us the be surprised."
+                }
+            ]
+        },
+        {
+            "id": "dict_wuuyt",
+            "kln": "Wuuy\u0113t",
+            "eng": "Refers to be unstable",
+            "phon": "Wuuy\u0113t",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": "dict_wuuy",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_werit",
+                "dict_wali"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Wuuy\u0113t eng' yuto.",
+                    "eng": "There is be unstable over there."
+                },
+                {
+                    "kln": "Machei Wuuy\u0113t nguno.",
+                    "eng": "He wants be unstable now."
+                },
+                {
+                    "kln": "Kagibun Wuuy\u0113t missing.",
+                    "eng": "The be unstable was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_wntk",
+            "kln": "W\u014d\u014dnt\u0113\u0113k",
+            "eng": "Refers to boiled blood",
+            "phon": "W\u014d\u014dnt\u0113\u0113k",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_werit",
+                "dict_wali"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite W\u014d\u014dnt\u0113\u0113k eng' yuto.",
+                    "eng": "There is boiled blood over there."
+                },
+                {
+                    "kln": "Kigeero W\u014d\u014dnt\u0113\u0113k amut.",
+                    "eng": "We saw boiled blood yesterday."
+                },
+                {
+                    "kln": "Tos igoochech W\u014d\u014dnt\u0113\u0113k.",
+                    "eng": "Please give us the boiled blood."
+                }
+            ]
+        },
+        {
+            "id": "dict_wr",
+            "kln": "W\u014dr",
+            "eng": "Refers to bore a hole on the wall or rock",
+            "phon": "W\u014dr",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_werit",
+                "dict_wali"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun W\u014dr missing.",
+                    "eng": "The bore a hole on the wall or rock was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech W\u014dr.",
+                    "eng": "Please give us the bore a hole on the wall or rock."
+                },
+                {
+                    "kln": "Kigeero W\u014dr amut.",
+                    "eng": "We saw bore a hole on the wall or rock yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_wryoontiwryoontiit",
+            "kln": "W\u0113\u0113ryoonti. W\u0113\u0113ryoontiit",
+            "eng": "A term meaning boyhood",
+            "phon": "W\u0113\u0113ryoonti. W\u0113\u0113ryoontiit",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_wesi_swim",
+                "dict_wit"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech W\u0113\u0113ryoonti.",
+                    "eng": "Please give us the boyhood."
+                },
+                {
+                    "kln": "Miite W\u0113\u0113ryoonti eng' yuto.",
+                    "eng": "There is boyhood over there."
+                },
+                {
+                    "kln": "Kagibun W\u0113\u0113ryoonti missing.",
+                    "eng": "The boyhood was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_wy",
+            "kln": "W\u014d\u014dy\u0113",
+            "eng": "Refers to bring fighting groups together",
+            "phon": "W\u014d\u014dy\u0113",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_wali",
+                "dict_wendot"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero W\u014d\u014dy\u0113 amut.",
+                    "eng": "We saw bring fighting groups together yesterday."
+                },
+                {
+                    "kln": "Tos igoochech W\u014d\u014dy\u0113.",
+                    "eng": "Please give us the bring fighting groups together."
+                },
+                {
+                    "kln": "Machei W\u014d\u014dy\u0113 nguno.",
+                    "eng": "He wants bring fighting groups together now."
+                }
+            ]
+        },
+        {
+            "id": "dict_wuunweet",
+            "kln": "Wuunweet",
+            "eng": "Denotes bullock",
+            "phon": "Wuunweet",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Wuunweet amut.",
+                    "eng": "We saw bullock yesterday."
+                },
+                {
+                    "kln": "Machei Wuunweet nguno.",
+                    "eng": "He wants bullock now."
+                },
+                {
+                    "kln": "Tos igoochech Wuunweet.",
+                    "eng": "Please give us the bullock."
+                }
+            ]
+        },
+        {
+            "id": "dict_wuunk",
+            "kln": "Wuun\u014d\u014dk",
+            "eng": "A term meaning bullocks",
+            "phon": "Wuun\u014d\u014dk",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_wesi_swim",
+                "dict_wryoontiwryoontiit"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Wuun\u014d\u014dk amut.",
+                    "eng": "We saw bullocks yesterday."
+                },
+                {
+                    "kln": "Kagibun Wuun\u014d\u014dk missing.",
+                    "eng": "The bullocks was greatly needed."
+                },
+                {
+                    "kln": "Machei Wuun\u014d\u014dk nguno.",
+                    "eng": "He wants bullocks now."
+                }
+            ]
+        },
+        {
+            "id": "dict_waliik",
+            "kln": "Waliik",
+            "eng": "Describes changers",
+            "phon": "Waliik",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": "dict_wali",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Waliik.",
+                    "eng": "Please give us the changers."
+                },
+                {
+                    "kln": "Kigeero Waliik amut.",
+                    "eng": "We saw changers yesterday."
+                },
+                {
+                    "kln": "Machei Waliik nguno.",
+                    "eng": "He wants changers now."
+                }
+            ]
+        },
+        {
+            "id": "dict_woosiit",
+            "kln": "Woosiit",
+            "eng": "Refers to carve a dummy",
+            "phon": "Woosiit",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_wali",
+                "dict_wendot"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Woosiit missing.",
+                    "eng": "The carve a dummy was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Woosiit.",
+                    "eng": "Please give us the carve a dummy."
+                },
+                {
+                    "kln": "Machei Woosiit nguno.",
+                    "eng": "He wants carve a dummy now."
+                }
+            ]
+        },
+        {
+            "id": "dict_wuuly",
+            "kln": "Wuuly\u0113",
+            "eng": "Refers to cause a quarell",
+            "phon": "Wuuly\u0113",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_wali",
+                "dict_wendot"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Wuuly\u0113 amut.",
+                    "eng": "We saw cause a quarell yesterday."
+                },
+                {
+                    "kln": "Kagibun Wuuly\u0113 missing.",
+                    "eng": "The cause a quarell was greatly needed."
+                },
+                {
+                    "kln": "Miite Wuuly\u0113 eng' yuto.",
+                    "eng": "There is cause a quarell over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_wrrn",
+            "kln": "W\u014d\u014dr\u014d\u014dr\u0113n",
+            "eng": "Refers to cause a riot",
+            "phon": "W\u014d\u014dr\u014d\u014dr\u0113n",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_wali",
+                "dict_wendot"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun W\u014d\u014dr\u014d\u014dr\u0113n missing.",
+                    "eng": "The cause a riot was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech W\u014d\u014dr\u014d\u014dr\u0113n.",
+                    "eng": "Please give us the cause a riot."
+                },
+                {
+                    "kln": "Miite W\u014d\u014dr\u014d\u014dr\u0113n eng' yuto.",
+                    "eng": "There is cause a riot over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_warwaar",
+            "kln": "Warwaar",
+            "eng": "Refers to cause a stir",
+            "phon": "Warwaar",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_wali",
+                "dict_wendot"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Warwaar amut.",
+                    "eng": "We saw cause a stir yesterday."
+                },
+                {
+                    "kln": "Tos igoochech Warwaar.",
+                    "eng": "Please give us the cause a stir."
+                },
+                {
+                    "kln": "Kagibun Warwaar missing.",
+                    "eng": "The cause a stir was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_wuuy",
+            "kln": "Wuuy",
+            "eng": "Refers to cause to migrate",
+            "phon": "Wuuy",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_wali",
+                "dict_wendot"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Wuuy amut.",
+                    "eng": "We saw cause to migrate yesterday."
+                },
+                {
+                    "kln": "Kagibun Wuuy missing.",
+                    "eng": "The cause to migrate was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Wuuy.",
+                    "eng": "Please give us the cause to migrate."
+                }
+            ]
+        },
+        {
+            "id": "dict_wuus",
+            "kln": "Wuus",
+            "eng": "Refers to cause to swin",
+            "phon": "Wuus",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_wali",
+                "dict_wendot"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Wuus missing.",
+                    "eng": "The cause to swin was greatly needed."
+                },
+                {
+                    "kln": "Kigeero Wuus amut.",
+                    "eng": "We saw cause to swin yesterday."
+                },
+                {
+                    "kln": "Miite Wuus eng' yuto.",
+                    "eng": "There is cause to swin over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_waay",
+            "kln": "Waay",
+            "eng": "Refers to chop off tree to make posts",
+            "phon": "Waay",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_wali",
+                "dict_wendot"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Waay.",
+                    "eng": "Please give us the chop off tree to make posts."
+                },
+                {
+                    "kln": "Kigeero Waay amut.",
+                    "eng": "We saw chop off tree to make posts yesterday."
+                },
+                {
+                    "kln": "Miite Waay eng' yuto.",
+                    "eng": "There is chop off tree to make posts over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_waanyiik",
+            "kln": "Waany'iik",
+            "eng": "Describes clearers",
+            "phon": "Waany'iik",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Waany'iik.",
+                    "eng": "Please give us the clearers."
+                },
+                {
+                    "kln": "Kigeero Waany'iik amut.",
+                    "eng": "We saw clearers yesterday."
+                },
+                {
+                    "kln": "Machei Waany'iik nguno.",
+                    "eng": "He wants clearers now."
+                }
+            ]
+        },
+        {
+            "id": "dict_woolu",
+            "kln": "Woolu",
+            "eng": "Refers to come back from the beggining",
+            "phon": "Woolu",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_wali",
+                "dict_wendot"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Woolu missing.",
+                    "eng": "The come back from the beggining was greatly needed."
+                },
+                {
+                    "kln": "Miite Woolu eng' yuto.",
+                    "eng": "There is come back from the beggining over there."
+                },
+                {
+                    "kln": "Machei Woolu nguno.",
+                    "eng": "He wants come back from the beggining now."
+                }
+            ]
+        }
+    ]
+}

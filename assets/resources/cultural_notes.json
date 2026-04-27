@@ -1,0 +1,334 @@
+{
+    "cultural_notes": [
+        {
+            "id": "cult_naming",
+            "title": "Arap (The Patronym)",
+            "content": "The prefix 'Arap' connects a man to his father, signifying lineage. For example, 'Arap Moi' means 'Son of Moi'. It is a mark of identity and respect within the clan.",
+            "img": "assets/images/culture/names.png"
+        },
+        {
+            "id": "cult_elders",
+            "title": "Role of Elders (Boiyot)",
+            "content": "Elders (Boiyot, pl. Boisi) hold the highest authority in Kalenjin society, presiding over disputes, ceremonies, and decision-making.",
+            "img": "assets/images/culture/elders.png"
+        },
+        {
+            "id": "cult_clans",
+            "title": "Clans (Bororiet)",
+            "content": "The Kalenjin community is organized into clans (Bororiosiek), each with its own totem (Tiondo) and ancestral lineage.",
+            "img": "assets/images/culture/clans.png"
+        },
+        {
+            "id": "cult_totems",
+            "title": "Totems",
+            "content": "Animals like the Elephant (Belyo) serve as totems for specific clans, symbolizing their identity and ancestral connection.",
+            "img": "assets/images/culture/totems.png"
+        },
+        {
+            "id": "cult_greetings",
+            "title": "Greetings (Chamgei)",
+            "content": "Greetings are vital in Kalenjin culture. 'Chamgei' asks 'Is there peace/love?'. The response 'Chamgei mising' confirms that all is well.",
+            "img": "assets/images/culture/greetings.png"
+        },
+        {
+            "id": "cult_divination",
+            "title": "Divination (Chepsageiyot)",
+            "content": "Traditionally, the Chepsageiyot played a key role in predicting events, interpreting dreams, and advising on spiritual matters.",
+            "img": "assets/images/culture/diviner.png"
+        },
+        {
+            "id": "cult_folklore_chemosit",
+            "title": "The Nandi Bear (Chemosit)",
+            "content": "A mythical, ferocious beast (often described as the Nandi Bear) used in folklore to warn children against wandering alone at night.",
+            "img": "assets/images/culture/chemosit.png"
+        },
+        {
+            "id": "cult_naming",
+            "title": "Naming Prefix (Chep/Chem)",
+            "content": "The prefixes 'Chep-' or 'Chem-' are predominantly used for female names (e.g., Cheptoo, Chemutai), indicating 'daughter of' or related to the time/circumstance of birth.",
+            "img": "assets/images/culture/names.png"
+        },
+        {
+            "id": "cult_handshake_01",
+            "title": "The Kalenjin Handshake",
+            "content": "A greeting is rarely just verbal. It is often accompanied by a firm handshake. If your hands are dirty from farm work, you offer your wrist instead.",
+            "img": "assets/images/culture/handshake.png"
+        },
+        {
+            "id": "cult_cattle",
+            "title": "Significance of Cattle",
+            "content": "Cattle (Tuga) are central to Kalenjin life, used for dowry, milk (Mursik), and wealth status.",
+            "img": "assets/images/culture/cattle.png"
+        },
+        {
+            "id": "cult_land",
+            "title": "Emet (The Land)",
+            "content": "To the Kalenjin, 'Emet' is not just soil; it represents the ancestral heritage, the community defined by geographical boundaries, and the source of life.",
+            "img": "assets/images/culture/land.png"
+        },
+        {
+            "id": "cult_phonetics_f",
+            "title": "The Letter F",
+            "content": "In traditional Kalenjin (Nandi/Kipsigis), the 'F' sound does not exist. It is usually replaced by 'B' or 'P' in pronunciation by older generations. Words starting with F are almost always loanwords from English or Swahili.",
+            "img": "assets/images/culture/phonetics.png"
+        },
+        {
+            "id": "cult_fundi",
+            "title": "The Role of the 'Fundi'",
+            "content": "The term 'Fundi' (from Swahili) has been universally adopted to mean anyone with technical skill\u2014from masons and carpenters to tailors and mechanics. They are essential community members for maintaining modern life.",
+            "img": "assets/images/culture/fundi.png"
+        },
+        {
+            "id": "cult_education_levels",
+            "title": "Education Levels (Fomu)",
+            "content": "Terms like 'Fomu' (Form) refer to secondary school grades (Form 1-4). Education is highly prized in the community, and moving to 'Fomu One' is a major rite of passage for youth today, paralleling traditional initiation.",
+            "img": "assets/images/culture/school.png"
+        },
+        {
+            "id": "cult_phonetics_g",
+            "title": "K vs G (Pronunciation)",
+            "content": "Kalenjin does not strictly distinguish 'K' and 'G' in traditional spelling. A 'K' often sounds like a 'G' when placed between vowels or after a nasal sound (e.g., 'Kaa' sounds like 'Gaa'). Modern writing often uses 'G' to help learners.",
+            "img": "assets/images/culture/phonetics_g.png"
+        },
+        {
+            "id": "cult_gaa",
+            "title": "Significance of 'Gaa' (Home)",
+            "content": "To a Kalenjin, 'Gaa' is more than a house. It represents the ancestral homestead, the burial place of forefathers, and the spiritual center of the family. You don't just 'go' home; you belong to 'Gaa'.",
+            "img": "assets/images/culture/homestead.png"
+        },
+        {
+            "id": "cult_phonetics_h",
+            "title": "The Letter H",
+            "content": "Just like F and G, the letter H is a relatively new addition to Kalenjin, used mostly for Swahili and English loanwords. Traditional words typically drop the 'H' sound (e.g., 'Hotel' becomes 'Otel').",
+            "img": "assets/images/culture/phonetics_h.png"
+        },
+        {
+            "id": "cult_harambee",
+            "title": "Harambee (Pulling Together)",
+            "content": "Although a Swahili loanword, 'Harambee' describes the core Kalenjin value of communal support. When a family member is sick or a student needs fees, the community gathers to contribute funds.",
+            "img": "assets/images/culture/harambee.png"
+        },
+        {
+            "id": "cult_ilet",
+            "title": "Ilet (Thunder/Lightning)",
+            "content": "In traditional Kalenjin belief, 'Ilet' (Thunder) was considered a deity or a manifestation of divine power, distinct from Asis (Sun/God). It commands respect and fear. Red soil was often smeared on children during thunderstorms for protection.",
+            "img": "assets/images/culture/ilet.png"
+        },
+        {
+            "id": "cult_agriculture",
+            "title": "Imbaret (The Farm)",
+            "content": "Farming is the backbone of Kalenjin society. The 'Imbaret' is not just a food source but a symbol of hard work and family sustenance. A man's worth was often judged by the state of his 'imbaret'.",
+            "img": "assets/images/culture/farm.png"
+        },
+        {
+            "id": "cult_wealth",
+            "title": "Indo (Wealth/Cattle)",
+            "content": "Historically, 'Indo' (wealth) was synonymous with livestock. A wealthy person was one with many cattle, goats, and sheep. Today, the term also encompasses money and property.",
+            "img": "assets/images/culture/wealth.png"
+        },
+        {
+            "id": "cult_religion_christianity",
+            "title": "Christianity in Kalenjin Land",
+            "content": "Christianity has had a profound impact on Kalenjin culture. Biblical names like Jesu, Johana, and Jakobo are now considered part of the local lexicon.",
+            "img": "assets/images/culture/church.png"
+        },
+        {
+            "id": "cult_phonetics_j",
+            "title": "Pronunciation of 'J'",
+            "content": "In deep Kalenjin dialects, the 'J' sound is often hardened to 'Ch'. For example, 'Jembe' might be pronounced 'Chembe'. This reflects the phonetic rules of the original language.",
+            "img": "assets/images/culture/phonetics_j.png"
+        },
+        {
+            "id": "cult_jiko",
+            "title": "The Jiko",
+            "content": " The 'Jiko' is the heart of many rural kitchens. It is a portable charcoal stove used for cooking everything from tea to Ugali.",
+            "img": "assets/images/culture/jiko.png"
+        },
+        {
+            "id": "cult_naming",
+            "title": "Kalenjin Names (Kip-)",
+            "content": "Most Kalenjin male names start with 'Kip-' (e.g., Kipchoge, Kiprop). This prefix traditionally means 'Born during...' followed by the time or event (e.g., 'Rop' = Rain). Female names traditionally start with 'Chep-' or 'Jep-'.",
+            "img": "assets/images/culture/naming.png"
+        },
+        {
+            "id": "cult_gratitude",
+            "title": "Kongoi (Gratitude)",
+            "content": "Saying 'Kongoi' is central to Kalenjin etiquette. It is often accompanied by a slight bow or touching the chest to show sincerity.",
+            "img": "assets/images/culture/thanks.png"
+        },
+        {
+            "id": "cult_community",
+            "title": "Kokwet (The Village)",
+            "content": "The 'Kokwet' is the basic social unit of the Kalenjin, ruled by elders (Kirwogik). It is where disputes are settled and ceremonies are held.",
+            "img": "assets/images/culture/village.png"
+        },
+        {
+            "id": "cult_home",
+            "title": "The Concept of 'Kaa'",
+            "content": "'Kaa' refers not just to a physical house but to the entire homestead and the lineage it represents. Returning 'Kaa' is a return to one's roots.",
+            "img": "assets/images/culture/homestead.png"
+        },
+        {
+            "id": "cult_kaptich",
+            "title": "Kaptich (Cattle Enclosure)",
+            "content": "The 'Kaptich' is traditionally located near the main house. The number of cattle in the Kaptich was a direct measure of a family's wealth and status.",
+            "img": "assets/images/culture/kaptich.png"
+        },
+        {
+            "id": "cult_running",
+            "title": "Labat (Running)",
+            "content": "Running is not just a sport for the Kalenjin; it is a way of life, historically used for cattle raiding, message delivery, and hunting. Today, it is a source of international pride.",
+            "img": "assets/images/culture/running.png"
+        },
+        {
+            "id": "cult_warfare",
+            "title": "Luget (The Raid)",
+            "content": "Historically, 'Luget' referred to organized cattle raids conducted by warriors (Muren) to increase the wealth of the clan. It was a rite of passage and a test of bravery.",
+            "img": "assets/images/culture/warrior.png"
+        },
+        {
+            "id": "cult_naming",
+            "title": "Lakwet (The Child)",
+            "content": "Children are seen as a blessing from Asis (God). Naming ceremonies are significant, and names often reflect the circumstances of birth (e.g., time of day, weather, or location).",
+            "img": "assets/images/culture/child.png"
+        },
+        {
+            "id": "cult_mursik",
+            "title": "Mursik (The Milk)",
+            "content": "Mursik is the iconic Kalenjin drink. Milk is fermented in a gourd (Sotet) that has been treated with the smoke of specific trees (Sosiot), giving it a distinct charcoal flavor. It is used to honor guests and heroes.",
+            "img": "assets/images/culture/mursik.png"
+        },
+        {
+            "id": "cult_uncle",
+            "title": "Mami (Maternal Uncle)",
+            "content": "The 'Mami' (mother's brother) plays a unique and powerful role in a Kalenjin child's life. He often has more authority over his nephews than even the biological father in certain traditional matters, like dowry negotiations.",
+            "img": "assets/images/culture/family.png"
+        },
+        {
+            "id": "cult_initiation",
+            "title": "Motiriot (The Mentor)",
+            "content": "During initiation (Tumdo), the 'Motiriot' acts as the teacher and guide for the initiates, passing down secret knowledge and wisdom required for adulthood.",
+            "img": "assets/images/culture/initiation.png"
+        },
+        {
+            "id": "cult_lion",
+            "title": "Ng'etuny (The Lion)",
+            "content": "The lion is a symbol of strength and courage. In Nandi tradition, the Talai clan is associated with the lion totem, representing leadership and prophecy.",
+            "img": "assets/images/culture/lion.png"
+        },
+        {
+            "id": "cult_elders",
+            "title": "Ng'echeret (Authority)",
+            "content": "The 'Ng'echeret' (Chair) is not just furniture; it symbolizes authority. Traditionally, only elders (Boiboik) sat on three-legged stools during council meetings.",
+            "img": "assets/images/culture/stool.png"
+        },
+        {
+            "id": "cult_naming_nga",
+            "title": "Names starting with Ng'",
+            "content": "Names starting with 'Ng' are less common than 'Kip' or 'Chep', but some exist (e.g., Ng'etich - born during cattle movement). The sound represents the velar nasal.",
+            "img": "assets/images/culture/naming.png"
+        },
+        {
+            "id": "cult_oret",
+            "title": "Oret (The Road & The Clan)",
+            "content": "In Kalenjin culture, 'Oret' means road, but it also refers to one's clan or lineage (Ortinwek). When strangers meet, they often ask about their 'Oret' to establish kinship and avoid marrying relatives.",
+            "img": "assets/images/culture/road.png"
+        },
+        {
+            "id": "cult_leadership",
+            "title": "Orkoiyot (The Prophet)",
+            "content": "The 'Orkoiyot' was the supreme spiritual and military leader of the Nandi and Kipsigis. Koitalel Arap Samoei is the most famous Orkoiyot who led the resistance against the British.",
+            "img": "assets/images/culture/leader.png"
+        },
+        {
+            "id": "cult_witchcraft",
+            "title": "Ponindet (The Witch)",
+            "content": "In traditional belief, a 'Ponindet' (Witch) is someone who uses supernatural powers to cause harm (Pan). This is distinct from the 'Orkoiyot' or 'Laibon', who uses powers for prophecy and leadership.",
+            "img": "assets/images/culture/witchcraft.png"
+        },
+        {
+            "id": "cult_phonetics_q",
+            "title": "The Letter Q",
+            "content": "The letter 'Q' does not exist in the native Kalenjin alphabet. The sound is almost always represented by 'Kw' (e.g., Quarter -> Kwota). Words starting with Q are exclusively loanwords from English or Swahili.",
+            "img": "assets/images/culture/phonetics_q.png"
+        },
+        {
+            "id": "cult_wedding",
+            "title": "Ratet (Marriage)",
+            "content": "In Kalenjin, marriage is called 'Ratet', which means 'The Tying'. It symbolizes the permanent binding of two clans using the Segut (special grass).",
+            "img": "assets/images/culture/wedding.png"
+        },
+        {
+            "id": "cult_rain",
+            "title": "Rob (Rain)",
+            "content": "Rain is a blessing. Children born during the rainy season are often named 'Kiprop' (male) or 'Cherop' (female).",
+            "img": "assets/images/culture/rain.png"
+        },
+        {
+            "id": "cult_mursik",
+            "title": "Sotet & Mursik",
+            "content": "The 'Sotet' (gourd) is central to Kalenjin hospitality. It is used to store and ferment milk into 'Mursik'. The gourd is cleaned with a burning stick (Sosiot) to give the milk its distinct charcoal flavor.",
+            "img": "assets/images/culture/mursik.png"
+        },
+        {
+            "id": "cult_clothing",
+            "title": "Sambut (Fur Cloak)",
+            "content": "The 'Sambut' is a traditional cloak made of monkey or goat skin. It was historically worn by elders and leaders as a symbol of status and warmth.",
+            "img": "assets/images/culture/clothing.png"
+        },
+        {
+            "id": "cult_cattle",
+            "title": "Tuga (Cattle)",
+            "content": "Cattle are the heart of Kalenjin culture. They are used for dowry (Koito), milk (Mursik), and meat. A man's wealth is traditionally measured by the size of his herd.",
+            "img": "assets/images/culture/cattle.png"
+        },
+        {
+            "id": "cult_initiation",
+            "title": "Tumdo (Initiation)",
+            "content": "Tumdo is the rite of passage from childhood to adulthood. It involves seclusion, teaching of tribal wisdom, and circumcision. It is the most important event in a Kalenjin's life.",
+            "img": "assets/images/culture/initiation.png"
+        },
+        {
+            "id": "cult_tai",
+            "title": "Tai (The Past/Front)",
+            "content": "Interestingly, in Kalenjin philosophy, 'Tai' means both 'Front' and 'The Past'. The logic is that the past is known and visible (in front of you), while the future ('Let' - Back) is unknown and behind you.",
+            "img": "assets/images/culture/time.png"
+        },
+        {
+            "id": "cult_elders",
+            "title": "Urwet (The Council Tree)",
+            "content": "Elders (Boiboik) traditionally hold meetings (Kokwet) under the shade of a large tree, often a fig tree. 'Urwet' implies a place of rest, judgment, and community decisions.",
+            "img": "assets/images/culture/tree_shade.png"
+        },
+        {
+            "id": "cult_phonetics_v",
+            "title": "The Letter V",
+            "content": "The 'V' sound is not native to Kalenjin. It is often replaced by 'B' in traditional speech (e.g., 'Video' becomes 'Bideo'). Words starting with V are almost exclusively loanwords.",
+            "img": "assets/images/culture/phonetics_v.png"
+        },
+        {
+            "id": "cult_initiation",
+            "title": "Werit (The Son)",
+            "content": "In Kalenjin culture, the birth of a 'Werit' (son) ensures the continuity of the clan lineage (Oret). After initiation, he becomes a 'Murenet' (Warrior) and takes on family responsibilities.",
+            "img": "assets/images/culture/boy.png"
+        },
+        {
+            "id": "cult_phonetics_x",
+            "title": "The Letter X",
+            "content": "The letter 'X' does not exist in the Kalenjin alphabet. It is only found in technical or scientific loanwords like 'X-ray'. In speech, it is often pronounced 'Eks' or replaced by 'S'/'Z' sounds depending on the word.",
+            "img": "assets/images/culture/phonetics_x.png"
+        },
+        {
+            "id": "cult_initiation",
+            "title": "Yatet (The Ceremony)",
+            "content": "Yatet refers to the opening ceremony of any major event, but particularly the initiation rites (Tumdo). It marks the beginning of a new phase of life.",
+            "img": "assets/images/culture/initiation.png"
+        },
+        {
+            "id": "cult_phonetics_z",
+            "title": "The Letter Z",
+            "content": "The 'Z' sound is foreign to native Kalenjin dialects. It is almost exclusively found in loanwords from Swahili and English. In native speech, 'Z' is often replaced by 'S'.",
+            "img": "assets/images/culture/phonetics_z.png"
+        }
+    ]
+}

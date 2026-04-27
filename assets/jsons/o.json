@@ -1,0 +1,4087 @@
+{
+    "module_id": "core_dictionary_v1",
+    "version": 2.0,
+    "total_words": 109,
+    "entries": [
+        {
+            "id": "dict_o",
+            "kln": "O",
+            "eng": "Refers to big / large",
+            "phon": "Oh",
+            "pos": "adjective",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Echen",
+            "syn_ids": [],
+            "ant_ids": [
+                "dict_mingin"
+            ],
+            "topic_ids": [
+                "topic_descriptors"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero O amut.",
+                    "eng": "We saw big / large yesterday."
+                },
+                {
+                    "kln": "Miite O eng' yuto.",
+                    "eng": "There is big / large over there."
+                },
+                {
+                    "kln": "Machei O nguno.",
+                    "eng": "He wants big / large now."
+                }
+            ]
+        },
+        {
+            "id": "dict_oba",
+            "kln": "Oba",
+            "eng": "Refers to go (plural command)",
+            "phon": "O-ba",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_wo",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ogei",
+                "dict_oyai"
+            ],
+            "ant_ids": [
+                "dict_obwa"
+            ],
+            "topic_ids": [
+                "topic_movement"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Oba amut.",
+                    "eng": "We saw go (plural command) yesterday."
+                },
+                {
+                    "kln": "Miite Oba eng' yuto.",
+                    "eng": "There is go (plural command) over there."
+                },
+                {
+                    "kln": "Tos igoochech Oba.",
+                    "eng": "Please give us the go (plural command)."
+                }
+            ]
+        },
+        {
+            "id": "dict_obo",
+            "kln": "Obo",
+            "eng": "Refers to of (plural possessive)",
+            "phon": "O-bo",
+            "pos": "pronoun",
+            "lvl": 1,
+            "root_id": "dict_bo",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_o",
+                "dict_oba"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Obo amut.",
+                    "eng": "We saw of (plural possessive) yesterday."
+                },
+                {
+                    "kln": "Tos igoochech Obo.",
+                    "eng": "Please give us the of (plural possessive)."
+                },
+                {
+                    "kln": "Miite Obo eng' yuto.",
+                    "eng": "There is of (plural possessive) over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_obwa",
+            "kln": "Obwa",
+            "eng": "Refers to come (plural command)",
+            "phon": "Ob-wa",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_nyo",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ogei",
+                "dict_oyai"
+            ],
+            "ant_ids": [
+                "dict_oba"
+            ],
+            "topic_ids": [
+                "topic_movement",
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Obwa missing.",
+                    "eng": "The come (plural command) was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Obwa.",
+                    "eng": "Please give us the come (plural command)."
+                },
+                {
+                    "kln": "Miite Obwa eng' yuto.",
+                    "eng": "There is come (plural command) over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_och",
+            "kln": "Och",
+            "eng": "A term meaning push",
+            "phon": "Och",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_os"
+            ],
+            "ant_ids": [
+                "dict_yok"
+            ],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Och.",
+                    "eng": "Please give us the push."
+                },
+                {
+                    "kln": "Kagibun Och missing.",
+                    "eng": "The push was greatly needed."
+                },
+                {
+                    "kln": "Machei Och nguno.",
+                    "eng": "He wants push now."
+                }
+            ]
+        },
+        {
+            "id": "dict_oeng",
+            "kln": "Oeng'",
+            "eng": "A term meaning two",
+            "phon": "O-eng",
+            "pos": "number",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_och"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_numbers"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Oeng' eng' yuto.",
+                    "eng": "There is two over there."
+                },
+                {
+                    "kln": "Kigeero Oeng' amut.",
+                    "eng": "We saw two yesterday."
+                },
+                {
+                    "kln": "Tos igoochech Oeng'.",
+                    "eng": "Please give us the two."
+                }
+            ]
+        },
+        {
+            "id": "dict_ofis",
+            "kln": "Ofis",
+            "eng": "Refers to office (loan - eng)",
+            "phon": "O-fis",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Ofisis",
+            "syn_ids": [
+                "dict_obo",
+                "dict_obwa"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_work",
+                "topic_places"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ofis eng' yuto.",
+                    "eng": "There is office (loan - eng) over there."
+                },
+                {
+                    "kln": "Kagibun Ofis missing.",
+                    "eng": "The office (loan - eng) was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Ofis.",
+                    "eng": "Please give us the office (loan - eng)."
+                }
+            ]
+        },
+        {
+            "id": "dict_oga",
+            "kln": "Oga",
+            "eng": "Refers to give (plural)",
+            "phon": "O-ga",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_ko",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ofis",
+                "dict_oko"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Oga amut.",
+                    "eng": "We saw give (plural) yesterday."
+                },
+                {
+                    "kln": "Kagibun Oga missing.",
+                    "eng": "The give (plural) was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Oga.",
+                    "eng": "Please give us the give (plural)."
+                }
+            ]
+        },
+        {
+            "id": "dict_ogei",
+            "kln": "Ogei",
+            "eng": "Refers to harvest (plural command)",
+            "phon": "O-gei",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_ke",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ofis",
+                "dict_oyai"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_agriculture",
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Ogei missing.",
+                    "eng": "The harvest (plural command) was greatly needed."
+                },
+                {
+                    "kln": "Kigeero Ogei amut.",
+                    "eng": "We saw harvest (plural command) yesterday."
+                },
+                {
+                    "kln": "Tos igoochech Ogei.",
+                    "eng": "Please give us the harvest (plural command)."
+                }
+            ]
+        },
+        {
+            "id": "dict_ogo",
+            "kln": "Ogo",
+            "eng": "Refers to give (plural command)",
+            "phon": "O-go",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_ko",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ogei",
+                "dict_ofis"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Ogo missing.",
+                    "eng": "The give (plural command) was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Ogo.",
+                    "eng": "Please give us the give (plural command)."
+                },
+                {
+                    "kln": "Machei Ogo nguno.",
+                    "eng": "He wants give (plural command) now."
+                }
+            ]
+        },
+        {
+            "id": "dict_ogu",
+            "kln": "Ogu",
+            "eng": "Refers to become (plural)",
+            "phon": "O-gu",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": "dict_egu",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ogei",
+                "dict_ofis"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Ogu nguno.",
+                    "eng": "He wants become (plural) now."
+                },
+                {
+                    "kln": "Kigeero Ogu amut.",
+                    "eng": "We saw become (plural) yesterday."
+                },
+                {
+                    "kln": "Miite Ogu eng' yuto.",
+                    "eng": "There is become (plural) over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_oi",
+            "kln": "Oi",
+            "eng": "Refers to yes (response)",
+            "phon": "Oi",
+            "pos": "interjection",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ogei",
+                "dict_ofis"
+            ],
+            "ant_ids": [
+                "dict_achicha"
+            ],
+            "topic_ids": [
+                "topic_common_phrases"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Oi missing.",
+                    "eng": "The yes (response) was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Oi.",
+                    "eng": "Please give us the yes (response)."
+                },
+                {
+                    "kln": "Miite Oi eng' yuto.",
+                    "eng": "There is yes (response) over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_oii",
+            "kln": "Oii",
+            "eng": "Refers to yes (emphasis)",
+            "phon": "Oi-i",
+            "pos": "interjection",
+            "lvl": 1,
+            "root_id": "dict_oi",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ogei",
+                "dict_ofis"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_common_phrases"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Oii amut.",
+                    "eng": "We saw yes (emphasis) yesterday."
+                },
+                {
+                    "kln": "Tos igoochech Oii.",
+                    "eng": "Please give us the yes (emphasis)."
+                },
+                {
+                    "kln": "Miite Oii eng' yuto.",
+                    "eng": "There is yes (emphasis) over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_oin",
+            "kln": "Oin",
+            "eng": "Refers to ram (variant)",
+            "phon": "O-in",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Oinosiek",
+            "syn_ids": [
+                "dict_ogei",
+                "dict_oii"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_animals"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Oin missing.",
+                    "eng": "The ram (variant) was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Oin.",
+                    "eng": "Please give us the ram (variant)."
+                },
+                {
+                    "kln": "Miite Oin eng' yuto.",
+                    "eng": "There is ram (variant) over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_oindet",
+            "kln": "Oindet",
+            "eng": "Denotes tracker / spy",
+            "phon": "O-in-det",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": "dict_oon",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Oindik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_war",
+                "topic_hunting"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Oindet amut.",
+                    "eng": "We saw tracker / spy yesterday."
+                },
+                {
+                    "kln": "Kagibun Oindet missing.",
+                    "eng": "The tracker / spy was greatly needed."
+                },
+                {
+                    "kln": "Miite Oindet eng' yuto.",
+                    "eng": "There is tracker / spy over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_okwek",
+            "kln": "Okwek",
+            "eng": "Denotes you (plural)",
+            "phon": "Ok-wek",
+            "pos": "pronoun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [
+                "dict_echek",
+                "dict_inye"
+            ],
+            "topic_ids": [
+                "topic_people",
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Okwek missing.",
+                    "eng": "The you (plural) was greatly needed."
+                },
+                {
+                    "kln": "Miite Okwek eng' yuto.",
+                    "eng": "There is you (plural) over there."
+                },
+                {
+                    "kln": "Kigeero Okwek amut.",
+                    "eng": "We saw you (plural) yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_ole",
+            "kln": "Ole",
+            "eng": "Refers to where / the place",
+            "phon": "O-le",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ogei",
+                "dict_oii"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_places",
+                "topic_questions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ole eng' yuto.",
+                    "eng": "There is where / the place over there."
+                },
+                {
+                    "kln": "Tos igoochech Ole.",
+                    "eng": "Please give us the where / the place."
+                },
+                {
+                    "kln": "Kagibun Ole missing.",
+                    "eng": "The where / the place was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_olen",
+            "kln": "Olen",
+            "eng": "Refers to say (plural)",
+            "phon": "O-len",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": "dict_le",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ogei",
+                "dict_oii"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_communication"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Olen.",
+                    "eng": "Please give us the say (plural)."
+                },
+                {
+                    "kln": "Miite Olen eng' yuto.",
+                    "eng": "There is say (plural) over there."
+                },
+                {
+                    "kln": "Machei Olen nguno.",
+                    "eng": "He wants say (plural) now."
+                }
+            ]
+        },
+        {
+            "id": "dict_oli",
+            "kln": "Oli",
+            "eng": "Refers to there (distant/specific)",
+            "phon": "O-li",
+            "pos": "adverb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ogei",
+                "dict_oii"
+            ],
+            "ant_ids": [
+                "dict_yu"
+            ],
+            "topic_ids": [
+                "topic_direction",
+                "topic_places"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Oli eng' yuto.",
+                    "eng": "There is there (distant/specific) over there."
+                },
+                {
+                    "kln": "Kagibun Oli missing.",
+                    "eng": "The there (distant/specific) was greatly needed."
+                },
+                {
+                    "kln": "Machei Oli nguno.",
+                    "eng": "He wants there (distant/specific) now."
+                }
+            ]
+        },
+        {
+            "id": "dict_olo",
+            "kln": "Olo",
+            "eng": "Refers to where (variant of ole)",
+            "phon": "O-lo",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": "dict_ole",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ogei",
+                "dict_oii"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_places"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Olo nguno.",
+                    "eng": "He wants where (variant of ole) now."
+                },
+                {
+                    "kln": "Kigeero Olo amut.",
+                    "eng": "We saw where (variant of ole) yesterday."
+                },
+                {
+                    "kln": "Tos igoochech Olo.",
+                    "eng": "Please give us the where (variant of ole)."
+                }
+            ]
+        },
+        {
+            "id": "dict_olto",
+            "kln": "Olto",
+            "eng": "Refers to place / location",
+            "phon": "Ol-to",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Oltoi",
+            "syn_ids": [
+                "dict_ogei",
+                "dict_oii"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_places"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Olto missing.",
+                    "eng": "The place / location was greatly needed."
+                },
+                {
+                    "kln": "Machei Olto nguno.",
+                    "eng": "He wants place / location now."
+                },
+                {
+                    "kln": "Tos igoochech Olto.",
+                    "eng": "Please give us the place / location."
+                }
+            ]
+        },
+        {
+            "id": "dict_om",
+            "kln": "Om",
+            "eng": "Refers to eat (plural command)",
+            "phon": "Om",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_am",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ogei",
+                "dict_ofis"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_food",
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Om amut.",
+                    "eng": "We saw eat (plural command) yesterday."
+                },
+                {
+                    "kln": "Tos igoochech Om.",
+                    "eng": "Please give us the eat (plural command)."
+                },
+                {
+                    "kln": "Miite Om eng' yuto.",
+                    "eng": "There is eat (plural command) over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_omi",
+            "kln": "Omi",
+            "eng": "Refers to are present (plural)",
+            "phon": "O-mi",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_mi",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ogei",
+                "dict_oii"
+            ],
+            "ant_ids": [
+                "dict_mami"
+            ],
+            "topic_ids": [
+                "topic_state"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Omi eng' yuto.",
+                    "eng": "There is are present (plural) over there."
+                },
+                {
+                    "kln": "Kagibun Omi missing.",
+                    "eng": "The are present (plural) was greatly needed."
+                },
+                {
+                    "kln": "Kigeero Omi amut.",
+                    "eng": "We saw are present (plural) yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_onde",
+            "kln": "Onde",
+            "eng": "A term meaning chase",
+            "phon": "On-de",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Kionde",
+            "syn_ids": [
+                "dict_oeng",
+                "dict_och"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions",
+                "topic_hunting"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Onde missing.",
+                    "eng": "The chase was greatly needed."
+                },
+                {
+                    "kln": "Kigeero Onde amut.",
+                    "eng": "We saw chase yesterday."
+                },
+                {
+                    "kln": "Machei Onde nguno.",
+                    "eng": "He wants chase now."
+                }
+            ]
+        },
+        {
+            "id": "dict_ong",
+            "kln": "Ong",
+            "eng": "Refers to get away / move",
+            "phon": "Ong",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Kiong",
+            "syn_ids": [
+                "dict_ogei",
+                "dict_ofis"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_movement"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Ong nguno.",
+                    "eng": "He wants get away / move now."
+                },
+                {
+                    "kln": "Miite Ong eng' yuto.",
+                    "eng": "There is get away / move over there."
+                },
+                {
+                    "kln": "Kagibun Ong missing.",
+                    "eng": "The get away / move was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_onge",
+            "kln": "Onge",
+            "eng": "Refers to decrease (plural)",
+            "phon": "O-nge",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_ng",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ogei",
+                "dict_ofis"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_measurement",
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Onge nguno.",
+                    "eng": "He wants decrease (plural) now."
+                },
+                {
+                    "kln": "Tos igoochech Onge.",
+                    "eng": "Please give us the decrease (plural)."
+                },
+                {
+                    "kln": "Miite Onge eng' yuto.",
+                    "eng": "There is decrease (plural) over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_ongo",
+            "kln": "Ong'o",
+            "eng": "Refers to which ones?",
+            "phon": "O-ngo",
+            "pos": "pronoun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ogei",
+                "dict_ofis"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_questions",
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Ong'o missing.",
+                    "eng": "The which ones? was greatly needed."
+                },
+                {
+                    "kln": "Machei Ong'o nguno.",
+                    "eng": "He wants which ones? now."
+                },
+                {
+                    "kln": "Miite Ong'o eng' yuto.",
+                    "eng": "There is which ones? over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_ono",
+            "kln": "Ono",
+            "eng": "Refers to chase / drive away",
+            "phon": "O-no",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_onde",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ogei",
+                "dict_ofis"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Ono missing.",
+                    "eng": "The chase / drive away was greatly needed."
+                },
+                {
+                    "kln": "Kigeero Ono amut.",
+                    "eng": "We saw chase / drive away yesterday."
+                },
+                {
+                    "kln": "Tos igoochech Ono.",
+                    "eng": "Please give us the chase / drive away."
+                }
+            ]
+        },
+        {
+            "id": "dict_oon",
+            "kln": "Oon",
+            "eng": "Refers to chase away",
+            "phon": "O-on",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ogei",
+                "dict_ofis"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Oon.",
+                    "eng": "Please give us the chase away."
+                },
+                {
+                    "kln": "Kigeero Oon amut.",
+                    "eng": "We saw chase away yesterday."
+                },
+                {
+                    "kln": "Kagibun Oon missing.",
+                    "eng": "The chase away was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_op",
+            "kln": "Op",
+            "eng": "Refers to rotten (plural)",
+            "phon": "Op",
+            "pos": "adjective",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ogei",
+                "dict_ofis"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_descriptors"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Op.",
+                    "eng": "Please give us the rotten (plural)."
+                },
+                {
+                    "kln": "Kagibun Op missing.",
+                    "eng": "The rotten (plural) was greatly needed."
+                },
+                {
+                    "kln": "Kigeero Op amut.",
+                    "eng": "We saw rotten (plural) yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_or",
+            "kln": "Or",
+            "eng": "Refers to path / clan (indefinite)",
+            "phon": "Or",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": "dict_oret",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Ortinwek",
+            "syn_ids": [
+                "dict_ogei",
+                "dict_ofis"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_places",
+                "topic_family"
+            ],
+            "cult_id": "cult_oret",
+            "ex": [
+                {
+                    "kln": "Miite Or eng' yuto.",
+                    "eng": "There is path / clan (indefinite) over there."
+                },
+                {
+                    "kln": "Kigeero Or amut.",
+                    "eng": "We saw path / clan (indefinite) yesterday."
+                },
+                {
+                    "kln": "Machei Or nguno.",
+                    "eng": "He wants path / clan (indefinite) now."
+                }
+            ]
+        },
+        {
+            "id": "dict_ore_dist",
+            "kln": "Ore",
+            "eng": "Refers to there (distant)",
+            "phon": "O-re",
+            "pos": "adverb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ogei",
+                "dict_ofis"
+            ],
+            "ant_ids": [
+                "dict_yu"
+            ],
+            "topic_ids": [
+                "topic_direction",
+                "topic_places"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Ore.",
+                    "eng": "Please give us the there (distant)."
+                },
+                {
+                    "kln": "Kagibun Ore missing.",
+                    "eng": "The there (distant) was greatly needed."
+                },
+                {
+                    "kln": "Machei Ore nguno.",
+                    "eng": "He wants there (distant) now."
+                }
+            ]
+        },
+        {
+            "id": "dict_oret",
+            "kln": "Oret",
+            "eng": "Denotes the road / path / clan lineage",
+            "phon": "O-ret",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": "dict_or",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Ortinwek",
+            "syn_ids": [
+                "dict_ole",
+                "dict_or"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_places",
+                "topic_family"
+            ],
+            "cult_id": "cult_oret",
+            "ex": [
+                {
+                    "kln": "Miite Oret eng' yuto.",
+                    "eng": "There is the road / path / clan lineage over there."
+                },
+                {
+                    "kln": "Kagibun Oret missing.",
+                    "eng": "The the road / path / clan lineage was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Oret.",
+                    "eng": "Please give us the the road / path / clan lineage."
+                }
+            ]
+        },
+        {
+            "id": "dict_orgo",
+            "kln": "Orgo",
+            "eng": "Refers to medicine man (short form)",
+            "phon": "Or-go",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": "dict_orkoiyot",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Orgoik",
+            "syn_ids": [
+                "dict_ogei",
+                "dict_ofis"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_professions",
+                "topic_culture"
+            ],
+            "cult_id": "cult_leadership",
+            "ex": [
+                {
+                    "kln": "Machei Orgo nguno.",
+                    "eng": "He wants medicine man (short form) now."
+                },
+                {
+                    "kln": "Kagibun Orgo missing.",
+                    "eng": "The medicine man (short form) was greatly needed."
+                },
+                {
+                    "kln": "Miite Orgo eng' yuto.",
+                    "eng": "There is medicine man (short form) over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_orit",
+            "kln": "Orit",
+            "eng": "A term meaning inside",
+            "phon": "O-rit",
+            "pos": "adverb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_oeng",
+                "dict_och"
+            ],
+            "ant_ids": [
+                "dict_sang"
+            ],
+            "topic_ids": [
+                "topic_direction"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Orit missing.",
+                    "eng": "The inside was greatly needed."
+                },
+                {
+                    "kln": "Miite Orit eng' yuto.",
+                    "eng": "There is inside over there."
+                },
+                {
+                    "kln": "Tos igoochech Orit.",
+                    "eng": "Please give us the inside."
+                }
+            ]
+        },
+        {
+            "id": "dict_orkoiyot",
+            "kln": "Orkoiyot",
+            "eng": "Refers to prophet / leader / seer",
+            "phon": "Or-koi-yot",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Orkoiik",
+            "syn_ids": [
+                "dict_ogei",
+                "dict_ofis"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_history",
+                "topic_religion"
+            ],
+            "cult_id": "cult_leadership",
+            "ex": [
+                {
+                    "kln": "Tos igoochech Orkoiyot.",
+                    "eng": "Please give us the prophet / leader / seer."
+                },
+                {
+                    "kln": "Machei Orkoiyot nguno.",
+                    "eng": "He wants prophet / leader / seer now."
+                },
+                {
+                    "kln": "Miite Orkoiyot eng' yuto.",
+                    "eng": "There is prophet / leader / seer over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_oro",
+            "kln": "Oro",
+            "eng": "Refers to which road?",
+            "phon": "O-ro",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": "dict_oret",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ogei",
+                "dict_ofis"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_questions",
+                "topic_places"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Oro nguno.",
+                    "eng": "He wants which road? now."
+                },
+                {
+                    "kln": "Kigeero Oro amut.",
+                    "eng": "We saw which road? yesterday."
+                },
+                {
+                    "kln": "Tos igoochech Oro.",
+                    "eng": "Please give us the which road?."
+                }
+            ]
+        },
+        {
+            "id": "dict_os",
+            "kln": "Os",
+            "eng": "Refers to push (variant)",
+            "phon": "Os",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_och",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Kios",
+            "syn_ids": [
+                "dict_ogei",
+                "dict_ofis"
+            ],
+            "ant_ids": [
+                "dict_yok"
+            ],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Os missing.",
+                    "eng": "The push (variant) was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Os.",
+                    "eng": "Please give us the push (variant)."
+                },
+                {
+                    "kln": "Machei Os nguno.",
+                    "eng": "He wants push (variant) now."
+                }
+            ]
+        },
+        {
+            "id": "dict_osiek",
+            "kln": "Osiek",
+            "eng": "Refers to old men (plural)",
+            "phon": "O-si-ek",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": "dict_boiyot",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ogei",
+                "dict_ofis"
+            ],
+            "ant_ids": [
+                "dict_kwan"
+            ],
+            "topic_ids": [
+                "topic_people",
+                "topic_family"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Osiek nguno.",
+                    "eng": "He wants old men (plural) now."
+                },
+                {
+                    "kln": "Tos igoochech Osiek.",
+                    "eng": "Please give us the old men (plural)."
+                },
+                {
+                    "kln": "Kagibun Osiek missing.",
+                    "eng": "The old men (plural) was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_osnet",
+            "kln": "Osnet",
+            "eng": "A term for marriage / wedding (dialect)",
+            "phon": "Os-net",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_orit",
+                "dict_oeng"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_celebration",
+                "topic_family"
+            ],
+            "cult_id": "cult_wedding",
+            "ex": [
+                {
+                    "kln": "Miite Osnet eng' yuto.",
+                    "eng": "There is marriage / wedding (dialect) over there."
+                },
+                {
+                    "kln": "Kagibun Osnet missing.",
+                    "eng": "The marriage / wedding (dialect) was greatly needed."
+                },
+                {
+                    "kln": "Kigeero Osnet amut.",
+                    "eng": "We saw marriage / wedding (dialect) yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_osor",
+            "kln": "Osor",
+            "eng": "Refers to save / rescue",
+            "phon": "O-sor",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Kiosor",
+            "syn_ids": [
+                "dict_ogei",
+                "dict_ofis"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Osor.",
+                    "eng": "Please give us the save / rescue."
+                },
+                {
+                    "kln": "Kigeero Osor amut.",
+                    "eng": "We saw save / rescue yesterday."
+                },
+                {
+                    "kln": "Miite Osor eng' yuto.",
+                    "eng": "There is save / rescue over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_osot",
+            "kln": "Osot",
+            "eng": "Refers to relative (in-law)",
+            "phon": "Osot",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Osotik",
+            "syn_ids": [
+                "dict_ogei",
+                "dict_ofis"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_family"
+            ],
+            "cult_id": "cult_osnet",
+            "ex": [
+                {
+                    "kln": "Machei Osot nguno.",
+                    "eng": "He wants relative (in-law) now."
+                },
+                {
+                    "kln": "Tos igoochech Osot.",
+                    "eng": "Please give us the relative (in-law)."
+                },
+                {
+                    "kln": "Kagibun Osot missing.",
+                    "eng": "The relative (in-law) was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_oti",
+            "kln": "Oti",
+            "eng": "Refers to small (plural)",
+            "phon": "O-ti",
+            "pos": "adjective",
+            "lvl": 2,
+            "root_id": "dict_mingin",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ogei",
+                "dict_ofis"
+            ],
+            "ant_ids": [
+                "dict_ech"
+            ],
+            "topic_ids": [
+                "topic_descriptors"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Oti amut.",
+                    "eng": "We saw small (plural) yesterday."
+                },
+                {
+                    "kln": "Machei Oti nguno.",
+                    "eng": "He wants small (plural) now."
+                },
+                {
+                    "kln": "Miite Oti eng' yuto.",
+                    "eng": "There is small (plural) over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_otu",
+            "kln": "Otu",
+            "eng": "Refers to grow (plural)",
+            "phon": "O-tu",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Kiotu",
+            "syn_ids": [
+                "dict_ogei",
+                "dict_ofis"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_nature",
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Otu missing.",
+                    "eng": "The grow (plural) was greatly needed."
+                },
+                {
+                    "kln": "Machei Otu nguno.",
+                    "eng": "He wants grow (plural) now."
+                },
+                {
+                    "kln": "Miite Otu eng' yuto.",
+                    "eng": "There is grow (plural) over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_oun",
+            "kln": "Oun",
+            "eng": "Refers to wash (plural command)",
+            "phon": "O-un",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_un",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ogei",
+                "dict_ofis"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions",
+                "topic_home"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Oun.",
+                    "eng": "Please give us the wash (plural command)."
+                },
+                {
+                    "kln": "Miite Oun eng' yuto.",
+                    "eng": "There is wash (plural command) over there."
+                },
+                {
+                    "kln": "Kigeero Oun amut.",
+                    "eng": "We saw wash (plural command) yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_owol",
+            "kln": "Owol",
+            "eng": "Refers to answer (plural)",
+            "phon": "O-wol",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_wol",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ogei",
+                "dict_ofis"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_communication"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Owol amut.",
+                    "eng": "We saw answer (plural) yesterday."
+                },
+                {
+                    "kln": "Tos igoochech Owol.",
+                    "eng": "Please give us the answer (plural)."
+                },
+                {
+                    "kln": "Kagibun Owol missing.",
+                    "eng": "The answer (plural) was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_oyai",
+            "kln": "Oyai",
+            "eng": "Refers to do (plural command)",
+            "phon": "O-yai",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_yai",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ogei",
+                "dict_ofis"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Oyai eng' yuto.",
+                    "eng": "There is do (plural command) over there."
+                },
+                {
+                    "kln": "Machei Oyai nguno.",
+                    "eng": "He wants do (plural command) now."
+                },
+                {
+                    "kln": "Tos igoochech Oyai.",
+                    "eng": "Please give us the do (plural command)."
+                }
+            ]
+        },
+        {
+            "id": "dict_obat",
+            "kln": "Obat",
+            "eng": "Refers to cultivate (plural)",
+            "phon": "O-bat",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_ba",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ogei",
+                "dict_ofis"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_agriculture"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Obat nguno.",
+                    "eng": "He wants cultivate (plural) now."
+                },
+                {
+                    "kln": "Tos igoochech Obat.",
+                    "eng": "Please give us the cultivate (plural)."
+                },
+                {
+                    "kln": "Miite Obat eng' yuto.",
+                    "eng": "There is cultivate (plural) over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_ochok",
+            "kln": "Ochok",
+            "eng": "Refers to hurry (plural)",
+            "phon": "O-chok",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_chok",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ogei",
+                "dict_obat"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Ochok.",
+                    "eng": "Please give us the hurry (plural)."
+                },
+                {
+                    "kln": "Machei Ochok nguno.",
+                    "eng": "He wants hurry (plural) now."
+                },
+                {
+                    "kln": "Kigeero Ochok amut.",
+                    "eng": "We saw hurry (plural) yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_ogere",
+            "kln": "Ogere",
+            "eng": "Refers to see (plural)",
+            "phon": "O-ge-re",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_kere",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ogei",
+                "dict_obat"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_perception"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Ogere amut.",
+                    "eng": "We saw see (plural) yesterday."
+                },
+                {
+                    "kln": "Miite Ogere eng' yuto.",
+                    "eng": "There is see (plural) over there."
+                },
+                {
+                    "kln": "Machei Ogere nguno.",
+                    "eng": "He wants see (plural) now."
+                }
+            ]
+        },
+        {
+            "id": "dict_ogur",
+            "kln": "Ogur",
+            "eng": "Refers to call (plural)",
+            "phon": "O-gur",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_kur",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ogei",
+                "dict_obat"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_communication"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Ogur nguno.",
+                    "eng": "He wants call (plural) now."
+                },
+                {
+                    "kln": "Tos igoochech Ogur.",
+                    "eng": "Please give us the call (plural)."
+                },
+                {
+                    "kln": "Kagibun Ogur missing.",
+                    "eng": "The call (plural) was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_oib",
+            "kln": "Oib",
+            "eng": "Refers to carry (plural)",
+            "phon": "O-ib",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_ib",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ogei",
+                "dict_obat"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Oib missing.",
+                    "eng": "The carry (plural) was greatly needed."
+                },
+                {
+                    "kln": "Machei Oib nguno.",
+                    "eng": "He wants carry (plural) now."
+                },
+                {
+                    "kln": "Tos igoochech Oib.",
+                    "eng": "Please give us the carry (plural)."
+                }
+            ]
+        },
+        {
+            "id": "dict_oil",
+            "kln": "Oil",
+            "eng": "Refers to anoint (plural)",
+            "phon": "O-il",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_il",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ogei",
+                "dict_obat"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_ritual",
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Oil amut.",
+                    "eng": "We saw anoint (plural) yesterday."
+                },
+                {
+                    "kln": "Machei Oil nguno.",
+                    "eng": "He wants anoint (plural) now."
+                },
+                {
+                    "kln": "Miite Oil eng' yuto.",
+                    "eng": "There is anoint (plural) over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_oim",
+            "kln": "Oim",
+            "eng": "Refers to refuse (plural)",
+            "phon": "O-im",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ogei",
+                "dict_oil"
+            ],
+            "ant_ids": [
+                "dict_cham"
+            ],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Oim amut.",
+                    "eng": "We saw refuse (plural) yesterday."
+                },
+                {
+                    "kln": "Miite Oim eng' yuto.",
+                    "eng": "There is refuse (plural) over there."
+                },
+                {
+                    "kln": "Kagibun Oim missing.",
+                    "eng": "The refuse (plural) was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_oit",
+            "kln": "Oit",
+            "eng": "Refers to arrive (plural)",
+            "phon": "O-it",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_it",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ogei",
+                "dict_oil"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_movement"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Oit nguno.",
+                    "eng": "He wants arrive (plural) now."
+                },
+                {
+                    "kln": "Tos igoochech Oit.",
+                    "eng": "Please give us the arrive (plural)."
+                },
+                {
+                    "kln": "Kigeero Oit amut.",
+                    "eng": "We saw arrive (plural) yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_okany",
+            "kln": "Okany",
+            "eng": "Refers to wait (plural)",
+            "phon": "O-kany",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_kany",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ogei",
+                "dict_oil"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Okany missing.",
+                    "eng": "The wait (plural) was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Okany.",
+                    "eng": "Please give us the wait (plural)."
+                },
+                {
+                    "kln": "Miite Okany eng' yuto.",
+                    "eng": "There is wait (plural) over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_okas",
+            "kln": "Okas",
+            "eng": "Refers to listen (plural)",
+            "phon": "O-kas",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_kas",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ogei",
+                "dict_oil"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_perception",
+                "topic_communication"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Okas nguno.",
+                    "eng": "He wants listen (plural) now."
+                },
+                {
+                    "kln": "Kagibun Okas missing.",
+                    "eng": "The listen (plural) was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Okas.",
+                    "eng": "Please give us the listen (plural)."
+                }
+            ]
+        },
+        {
+            "id": "dict_okei",
+            "kln": "Okei",
+            "eng": "Refers to milk (plural)",
+            "phon": "O-kei",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_ke",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ogei",
+                "dict_oil"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_agriculture",
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Okei amut.",
+                    "eng": "We saw milk (plural) yesterday."
+                },
+                {
+                    "kln": "Kagibun Okei missing.",
+                    "eng": "The milk (plural) was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Okei.",
+                    "eng": "Please give us the milk (plural)."
+                }
+            ]
+        },
+        {
+            "id": "dict_oker",
+            "kln": "Oker",
+            "eng": "Refers to close (plural)",
+            "phon": "O-ker",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_ker",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ogei",
+                "dict_oil"
+            ],
+            "ant_ids": [
+                "dict_yat"
+            ],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Oker eng' yuto.",
+                    "eng": "There is close (plural) over there."
+                },
+                {
+                    "kln": "Machei Oker nguno.",
+                    "eng": "He wants close (plural) now."
+                },
+                {
+                    "kln": "Tos igoochech Oker.",
+                    "eng": "Please give us the close (plural)."
+                }
+            ]
+        },
+        {
+            "id": "dict_oki",
+            "kln": "Oki",
+            "eng": "Refers to catch (plural)",
+            "phon": "O-ki",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ogei",
+                "dict_oil"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Oki amut.",
+                    "eng": "We saw catch (plural) yesterday."
+                },
+                {
+                    "kln": "Miite Oki eng' yuto.",
+                    "eng": "There is catch (plural) over there."
+                },
+                {
+                    "kln": "Kagibun Oki missing.",
+                    "eng": "The catch (plural) was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_oko",
+            "kln": "Oko",
+            "eng": "Refers to give (plural)",
+            "phon": "O-ko",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_ko",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ogei",
+                "dict_oil"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Oko amut.",
+                    "eng": "We saw give (plural) yesterday."
+                },
+                {
+                    "kln": "Miite Oko eng' yuto.",
+                    "eng": "There is give (plural) over there."
+                },
+                {
+                    "kln": "Machei Oko nguno.",
+                    "eng": "He wants give (plural) now."
+                }
+            ]
+        },
+        {
+            "id": "dict_okol",
+            "kln": "Okol",
+            "eng": "Refers to plant (plural)",
+            "phon": "O-kol",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_kol",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ogei",
+                "dict_oil"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_agriculture"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Okol amut.",
+                    "eng": "We saw plant (plural) yesterday."
+                },
+                {
+                    "kln": "Kagibun Okol missing.",
+                    "eng": "The plant (plural) was greatly needed."
+                },
+                {
+                    "kln": "Miite Okol eng' yuto.",
+                    "eng": "There is plant (plural) over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_okon",
+            "kln": "Okon",
+            "eng": "Refers to give (plural)",
+            "phon": "O-kon",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_kon",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ogei",
+                "dict_oil"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Okon.",
+                    "eng": "Please give us the give (plural)."
+                },
+                {
+                    "kln": "Machei Okon nguno.",
+                    "eng": "He wants give (plural) now."
+                },
+                {
+                    "kln": "Kigeero Okon amut.",
+                    "eng": "We saw give (plural) yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_okony",
+            "kln": "Okony",
+            "eng": "Refers to keep / protect (plural)",
+            "phon": "O-kony",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_okon",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ogei",
+                "dict_oil"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Okony.",
+                    "eng": "Please give us the keep / protect (plural)."
+                },
+                {
+                    "kln": "Kigeero Okony amut.",
+                    "eng": "We saw keep / protect (plural) yesterday."
+                },
+                {
+                    "kln": "Miite Okony eng' yuto.",
+                    "eng": "There is keep / protect (plural) over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_okot",
+            "kln": "Okot",
+            "eng": "Refers to even if",
+            "phon": "O-kot",
+            "pos": "conjunction",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ogei",
+                "dict_oil"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Okot missing.",
+                    "eng": "The even if was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Okot.",
+                    "eng": "Please give us the even if."
+                },
+                {
+                    "kln": "Kigeero Okot amut.",
+                    "eng": "We saw even if yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_okwer",
+            "kln": "Okwer",
+            "eng": "Refers to hit (plural)",
+            "phon": "O-kwer",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_kwer",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ogei",
+                "dict_oil"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions",
+                "topic_conflict"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Okwer missing.",
+                    "eng": "The hit (plural) was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Okwer.",
+                    "eng": "Please give us the hit (plural)."
+                },
+                {
+                    "kln": "Machei Okwer nguno.",
+                    "eng": "He wants hit (plural) now."
+                }
+            ]
+        },
+        {
+            "id": "dict_okwong",
+            "kln": "Okwong",
+            "eng": "Refers to surprise (plural)",
+            "phon": "O-kwong",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_kwong",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ogei",
+                "dict_oil"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_emotions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Okwong eng' yuto.",
+                    "eng": "There is surprise (plural) over there."
+                },
+                {
+                    "kln": "Kigeero Okwong amut.",
+                    "eng": "We saw surprise (plural) yesterday."
+                },
+                {
+                    "kln": "Machei Okwong nguno.",
+                    "eng": "He wants surprise (plural) now."
+                }
+            ]
+        },
+        {
+            "id": "dict_olabat",
+            "kln": "Olabat",
+            "eng": "Refers to run (plural)",
+            "phon": "O-la-bat",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_labat",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ogei",
+                "dict_oil"
+            ],
+            "ant_ids": [
+                "dict_tebye"
+            ],
+            "topic_ids": [
+                "topic_movement",
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Olabat missing.",
+                    "eng": "The run (plural) was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Olabat.",
+                    "eng": "Please give us the run (plural)."
+                },
+                {
+                    "kln": "Kigeero Olabat amut.",
+                    "eng": "We saw run (plural) yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_olach",
+            "kln": "Olach",
+            "eng": "Refers to forgive (plural)",
+            "phon": "O-lach",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_nyochi",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ogei",
+                "dict_oil"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions",
+                "topic_emotions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Olach missing.",
+                    "eng": "The forgive (plural) was greatly needed."
+                },
+                {
+                    "kln": "Miite Olach eng' yuto.",
+                    "eng": "There is forgive (plural) over there."
+                },
+                {
+                    "kln": "Tos igoochech Olach.",
+                    "eng": "Please give us the forgive (plural)."
+                }
+            ]
+        },
+        {
+            "id": "dict_olal",
+            "kln": "Olal",
+            "eng": "Refers to show (plural)",
+            "phon": "O-lal",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ogei",
+                "dict_oil"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Olal.",
+                    "eng": "Please give us the show (plural)."
+                },
+                {
+                    "kln": "Machei Olal nguno.",
+                    "eng": "He wants show (plural) now."
+                },
+                {
+                    "kln": "Kigeero Olal amut.",
+                    "eng": "We saw show (plural) yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_olany",
+            "kln": "Olany",
+            "eng": "Refers to climg (plural)",
+            "phon": "O-lany",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_lany",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ogei",
+                "dict_oil"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_movement"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Olany nguno.",
+                    "eng": "He wants climg (plural) now."
+                },
+                {
+                    "kln": "Kagibun Olany missing.",
+                    "eng": "The climg (plural) was greatly needed."
+                },
+                {
+                    "kln": "Miite Olany eng' yuto.",
+                    "eng": "There is climg (plural) over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_olim",
+            "kln": "Olim",
+            "eng": "Refers to hear (plural) / visit",
+            "phon": "O-lim",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ogei",
+                "dict_oil"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_perception"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Olim missing.",
+                    "eng": "The hear (plural) / visit was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Olim.",
+                    "eng": "Please give us the hear (plural) / visit."
+                },
+                {
+                    "kln": "Miite Olim eng' yuto.",
+                    "eng": "There is hear (plural) / visit over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_olu",
+            "kln": "Olu",
+            "eng": "Refers to shine (plural)",
+            "phon": "O-lu",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_lil",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ogei",
+                "dict_oil"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Olu.",
+                    "eng": "Please give us the shine (plural)."
+                },
+                {
+                    "kln": "Miite Olu eng' yuto.",
+                    "eng": "There is shine (plural) over there."
+                },
+                {
+                    "kln": "Machei Olu nguno.",
+                    "eng": "He wants shine (plural) now."
+                }
+            ]
+        },
+        {
+            "id": "dict_oluch",
+            "kln": "Oluch",
+            "eng": "Refers to hide (plural)",
+            "phon": "O-luch",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_unch",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ogei",
+                "dict_oil"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Oluch amut.",
+                    "eng": "We saw hide (plural) yesterday."
+                },
+                {
+                    "kln": "Machei Oluch nguno.",
+                    "eng": "He wants hide (plural) now."
+                },
+                {
+                    "kln": "Tos igoochech Oluch.",
+                    "eng": "Please give us the hide (plural)."
+                }
+            ]
+        },
+        {
+            "id": "dict_oluk",
+            "kln": "Oluk",
+            "eng": "Refers to swallow (plural)",
+            "phon": "O-luk",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_luk",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ogei",
+                "dict_oil"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions",
+                "topic_body"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Oluk.",
+                    "eng": "Please give us the swallow (plural)."
+                },
+                {
+                    "kln": "Kagibun Oluk missing.",
+                    "eng": "The swallow (plural) was greatly needed."
+                },
+                {
+                    "kln": "Miite Oluk eng' yuto.",
+                    "eng": "There is swallow (plural) over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_olul",
+            "kln": "Olul",
+            "eng": "Refers to fall (plural)",
+            "phon": "O-lul",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_lul",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ogei",
+                "dict_oil"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_movement"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Olul.",
+                    "eng": "Please give us the fall (plural)."
+                },
+                {
+                    "kln": "Miite Olul eng' yuto.",
+                    "eng": "There is fall (plural) over there."
+                },
+                {
+                    "kln": "Kagibun Olul missing.",
+                    "eng": "The fall (plural) was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_olut",
+            "kln": "Olut",
+            "eng": "Refers to uproot (plural)",
+            "phon": "O-lut",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_lut",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ogei",
+                "dict_oil"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_agriculture",
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Olut missing.",
+                    "eng": "The uproot (plural) was greatly needed."
+                },
+                {
+                    "kln": "Machei Olut nguno.",
+                    "eng": "He wants uproot (plural) now."
+                },
+                {
+                    "kln": "Kigeero Olut amut.",
+                    "eng": "We saw uproot (plural) yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_omach",
+            "kln": "Omach",
+            "eng": "Refers to want (plural)",
+            "phon": "O-mach",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_mach",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ogei",
+                "dict_oil"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_emotions",
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Omach missing.",
+                    "eng": "The want (plural) was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Omach.",
+                    "eng": "Please give us the want (plural)."
+                },
+                {
+                    "kln": "Miite Omach eng' yuto.",
+                    "eng": "There is want (plural) over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_ome",
+            "kln": "Ome",
+            "eng": "Refers to dry (plural)",
+            "phon": "O-me",
+            "pos": "adjective",
+            "lvl": 1,
+            "root_id": "dict_yam",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ogei",
+                "dict_oil"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_descriptors"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ome eng' yuto.",
+                    "eng": "There is dry (plural) over there."
+                },
+                {
+                    "kln": "Machei Ome nguno.",
+                    "eng": "He wants dry (plural) now."
+                },
+                {
+                    "kln": "Kigeero Ome amut.",
+                    "eng": "We saw dry (plural) yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_omeny",
+            "kln": "Omeny",
+            "eng": "Refers to live / dwell (plural)",
+            "phon": "O-meny",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_meny",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ogei",
+                "dict_ong"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_places"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Omeny amut.",
+                    "eng": "We saw live / dwell (plural) yesterday."
+                },
+                {
+                    "kln": "Machei Omeny nguno.",
+                    "eng": "He wants live / dwell (plural) now."
+                },
+                {
+                    "kln": "Miite Omeny eng' yuto.",
+                    "eng": "There is live / dwell (plural) over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_omut",
+            "kln": "Omut",
+            "eng": "Refers to bring (plural)",
+            "phon": "O-mut",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_mut",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ogei",
+                "dict_oil"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions",
+                "topic_movement"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Omut eng' yuto.",
+                    "eng": "There is bring (plural) over there."
+                },
+                {
+                    "kln": "Kigeero Omut amut.",
+                    "eng": "We saw bring (plural) yesterday."
+                },
+                {
+                    "kln": "Machei Omut nguno.",
+                    "eng": "He wants bring (plural) now."
+                }
+            ]
+        },
+        {
+            "id": "dict_omwa",
+            "kln": "Omwa",
+            "eng": "Refers to tell (plural)",
+            "phon": "O-mwa",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_mwa",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ogei",
+                "dict_oil"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_communication"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Omwa missing.",
+                    "eng": "The tell (plural) was greatly needed."
+                },
+                {
+                    "kln": "Machei Omwa nguno.",
+                    "eng": "He wants tell (plural) now."
+                },
+                {
+                    "kln": "Kigeero Omwa amut.",
+                    "eng": "We saw tell (plural) yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_omwat",
+            "kln": "Omwat",
+            "eng": "Refers to circumcise (plural)",
+            "phon": "O-mwat",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_omwa",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ogei",
+                "dict_oil"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_culture",
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Omwat eng' yuto.",
+                    "eng": "There is circumcise (plural) over there."
+                },
+                {
+                    "kln": "Tos igoochech Omwat.",
+                    "eng": "Please give us the circumcise (plural)."
+                },
+                {
+                    "kln": "Machei Omwat nguno.",
+                    "eng": "He wants circumcise (plural) now."
+                }
+            ]
+        },
+        {
+            "id": "dict_onai",
+            "kln": "Onai",
+            "eng": "Refers to know (plural)",
+            "phon": "O-nai",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_nai",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ogei",
+                "dict_oil"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_knowledge"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Onai nguno.",
+                    "eng": "He wants know (plural) now."
+                },
+                {
+                    "kln": "Tos igoochech Onai.",
+                    "eng": "Please give us the know (plural)."
+                },
+                {
+                    "kln": "Kigeero Onai amut.",
+                    "eng": "We saw know (plural) yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_onam",
+            "kln": "Onam",
+            "eng": "Refers to catch / hold (plural)",
+            "phon": "O-nam",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_nam",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ogei",
+                "dict_ong"
+            ],
+            "ant_ids": [
+                "dict_yach"
+            ],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Onam amut.",
+                    "eng": "We saw catch / hold (plural) yesterday."
+                },
+                {
+                    "kln": "Kagibun Onam missing.",
+                    "eng": "The catch / hold (plural) was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Onam.",
+                    "eng": "Please give us the catch / hold (plural)."
+                }
+            ]
+        },
+        {
+            "id": "dict_onget",
+            "kln": "Ong'et",
+            "eng": "A term for arise / wake up (plural)",
+            "phon": "O-nget",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_nget",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_onam",
+                "dict_orup"
+            ],
+            "ant_ids": [
+                "dict_ru"
+            ],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Ong'et amut.",
+                    "eng": "We saw arise / wake up (plural) yesterday."
+                },
+                {
+                    "kln": "Machei Ong'et nguno.",
+                    "eng": "He wants arise / wake up (plural) now."
+                },
+                {
+                    "kln": "Miite Ong'et eng' yuto.",
+                    "eng": "There is arise / wake up (plural) over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_onyo",
+            "kln": "Onyo",
+            "eng": "Refers to come (plural)",
+            "phon": "O-nyo",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_nyo",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ogei",
+                "dict_ong"
+            ],
+            "ant_ids": [
+                "dict_wa"
+            ],
+            "topic_ids": [
+                "topic_movement"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Onyo eng' yuto.",
+                    "eng": "There is come (plural) over there."
+                },
+                {
+                    "kln": "Kigeero Onyo amut.",
+                    "eng": "We saw come (plural) yesterday."
+                },
+                {
+                    "kln": "Kagibun Onyo missing.",
+                    "eng": "The come (plural) was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_onyor",
+            "kln": "Onyor",
+            "eng": "Refers to find (plural)",
+            "phon": "O-nyor",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_onyo",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ogei",
+                "dict_ong"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Onyor eng' yuto.",
+                    "eng": "There is find (plural) over there."
+                },
+                {
+                    "kln": "Kigeero Onyor amut.",
+                    "eng": "We saw find (plural) yesterday."
+                },
+                {
+                    "kln": "Machei Onyor nguno.",
+                    "eng": "He wants find (plural) now."
+                }
+            ]
+        },
+        {
+            "id": "dict_opar",
+            "kln": "Opar",
+            "eng": "Refers to kill (plural)",
+            "phon": "O-par",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_bar",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ogei",
+                "dict_ong"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_conflict",
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Opar missing.",
+                    "eng": "The kill (plural) was greatly needed."
+                },
+                {
+                    "kln": "Kigeero Opar amut.",
+                    "eng": "We saw kill (plural) yesterday."
+                },
+                {
+                    "kln": "Tos igoochech Opar.",
+                    "eng": "Please give us the kill (plural)."
+                }
+            ]
+        },
+        {
+            "id": "dict_opir",
+            "kln": "Opir",
+            "eng": "Refers to beat (plural)",
+            "phon": "O-pir",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_bir",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ogei",
+                "dict_ong"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_conflict"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Opir eng' yuto.",
+                    "eng": "There is beat (plural) over there."
+                },
+                {
+                    "kln": "Kigeero Opir amut.",
+                    "eng": "We saw beat (plural) yesterday."
+                },
+                {
+                    "kln": "Machei Opir nguno.",
+                    "eng": "He wants beat (plural) now."
+                }
+            ]
+        },
+        {
+            "id": "dict_opit",
+            "kln": "Opit",
+            "eng": "Refers to grow / raise (plural)",
+            "phon": "O-pit",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_pit",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ogei",
+                "dict_ong"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_agriculture",
+                "topic_growth"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Opit nguno.",
+                    "eng": "He wants grow / raise (plural) now."
+                },
+                {
+                    "kln": "Kigeero Opit amut.",
+                    "eng": "We saw grow / raise (plural) yesterday."
+                },
+                {
+                    "kln": "Kagibun Opit missing.",
+                    "eng": "The grow / raise (plural) was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ori",
+            "kln": "Ori",
+            "eng": "Refers to break (plural)",
+            "phon": "O-ri",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": false,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ogei",
+                "dict_ong"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Ori missing.",
+                    "eng": "The break (plural) was greatly needed."
+                },
+                {
+                    "kln": "Machei Ori nguno.",
+                    "eng": "He wants break (plural) now."
+                },
+                {
+                    "kln": "Kigeero Ori amut.",
+                    "eng": "We saw break (plural) yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_oru",
+            "kln": "Oru",
+            "eng": "Refers to sleep (plural)",
+            "phon": "O-ru",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_ru",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ogei",
+                "dict_ong"
+            ],
+            "ant_ids": [
+                "dict_nget"
+            ],
+            "topic_ids": [
+                "topic_actions",
+                "topic_body"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Oru nguno.",
+                    "eng": "He wants sleep (plural) now."
+                },
+                {
+                    "kln": "Kigeero Oru amut.",
+                    "eng": "We saw sleep (plural) yesterday."
+                },
+                {
+                    "kln": "Tos igoochech Oru.",
+                    "eng": "Please give us the sleep (plural)."
+                }
+            ]
+        },
+        {
+            "id": "dict_orup",
+            "kln": "Orup",
+            "eng": "Refers to join / pile (plural)",
+            "phon": "O-rup",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_rup",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ogei",
+                "dict_ong"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Orup.",
+                    "eng": "Please give us the join / pile (plural)."
+                },
+                {
+                    "kln": "Kigeero Orup amut.",
+                    "eng": "We saw join / pile (plural) yesterday."
+                },
+                {
+                    "kln": "Miite Orup eng' yuto.",
+                    "eng": "There is join / pile (plural) over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_osa",
+            "kln": "Osa",
+            "eng": "Refers to pray / beseech (plural)",
+            "phon": "O-sa",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_sa",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ogei",
+                "dict_ong"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_culture",
+                "topic_religion"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Osa eng' yuto.",
+                    "eng": "There is pray / beseech (plural) over there."
+                },
+                {
+                    "kln": "Kagibun Osa missing.",
+                    "eng": "The pray / beseech (plural) was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Osa.",
+                    "eng": "Please give us the pray / beseech (plural)."
+                }
+            ]
+        },
+        {
+            "id": "dict_osir",
+            "kln": "Osir",
+            "eng": "Refers to pass / write (plural)",
+            "phon": "O-sir",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_sir",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ogei",
+                "dict_ong"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions",
+                "topic_education"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Osir nguno.",
+                    "eng": "He wants pass / write (plural) now."
+                },
+                {
+                    "kln": "Miite Osir eng' yuto.",
+                    "eng": "There is pass / write (plural) over there."
+                },
+                {
+                    "kln": "Kigeero Osir amut.",
+                    "eng": "We saw pass / write (plural) yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_osom",
+            "kln": "Osom",
+            "eng": "Refers to read / learn (plural)",
+            "phon": "O-som",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_som",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ogei",
+                "dict_ong"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_education",
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Osom nguno.",
+                    "eng": "He wants read / learn (plural) now."
+                },
+                {
+                    "kln": "Miite Osom eng' yuto.",
+                    "eng": "There is read / learn (plural) over there."
+                },
+                {
+                    "kln": "Kagibun Osom missing.",
+                    "eng": "The read / learn (plural) was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_otes",
+            "kln": "Otes",
+            "eng": "Refers to add / increase (plural)",
+            "phon": "O-tes",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_tes",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ogei",
+                "dict_ong"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_measurement",
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Otes.",
+                    "eng": "Please give us the add / increase (plural)."
+                },
+                {
+                    "kln": "Kigeero Otes amut.",
+                    "eng": "We saw add / increase (plural) yesterday."
+                },
+                {
+                    "kln": "Kagibun Otes missing.",
+                    "eng": "The add / increase (plural) was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_otil",
+            "kln": "Otil",
+            "eng": "Refers to cut (plural)",
+            "phon": "O-til",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_til",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ogei",
+                "dict_ong"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Otil nguno.",
+                    "eng": "He wants cut (plural) now."
+                },
+                {
+                    "kln": "Kagibun Otil missing.",
+                    "eng": "The cut (plural) was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Otil.",
+                    "eng": "Please give us the cut (plural)."
+                }
+            ]
+        },
+        {
+            "id": "dict_otore",
+            "kln": "Otore",
+            "eng": "Refers to help (plural)",
+            "phon": "O-tore",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_tore",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ogei",
+                "dict_ong"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Otore nguno.",
+                    "eng": "He wants help (plural) now."
+                },
+                {
+                    "kln": "Kagibun Otore missing.",
+                    "eng": "The help (plural) was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Otore.",
+                    "eng": "Please give us the help (plural)."
+                }
+            ]
+        },
+        {
+            "id": "dict_osraartews",
+            "kln": "O\u014ds. Raarte. W\u014d\u014ds",
+            "eng": "A term meaning abort",
+            "phon": "O\u014ds. Raarte. W\u014d\u014ds",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_och",
+                "dict_onde"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei O\u014ds nguno.",
+                    "eng": "He wants abort now."
+                },
+                {
+                    "kln": "Miite O\u014ds eng' yuto.",
+                    "eng": "There is abort over there."
+                },
+                {
+                    "kln": "Kagibun O\u014ds missing.",
+                    "eng": "The abort was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ochey",
+            "kln": "Ochey",
+            "eng": "A term meaning amazing",
+            "phon": "Ochey",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_och",
+                "dict_osraartews"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ochey eng' yuto.",
+                    "eng": "There is amazing over there."
+                },
+                {
+                    "kln": "Tos igoochech Ochey.",
+                    "eng": "Please give us the amazing."
+                },
+                {
+                    "kln": "Machei Ochey nguno.",
+                    "eng": "He wants amazing now."
+                }
+            ]
+        },
+        {
+            "id": "dict_ooya",
+            "kln": "Ooya",
+            "eng": "Refers to arbitrate a dispute",
+            "phon": "Ooya",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ogei",
+                "dict_ong"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Ooya missing.",
+                    "eng": "The arbitrate a dispute was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Ooya.",
+                    "eng": "Please give us the arbitrate a dispute."
+                },
+                {
+                    "kln": "Kigeero Ooya amut.",
+                    "eng": "We saw arbitrate a dispute yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_otwaakintettaaretiintet",
+            "kln": "Otwaakintet. Taaretiintet",
+            "eng": "A term for assistant",
+            "phon": "Otwaakintet. Taaretiintet",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ochey",
+                "dict_och"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Otwaakintet amut.",
+                    "eng": "We saw assistant yesterday."
+                },
+                {
+                    "kln": "Miite Otwaakintet eng' yuto.",
+                    "eng": "There is assistant over there."
+                },
+                {
+                    "kln": "Machei Otwaakintet nguno.",
+                    "eng": "He wants assistant now."
+                }
+            ]
+        },
+        {
+            "id": "dict_oo",
+            "kln": "Oo",
+            "eng": "Big (also known as large)",
+            "phon": "Oo",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Oo.",
+                    "eng": "Please give us the big."
+                },
+                {
+                    "kln": "Kagibun Oo missing.",
+                    "eng": "The big was greatly needed."
+                },
+                {
+                    "kln": "Miite Oo eng' yuto.",
+                    "eng": "There is big over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_ooncheet",
+            "kln": "Ooncheet",
+            "eng": "A term for calamity",
+            "phon": "Ooncheet",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ochey",
+                "dict_otwaakintettaaretiintet"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Ooncheet.",
+                    "eng": "Please give us the calamity."
+                },
+                {
+                    "kln": "Machei Ooncheet nguno.",
+                    "eng": "He wants calamity now."
+                },
+                {
+                    "kln": "Miite Ooncheet eng' yuto.",
+                    "eng": "There is calamity over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_olbulit",
+            "kln": "Olbulit",
+            "eng": "Refers to camping site for warriors",
+            "phon": "Olbulit",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ogei",
+                "dict_ong"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Olbulit amut.",
+                    "eng": "We saw camping site for warriors yesterday."
+                },
+                {
+                    "kln": "Tos igoochech Olbulit.",
+                    "eng": "Please give us the camping site for warriors."
+                },
+                {
+                    "kln": "Miite Olbulit eng' yuto.",
+                    "eng": "There is camping site for warriors over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_oonwoonburyoongt",
+            "kln": "Oon. Woon. Buryoong't\u0113",
+            "eng": "Refers to chase away",
+            "phon": "Oon. Woon. Buryoong't\u0113",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ogei",
+                "dict_ong"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Oon.",
+                    "eng": "Please give us the chase away."
+                },
+                {
+                    "kln": "Miite Oon eng' yuto.",
+                    "eng": "There is chase away over there."
+                },
+                {
+                    "kln": "Machei Oon nguno.",
+                    "eng": "He wants chase away now."
+                }
+            ]
+        },
+        {
+            "id": "dict_ooreet",
+            "kln": "Ooreet",
+            "eng": "Describes clan",
+            "phon": "Ooreet",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Ooreet.",
+                    "eng": "Please give us the clan."
+                },
+                {
+                    "kln": "Kigeero Ooreet amut.",
+                    "eng": "We saw clan yesterday."
+                },
+                {
+                    "kln": "Machei Ooreet nguno.",
+                    "eng": "He wants clan now."
+                }
+            ]
+        }
+    ]
+}

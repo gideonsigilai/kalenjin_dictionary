@@ -1,0 +1,1087 @@
+{
+    "module_id": "core_dictionary_v1",
+    "version": 1.3,
+    "total_words": 28,
+    "entries": [
+        {
+            "id": "dict_jagi",
+            "kln": "Jagi",
+            "eng": "Refers to jug (loan - eng)",
+            "phon": "Ja-gi",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Jagis",
+            "syn_ids": [
+                "dict_juisi",
+                "dict_jini"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_kitchen"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Jagi eng' yuto.",
+                    "eng": "There is jug (loan - eng) over there."
+                },
+                {
+                    "kln": "Kagibun Jagi missing.",
+                    "eng": "The jug (loan - eng) was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Jagi.",
+                    "eng": "Please give us the jug (loan - eng)."
+                }
+            ]
+        },
+        {
+            "id": "dict_jaji",
+            "kln": "Jaji",
+            "eng": "Refers to judge (loan - eng)",
+            "phon": "Ja-ji",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Jajis",
+            "syn_ids": [
+                "dict_juisi",
+                "dict_jini"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_law"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Jaji nguno.",
+                    "eng": "He wants judge (loan - eng) now."
+                },
+                {
+                    "kln": "Kigeero Jaji amut.",
+                    "eng": "We saw judge (loan - eng) yesterday."
+                },
+                {
+                    "kln": "Kagibun Jaji missing.",
+                    "eng": "The judge (loan - eng) was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_jak",
+            "kln": "Jak",
+            "eng": "Refers to car jack (loan - eng)",
+            "phon": "Jak",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Jaks",
+            "syn_ids": [
+                "dict_juisi",
+                "dict_jini"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_transport",
+                "topic_tools"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Jak eng' yuto.",
+                    "eng": "There is car jack (loan - eng) over there."
+                },
+                {
+                    "kln": "Kigeero Jak amut.",
+                    "eng": "We saw car jack (loan - eng) yesterday."
+                },
+                {
+                    "kln": "Kagibun Jak missing.",
+                    "eng": "The car jack (loan - eng) was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_jaket",
+            "kln": "Jaket",
+            "eng": "Describes jacket (loan - eng)",
+            "phon": "Ja-ket",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Jakets",
+            "syn_ids": [
+                "dict_juisi",
+                "dict_jini"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_clothing"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Jaket missing.",
+                    "eng": "The jacket (loan - eng) was greatly needed."
+                },
+                {
+                    "kln": "Machei Jaket nguno.",
+                    "eng": "He wants jacket (loan - eng) now."
+                },
+                {
+                    "kln": "Miite Jaket eng' yuto.",
+                    "eng": "There is jacket (loan - eng) over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_jam",
+            "kln": "Jam",
+            "eng": "Refers to jam (food or traffic) (loan - eng)",
+            "phon": "Jam",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_juisi",
+                "dict_jini"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_food",
+                "topic_transport"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Jam nguno.",
+                    "eng": "He wants jam (food or traffic) (loan - eng) now."
+                },
+                {
+                    "kln": "Kigeero Jam amut.",
+                    "eng": "We saw jam (food or traffic) (loan - eng) yesterday."
+                },
+                {
+                    "kln": "Miite Jam eng' yuto.",
+                    "eng": "There is jam (food or traffic) (loan - eng) over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_jambazi",
+            "kln": "Jambazi",
+            "eng": "Refers to thug / gangster (loan - swa)",
+            "phon": "Jam-ba-zi",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Jambazis",
+            "syn_ids": [
+                "dict_juisi",
+                "dict_jini"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_law",
+                "topic_crime"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Jambazi.",
+                    "eng": "Please give us the thug / gangster (loan - swa)."
+                },
+                {
+                    "kln": "Machei Jambazi nguno.",
+                    "eng": "He wants thug / gangster (loan - swa) now."
+                },
+                {
+                    "kln": "Miite Jambazi eng' yuto.",
+                    "eng": "There is thug / gangster (loan - swa) over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_jamhuri",
+            "kln": "Jamhuri",
+            "eng": "Refers to republic / holiday (loan - swa)",
+            "phon": "Jam-hu-ri",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_juisi",
+                "dict_jini"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_politics",
+                "topic_celebration"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Jamhuri missing.",
+                    "eng": "The republic / holiday (loan - swa) was greatly needed."
+                },
+                {
+                    "kln": "Machei Jamhuri nguno.",
+                    "eng": "He wants republic / holiday (loan - swa) now."
+                },
+                {
+                    "kln": "Miite Jamhuri eng' yuto.",
+                    "eng": "There is republic / holiday (loan - swa) over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_januari",
+            "kln": "Januari",
+            "eng": "Refers to january (loan - eng)",
+            "phon": "Ja-nu-a-ri",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_juisi",
+                "dict_jini"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_time",
+                "topic_calendar"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Januari missing.",
+                    "eng": "The january (loan - eng) was greatly needed."
+                },
+                {
+                    "kln": "Miite Januari eng' yuto.",
+                    "eng": "There is january (loan - eng) over there."
+                },
+                {
+                    "kln": "Machei Januari nguno.",
+                    "eng": "He wants january (loan - eng) now."
+                }
+            ]
+        },
+        {
+            "id": "dict_jaribu",
+            "kln": "Jaribu",
+            "eng": "Refers to try / attempt (loan - swa)",
+            "phon": "Ja-ri-bu",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_juisi",
+                "dict_jini"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Jaribu amut.",
+                    "eng": "We saw try / attempt (loan - swa) yesterday."
+                },
+                {
+                    "kln": "Machei Jaribu nguno.",
+                    "eng": "He wants try / attempt (loan - swa) now."
+                },
+                {
+                    "kln": "Miite Jaribu eng' yuto.",
+                    "eng": "There is try / attempt (loan - swa) over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_jek",
+            "kln": "Jek",
+            "eng": "Denotes jack (tool) (loan - eng)",
+            "phon": "Jek",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Jeks",
+            "syn_ids": [
+                "dict_juisi",
+                "dict_jini"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_tools"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Jek missing.",
+                    "eng": "The jack (tool) (loan - eng) was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Jek.",
+                    "eng": "Please give us the jack (tool) (loan - eng)."
+                },
+                {
+                    "kln": "Miite Jek eng' yuto.",
+                    "eng": "There is jack (tool) (loan - eng) over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_jela",
+            "kln": "Jela",
+            "eng": "Refers to jail / prison (loan - eng)",
+            "phon": "Je-la",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Jelas",
+            "syn_ids": [
+                "dict_juisi",
+                "dict_jini"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_places",
+                "topic_law"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Jela amut.",
+                    "eng": "We saw jail / prison (loan - eng) yesterday."
+                },
+                {
+                    "kln": "Machei Jela nguno.",
+                    "eng": "He wants jail / prison (loan - eng) now."
+                },
+                {
+                    "kln": "Tos igoochech Jela.",
+                    "eng": "Please give us the jail / prison (loan - eng)."
+                }
+            ]
+        },
+        {
+            "id": "dict_jembe",
+            "kln": "Jembe",
+            "eng": "Refers to hoe (loan - swa)",
+            "phon": "Jem-be",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Jembes",
+            "syn_ids": [
+                "dict_juisi",
+                "dict_jini"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_farm",
+                "topic_tools"
+            ],
+            "cult_id": "cult_agriculture",
+            "ex": [
+                {
+                    "kln": "Tos igoochech Jembe.",
+                    "eng": "Please give us the hoe (loan - swa)."
+                },
+                {
+                    "kln": "Miite Jembe eng' yuto.",
+                    "eng": "There is hoe (loan - swa) over there."
+                },
+                {
+                    "kln": "Kagibun Jembe missing.",
+                    "eng": "The hoe (loan - swa) was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_jenereta",
+            "kln": "Jenereta",
+            "eng": "Refers to generator (loan - eng)",
+            "phon": "Je-ne-re-ta",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Jeneretas",
+            "syn_ids": [
+                "dict_juisi",
+                "dict_jini"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_technology",
+                "topic_energy"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Jenereta missing.",
+                    "eng": "The generator (loan - eng) was greatly needed."
+                },
+                {
+                    "kln": "Machei Jenereta nguno.",
+                    "eng": "He wants generator (loan - eng) now."
+                },
+                {
+                    "kln": "Kigeero Jenereta amut.",
+                    "eng": "We saw generator (loan - eng) yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_jeri",
+            "kln": "Jeri",
+            "eng": "Refers to jerrycan (loan - eng)",
+            "phon": "Je-ri",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Jeris",
+            "syn_ids": [
+                "dict_juisi",
+                "dict_jini"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_household",
+                "topic_containers"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Jeri.",
+                    "eng": "Please give us the jerrycan (loan - eng)."
+                },
+                {
+                    "kln": "Kagibun Jeri missing.",
+                    "eng": "The jerrycan (loan - eng) was greatly needed."
+                },
+                {
+                    "kln": "Miite Jeri eng' yuto.",
+                    "eng": "There is jerrycan (loan - eng) over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_jesu",
+            "kln": "Jesu",
+            "eng": "Refers to jesus (loan - biblical)",
+            "phon": "Je-su",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_juisi",
+                "dict_jini"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_religion"
+            ],
+            "cult_id": "cult_religion_christianity",
+            "ex": [
+                {
+                    "kln": "Miite Jesu eng' yuto.",
+                    "eng": "There is jesus (loan - biblical) over there."
+                },
+                {
+                    "kln": "Kagibun Jesu missing.",
+                    "eng": "The jesus (loan - biblical) was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Jesu.",
+                    "eng": "Please give us the jesus (loan - biblical)."
+                }
+            ]
+        },
+        {
+            "id": "dict_jibu",
+            "kln": "Jibu",
+            "eng": "Refers to answer / reply (loan - swa)",
+            "phon": "Ji-bu",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_juisi",
+                "dict_jini"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_communication"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Jibu nguno.",
+                    "eng": "He wants answer / reply (loan - swa) now."
+                },
+                {
+                    "kln": "Miite Jibu eng' yuto.",
+                    "eng": "There is answer / reply (loan - swa) over there."
+                },
+                {
+                    "kln": "Kagibun Jibu missing.",
+                    "eng": "The answer / reply (loan - swa) was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_jiko",
+            "kln": "Jiko",
+            "eng": "Refers to kitchen / stove (loan - swa)",
+            "phon": "Ji-ko",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Jikos",
+            "syn_ids": [
+                "dict_juisi",
+                "dict_jini"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_home",
+                "topic_kitchen"
+            ],
+            "cult_id": "cult_jiko",
+            "ex": [
+                {
+                    "kln": "Tos igoochech Jiko.",
+                    "eng": "Please give us the kitchen / stove (loan - swa)."
+                },
+                {
+                    "kln": "Kigeero Jiko amut.",
+                    "eng": "We saw kitchen / stove (loan - swa) yesterday."
+                },
+                {
+                    "kln": "Machei Jiko nguno.",
+                    "eng": "He wants kitchen / stove (loan - swa) now."
+                }
+            ]
+        },
+        {
+            "id": "dict_jina",
+            "kln": "Jina",
+            "eng": "Refers to name (loan - swa)",
+            "phon": "Ji-na",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Jinas",
+            "syn_ids": [
+                "dict_juisi",
+                "dict_jini"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_names"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Jina amut.",
+                    "eng": "We saw name (loan - swa) yesterday."
+                },
+                {
+                    "kln": "Tos igoochech Jina.",
+                    "eng": "Please give us the name (loan - swa)."
+                },
+                {
+                    "kln": "Miite Jina eng' yuto.",
+                    "eng": "There is name (loan - swa) over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_jini",
+            "kln": "Jini",
+            "eng": "Refers to spirit / demon (loan - swa)",
+            "phon": "Ji-ni",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Jinis",
+            "syn_ids": [
+                "dict_juisi",
+                "dict_jaji"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_supernatural"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Jini nguno.",
+                    "eng": "He wants spirit / demon (loan - swa) now."
+                },
+                {
+                    "kln": "Miite Jini eng' yuto.",
+                    "eng": "There is spirit / demon (loan - swa) over there."
+                },
+                {
+                    "kln": "Tos igoochech Jini.",
+                    "eng": "Please give us the spirit / demon (loan - swa)."
+                }
+            ]
+        },
+        {
+            "id": "dict_jip",
+            "kln": "Jip",
+            "eng": "Refers to jeep (loan - eng)",
+            "phon": "Jip",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Jips",
+            "syn_ids": [
+                "dict_juisi",
+                "dict_jini"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_transport"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Jip.",
+                    "eng": "Please give us the jeep (loan - eng)."
+                },
+                {
+                    "kln": "Machei Jip nguno.",
+                    "eng": "He wants jeep (loan - eng) now."
+                },
+                {
+                    "kln": "Miite Jip eng' yuto.",
+                    "eng": "There is jeep (loan - eng) over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_jirani",
+            "kln": "Jirani",
+            "eng": "Refers to neighbor (loan - swa)",
+            "phon": "Ji-ra-ni",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Jiranis",
+            "syn_ids": [
+                "dict_juisi",
+                "dict_jini"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_community",
+                "topic_people"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Jirani amut.",
+                    "eng": "We saw neighbor (loan - swa) yesterday."
+                },
+                {
+                    "kln": "Kagibun Jirani missing.",
+                    "eng": "The neighbor (loan - swa) was greatly needed."
+                },
+                {
+                    "kln": "Machei Jirani nguno.",
+                    "eng": "He wants neighbor (loan - swa) now."
+                }
+            ]
+        },
+        {
+            "id": "dict_jo",
+            "kln": "Jo",
+            "eng": "Refers to yo! / man (slang)",
+            "phon": "Jo",
+            "pos": "interjection",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_jini",
+                "dict_jaji"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_greetings",
+                "topic_slang"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Jo missing.",
+                    "eng": "The yo! / man (slang) was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Jo.",
+                    "eng": "Please give us the yo! / man (slang)."
+                },
+                {
+                    "kln": "Miite Jo eng' yuto.",
+                    "eng": "There is yo! / man (slang) over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_job",
+            "kln": "Job",
+            "eng": "Refers to job (loan - eng)",
+            "phon": "Job",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Jobs",
+            "syn_ids": [
+                "dict_juisi",
+                "dict_jini"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_work"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Job nguno.",
+                    "eng": "He wants job (loan - eng) now."
+                },
+                {
+                    "kln": "Tos igoochech Job.",
+                    "eng": "Please give us the job (loan - eng)."
+                },
+                {
+                    "kln": "Miite Job eng' yuto.",
+                    "eng": "There is job (loan - eng) over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_jok",
+            "kln": "Jok",
+            "eng": "Refers to joke (loan - eng)",
+            "phon": "Jok",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Joks",
+            "syn_ids": [
+                "dict_juisi",
+                "dict_jini"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_communication"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Jok eng' yuto.",
+                    "eng": "There is joke (loan - eng) over there."
+                },
+                {
+                    "kln": "Kigeero Jok amut.",
+                    "eng": "We saw joke (loan - eng) yesterday."
+                },
+                {
+                    "kln": "Tos igoochech Jok.",
+                    "eng": "Please give us the joke (loan - eng)."
+                }
+            ]
+        },
+        {
+            "id": "dict_juisi",
+            "kln": "Juisi",
+            "eng": "Refers to juice (loan - eng)",
+            "phon": "Jui-si",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_jini",
+                "dict_jaji"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_food",
+                "topic_drinks"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Juisi.",
+                    "eng": "Please give us the juice (loan - eng)."
+                },
+                {
+                    "kln": "Kigeero Juisi amut.",
+                    "eng": "We saw juice (loan - eng) yesterday."
+                },
+                {
+                    "kln": "Miite Juisi eng' yuto.",
+                    "eng": "There is juice (loan - eng) over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_julai",
+            "kln": "Julai",
+            "eng": "Refers to july (loan - eng)",
+            "phon": "Ju-lai",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_juisi",
+                "dict_jini"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_time",
+                "topic_calendar"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Julai eng' yuto.",
+                    "eng": "There is july (loan - eng) over there."
+                },
+                {
+                    "kln": "Tos igoochech Julai.",
+                    "eng": "Please give us the july (loan - eng)."
+                },
+                {
+                    "kln": "Kagibun Julai missing.",
+                    "eng": "The july (loan - eng) was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_jumamosi",
+            "kln": "Jumamosi",
+            "eng": "Refers to saturday (loan - swa)",
+            "phon": "Ju-ma-mo-si",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_juisi",
+                "dict_jini"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_time",
+                "topic_calendar"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Jumamosi.",
+                    "eng": "Please give us the saturday (loan - swa)."
+                },
+                {
+                    "kln": "Kigeero Jumamosi amut.",
+                    "eng": "We saw saturday (loan - swa) yesterday."
+                },
+                {
+                    "kln": "Kagibun Jumamosi missing.",
+                    "eng": "The saturday (loan - swa) was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_juni",
+            "kln": "Juni",
+            "eng": "Refers to june (loan - eng)",
+            "phon": "Ju-ni",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_juisi",
+                "dict_jini"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_time",
+                "topic_calendar"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Juni.",
+                    "eng": "Please give us the june (loan - eng)."
+                },
+                {
+                    "kln": "Kagibun Juni missing.",
+                    "eng": "The june (loan - eng) was greatly needed."
+                },
+                {
+                    "kln": "Kigeero Juni amut.",
+                    "eng": "We saw june (loan - eng) yesterday."
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,4711 @@
+{
+    "module_id": "core_dictionary_v1",
+    "version": 2.0,
+    "total_words": 129,
+    "entries": [
+        {
+            "id": "dict_ya",
+            "kln": "Ya",
+            "eng": "Refers to bad / evil",
+            "phon": "Ya",
+            "pos": "adjective",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Yaach",
+            "syn_ids": [
+                "dict_yachi",
+                "dict_yokto"
+            ],
+            "ant_ids": [
+                "dict_mie"
+            ],
+            "topic_ids": [
+                "topic_descriptors",
+                "topic_virtues"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ya eng' yuto.",
+                    "eng": "There is bad / evil over there."
+                },
+                {
+                    "kln": "Machei Ya nguno.",
+                    "eng": "He wants bad / evil now."
+                },
+                {
+                    "kln": "Kigeero Ya amut.",
+                    "eng": "We saw bad / evil yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_yachi",
+            "kln": "Yachi",
+            "eng": "The act of yield / give way",
+            "phon": "Ya-chi",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": "dict_yach",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Yachi.",
+                    "eng": "Please give us the yield / give way."
+                },
+                {
+                    "kln": "Machei Yachi nguno.",
+                    "eng": "He wants yield / give way now."
+                },
+                {
+                    "kln": "Miite Yachi eng' yuto.",
+                    "eng": "There is yield / give way over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_yach",
+            "kln": "Yach",
+            "eng": "The act of liberate / free",
+            "phon": "Yach",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yachi"
+            ],
+            "ant_ids": [
+                "dict_rat"
+            ],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Yach.",
+                    "eng": "Please give us the liberate / free."
+                },
+                {
+                    "kln": "Kagibun Yach missing.",
+                    "eng": "The liberate / free was greatly needed."
+                },
+                {
+                    "kln": "Kigeero Yach amut.",
+                    "eng": "We saw liberate / free yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_yai",
+            "kln": "Yai",
+            "eng": "The act of do / to make / to create",
+            "phon": "Yai",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yachi",
+                "dict_yir"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Yai.",
+                    "eng": "Please give us the do / to make / to create."
+                },
+                {
+                    "kln": "Kigeero Yai amut.",
+                    "eng": "We saw do / to make / to create yesterday."
+                },
+                {
+                    "kln": "Machei Yai nguno.",
+                    "eng": "He wants do / to make / to create now."
+                }
+            ]
+        },
+        {
+            "id": "dict_yaitiet",
+            "kln": "Yaitiet",
+            "eng": "Denotes action / deed",
+            "phon": "Yai-tiet",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": "dict_yai",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Yaitisiek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_general"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Yaitiet missing.",
+                    "eng": "The action / deed was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Yaitiet.",
+                    "eng": "Please give us the action / deed."
+                },
+                {
+                    "kln": "Machei Yaitiet nguno.",
+                    "eng": "He wants action / deed now."
+                }
+            ]
+        },
+        {
+            "id": "dict_yak",
+            "kln": "Yak",
+            "eng": "The act of herd / graze",
+            "phon": "Yak",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yai",
+                "dict_yachi"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_farming"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Yak eng' yuto.",
+                    "eng": "There is herd / graze over there."
+                },
+                {
+                    "kln": "Machei Yak nguno.",
+                    "eng": "He wants herd / graze now."
+                },
+                {
+                    "kln": "Tos igoochech Yak.",
+                    "eng": "Please give us the herd / graze."
+                }
+            ]
+        },
+        {
+            "id": "dict_yal",
+            "kln": "Yal",
+            "eng": "The act of roll",
+            "phon": "Yal",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yai",
+                "dict_yachi"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_motion"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Yal amut.",
+                    "eng": "We saw roll yesterday."
+                },
+                {
+                    "kln": "Kagibun Yal missing.",
+                    "eng": "The roll was greatly needed."
+                },
+                {
+                    "kln": "Miite Yal eng' yuto.",
+                    "eng": "There is roll over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_yam",
+            "kln": "Yam",
+            "eng": "A term meaning dry",
+            "phon": "Yam",
+            "pos": "adjective",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [
+                "dict_lyong"
+            ],
+            "topic_ids": [
+                "topic_weather",
+                "topic_states"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Yam nguno.",
+                    "eng": "He wants dry now."
+                },
+                {
+                    "kln": "Kagibun Yam missing.",
+                    "eng": "The dry was greatly needed."
+                },
+                {
+                    "kln": "Miite Yam eng' yuto.",
+                    "eng": "There is dry over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_yama",
+            "kln": "Yama",
+            "eng": "Refers to meat (loan - swa)",
+            "phon": "Ya-ma",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ya"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_food"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Yama eng' yuto.",
+                    "eng": "There is meat (loan - swa) over there."
+                },
+                {
+                    "kln": "Tos igoochech Yama.",
+                    "eng": "Please give us the meat (loan - swa)."
+                },
+                {
+                    "kln": "Kigeero Yama amut.",
+                    "eng": "We saw meat (loan - swa) yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_yamb",
+            "kln": "Yamb",
+            "eng": "The act of open (mouth)",
+            "phon": "Yamb",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yachi",
+                "dict_yach"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_body",
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Yamb nguno.",
+                    "eng": "He wants open (mouth) now."
+                },
+                {
+                    "kln": "Kigeero Yamb amut.",
+                    "eng": "We saw open (mouth) yesterday."
+                },
+                {
+                    "kln": "Tos igoochech Yamb.",
+                    "eng": "Please give us the open (mouth)."
+                }
+            ]
+        },
+        {
+            "id": "dict_yamonei",
+            "kln": "Yamonei",
+            "eng": "Refers to how are you? (greeting)",
+            "phon": "Ya-mo-nei",
+            "pos": "greeting",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ya",
+                "dict_yama"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_greetings"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Yamonei.",
+                    "eng": "Please give us the how are you? (greeting)."
+                },
+                {
+                    "kln": "Machei Yamonei nguno.",
+                    "eng": "He wants how are you? (greeting) now."
+                },
+                {
+                    "kln": "Miite Yamonei eng' yuto.",
+                    "eng": "There is how are you? (greeting) over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_yan",
+            "kln": "Yan",
+            "eng": "The act of accept / agree",
+            "phon": "Yan",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yachi",
+                "dict_yach"
+            ],
+            "ant_ids": [
+                "dict_eus"
+            ],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Yan amut.",
+                    "eng": "We saw accept / agree yesterday."
+                },
+                {
+                    "kln": "Kagibun Yan missing.",
+                    "eng": "The accept / agree was greatly needed."
+                },
+                {
+                    "kln": "Machei Yan nguno.",
+                    "eng": "He wants accept / agree now."
+                }
+            ]
+        },
+        {
+            "id": "dict_yat",
+            "kln": "Yat",
+            "eng": "The act of open",
+            "phon": "Yat",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yachi",
+                "dict_yach"
+            ],
+            "ant_ids": [
+                "dict_ker",
+                "dict_kach"
+            ],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Yat nguno.",
+                    "eng": "He wants open now."
+                },
+                {
+                    "kln": "Tos igoochech Yat.",
+                    "eng": "Please give us the open."
+                },
+                {
+                    "kln": "Miite Yat eng' yuto.",
+                    "eng": "There is open over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_yatet",
+            "kln": "Yatet",
+            "eng": "A term for opening / ceremony",
+            "phon": "Ya-tet",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": "dict_yat",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Yatik",
+            "syn_ids": [
+                "dict_yam",
+                "dict_yap"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_events"
+            ],
+            "cult_id": "cult_initiation",
+            "ex": [
+                {
+                    "kln": "Kagibun Yatet missing.",
+                    "eng": "The opening / ceremony was greatly needed."
+                },
+                {
+                    "kln": "Machei Yatet nguno.",
+                    "eng": "He wants opening / ceremony now."
+                },
+                {
+                    "kln": "Kigeero Yatet amut.",
+                    "eng": "We saw opening / ceremony yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_ye",
+            "kln": "Ye",
+            "eng": "Refers to here / when",
+            "phon": "Ye",
+            "pos": "adverb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yokto",
+                "dict_yiem"
+            ],
+            "ant_ids": [
+                "dict_yun"
+            ],
+            "topic_ids": [
+                "topic_location",
+                "topic_time"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Ye nguno.",
+                    "eng": "He wants here / when now."
+                },
+                {
+                    "kln": "Kagibun Ye missing.",
+                    "eng": "The here / when was greatly needed."
+                },
+                {
+                    "kln": "Kigeero Ye amut.",
+                    "eng": "We saw here / when yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_yeb",
+            "kln": "Yeb",
+            "eng": "The act of dig / delve",
+            "phon": "Yeb",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yachi",
+                "dict_yach"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_farming",
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Yeb nguno.",
+                    "eng": "He wants dig / delve now."
+                },
+                {
+                    "kln": "Kagibun Yeb missing.",
+                    "eng": "The dig / delve was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Yeb.",
+                    "eng": "Please give us the dig / delve."
+                }
+            ]
+        },
+        {
+            "id": "dict_yei",
+            "kln": "Yei",
+            "eng": "The act of drink (kipsigis)",
+            "phon": "Yei",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yachi",
+                "dict_yach"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions",
+                "topic_food"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Yei nguno.",
+                    "eng": "He wants drink (kipsigis) now."
+                },
+                {
+                    "kln": "Kagibun Yei missing.",
+                    "eng": "The drink (kipsigis) was greatly needed."
+                },
+                {
+                    "kln": "Kigeero Yei amut.",
+                    "eng": "We saw drink (kipsigis) yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_yek",
+            "kln": "Yek",
+            "eng": "The act of carry (water)",
+            "phon": "Yek",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yachi",
+                "dict_yach"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Yek nguno.",
+                    "eng": "He wants carry (water) now."
+                },
+                {
+                    "kln": "Tos igoochech Yek.",
+                    "eng": "Please give us the carry (water)."
+                },
+                {
+                    "kln": "Kigeero Yek amut.",
+                    "eng": "We saw carry (water) yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_yem",
+            "kln": "Yem",
+            "eng": "The act of be fitting / suit / adequate",
+            "phon": "Yem",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yiem",
+                "dict_yachi"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_states"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Yem.",
+                    "eng": "Please give us the be fitting / suit / adequate."
+                },
+                {
+                    "kln": "Kagibun Yem missing.",
+                    "eng": "The be fitting / suit / adequate was greatly needed."
+                },
+                {
+                    "kln": "Kigeero Yem amut.",
+                    "eng": "We saw be fitting / suit / adequate yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_yen",
+            "kln": "Yen",
+            "eng": "The act of remove",
+            "phon": "Yen",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yachi",
+                "dict_yach"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Yen nguno.",
+                    "eng": "He wants remove now."
+                },
+                {
+                    "kln": "Kigeero Yen amut.",
+                    "eng": "We saw remove yesterday."
+                },
+                {
+                    "kln": "Tos igoochech Yen.",
+                    "eng": "Please give us the remove."
+                }
+            ]
+        },
+        {
+            "id": "dict_yep",
+            "kln": "Yep",
+            "eng": "The act of cut / hew",
+            "phon": "Yep",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yachi",
+                "dict_yach"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions",
+                "topic_tools"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Yep nguno.",
+                    "eng": "He wants cut / hew now."
+                },
+                {
+                    "kln": "Miite Yep eng' yuto.",
+                    "eng": "There is cut / hew over there."
+                },
+                {
+                    "kln": "Kigeero Yep amut.",
+                    "eng": "We saw cut / hew yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_yes",
+            "kln": "Yes",
+            "eng": "The act of wash",
+            "phon": "Yes",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yachi",
+                "dict_yach"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_hygiene",
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Yes eng' yuto.",
+                    "eng": "There is wash over there."
+                },
+                {
+                    "kln": "Machei Yes nguno.",
+                    "eng": "He wants wash now."
+                },
+                {
+                    "kln": "Kagibun Yes missing.",
+                    "eng": "The wash was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_yet",
+            "kln": "Yet",
+            "eng": "The act of milk (variant)",
+            "phon": "Yet",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yachi",
+                "dict_yach"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_farming"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Yet nguno.",
+                    "eng": "He wants milk (variant) now."
+                },
+                {
+                    "kln": "Tos igoochech Yet.",
+                    "eng": "Please give us the milk (variant)."
+                },
+                {
+                    "kln": "Miite Yet eng' yuto.",
+                    "eng": "There is milk (variant) over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_yeyo",
+            "kln": "Yeyo",
+            "eng": "Refers to mother (affectionate)",
+            "phon": "Ye-yo",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Yeyosiek",
+            "syn_ids": [
+                "dict_ye",
+                "dict_yamonei"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_family"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Yeyo.",
+                    "eng": "Please give us the mother (affectionate)."
+                },
+                {
+                    "kln": "Kagibun Yeyo missing.",
+                    "eng": "The mother (affectionate) was greatly needed."
+                },
+                {
+                    "kln": "Kigeero Yeyo amut.",
+                    "eng": "We saw mother (affectionate) yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_yi",
+            "kln": "Yi",
+            "eng": "The act of bear (fruit)",
+            "phon": "Yi",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yet",
+                "dict_yachi"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_plants"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Yi amut.",
+                    "eng": "We saw bear (fruit) yesterday."
+                },
+                {
+                    "kln": "Miite Yi eng' yuto.",
+                    "eng": "There is bear (fruit) over there."
+                },
+                {
+                    "kln": "Tos igoochech Yi.",
+                    "eng": "Please give us the bear (fruit)."
+                }
+            ]
+        },
+        {
+            "id": "dict_yiem",
+            "kln": "Yiem",
+            "eng": "The act of suffice / be enough",
+            "phon": "Yiem",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yet",
+                "dict_yachi"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_states"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Yiem nguno.",
+                    "eng": "He wants suffice / be enough now."
+                },
+                {
+                    "kln": "Kagibun Yiem missing.",
+                    "eng": "The suffice / be enough was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Yiem.",
+                    "eng": "Please give us the suffice / be enough."
+                }
+            ]
+        },
+        {
+            "id": "dict_yiit",
+            "kln": "Yiit",
+            "eng": "The act of count (variant)",
+            "phon": "Yiit",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yiem",
+                "dict_yet"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_maths"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Yiit nguno.",
+                    "eng": "He wants count (variant) now."
+                },
+                {
+                    "kln": "Tos igoochech Yiit.",
+                    "eng": "Please give us the count (variant)."
+                },
+                {
+                    "kln": "Kagibun Yiit missing.",
+                    "eng": "The count (variant) was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_yiitit",
+            "kln": "Yiitit",
+            "eng": "A term meaning ear",
+            "phon": "Yii-tit",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": "dict_yiit",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Yiitik",
+            "syn_ids": [
+                "dict_yatet",
+                "dict_yam"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_body"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Yiitit eng' yuto.",
+                    "eng": "There is ear over there."
+                },
+                {
+                    "kln": "Kigeero Yiitit amut.",
+                    "eng": "We saw ear yesterday."
+                },
+                {
+                    "kln": "Kagibun Yiitit missing.",
+                    "eng": "The ear was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_yik",
+            "kln": "Yik",
+            "eng": "The act of bury",
+            "phon": "Yik",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yachi",
+                "dict_yek"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions",
+                "topic_death"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Yik missing.",
+                    "eng": "The bury was greatly needed."
+                },
+                {
+                    "kln": "Miite Yik eng' yuto.",
+                    "eng": "There is bury over there."
+                },
+                {
+                    "kln": "Kigeero Yik amut.",
+                    "eng": "We saw bury yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_yil",
+            "kln": "Yil",
+            "eng": "The act of anoint",
+            "phon": "Yil",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yachi",
+                "dict_yek"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions",
+                "topic_culture"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Yil eng' yuto.",
+                    "eng": "There is anoint over there."
+                },
+                {
+                    "kln": "Kigeero Yil amut.",
+                    "eng": "We saw anoint yesterday."
+                },
+                {
+                    "kln": "Machei Yil nguno.",
+                    "eng": "He wants anoint now."
+                }
+            ]
+        },
+        {
+            "id": "dict_yim",
+            "kln": "Yim",
+            "eng": "The act of twist",
+            "phon": "Yim",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yachi",
+                "dict_yek"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Yim amut.",
+                    "eng": "We saw twist yesterday."
+                },
+                {
+                    "kln": "Miite Yim eng' yuto.",
+                    "eng": "There is twist over there."
+                },
+                {
+                    "kln": "Machei Yim nguno.",
+                    "eng": "He wants twist now."
+                }
+            ]
+        },
+        {
+            "id": "dict_yin",
+            "kln": "Yin",
+            "eng": "The act of give (variant)",
+            "phon": "Yin",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yachi",
+                "dict_yek"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Yin missing.",
+                    "eng": "The give (variant) was greatly needed."
+                },
+                {
+                    "kln": "Kigeero Yin amut.",
+                    "eng": "We saw give (variant) yesterday."
+                },
+                {
+                    "kln": "Tos igoochech Yin.",
+                    "eng": "Please give us the give (variant)."
+                }
+            ]
+        },
+        {
+            "id": "dict_yit",
+            "kln": "Yit",
+            "eng": "The act of arrive / reach",
+            "phon": "Yit",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yachi",
+                "dict_yek"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_movement"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Yit missing.",
+                    "eng": "The arrive / reach was greatly needed."
+                },
+                {
+                    "kln": "Machei Yit nguno.",
+                    "eng": "He wants arrive / reach now."
+                },
+                {
+                    "kln": "Kigeero Yit amut.",
+                    "eng": "We saw arrive / reach yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_yita",
+            "kln": "Yita",
+            "eng": "The act of sharpen",
+            "phon": "Yi-ta",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yachi",
+                "dict_yek"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions",
+                "topic_tools"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Yita amut.",
+                    "eng": "We saw sharpen yesterday."
+                },
+                {
+                    "kln": "Miite Yita eng' yuto.",
+                    "eng": "There is sharpen over there."
+                },
+                {
+                    "kln": "Machei Yita nguno.",
+                    "eng": "He wants sharpen now."
+                }
+            ]
+        },
+        {
+            "id": "dict_yok",
+            "kln": "Yok",
+            "eng": "The act of send",
+            "phon": "Yok",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yachi",
+                "dict_yek"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions",
+                "topic_communication"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Yok amut.",
+                    "eng": "We saw send yesterday."
+                },
+                {
+                    "kln": "Machei Yok nguno.",
+                    "eng": "He wants send now."
+                },
+                {
+                    "kln": "Kagibun Yok missing.",
+                    "eng": "The send was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_yokto",
+            "kln": "Yokto",
+            "eng": "The act of release / let go",
+            "phon": "Yok-to",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yachi",
+                "dict_yek"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Yokto missing.",
+                    "eng": "The release / let go was greatly needed."
+                },
+                {
+                    "kln": "Kigeero Yokto amut.",
+                    "eng": "We saw release / let go yesterday."
+                },
+                {
+                    "kln": "Tos igoochech Yokto.",
+                    "eng": "Please give us the release / let go."
+                }
+            ]
+        },
+        {
+            "id": "dict_yom",
+            "kln": "Yom",
+            "eng": "The act of overtake",
+            "phon": "Yom",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yachi",
+                "dict_yek"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_movement"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Yom nguno.",
+                    "eng": "He wants overtake now."
+                },
+                {
+                    "kln": "Kagibun Yom missing.",
+                    "eng": "The overtake was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Yom.",
+                    "eng": "Please give us the overtake."
+                }
+            ]
+        },
+        {
+            "id": "dict_yon",
+            "kln": "Yon",
+            "eng": "The act of know / when (time)",
+            "phon": "Yon",
+            "pos": "adverb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yachi",
+                "dict_yek"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_time",
+                "topic_cognition"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Yon nguno.",
+                    "eng": "He wants know / when (time) now."
+                },
+                {
+                    "kln": "Tos igoochech Yon.",
+                    "eng": "Please give us the know / when (time)."
+                },
+                {
+                    "kln": "Kagibun Yon missing.",
+                    "eng": "The know / when (time) was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_yong",
+            "kln": "Yong",
+            "eng": "The act of slaughter",
+            "phon": "Yong",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yachi",
+                "dict_yek"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_farming",
+                "topic_food"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Yong amut.",
+                    "eng": "We saw slaughter yesterday."
+                },
+                {
+                    "kln": "Miite Yong eng' yuto.",
+                    "eng": "There is slaughter over there."
+                },
+                {
+                    "kln": "Kagibun Yong missing.",
+                    "eng": "The slaughter was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_yook",
+            "kln": "Yook",
+            "eng": "The act of bake",
+            "phon": "Yook",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yachi",
+                "dict_yek"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_food",
+                "topic_cooking"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Yook nguno.",
+                    "eng": "He wants bake now."
+                },
+                {
+                    "kln": "Tos igoochech Yook.",
+                    "eng": "Please give us the bake."
+                },
+                {
+                    "kln": "Miite Yook eng' yuto.",
+                    "eng": "There is bake over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_yoot",
+            "kln": "Yoot",
+            "eng": "The act of spy",
+            "phon": "Yoot",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yachi",
+                "dict_yek"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions",
+                "topic_conflict"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Yoot amut.",
+                    "eng": "We saw spy yesterday."
+                },
+                {
+                    "kln": "Miite Yoot eng' yuto.",
+                    "eng": "There is spy over there."
+                },
+                {
+                    "kln": "Kagibun Yoot missing.",
+                    "eng": "The spy was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_yootik",
+            "kln": "Yootik",
+            "eng": "Refers to spies / scouts",
+            "phon": "Yoo-tik",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": "dict_yoot",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Yootinik",
+            "syn_ids": [
+                "dict_yas",
+                "dict_yon"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_people",
+                "topic_conflict"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Yootik nguno.",
+                    "eng": "He wants spies / scouts now."
+                },
+                {
+                    "kln": "Tos igoochech Yootik.",
+                    "eng": "Please give us the spies / scouts."
+                },
+                {
+                    "kln": "Kagibun Yootik missing.",
+                    "eng": "The spies / scouts was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_yop",
+            "kln": "Yop",
+            "eng": "The act of scoop (water/soil)",
+            "phon": "Yop",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yachi",
+                "dict_yek"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Yop.",
+                    "eng": "Please give us the scoop (water/soil)."
+                },
+                {
+                    "kln": "Miite Yop eng' yuto.",
+                    "eng": "There is scoop (water/soil) over there."
+                },
+                {
+                    "kln": "Kagibun Yop missing.",
+                    "eng": "The scoop (water/soil) was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_yot",
+            "kln": "Yot",
+            "eng": "The act of cease / stop (rain)",
+            "phon": "Yot",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yachi",
+                "dict_yek"
+            ],
+            "ant_ids": [
+                "dict_ro"
+            ],
+            "topic_ids": [
+                "topic_weather"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Yot amut.",
+                    "eng": "We saw cease / stop (rain) yesterday."
+                },
+                {
+                    "kln": "Tos igoochech Yot.",
+                    "eng": "Please give us the cease / stop (rain)."
+                },
+                {
+                    "kln": "Machei Yot nguno.",
+                    "eng": "He wants cease / stop (rain) now."
+                }
+            ]
+        },
+        {
+            "id": "dict_yu",
+            "kln": "Yu",
+            "eng": "A term meaning here",
+            "phon": "Yu",
+            "pos": "adverb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yiitit",
+                "dict_yatet"
+            ],
+            "ant_ids": [
+                "dict_yun"
+            ],
+            "topic_ids": [
+                "topic_location"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Yu nguno.",
+                    "eng": "He wants here now."
+                },
+                {
+                    "kln": "Kagibun Yu missing.",
+                    "eng": "The here was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Yu.",
+                    "eng": "Please give us the here."
+                }
+            ]
+        },
+        {
+            "id": "dict_yuk",
+            "kln": "Yuk",
+            "eng": "The act of collapse / cave in",
+            "phon": "Yuk",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yachi",
+                "dict_yek"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions",
+                "topic_disaster"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Yuk amut.",
+                    "eng": "We saw collapse / cave in yesterday."
+                },
+                {
+                    "kln": "Miite Yuk eng' yuto.",
+                    "eng": "There is collapse / cave in over there."
+                },
+                {
+                    "kln": "Tos igoochech Yuk.",
+                    "eng": "Please give us the collapse / cave in."
+                }
+            ]
+        },
+        {
+            "id": "dict_yum",
+            "kln": "Yum",
+            "eng": "The act of gather / collect",
+            "phon": "Yum",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yachi",
+                "dict_yek"
+            ],
+            "ant_ids": [
+                "dict_yar"
+            ],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Yum amut.",
+                    "eng": "We saw gather / collect yesterday."
+                },
+                {
+                    "kln": "Machei Yum nguno.",
+                    "eng": "He wants gather / collect now."
+                },
+                {
+                    "kln": "Tos igoochech Yum.",
+                    "eng": "Please give us the gather / collect."
+                }
+            ]
+        },
+        {
+            "id": "dict_yun",
+            "kln": "Yun",
+            "eng": "Refers to there (far)",
+            "phon": "Yun",
+            "pos": "adverb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yootik",
+                "dict_yamonei"
+            ],
+            "ant_ids": [
+                "dict_yu"
+            ],
+            "topic_ids": [
+                "topic_location"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Yun eng' yuto.",
+                    "eng": "There is there (far) over there."
+                },
+                {
+                    "kln": "Tos igoochech Yun.",
+                    "eng": "Please give us the there (far)."
+                },
+                {
+                    "kln": "Kagibun Yun missing.",
+                    "eng": "The there (far) was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_yup",
+            "kln": "Yup",
+            "eng": "The act of agree / believe",
+            "phon": "Yup",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yachi",
+                "dict_yek"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_cognition"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Yup nguno.",
+                    "eng": "He wants agree / believe now."
+                },
+                {
+                    "kln": "Kigeero Yup amut.",
+                    "eng": "We saw agree / believe yesterday."
+                },
+                {
+                    "kln": "Tos igoochech Yup.",
+                    "eng": "Please give us the agree / believe."
+                }
+            ]
+        },
+        {
+            "id": "dict_yur",
+            "kln": "Yur",
+            "eng": "The act of burn / roast",
+            "phon": "Yur",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yachi",
+                "dict_yek"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_cooking",
+                "topic_fire"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Yur eng' yuto.",
+                    "eng": "There is burn / roast over there."
+                },
+                {
+                    "kln": "Kagibun Yur missing.",
+                    "eng": "The burn / roast was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Yur.",
+                    "eng": "Please give us the burn / roast."
+                }
+            ]
+        },
+        {
+            "id": "dict_yut",
+            "kln": "Yut",
+            "eng": "The act of pull / uproot",
+            "phon": "Yut",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yachi",
+                "dict_yek"
+            ],
+            "ant_ids": [
+                "dict_rat"
+            ],
+            "topic_ids": [
+                "topic_actions",
+                "topic_farming"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Yut eng' yuto.",
+                    "eng": "There is pull / uproot over there."
+                },
+                {
+                    "kln": "Machei Yut nguno.",
+                    "eng": "He wants pull / uproot now."
+                },
+                {
+                    "kln": "Kagibun Yut missing.",
+                    "eng": "The pull / uproot was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ywaut",
+            "kln": "Ywaut",
+            "eng": "A term meaning axe",
+            "phon": "Ywa-ut",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Ywaun",
+            "syn_ids": [
+                "dict_yiitit",
+                "dict_yatet"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_tools"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Ywaut amut.",
+                    "eng": "We saw axe yesterday."
+                },
+                {
+                    "kln": "Tos igoochech Ywaut.",
+                    "eng": "Please give us the axe."
+                },
+                {
+                    "kln": "Miite Ywaut eng' yuto.",
+                    "eng": "There is axe over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_ywe",
+            "kln": "Ywe",
+            "eng": "The act of breathe",
+            "phon": "Ywe",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yachi",
+                "dict_yek"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_body",
+                "topic_life"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Ywe amut.",
+                    "eng": "We saw breathe yesterday."
+                },
+                {
+                    "kln": "Miite Ywe eng' yuto.",
+                    "eng": "There is breathe over there."
+                },
+                {
+                    "kln": "Machei Ywe nguno.",
+                    "eng": "He wants breathe now."
+                }
+            ]
+        },
+        {
+            "id": "dict_ywei",
+            "kln": "Ywei",
+            "eng": "The act of fear",
+            "phon": "Ywei",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yachi",
+                "dict_yek"
+            ],
+            "ant_ids": [
+                "dict_nyo"
+            ],
+            "topic_ids": [
+                "topic_emotions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Ywei missing.",
+                    "eng": "The fear was greatly needed."
+                },
+                {
+                    "kln": "Miite Ywei eng' yuto.",
+                    "eng": "There is fear over there."
+                },
+                {
+                    "kln": "Kigeero Ywei amut.",
+                    "eng": "We saw fear yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_ywok",
+            "kln": "Ywok",
+            "eng": "The act of run (variant)",
+            "phon": "Ywok",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yachi",
+                "dict_yek"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_movement"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Ywok amut.",
+                    "eng": "We saw run (variant) yesterday."
+                },
+                {
+                    "kln": "Miite Ywok eng' yuto.",
+                    "eng": "There is run (variant) over there."
+                },
+                {
+                    "kln": "Tos igoochech Ywok.",
+                    "eng": "Please give us the run (variant)."
+                }
+            ]
+        },
+        {
+            "id": "dict_ywom",
+            "kln": "Ywom",
+            "eng": "The act of graze",
+            "phon": "Ywom",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yachi",
+                "dict_yek"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_farming"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Ywom nguno.",
+                    "eng": "He wants graze now."
+                },
+                {
+                    "kln": "Kigeero Ywom amut.",
+                    "eng": "We saw graze yesterday."
+                },
+                {
+                    "kln": "Tos igoochech Ywom.",
+                    "eng": "Please give us the graze."
+                }
+            ]
+        },
+        {
+            "id": "dict_ywot",
+            "kln": "Ywot",
+            "eng": "The act of stride",
+            "phon": "Ywot",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yachi",
+                "dict_yek"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_movement"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Ywot missing.",
+                    "eng": "The stride was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Ywot.",
+                    "eng": "Please give us the stride."
+                },
+                {
+                    "kln": "Machei Ywot nguno.",
+                    "eng": "He wants stride now."
+                }
+            ]
+        },
+        {
+            "id": "dict_yab",
+            "kln": "Yab",
+            "eng": "The act of open (variant)",
+            "phon": "Yab",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yachi",
+                "dict_yek"
+            ],
+            "ant_ids": [
+                "dict_ker"
+            ],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Yab nguno.",
+                    "eng": "He wants open (variant) now."
+                },
+                {
+                    "kln": "Tos igoochech Yab.",
+                    "eng": "Please give us the open (variant)."
+                },
+                {
+                    "kln": "Kigeero Yab amut.",
+                    "eng": "We saw open (variant) yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_yad",
+            "kln": "Yad",
+            "eng": "The act of open / uncover",
+            "phon": "Yad",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yachi",
+                "dict_yek"
+            ],
+            "ant_ids": [
+                "dict_tuch"
+            ],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Yad missing.",
+                    "eng": "The open / uncover was greatly needed."
+                },
+                {
+                    "kln": "Miite Yad eng' yuto.",
+                    "eng": "There is open / uncover over there."
+                },
+                {
+                    "kln": "Tos igoochech Yad.",
+                    "eng": "Please give us the open / uncover."
+                }
+            ]
+        },
+        {
+            "id": "dict_yag",
+            "kln": "Yag",
+            "eng": "The act of herd (variant)",
+            "phon": "Yag",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yachi",
+                "dict_yek"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_farming"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Yag missing.",
+                    "eng": "The herd (variant) was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Yag.",
+                    "eng": "Please give us the herd (variant)."
+                },
+                {
+                    "kln": "Miite Yag eng' yuto.",
+                    "eng": "There is herd (variant) over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_yap",
+            "kln": "Yap",
+            "eng": "The act of search / look for",
+            "phon": "Yap",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yachi",
+                "dict_yek"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Yap amut.",
+                    "eng": "We saw search / look for yesterday."
+                },
+                {
+                    "kln": "Miite Yap eng' yuto.",
+                    "eng": "There is search / look for over there."
+                },
+                {
+                    "kln": "Machei Yap nguno.",
+                    "eng": "He wants search / look for now."
+                }
+            ]
+        },
+        {
+            "id": "dict_yar",
+            "kln": "Yar",
+            "eng": "The act of scatter / spread",
+            "phon": "Yar",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yachi",
+                "dict_yek"
+            ],
+            "ant_ids": [
+                "dict_yum"
+            ],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Yar eng' yuto.",
+                    "eng": "There is scatter / spread over there."
+                },
+                {
+                    "kln": "Kagibun Yar missing.",
+                    "eng": "The scatter / spread was greatly needed."
+                },
+                {
+                    "kln": "Machei Yar nguno.",
+                    "eng": "He wants scatter / spread now."
+                }
+            ]
+        },
+        {
+            "id": "dict_yas",
+            "kln": "Yas",
+            "eng": "The act of stop / desist",
+            "phon": "Yas",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yachi",
+                "dict_yek"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Yas eng' yuto.",
+                    "eng": "There is stop / desist over there."
+                },
+                {
+                    "kln": "Machei Yas nguno.",
+                    "eng": "He wants stop / desist now."
+                },
+                {
+                    "kln": "Kigeero Yas amut.",
+                    "eng": "We saw stop / desist yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_yau",
+            "kln": "Yau",
+            "eng": "The act of take / pick",
+            "phon": "Yau",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yachi",
+                "dict_yek"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Yau amut.",
+                    "eng": "We saw take / pick yesterday."
+                },
+                {
+                    "kln": "Miite Yau eng' yuto.",
+                    "eng": "There is take / pick over there."
+                },
+                {
+                    "kln": "Machei Yau nguno.",
+                    "eng": "He wants take / pick now."
+                }
+            ]
+        },
+        {
+            "id": "dict_yaw",
+            "kln": "Yaw",
+            "eng": "The act of hide",
+            "phon": "Yaw",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yachi",
+                "dict_yek"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Yaw missing.",
+                    "eng": "The hide was greatly needed."
+                },
+                {
+                    "kln": "Kigeero Yaw amut.",
+                    "eng": "We saw hide yesterday."
+                },
+                {
+                    "kln": "Miite Yaw eng' yuto.",
+                    "eng": "There is hide over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_yay",
+            "kln": "Yay",
+            "eng": "The act of make / create",
+            "phon": "Yay",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yachi",
+                "dict_yek"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Yay nguno.",
+                    "eng": "He wants make / create now."
+                },
+                {
+                    "kln": "Tos igoochech Yay.",
+                    "eng": "Please give us the make / create."
+                },
+                {
+                    "kln": "Kagibun Yay missing.",
+                    "eng": "The make / create was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_yel",
+            "kln": "Yel",
+            "eng": "The act of roll (variant)",
+            "phon": "Yel",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yachi",
+                "dict_yek"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_movement"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Yel amut.",
+                    "eng": "We saw roll (variant) yesterday."
+                },
+                {
+                    "kln": "Kagibun Yel missing.",
+                    "eng": "The roll (variant) was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Yel.",
+                    "eng": "Please give us the roll (variant)."
+                }
+            ]
+        },
+        {
+            "id": "dict_yer",
+            "kln": "Yer",
+            "eng": "The act of throw (variant)",
+            "phon": "Yer",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yachi",
+                "dict_yek"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Yer nguno.",
+                    "eng": "He wants throw (variant) now."
+                },
+                {
+                    "kln": "Miite Yer eng' yuto.",
+                    "eng": "There is throw (variant) over there."
+                },
+                {
+                    "kln": "Kigeero Yer amut.",
+                    "eng": "We saw throw (variant) yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_yib",
+            "kln": "Yib",
+            "eng": "The act of carry",
+            "phon": "Yib",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yachi",
+                "dict_yek"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Yib.",
+                    "eng": "Please give us the carry."
+                },
+                {
+                    "kln": "Miite Yib eng' yuto.",
+                    "eng": "There is carry over there."
+                },
+                {
+                    "kln": "Kagibun Yib missing.",
+                    "eng": "The carry was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_yid",
+            "kln": "Yid",
+            "eng": "The act of jump",
+            "phon": "Yid",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yachi",
+                "dict_yek"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_movement"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Yid missing.",
+                    "eng": "The jump was greatly needed."
+                },
+                {
+                    "kln": "Kigeero Yid amut.",
+                    "eng": "We saw jump yesterday."
+                },
+                {
+                    "kln": "Machei Yid nguno.",
+                    "eng": "He wants jump now."
+                }
+            ]
+        },
+        {
+            "id": "dict_yip",
+            "kln": "Yip",
+            "eng": "The act of follow",
+            "phon": "Yip",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yachi",
+                "dict_yek"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Yip.",
+                    "eng": "Please give us the follow."
+                },
+                {
+                    "kln": "Machei Yip nguno.",
+                    "eng": "He wants follow now."
+                },
+                {
+                    "kln": "Miite Yip eng' yuto.",
+                    "eng": "There is follow over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_yir",
+            "kln": "Yir",
+            "eng": "The act of do (variant)",
+            "phon": "Yir",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yachi",
+                "dict_yek"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Yir nguno.",
+                    "eng": "He wants do (variant) now."
+                },
+                {
+                    "kln": "Kagibun Yir missing.",
+                    "eng": "The do (variant) was greatly needed."
+                },
+                {
+                    "kln": "Miite Yir eng' yuto.",
+                    "eng": "There is do (variant) over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_yis",
+            "kln": "Yis",
+            "eng": "The act of climb",
+            "phon": "Yis",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yachi",
+                "dict_yek"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_movement"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Yis missing.",
+                    "eng": "The climb was greatly needed."
+                },
+                {
+                    "kln": "Miite Yis eng' yuto.",
+                    "eng": "There is climb over there."
+                },
+                {
+                    "kln": "Tos igoochech Yis.",
+                    "eng": "Please give us the climb."
+                }
+            ]
+        },
+        {
+            "id": "dict_yo",
+            "kln": "Yo",
+            "eng": "The act of cook (variant)",
+            "phon": "Yo",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yachi",
+                "dict_yek"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_food"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Yo missing.",
+                    "eng": "The cook (variant) was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Yo.",
+                    "eng": "Please give us the cook (variant)."
+                },
+                {
+                    "kln": "Machei Yo nguno.",
+                    "eng": "He wants cook (variant) now."
+                }
+            ]
+        },
+        {
+            "id": "dict_yob",
+            "kln": "Yob",
+            "eng": "The act of boil (variant)",
+            "phon": "Yob",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yachi",
+                "dict_yek"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_food"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Yob nguno.",
+                    "eng": "He wants boil (variant) now."
+                },
+                {
+                    "kln": "Miite Yob eng' yuto.",
+                    "eng": "There is boil (variant) over there."
+                },
+                {
+                    "kln": "Tos igoochech Yob.",
+                    "eng": "Please give us the boil (variant)."
+                }
+            ]
+        },
+        {
+            "id": "dict_yog",
+            "kln": "Yog",
+            "eng": "The act of wash (variant)",
+            "phon": "Yog",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yachi",
+                "dict_yek"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_hygiene"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Yog amut.",
+                    "eng": "We saw wash (variant) yesterday."
+                },
+                {
+                    "kln": "Tos igoochech Yog.",
+                    "eng": "Please give us the wash (variant)."
+                },
+                {
+                    "kln": "Machei Yog nguno.",
+                    "eng": "He wants wash (variant) now."
+                }
+            ]
+        },
+        {
+            "id": "dict_yol",
+            "kln": "Yol",
+            "eng": "The act of call",
+            "phon": "Yol",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yachi",
+                "dict_yek"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_communication"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Yol eng' yuto.",
+                    "eng": "There is call over there."
+                },
+                {
+                    "kln": "Kigeero Yol amut.",
+                    "eng": "We saw call yesterday."
+                },
+                {
+                    "kln": "Machei Yol nguno.",
+                    "eng": "He wants call now."
+                }
+            ]
+        },
+        {
+            "id": "dict_yn",
+            "kln": "Y\u0113n",
+            "eng": "A term meaning accept",
+            "phon": "Y\u0113n",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yiitit",
+                "dict_yu"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Y\u0113n eng' yuto.",
+                    "eng": "There is accept over there."
+                },
+                {
+                    "kln": "Tos igoochech Y\u0113n.",
+                    "eng": "Please give us the accept."
+                },
+                {
+                    "kln": "Kagibun Y\u0113n missing.",
+                    "eng": "The accept was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_yaangta",
+            "kln": "Yaang'ta",
+            "eng": "A term meaning acknowledge",
+            "phon": "Yaang'ta",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yiitit",
+                "dict_yu"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Yaang'ta nguno.",
+                    "eng": "He wants acknowledge now."
+                },
+                {
+                    "kln": "Tos igoochech Yaang'ta.",
+                    "eng": "Please give us the acknowledge."
+                },
+                {
+                    "kln": "Kigeero Yaang'ta amut.",
+                    "eng": "We saw acknowledge yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_yabaay",
+            "kln": "Yabaay",
+            "eng": "Refers to add to",
+            "phon": "Yabaay",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yootik",
+                "dict_yun"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Yabaay eng' yuto.",
+                    "eng": "There is add to over there."
+                },
+                {
+                    "kln": "Tos igoochech Yabaay.",
+                    "eng": "Please give us the add to."
+                },
+                {
+                    "kln": "Kigeero Yabaay amut.",
+                    "eng": "We saw add to yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_yootiintt",
+            "kln": "Yootiint\u0113t",
+            "eng": "A frequenter (also known as persistent comer)",
+            "phon": "Yootiint\u0113t",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": "dict_yoot",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Yootiint\u0113t.",
+                    "eng": "Please give us the frequenter."
+                },
+                {
+                    "kln": "Machei Yootiint\u0113t nguno.",
+                    "eng": "He wants frequenter now."
+                },
+                {
+                    "kln": "Kagibun Yootiint\u0113t missing.",
+                    "eng": "The frequenter was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_yku",
+            "kln": "Y\u0113ku",
+            "eng": "Alter to (also known as metamorphose into)",
+            "phon": "Y\u0113ku",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yootiintt"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Y\u0113ku amut.",
+                    "eng": "We saw alter to yesterday."
+                },
+                {
+                    "kln": "Tos igoochech Y\u0113ku.",
+                    "eng": "Please give us the alter to."
+                },
+                {
+                    "kln": "Machei Y\u0113ku nguno.",
+                    "eng": "He wants alter to now."
+                }
+            ]
+        },
+        {
+            "id": "dict_yoomeet",
+            "kln": "Yoomeet",
+            "eng": "Air current (also known as gust)",
+            "phon": "Yoomeet",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yku",
+                "dict_yootiintt"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Yoomeet missing.",
+                    "eng": "The air current was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Yoomeet.",
+                    "eng": "Please give us the air current."
+                },
+                {
+                    "kln": "Miite Yoomeet eng' yuto.",
+                    "eng": "There is air current over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_yoomyum",
+            "kln": "Yoom\u0113. Yum",
+            "eng": "A term meaning amass",
+            "phon": "Yoom\u0113. Yum",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": "dict_yoom",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yiitit",
+                "dict_yu"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Yoom\u0113 eng' yuto.",
+                    "eng": "There is amass over there."
+                },
+                {
+                    "kln": "Kagibun Yoom\u0113 missing.",
+                    "eng": "The amass was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Yoom\u0113.",
+                    "eng": "Please give us the amass."
+                }
+            ]
+        },
+        {
+            "id": "dict_yeekiinye",
+            "kln": "Yeekiiny'e",
+            "eng": "Refers to ancient time",
+            "phon": "Yeekiiny'e",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yootik",
+                "dict_yun"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Yeekiiny'e amut.",
+                    "eng": "We saw ancient time yesterday."
+                },
+                {
+                    "kln": "Miite Yeekiiny'e eng' yuto.",
+                    "eng": "There is ancient time over there."
+                },
+                {
+                    "kln": "Machei Yeekiiny'e nguno.",
+                    "eng": "He wants ancient time now."
+                }
+            ]
+        },
+        {
+            "id": "dict_yoobs",
+            "kln": "Yoobs\u0113",
+            "eng": "Refers to animal(s) in labour",
+            "phon": "Yoobs\u0113",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yeekiinye",
+                "dict_yootik"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Yoobs\u0113 nguno.",
+                    "eng": "He wants animal(s) in labour now."
+                },
+                {
+                    "kln": "Tos igoochech Yoobs\u0113.",
+                    "eng": "Please give us the animal(s) in labour."
+                },
+                {
+                    "kln": "Miite Yoobs\u0113 eng' yuto.",
+                    "eng": "There is animal(s) in labour over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_yyoott",
+            "kln": "Yyoot\u0113\u0113t",
+            "eng": "Refers to animal(s) breeding",
+            "phon": "Yyoot\u0113\u0113t",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": "dict_yoot",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yeekiinye",
+                "dict_yoobs"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Yyoot\u0113\u0113t amut.",
+                    "eng": "We saw animal(s) breeding yesterday."
+                },
+                {
+                    "kln": "Tos igoochech Yyoot\u0113\u0113t.",
+                    "eng": "Please give us the animal(s) breeding."
+                },
+                {
+                    "kln": "Kagibun Yyoot\u0113\u0113t missing.",
+                    "eng": "The animal(s) breeding was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_yiil",
+            "kln": "Yiil",
+            "eng": "Refers to annoint for leadership or service",
+            "phon": "Yiil",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yeekiinye",
+                "dict_yoobs"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Yiil missing.",
+                    "eng": "The annoint for leadership or service was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Yiil.",
+                    "eng": "Please give us the annoint for leadership or service."
+                },
+                {
+                    "kln": "Machei Yiil nguno.",
+                    "eng": "He wants annoint for leadership or service now."
+                }
+            ]
+        },
+        {
+            "id": "dict_yoosyoosit",
+            "kln": "Yoos. Yoosit",
+            "eng": "Refers to an old cow",
+            "phon": "Yoos. Yoosit",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yeekiinye",
+                "dict_yoobs"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Yoos eng' yuto.",
+                    "eng": "There is old cow over there."
+                },
+                {
+                    "kln": "Kagibun Yoos missing.",
+                    "eng": "The old cow was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Yoos.",
+                    "eng": "Please give us the old cow."
+                }
+            ]
+        },
+        {
+            "id": "dict_ywet",
+            "kln": "Ywet",
+            "eng": "A term for apply cow dung on the teats to stop the calf drom sucking",
+            "phon": "Ywet",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yiitit",
+                "dict_yas"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Ywet missing.",
+                    "eng": "The apply cow dung on the teats to stop the calf drom sucking was greatly needed."
+                },
+                {
+                    "kln": "Miite Ywet eng' yuto.",
+                    "eng": "There is apply cow dung on the teats to stop the calf drom sucking over there."
+                },
+                {
+                    "kln": "Tos igoochech Ywet.",
+                    "eng": "Please give us the apply cow dung on the teats to stop the calf drom sucking."
+                }
+            ]
+        },
+        {
+            "id": "dict_yyiintt",
+            "kln": "Y\u0113yiint\u0113\u0113t",
+            "eng": "A term meaning architect",
+            "phon": "Y\u0113yiint\u0113\u0113t",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yiitit",
+                "dict_yu"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Y\u0113yiint\u0113\u0113t nguno.",
+                    "eng": "He wants architect now."
+                },
+                {
+                    "kln": "Tos igoochech Y\u0113yiint\u0113\u0113t.",
+                    "eng": "Please give us the architect."
+                },
+                {
+                    "kln": "Kigeero Y\u0113yiint\u0113\u0113t amut.",
+                    "eng": "We saw architect yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_yty",
+            "kln": "Y\u0113t. Y\u0113\u0113",
+            "eng": "A term meaning area",
+            "phon": "Y\u0113t. Y\u0113\u0113",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yiitit",
+                "dict_yyiintt"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Y\u0113t missing.",
+                    "eng": "The area was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Y\u0113t.",
+                    "eng": "Please give us the area."
+                },
+                {
+                    "kln": "Kigeero Y\u0113t amut.",
+                    "eng": "We saw area yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_yaamaat",
+            "kln": "Yaamaat",
+            "eng": "A term meaning arid",
+            "phon": "Yaamaat",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": "dict_yaam",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yiitit",
+                "dict_yyiintt"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Yaamaat nguno.",
+                    "eng": "He wants arid now."
+                },
+                {
+                    "kln": "Miite Yaamaat eng' yuto.",
+                    "eng": "There is arid over there."
+                },
+                {
+                    "kln": "Tos igoochech Yaamaat.",
+                    "eng": "Please give us the arid."
+                }
+            ]
+        },
+        {
+            "id": "dict_yoo",
+            "kln": "Yoo",
+            "eng": "Refers to at that place",
+            "phon": "Yoo",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yeekiinye",
+                "dict_yoosyoosit"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Yoo missing.",
+                    "eng": "The at that place was greatly needed."
+                },
+                {
+                    "kln": "Miite Yoo eng' yuto.",
+                    "eng": "There is at that place over there."
+                },
+                {
+                    "kln": "Machei Yoo nguno.",
+                    "eng": "He wants at that place now."
+                }
+            ]
+        },
+        {
+            "id": "dict_yeekyee",
+            "kln": "Yeekyee",
+            "eng": "Refers to at the beggining before earlier time",
+            "phon": "Yeekyee",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yeekiinye",
+                "dict_yoosyoosit"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Yeekyee missing.",
+                    "eng": "The at the beggining before earlier time was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Yeekyee.",
+                    "eng": "Please give us the at the beggining before earlier time."
+                },
+                {
+                    "kln": "Kigeero Yeekyee amut.",
+                    "eng": "We saw at the beggining before earlier time yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_ywey",
+            "kln": "Ywey",
+            "eng": "Awe (also known as reverence)",
+            "phon": "Ywey",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yku",
+                "dict_yoomeet"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Ywey missing.",
+                    "eng": "The awe was greatly needed."
+                },
+                {
+                    "kln": "Miite Ywey eng' yuto.",
+                    "eng": "There is awe over there."
+                },
+                {
+                    "kln": "Kigeero Ywey amut.",
+                    "eng": "We saw awe yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_yky",
+            "kln": "Y\u0113\u0113k\u0113y",
+            "eng": "Refers to a while ago",
+            "phon": "Y\u0113\u0113k\u0113y",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yeekiinye",
+                "dict_yoosyoosit"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Y\u0113\u0113k\u0113y.",
+                    "eng": "Please give us the while ago."
+                },
+                {
+                    "kln": "Machei Y\u0113\u0113k\u0113y nguno.",
+                    "eng": "He wants while ago now."
+                },
+                {
+                    "kln": "Miite Y\u0113\u0113k\u0113y eng' yuto.",
+                    "eng": "There is while ago over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_yooyn",
+            "kln": "Yooy\u0113n",
+            "eng": "A term meaning balk",
+            "phon": "Yooy\u0113n",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yiitit",
+                "dict_yyiintt"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Yooy\u0113n.",
+                    "eng": "Please give us the balk."
+                },
+                {
+                    "kln": "Miite Yooy\u0113n eng' yuto.",
+                    "eng": "There is balk over there."
+                },
+                {
+                    "kln": "Machei Yooy\u0113n nguno.",
+                    "eng": "He wants balk now."
+                }
+            ]
+        },
+        {
+            "id": "dict_yyyii",
+            "kln": "Yy\u0113yii",
+            "eng": "A term meaning batter",
+            "phon": "Yy\u0113yii",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yiitit",
+                "dict_yyiintt"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Yy\u0113yii missing.",
+                    "eng": "The batter was greatly needed."
+                },
+                {
+                    "kln": "Kigeero Yy\u0113yii amut.",
+                    "eng": "We saw batter yesterday."
+                },
+                {
+                    "kln": "Tos igoochech Yy\u0113yii.",
+                    "eng": "Please give us the batter."
+                }
+            ]
+        },
+        {
+            "id": "dict_ytu",
+            "kln": "Y\u014d\u014dtu",
+            "eng": "Refers to be affected",
+            "phon": "Y\u014d\u014dtu",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yeekiinye",
+                "dict_yoosyoosit"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Y\u014d\u014dtu nguno.",
+                    "eng": "He wants be affected now."
+                },
+                {
+                    "kln": "Tos igoochech Y\u014d\u014dtu.",
+                    "eng": "Please give us the be affected."
+                },
+                {
+                    "kln": "Kagibun Y\u014d\u014dtu missing.",
+                    "eng": "The be affected was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_yeste",
+            "kln": "Yeste",
+            "eng": "Refers to become spread out",
+            "phon": "Yeste",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yeekiinye",
+                "dict_yoosyoosit"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Yeste nguno.",
+                    "eng": "He wants become spread out now."
+                },
+                {
+                    "kln": "Tos igoochech Yeste.",
+                    "eng": "Please give us the become spread out."
+                },
+                {
+                    "kln": "Miite Yeste eng' yuto.",
+                    "eng": "There is become spread out over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_yiingak",
+            "kln": "Yiing'ak",
+            "eng": "Refers to become twisted",
+            "phon": "Yiing'ak",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yeekiinye",
+                "dict_yoosyoosit"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Yiing'ak nguno.",
+                    "eng": "He wants become twisted now."
+                },
+                {
+                    "kln": "Tos igoochech Yiing'ak.",
+                    "eng": "Please give us the become twisted."
+                },
+                {
+                    "kln": "Miite Yiing'ak eng' yuto.",
+                    "eng": "There is become twisted over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_ymky",
+            "kln": "Y\u0101\u0101m\u0113k\u0113\u0113y",
+            "eng": "A term meaning befiting",
+            "phon": "Y\u0101\u0101m\u0113k\u0113\u0113y",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yiitit",
+                "dict_yyiintt"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Y\u0101\u0101m\u0113k\u0113\u0113y.",
+                    "eng": "Please give us the befiting."
+                },
+                {
+                    "kln": "Kigeero Y\u0101\u0101m\u0113k\u0113\u0113y amut.",
+                    "eng": "We saw befiting yesterday."
+                },
+                {
+                    "kln": "Machei Y\u0101\u0101m\u0113k\u0113\u0113y nguno.",
+                    "eng": "He wants befiting now."
+                }
+            ]
+        },
+        {
+            "id": "dict_yy",
+            "kln": "Yy\u0113",
+            "eng": "Blossoom (also known as flower)",
+            "phon": "Yy\u0113",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ywey",
+                "dict_yku"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Yy\u0113 eng' yuto.",
+                    "eng": "There is blossoom over there."
+                },
+                {
+                    "kln": "Tos igoochech Yy\u0113.",
+                    "eng": "Please give us the blossoom."
+                },
+                {
+                    "kln": "Machei Yy\u0113 nguno.",
+                    "eng": "He wants blossoom now."
+                }
+            ]
+        },
+        {
+            "id": "dict_yye",
+            "kln": "Yye",
+            "eng": "Break (also known as batter)",
+            "phon": "Yye",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yku",
+                "dict_ywey"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Yye nguno.",
+                    "eng": "He wants break now."
+                },
+                {
+                    "kln": "Kagibun Yye missing.",
+                    "eng": "The break was greatly needed."
+                },
+                {
+                    "kln": "Kigeero Yye amut.",
+                    "eng": "We saw break yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_yaas",
+            "kln": "Yaas",
+            "eng": "Break off (also known as discontinue)",
+            "phon": "Yaas",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yye",
+                "dict_yku"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Yaas amut.",
+                    "eng": "We saw break off yesterday."
+                },
+                {
+                    "kln": "Kagibun Yaas missing.",
+                    "eng": "The break off was greatly needed."
+                },
+                {
+                    "kln": "Machei Yaas nguno.",
+                    "eng": "He wants break off now."
+                }
+            ]
+        },
+        {
+            "id": "dict_ys",
+            "kln": "Y\u0101\u0101s",
+            "eng": "Refers to breathe out",
+            "phon": "Y\u0101\u0101s",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yoosyoosit",
+                "dict_yoo"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Y\u0101\u0101s missing.",
+                    "eng": "The breathe out was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Y\u0101\u0101s.",
+                    "eng": "Please give us the breathe out."
+                },
+                {
+                    "kln": "Miite Y\u0101\u0101s eng' yuto.",
+                    "eng": "There is breathe out over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_ymootik",
+            "kln": "Y\u014d\u014dmootik",
+            "eng": "Describes breezes",
+            "phon": "Y\u014d\u014dmootik",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Y\u014d\u014dmootik nguno.",
+                    "eng": "He wants breezes now."
+                },
+                {
+                    "kln": "Kagibun Y\u014d\u014dmootik missing.",
+                    "eng": "The breezes was greatly needed."
+                },
+                {
+                    "kln": "Miite Y\u014d\u014dmootik eng' yuto.",
+                    "eng": "There is breezes over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_ytyt",
+            "kln": "Y\u0113ty\u0113\u0113t",
+            "eng": "Refers to bridge over",
+            "phon": "Y\u0113ty\u0113\u0113t",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yoosyoosit",
+                "dict_yoo"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Y\u0113ty\u0113\u0113t nguno.",
+                    "eng": "He wants bridge over now."
+                },
+                {
+                    "kln": "Kigeero Y\u0113ty\u0113\u0113t amut.",
+                    "eng": "We saw bridge over yesterday."
+                },
+                {
+                    "kln": "Kagibun Y\u0113ty\u0113\u0113t missing.",
+                    "eng": "The bridge over was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ytyt_1",
+            "kln": "Y\u0113\u0113ty\u0113\u0113t",
+            "eng": "Bridge (also known as overpass)",
+            "phon": "Y\u0113\u0113ty\u0113\u0113t",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yye",
+                "dict_yku"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Y\u0113\u0113ty\u0113\u0113t nguno.",
+                    "eng": "He wants bridge now."
+                },
+                {
+                    "kln": "Kagibun Y\u0113\u0113ty\u0113\u0113t missing.",
+                    "eng": "The bridge was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Y\u0113\u0113ty\u0113\u0113t.",
+                    "eng": "Please give us the bridge."
+                }
+            ]
+        },
+        {
+            "id": "dict_yoom",
+            "kln": "Yoom\u0113",
+            "eng": "Refers to bring or get together",
+            "phon": "Yoom\u0113",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yoosyoosit",
+                "dict_yoo"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Yoom\u0113.",
+                    "eng": "Please give us the bring or get together."
+                },
+                {
+                    "kln": "Machei Yoom\u0113 nguno.",
+                    "eng": "He wants bring or get together now."
+                },
+                {
+                    "kln": "Miite Yoom\u0113 eng' yuto.",
+                    "eng": "There is bring or get together over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_yumtuuy",
+            "kln": "Yum. Tuuy\u0113",
+            "eng": "Refers to bring together",
+            "phon": "Yum. Tuuy\u0113",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yoosyoosit",
+                "dict_yoo"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Yum nguno.",
+                    "eng": "He wants bring together now."
+                },
+                {
+                    "kln": "Miite Yum eng' yuto.",
+                    "eng": "There is bring together over there."
+                },
+                {
+                    "kln": "Kagibun Yum missing.",
+                    "eng": "The bring together was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_yeestayeestemaarkataatan",
+            "kln": "Yeesta. Yeeste. Maarkataatan",
+            "eng": "A term meaning broadcast",
+            "phon": "Yeesta. Yeeste. Maarkataatan",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yiitit",
+                "dict_ymky"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Yeesta.",
+                    "eng": "Please give us the broadcast."
+                },
+                {
+                    "kln": "Machei Yeesta nguno.",
+                    "eng": "He wants broadcast now."
+                },
+                {
+                    "kln": "Kigeero Yeesta amut.",
+                    "eng": "We saw broadcast yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_yuukta",
+            "kln": "Yuukta",
+            "eng": "Bulge (also known as bump)",
+            "phon": "Yuukta",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yye",
+                "dict_yku"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Yuukta nguno.",
+                    "eng": "He wants bulge now."
+                },
+                {
+                    "kln": "Miite Yuukta eng' yuto.",
+                    "eng": "There is bulge over there."
+                },
+                {
+                    "kln": "Kagibun Yuukta missing.",
+                    "eng": "The bulge was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ywookyi",
+            "kln": "Ywookyi",
+            "eng": "Butt in (also known as push)",
+            "phon": "Ywookyi",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yuukta",
+                "dict_yye"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ywookyi eng' yuto.",
+                    "eng": "There is butt in over there."
+                },
+                {
+                    "kln": "Tos igoochech Ywookyi.",
+                    "eng": "Please give us the butt in."
+                },
+                {
+                    "kln": "Kigeero Ywookyi amut.",
+                    "eng": "We saw butt in yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_yaach",
+            "kln": "Yaach",
+            "eng": "Call back debt (also known as uphold)",
+            "phon": "Yaach",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yuukta",
+                "dict_yye"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Yaach nguno.",
+                    "eng": "He wants call back debt now."
+                },
+                {
+                    "kln": "Kigeero Yaach amut.",
+                    "eng": "We saw call back debt yesterday."
+                },
+                {
+                    "kln": "Kagibun Yaach missing.",
+                    "eng": "The call back debt was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_yiyiit",
+            "kln": "Yiyiit",
+            "eng": "A term meaning cant",
+            "phon": "Yiyiit",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": "dict_yiit",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yiitit",
+                "dict_ymky"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Yiyiit eng' yuto.",
+                    "eng": "There is cant over there."
+                },
+                {
+                    "kln": "Machei Yiyiit nguno.",
+                    "eng": "He wants cant now."
+                },
+                {
+                    "kln": "Kigeero Yiyiit amut.",
+                    "eng": "We saw cant yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_yyto",
+            "kln": "Y\u0113\u0113yto",
+            "eng": "Refers to castrated bull",
+            "phon": "Y\u0113\u0113yto",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yoosyoosit",
+                "dict_yoo"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Y\u0113\u0113yto nguno.",
+                    "eng": "He wants castrated bull now."
+                },
+                {
+                    "kln": "Tos igoochech Y\u0113\u0113yto.",
+                    "eng": "Please give us the castrated bull."
+                },
+                {
+                    "kln": "Kigeero Y\u0113\u0113yto amut.",
+                    "eng": "We saw castrated bull yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_yeeyiik",
+            "kln": "Yeeyiik",
+            "eng": "Refers to castrated bull",
+            "phon": "Yeeyiik",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yoosyoosit",
+                "dict_yoo"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Yeeyiik.",
+                    "eng": "Please give us the castrated bull."
+                },
+                {
+                    "kln": "Miite Yeeyiik eng' yuto.",
+                    "eng": "There is castrated bull over there."
+                },
+                {
+                    "kln": "Machei Yeeyiik nguno.",
+                    "eng": "He wants castrated bull now."
+                }
+            ]
+        },
+        {
+            "id": "dict_yaam",
+            "kln": "Yaam",
+            "eng": "Cause something to dry up (also known as dehumidify)",
+            "phon": "Yaam",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yuukta",
+                "dict_yaach"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Yaam amut.",
+                    "eng": "We saw cause something to dry up yesterday."
+                },
+                {
+                    "kln": "Kagibun Yaam missing.",
+                    "eng": "The cause something to dry up was greatly needed."
+                },
+                {
+                    "kln": "Machei Yaam nguno.",
+                    "eng": "He wants cause something to dry up now."
+                }
+            ]
+        },
+        {
+            "id": "dict_yiitite",
+            "kln": "Yiitite",
+            "eng": "Refers to cause to arrive",
+            "phon": "Yiitite",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": "dict_yiit",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yoosyoosit",
+                "dict_ym"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Yiitite eng' yuto.",
+                    "eng": "There is cause to arrive over there."
+                },
+                {
+                    "kln": "Kigeero Yiitite amut.",
+                    "eng": "We saw cause to arrive yesterday."
+                },
+                {
+                    "kln": "Kagibun Yiitite missing.",
+                    "eng": "The cause to arrive was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_yyee",
+            "kln": "Yyee",
+            "eng": "Refers to cause to drink water",
+            "phon": "Yyee",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yoosyoosit",
+                "dict_ym"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Yyee amut.",
+                    "eng": "We saw cause to drink water yesterday."
+                },
+                {
+                    "kln": "Kagibun Yyee missing.",
+                    "eng": "The cause to drink water was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Yyee.",
+                    "eng": "Please give us the cause to drink water."
+                }
+            ]
+        },
+        {
+            "id": "dict_ym",
+            "kln": "Y\u0113\u0113m\u0113\u0113",
+            "eng": "Refers to cause to regroup",
+            "phon": "Y\u0113\u0113m\u0113\u0113",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yoosyoosit",
+                "dict_yoo"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Y\u0113\u0113m\u0113\u0113.",
+                    "eng": "Please give us the cause to regroup."
+                },
+                {
+                    "kln": "Machei Y\u0113\u0113m\u0113\u0113 nguno.",
+                    "eng": "He wants cause to regroup now."
+                },
+                {
+                    "kln": "Kagibun Y\u0113\u0113m\u0113\u0113 missing.",
+                    "eng": "The cause to regroup was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_yiite",
+            "kln": "Yiite",
+            "eng": "Refers to child's open bowels",
+            "phon": "Yiite",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": "dict_yiit",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yoosyoosit",
+                "dict_ym"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Yiite eng' yuto.",
+                    "eng": "There is child's open bowels over there."
+                },
+                {
+                    "kln": "Machei Yiite nguno.",
+                    "eng": "He wants child's open bowels now."
+                },
+                {
+                    "kln": "Kagibun Yiite missing.",
+                    "eng": "The child's open bowels was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_yebaayeb",
+            "kln": "Yebaayeb",
+            "eng": "Refers to chop into pieces",
+            "phon": "Yebaayeb",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yoosyoosit",
+                "dict_ym"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Yebaayeb nguno.",
+                    "eng": "He wants chop into pieces now."
+                },
+                {
+                    "kln": "Miite Yebaayeb eng' yuto.",
+                    "eng": "There is chop into pieces over there."
+                },
+                {
+                    "kln": "Kagibun Yebaayeb missing.",
+                    "eng": "The chop into pieces was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_yayyaay",
+            "kln": "Yay. Yaay",
+            "eng": "A term meaning circle",
+            "phon": "Yay. Yaay",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yiitit",
+                "dict_yiyiit"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Yay eng' yuto.",
+                    "eng": "There is circle over there."
+                },
+                {
+                    "kln": "Tos igoochech Yay.",
+                    "eng": "Please give us the circle."
+                },
+                {
+                    "kln": "Kigeero Yay amut.",
+                    "eng": "We saw circle yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_yiingaat",
+            "kln": "Yiing'aat",
+            "eng": "A term meaning coiled",
+            "phon": "Yiing'aat",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yiitit",
+                "dict_yayyaay"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Yiing'aat missing.",
+                    "eng": "The coiled was greatly needed."
+                },
+                {
+                    "kln": "Miite Yiing'aat eng' yuto.",
+                    "eng": "There is coiled over there."
+                },
+                {
+                    "kln": "Machei Yiing'aat nguno.",
+                    "eng": "He wants coiled now."
+                }
+            ]
+        },
+        {
+            "id": "dict_yabuyoob",
+            "kln": "Yabu. Yoob",
+            "eng": "Refers to come from",
+            "phon": "Yabu. Yoob",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yoosyoosit",
+                "dict_ym"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Yabu eng' yuto.",
+                    "eng": "There is come from over there."
+                },
+                {
+                    "kln": "Machei Yabu nguno.",
+                    "eng": "He wants come from now."
+                },
+                {
+                    "kln": "Tos igoochech Yabu.",
+                    "eng": "Please give us the come from."
+                }
+            ]
+        },
+        {
+            "id": "dict_yaat",
+            "kln": "Yaat",
+            "eng": "Commence (also known as inaugurate)",
+            "phon": "Yaat",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yuukta",
+                "dict_yaach"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Yaat missing.",
+                    "eng": "The commence was greatly needed."
+                },
+                {
+                    "kln": "Machei Yaat nguno.",
+                    "eng": "He wants commence now."
+                },
+                {
+                    "kln": "Miite Yaat eng' yuto.",
+                    "eng": "There is commence over there."
+                }
+            ]
+        }
+    ]
+}

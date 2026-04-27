@@ -1,0 +1,855 @@
+{
+    "module_id": "core_dictionary_v1",
+    "version": 1.3,
+    "total_words": 22,
+    "entries": [
+        {
+            "id": "dict_dada",
+            "kln": "Dada",
+            "eng": "Refers to sister (loan - swa)",
+            "phon": "Da-da",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Dadanik",
+            "syn_ids": [
+                "dict_dirishait",
+                "dict_dakika"
+            ],
+            "ant_ids": [
+                "dict_werit"
+            ],
+            "topic_ids": [
+                "topic_family"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Dada eng' yuto.",
+                    "eng": "There is sister (loan - swa) over there."
+                },
+                {
+                    "kln": "Machei Dada nguno.",
+                    "eng": "He wants sister (loan - swa) now."
+                },
+                {
+                    "kln": "Tos igoochech Dada.",
+                    "eng": "Please give us the sister (loan - swa)."
+                }
+            ]
+        },
+        {
+            "id": "dict_dagit",
+            "kln": "Dagit",
+            "eng": "Refers to ticket (loan - eng)",
+            "phon": "Da-git",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Dagenik",
+            "syn_ids": [
+                "dict_dada",
+                "dict_dirishait"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_travel",
+                "topic_commerce"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Dagit amut.",
+                    "eng": "We saw ticket (loan - eng) yesterday."
+                },
+                {
+                    "kln": "Tos igoochech Dagit.",
+                    "eng": "Please give us the ticket (loan - eng)."
+                },
+                {
+                    "kln": "Machei Dagit nguno.",
+                    "eng": "He wants ticket (loan - eng) now."
+                }
+            ]
+        },
+        {
+            "id": "dict_daktari",
+            "kln": "Daktari",
+            "eng": "Refers to doctor (loan - swa)",
+            "phon": "Dak-ta-ri",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Daktarinik",
+            "syn_ids": [
+                "dict_dada",
+                "dict_dirishait"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_health",
+                "topic_professions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Daktari amut.",
+                    "eng": "We saw doctor (loan - swa) yesterday."
+                },
+                {
+                    "kln": "Machei Daktari nguno.",
+                    "eng": "He wants doctor (loan - swa) now."
+                },
+                {
+                    "kln": "Miite Daktari eng' yuto.",
+                    "eng": "There is doctor (loan - swa) over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_dakika",
+            "kln": "Dakika",
+            "eng": "Refers to minute (loan - swa)",
+            "phon": "Da-ki-ka",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Dakikanik",
+            "syn_ids": [
+                "dict_dada",
+                "dict_dirishait"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_time"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Dakika eng' yuto.",
+                    "eng": "There is minute (loan - swa) over there."
+                },
+                {
+                    "kln": "Kigeero Dakika amut.",
+                    "eng": "We saw minute (loan - swa) yesterday."
+                },
+                {
+                    "kln": "Kagibun Dakika missing.",
+                    "eng": "The minute (loan - swa) was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_damu",
+            "kln": "Damu",
+            "eng": "Refers to blood (loan - swa)",
+            "phon": "Da-mu",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_dada",
+                "dict_dirishait"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_body"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Damu missing.",
+                    "eng": "The blood (loan - swa) was greatly needed."
+                },
+                {
+                    "kln": "Kigeero Damu amut.",
+                    "eng": "We saw blood (loan - swa) yesterday."
+                },
+                {
+                    "kln": "Machei Damu nguno.",
+                    "eng": "He wants blood (loan - swa) now."
+                }
+            ]
+        },
+        {
+            "id": "dict_darasiet",
+            "kln": "Darasiet",
+            "eng": "Describes classroom (loan - swa)",
+            "phon": "Da-ra-si-et",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Darasiek",
+            "syn_ids": [
+                "dict_dada",
+                "dict_dirishait"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_education"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Darasiet.",
+                    "eng": "Please give us the classroom (loan - swa)."
+                },
+                {
+                    "kln": "Kagibun Darasiet missing.",
+                    "eng": "The classroom (loan - swa) was greatly needed."
+                },
+                {
+                    "kln": "Machei Darasiet nguno.",
+                    "eng": "He wants classroom (loan - swa) now."
+                }
+            ]
+        },
+        {
+            "id": "dict_daret",
+            "kln": "Daret",
+            "eng": "Refers to bridge (loan - swa)",
+            "phon": "Da-ret",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Daronik",
+            "syn_ids": [
+                "dict_dada",
+                "dict_dirishait"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_travel",
+                "topic_places"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Daret nguno.",
+                    "eng": "He wants bridge (loan - swa) now."
+                },
+                {
+                    "kln": "Kigeero Daret amut.",
+                    "eng": "We saw bridge (loan - swa) yesterday."
+                },
+                {
+                    "kln": "Tos igoochech Daret.",
+                    "eng": "Please give us the bridge (loan - swa)."
+                }
+            ]
+        },
+        {
+            "id": "dict_dawa",
+            "kln": "Dawa",
+            "eng": "Refers to medicine (loan - swa)",
+            "phon": "Da-wa",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Dawanik",
+            "syn_ids": [
+                "dict_dada",
+                "dict_dirishait"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_health"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Dawa eng' yuto.",
+                    "eng": "There is medicine (loan - swa) over there."
+                },
+                {
+                    "kln": "Kigeero Dawa amut.",
+                    "eng": "We saw medicine (loan - swa) yesterday."
+                },
+                {
+                    "kln": "Tos igoochech Dawa.",
+                    "eng": "Please give us the medicine (loan - swa)."
+                }
+            ]
+        },
+        {
+            "id": "dict_dawati",
+            "kln": "Dawati",
+            "eng": "Refers to desk (loan - swa)",
+            "phon": "Da-wa-ti",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": "dict_dawa",
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Dawatinik",
+            "syn_ids": [
+                "dict_dada",
+                "dict_dirishait"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_education",
+                "topic_household"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Dawati missing.",
+                    "eng": "The desk (loan - swa) was greatly needed."
+                },
+                {
+                    "kln": "Kigeero Dawati amut.",
+                    "eng": "We saw desk (loan - swa) yesterday."
+                },
+                {
+                    "kln": "Tos igoochech Dawati.",
+                    "eng": "Please give us the desk (loan - swa)."
+                }
+            ]
+        },
+        {
+            "id": "dict_debe",
+            "kln": "Debe",
+            "eng": "Refers to tin / can (loan - swa)",
+            "phon": "De-be",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Debenik",
+            "syn_ids": [
+                "dict_dada",
+                "dict_dirishait"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_household"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Debe eng' yuto.",
+                    "eng": "There is tin / can (loan - swa) over there."
+                },
+                {
+                    "kln": "Kagibun Debe missing.",
+                    "eng": "The tin / can (loan - swa) was greatly needed."
+                },
+                {
+                    "kln": "Kigeero Debe amut.",
+                    "eng": "We saw tin / can (loan - swa) yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_densi",
+            "kln": "Densi",
+            "eng": "Refers to dance (loan - eng)",
+            "phon": "Den-si",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Densinik",
+            "syn_ids": [
+                "dict_dada",
+                "dict_dirishait"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_entertainment"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Densi.",
+                    "eng": "Please give us the dance (loan - eng)."
+                },
+                {
+                    "kln": "Machei Densi nguno.",
+                    "eng": "He wants dance (loan - eng) now."
+                },
+                {
+                    "kln": "Miite Densi eng' yuto.",
+                    "eng": "There is dance (loan - eng) over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_dereva",
+            "kln": "Dereva",
+            "eng": "Refers to driver (loan - swa)",
+            "phon": "De-re-va",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Derevanik",
+            "syn_ids": [
+                "dict_dada",
+                "dict_dirishait"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_professions",
+                "topic_transport"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Dereva eng' yuto.",
+                    "eng": "There is driver (loan - swa) over there."
+                },
+                {
+                    "kln": "Kigeero Dereva amut.",
+                    "eng": "We saw driver (loan - swa) yesterday."
+                },
+                {
+                    "kln": "Machei Dereva nguno.",
+                    "eng": "He wants driver (loan - swa) now."
+                }
+            ]
+        },
+        {
+            "id": "dict_desi",
+            "kln": "Desi",
+            "eng": "Refers to diesel (loan - eng)",
+            "phon": "De-si",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_dada",
+                "dict_dirishait"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_transport"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Desi missing.",
+                    "eng": "The diesel (loan - eng) was greatly needed."
+                },
+                {
+                    "kln": "Machei Desi nguno.",
+                    "eng": "He wants diesel (loan - eng) now."
+                },
+                {
+                    "kln": "Miite Desi eng' yuto.",
+                    "eng": "There is diesel (loan - eng) over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_dhahabu",
+            "kln": "Dhahabu",
+            "eng": "Refers to gold (loan - swa)",
+            "phon": "Dha-ha-bu",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_dada",
+                "dict_dirishait"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_commerce",
+                "topic_nature"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Dhahabu amut.",
+                    "eng": "We saw gold (loan - swa) yesterday."
+                },
+                {
+                    "kln": "Tos igoochech Dhahabu.",
+                    "eng": "Please give us the gold (loan - swa)."
+                },
+                {
+                    "kln": "Machei Dhahabu nguno.",
+                    "eng": "He wants gold (loan - swa) now."
+                }
+            ]
+        },
+        {
+            "id": "dict_dings",
+            "kln": "Dings",
+            "eng": "Refers to money (slang)",
+            "phon": "Dings",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_dada",
+                "dict_dakika"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_commerce"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Dings.",
+                    "eng": "Please give us the money (slang)."
+                },
+                {
+                    "kln": "Machei Dings nguno.",
+                    "eng": "He wants money (slang) now."
+                },
+                {
+                    "kln": "Kigeero Dings amut.",
+                    "eng": "We saw money (slang) yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_dini",
+            "kln": "Dini",
+            "eng": "Refers to religion (loan - swa)",
+            "phon": "Di-ni",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Dininik",
+            "syn_ids": [
+                "dict_dirishait",
+                "dict_dunia"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_religion"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Dini.",
+                    "eng": "Please give us the religion (loan - swa)."
+                },
+                {
+                    "kln": "Kagibun Dini missing.",
+                    "eng": "The religion (loan - swa) was greatly needed."
+                },
+                {
+                    "kln": "Machei Dini nguno.",
+                    "eng": "He wants religion (loan - swa) now."
+                }
+            ]
+        },
+        {
+            "id": "dict_dirishait",
+            "kln": "Dirishait",
+            "eng": "Refers to window (loan - swa)",
+            "phon": "Di-ri-sha-it",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Dirishaik",
+            "syn_ids": [
+                "dict_dunia",
+                "dict_debe"
+            ],
+            "ant_ids": [
+                "dict_kurgat"
+            ],
+            "topic_ids": [
+                "topic_household"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Dirishait missing.",
+                    "eng": "The window (loan - swa) was greatly needed."
+                },
+                {
+                    "kln": "Kigeero Dirishait amut.",
+                    "eng": "We saw window (loan - swa) yesterday."
+                },
+                {
+                    "kln": "Tos igoochech Dirishait.",
+                    "eng": "Please give us the window (loan - swa)."
+                }
+            ]
+        },
+        {
+            "id": "dict_disi",
+            "kln": "Disi",
+            "eng": "Refers to district commissioner",
+            "phon": "Di-si",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Disinik",
+            "syn_ids": [
+                "dict_dada",
+                "dict_dirishait"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_politics"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Disi eng' yuto.",
+                    "eng": "There is district commissioner over there."
+                },
+                {
+                    "kln": "Kagibun Disi missing.",
+                    "eng": "The district commissioner was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Disi.",
+                    "eng": "Please give us the district commissioner."
+                }
+            ]
+        },
+        {
+            "id": "dict_doh",
+            "kln": "Doh",
+            "eng": "Refers to money (slang)",
+            "phon": "Doh",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_dada",
+                "dict_dirishait"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_commerce"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Doh amut.",
+                    "eng": "We saw money (slang) yesterday."
+                },
+                {
+                    "kln": "Tos igoochech Doh.",
+                    "eng": "Please give us the money (slang)."
+                },
+                {
+                    "kln": "Kagibun Doh missing.",
+                    "eng": "The money (slang) was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_dola",
+            "kln": "Dola",
+            "eng": "Refers to dollar (loan - eng)",
+            "phon": "Do-la",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Dolanik",
+            "syn_ids": [
+                "dict_dirishait",
+                "dict_dunia"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_commerce"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Dola eng' yuto.",
+                    "eng": "There is dollar (loan - eng) over there."
+                },
+                {
+                    "kln": "Machei Dola nguno.",
+                    "eng": "He wants dollar (loan - eng) now."
+                },
+                {
+                    "kln": "Kigeero Dola amut.",
+                    "eng": "We saw dollar (loan - eng) yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_duka",
+            "kln": "Duka",
+            "eng": "Refers to shop (loan - swa)",
+            "phon": "Du-ka",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Dukanik",
+            "syn_ids": [
+                "dict_dirishait",
+                "dict_dunia"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_commerce",
+                "topic_places"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Duka eng' yuto.",
+                    "eng": "There is shop (loan - swa) over there."
+                },
+                {
+                    "kln": "Kagibun Duka missing.",
+                    "eng": "The shop (loan - swa) was greatly needed."
+                },
+                {
+                    "kln": "Machei Duka nguno.",
+                    "eng": "He wants shop (loan - swa) now."
+                }
+            ]
+        },
+        {
+            "id": "dict_dunia",
+            "kln": "Dunia",
+            "eng": "Refers to world (loan - swa)",
+            "phon": "Du-ni-a",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_dirishait",
+                "dict_debe"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_nature",
+                "topic_location"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Dunia amut.",
+                    "eng": "We saw world (loan - swa) yesterday."
+                },
+                {
+                    "kln": "Tos igoochech Dunia.",
+                    "eng": "Please give us the world (loan - swa)."
+                },
+                {
+                    "kln": "Machei Dunia nguno.",
+                    "eng": "He wants world (loan - swa) now."
+                }
+            ]
+        }
+    ]
+}

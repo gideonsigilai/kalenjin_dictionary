@@ -1,0 +1,780 @@
+{
+    "module_id": "core_dictionary_v1",
+    "version": 2.0,
+    "total_words": 20,
+    "entries": [
+        {
+            "id": "dict_qurani",
+            "kln": "Qurani",
+            "eng": "Refers to quran (loan - swa)",
+            "phon": "Ku-ra-ni",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_quantity",
+                "dict_quarter"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_religion"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Qurani.",
+                    "eng": "Please give us the quran (loan - swa)."
+                },
+                {
+                    "kln": "Machei Qurani nguno.",
+                    "eng": "He wants quran (loan - swa) now."
+                },
+                {
+                    "kln": "Kigeero Qurani amut.",
+                    "eng": "We saw quran (loan - swa) yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_queen",
+            "kln": "Queen",
+            "eng": "Refers to queen (loan - eng)",
+            "phon": "Kwin",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Queens",
+            "syn_ids": [
+                "dict_quantity",
+                "dict_quarter"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_titles"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Queen nguno.",
+                    "eng": "He wants queen (loan - eng) now."
+                },
+                {
+                    "kln": "Kagibun Queen missing.",
+                    "eng": "The queen (loan - eng) was greatly needed."
+                },
+                {
+                    "kln": "Miite Queen eng' yuto.",
+                    "eng": "There is queen (loan - eng) over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_quiz",
+            "kln": "Quiz",
+            "eng": "Refers to quiz / short test (loan - eng)",
+            "phon": "Kwiz",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Quizzes",
+            "syn_ids": [
+                "dict_quantity",
+                "dict_quarter"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_school"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Quiz missing.",
+                    "eng": "The quiz / short test (loan - eng) was greatly needed."
+                },
+                {
+                    "kln": "Machei Quiz nguno.",
+                    "eng": "He wants quiz / short test (loan - eng) now."
+                },
+                {
+                    "kln": "Miite Quiz eng' yuto.",
+                    "eng": "There is quiz / short test (loan - eng) over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_quota",
+            "kln": "Quota",
+            "eng": "Refers to quota / share (loan - eng)",
+            "phon": "Kwo-ta",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_quantity",
+                "dict_quarter"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_business"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Quota eng' yuto.",
+                    "eng": "There is quota / share (loan - eng) over there."
+                },
+                {
+                    "kln": "Kagibun Quota missing.",
+                    "eng": "The quota / share (loan - eng) was greatly needed."
+                },
+                {
+                    "kln": "Machei Quota nguno.",
+                    "eng": "He wants quota / share (loan - eng) now."
+                }
+            ]
+        },
+        {
+            "id": "dict_qualification",
+            "kln": "Qualification",
+            "eng": "Refers to qualification (loan - eng)",
+            "phon": "Kwa-li-fi-ke-shen",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Qualifications",
+            "syn_ids": [
+                "dict_quantity",
+                "dict_quarter"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_work"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Qualification amut.",
+                    "eng": "We saw qualification (loan - eng) yesterday."
+                },
+                {
+                    "kln": "Tos igoochech Qualification.",
+                    "eng": "Please give us the qualification (loan - eng)."
+                },
+                {
+                    "kln": "Machei Qualification nguno.",
+                    "eng": "He wants qualification (loan - eng) now."
+                }
+            ]
+        },
+        {
+            "id": "dict_quality",
+            "kln": "Quality",
+            "eng": "Refers to quality (loan - eng)",
+            "phon": "Kwo-li-ti",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_quantity",
+                "dict_quarter"
+            ],
+            "ant_ids": [
+                "dict_ya"
+            ],
+            "topic_ids": [
+                "topic_descriptors"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Quality eng' yuto.",
+                    "eng": "There is quality (loan - eng) over there."
+                },
+                {
+                    "kln": "Machei Quality nguno.",
+                    "eng": "He wants quality (loan - eng) now."
+                },
+                {
+                    "kln": "Tos igoochech Quality.",
+                    "eng": "Please give us the quality (loan - eng)."
+                }
+            ]
+        },
+        {
+            "id": "dict_quarter",
+            "kln": "Quarter",
+            "eng": "Refers to quarter (1/4) (loan - eng)",
+            "phon": "Kwo-ta",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": "dict_quart",
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Quarters",
+            "syn_ids": [
+                "dict_quantity",
+                "dict_quiet"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_numbers",
+                "topic_measurement"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Quarter amut.",
+                    "eng": "We saw quarter (1/4) (loan - eng) yesterday."
+                },
+                {
+                    "kln": "Machei Quarter nguno.",
+                    "eng": "He wants quarter (1/4) (loan - eng) now."
+                },
+                {
+                    "kln": "Tos igoochech Quarter.",
+                    "eng": "Please give us the quarter (1/4) (loan - eng)."
+                }
+            ]
+        },
+        {
+            "id": "dict_queue",
+            "kln": "Queue",
+            "eng": "Refers to line / queue (loan - eng)",
+            "phon": "Kyu",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Queues",
+            "syn_ids": [
+                "dict_quantity",
+                "dict_quarter"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_order"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Queue nguno.",
+                    "eng": "He wants line / queue (loan - eng) now."
+                },
+                {
+                    "kln": "Kigeero Queue amut.",
+                    "eng": "We saw line / queue (loan - eng) yesterday."
+                },
+                {
+                    "kln": "Miite Queue eng' yuto.",
+                    "eng": "There is line / queue (loan - eng) over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_quinine",
+            "kln": "Quinine",
+            "eng": "Refers to quinine (medicine) (loan - eng)",
+            "phon": "Kwi-nin",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_quantity",
+                "dict_quarter"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_health"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Quinine nguno.",
+                    "eng": "He wants quinine (medicine) (loan - eng) now."
+                },
+                {
+                    "kln": "Kagibun Quinine missing.",
+                    "eng": "The quinine (medicine) (loan - eng) was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Quinine.",
+                    "eng": "Please give us the quinine (medicine) (loan - eng)."
+                }
+            ]
+        },
+        {
+            "id": "dict_quire",
+            "kln": "Quire",
+            "eng": "Refers to quire (paper unit) (loan - eng)",
+            "phon": "Kwa-ya",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Quires",
+            "syn_ids": [
+                "dict_quantity",
+                "dict_quarter"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_school"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Quire eng' yuto.",
+                    "eng": "There is quire (paper unit) (loan - eng) over there."
+                },
+                {
+                    "kln": "Tos igoochech Quire.",
+                    "eng": "Please give us the quire (paper unit) (loan - eng)."
+                },
+                {
+                    "kln": "Machei Quire nguno.",
+                    "eng": "He wants quire (paper unit) (loan - eng) now."
+                }
+            ]
+        },
+        {
+            "id": "dict_question",
+            "kln": "Question",
+            "eng": "Refers to question (loan - eng)",
+            "phon": "Kwes-tion",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Questions",
+            "syn_ids": [
+                "dict_quantity",
+                "dict_quarter"
+            ],
+            "ant_ids": [
+                "dict_wolut"
+            ],
+            "topic_ids": [
+                "topic_school",
+                "topic_communication"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Question.",
+                    "eng": "Please give us the question (loan - eng)."
+                },
+                {
+                    "kln": "Miite Question eng' yuto.",
+                    "eng": "There is question (loan - eng) over there."
+                },
+                {
+                    "kln": "Machei Question nguno.",
+                    "eng": "He wants question (loan - eng) now."
+                }
+            ]
+        },
+        {
+            "id": "dict_quick",
+            "kln": "Quick",
+            "eng": "Refers to quick (loan - eng)",
+            "phon": "Kwik",
+            "pos": "adjective",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_quantity",
+                "dict_quarter"
+            ],
+            "ant_ids": [
+                "dict_mos"
+            ],
+            "topic_ids": [
+                "topic_speed"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Quick.",
+                    "eng": "Please give us the quick (loan - eng)."
+                },
+                {
+                    "kln": "Miite Quick eng' yuto.",
+                    "eng": "There is quick (loan - eng) over there."
+                },
+                {
+                    "kln": "Machei Quick nguno.",
+                    "eng": "He wants quick (loan - eng) now."
+                }
+            ]
+        },
+        {
+            "id": "dict_quiet",
+            "kln": "Quiet",
+            "eng": "A term for quiet (loan - eng)",
+            "phon": "Kwai-et",
+            "pos": "adjective",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_quantity",
+                "dict_quarter"
+            ],
+            "ant_ids": [
+                "dict_pol"
+            ],
+            "topic_ids": [
+                "topic_states"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Quiet amut.",
+                    "eng": "We saw quiet (loan - eng) yesterday."
+                },
+                {
+                    "kln": "Machei Quiet nguno.",
+                    "eng": "He wants quiet (loan - eng) now."
+                },
+                {
+                    "kln": "Kagibun Quiet missing.",
+                    "eng": "The quiet (loan - eng) was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_quit",
+            "kln": "Quit",
+            "eng": "Refers to quit (loan - eng)",
+            "phon": "Kwit",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_quantity",
+                "dict_quarter"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Quit amut.",
+                    "eng": "We saw quit (loan - eng) yesterday."
+                },
+                {
+                    "kln": "Kagibun Quit missing.",
+                    "eng": "The quit (loan - eng) was greatly needed."
+                },
+                {
+                    "kln": "Machei Quit nguno.",
+                    "eng": "He wants quit (loan - eng) now."
+                }
+            ]
+        },
+        {
+            "id": "dict_quote",
+            "kln": "Quote",
+            "eng": "Refers to quote (loan - eng)",
+            "phon": "Kwot",
+            "pos": "verb",
+            "lvl": 3,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_quantity",
+                "dict_quarter"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_communication"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Quote nguno.",
+                    "eng": "He wants quote (loan - eng) now."
+                },
+                {
+                    "kln": "Miite Quote eng' yuto.",
+                    "eng": "There is quote (loan - eng) over there."
+                },
+                {
+                    "kln": "Tos igoochech Quote.",
+                    "eng": "Please give us the quote (loan - eng)."
+                }
+            ]
+        },
+        {
+            "id": "dict_quantity",
+            "kln": "Quantity",
+            "eng": "Refers to quantity (loan - eng)",
+            "phon": "Kwan-ti-ti",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_quarter",
+                "dict_quiet"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_measurement"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Quantity amut.",
+                    "eng": "We saw quantity (loan - eng) yesterday."
+                },
+                {
+                    "kln": "Tos igoochech Quantity.",
+                    "eng": "Please give us the quantity (loan - eng)."
+                },
+                {
+                    "kln": "Machei Quantity nguno.",
+                    "eng": "He wants quantity (loan - eng) now."
+                }
+            ]
+        },
+        {
+            "id": "dict_quarry",
+            "kln": "Quarry",
+            "eng": "Refers to quarry (loan - eng)",
+            "phon": "Kwa-ri",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Quarries",
+            "syn_ids": [
+                "dict_quantity",
+                "dict_quarter"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_places",
+                "topic_work"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Quarry nguno.",
+                    "eng": "He wants quarry (loan - eng) now."
+                },
+                {
+                    "kln": "Kagibun Quarry missing.",
+                    "eng": "The quarry (loan - eng) was greatly needed."
+                },
+                {
+                    "kln": "Kigeero Quarry amut.",
+                    "eng": "We saw quarry (loan - eng) yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_quart",
+            "kln": "Quart",
+            "eng": "Refers to quart (loan - eng)",
+            "phon": "Kwat",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Quarts",
+            "syn_ids": [
+                "dict_quantity",
+                "dict_quarter"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_measurement"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Quart eng' yuto.",
+                    "eng": "There is quart (loan - eng) over there."
+                },
+                {
+                    "kln": "Kagibun Quart missing.",
+                    "eng": "The quart (loan - eng) was greatly needed."
+                },
+                {
+                    "kln": "Kigeero Quart amut.",
+                    "eng": "We saw quart (loan - eng) yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_quartz",
+            "kln": "Quartz",
+            "eng": "Refers to quartz (loan - eng)",
+            "phon": "Kwots",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": "dict_quart",
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_quantity",
+                "dict_quarter"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_nature",
+                "topic_minerals"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Quartz nguno.",
+                    "eng": "He wants quartz (loan - eng) now."
+                },
+                {
+                    "kln": "Miite Quartz eng' yuto.",
+                    "eng": "There is quartz (loan - eng) over there."
+                },
+                {
+                    "kln": "Kagibun Quartz missing.",
+                    "eng": "The quartz (loan - eng) was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_queue_jump",
+            "kln": "Queue-jump",
+            "eng": "Refers to cut in line (loan - eng)",
+            "phon": "Kyu-jamp",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": "dict_queue",
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_quantity",
+                "dict_quarter"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions",
+                "topic_bad_manners"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Queue-jump eng' yuto.",
+                    "eng": "There is cut in line (loan - eng) over there."
+                },
+                {
+                    "kln": "Machei Queue-jump nguno.",
+                    "eng": "He wants cut in line (loan - eng) now."
+                },
+                {
+                    "kln": "Tos igoochech Queue-jump.",
+                    "eng": "Please give us the cut in line (loan - eng)."
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,814 @@
+{
+    "module_id": "core_dictionary_v1",
+    "version": 1.1,
+    "total_words": 28,
+    "entries": [
+        {
+            "id": "dict_u",
+            "kln": "U",
+            "eng": "To resemble / Look like / Be like",
+            "phon": "Uu",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ker"
+            ],
+            "ant_ids": [
+                "dict_ter"
+            ],
+            "topic_ids": [
+                "topic_descriptors"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "U teta.",
+                    "eng": "It looks like a cow."
+                }
+            ]
+        },
+        {
+            "id": "dict_ui",
+            "kln": "Ui",
+            "eng": "Go (Singular command)",
+            "phon": "Ui",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_wo",
+            "dialects": [
+                "General"
+            ],
+            "plural": "Oba",
+            "syn_ids": [
+                "dict_kwo"
+            ],
+            "ant_ids": [
+                "dict_nyo"
+            ],
+            "topic_ids": [
+                "topic_actions",
+                "topic_movement"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Ui gaa.",
+                    "eng": "Go home."
+                }
+            ]
+        },
+        {
+            "id": "dict_ukta",
+            "kln": "Ukta",
+            "eng": "Act / Deed / Action",
+            "phon": "Uk-ta",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": "Uktaisiek",
+            "syn_ids": [
+                "dict_yai"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Ukta ne myee.",
+                    "eng": "A good deed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ul",
+            "kln": "Ul",
+            "eng": "Ululate / Cheer (High pitched sound)",
+            "phon": "Ul",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_celebration",
+                "topic_sounds"
+            ],
+            "cult_id": "cult_wedding",
+            "ex": [
+                {
+                    "kln": "Kaul.",
+                    "eng": "She ululated."
+                }
+            ]
+        },
+        {
+            "id": "dict_un",
+            "kln": "Un",
+            "eng": "Wash (Hands/Objects)",
+            "phon": "Un",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_iun"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_hygiene",
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Un eun.",
+                    "eng": "Wash hands."
+                }
+            ]
+        },
+        {
+            "id": "dict_une",
+            "kln": "Une",
+            "eng": "How / Which way",
+            "phon": "U-ne",
+            "pos": "adverb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_questions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Une oret?",
+                    "eng": "How is the road / Which way?"
+                }
+            ]
+        },
+        {
+            "id": "dict_ungot",
+            "kln": "Ung'ot",
+            "eng": "If (Variant of Ing'ot)",
+            "phon": "Ung-ot",
+            "pos": "conjunction",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Dialect"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ingot"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_uni",
+            "kln": "Uni",
+            "eng": "Here (Specific spot)",
+            "phon": "U-ni",
+            "pos": "adverb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yu"
+            ],
+            "ant_ids": [
+                "dict_unin"
+            ],
+            "topic_ids": [
+                "topic_direction"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Mi uni.",
+                    "eng": "It is right here."
+                }
+            ]
+        },
+        {
+            "id": "dict_unin",
+            "kln": "Unin",
+            "eng": "There (Specific spot)",
+            "phon": "U-nin",
+            "pos": "adverb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yun"
+            ],
+            "ant_ids": [
+                "dict_uni"
+            ],
+            "topic_ids": [
+                "topic_direction"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Mi unin.",
+                    "eng": "It is over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_uon",
+            "kln": "Uon",
+            "eng": "Chase away / Expel",
+            "phon": "U-on",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_oon"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kauon.",
+                    "eng": "He chased."
+                }
+            ]
+        },
+        {
+            "id": "dict_ur",
+            "kln": "Ur",
+            "eng": "Shade / Overshadow (Verb)",
+            "phon": "Ur",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_nature"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kaur.",
+                    "eng": "He overshadowed."
+                }
+            ]
+        },
+        {
+            "id": "dict_uret",
+            "kln": "Uret",
+            "eng": "Shadow",
+            "phon": "U-ret",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_urwet"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_nature"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_uru",
+            "kln": "Uru",
+            "eng": "Topple / Fall down",
+            "phon": "U-ru",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_put"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kauru.",
+                    "eng": "He fell down."
+                }
+            ]
+        },
+        {
+            "id": "dict_urwet",
+            "kln": "Urwet",
+            "eng": "The Shade / Tree Shade",
+            "phon": "Ur-wet",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": "dict_ur",
+            "dialects": [
+                "General"
+            ],
+            "plural": "Urwon",
+            "syn_ids": [],
+            "ant_ids": [
+                "dict_asis"
+            ],
+            "topic_ids": [
+                "topic_nature",
+                "topic_places"
+            ],
+            "cult_id": "cult_elders",
+            "ex": [
+                {
+                    "kln": "Te urwet.",
+                    "eng": "Stay in the shade."
+                }
+            ]
+        },
+        {
+            "id": "dict_us",
+            "kln": "Us",
+            "eng": "Blow (Air/Wind)",
+            "phon": "Us",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_kut"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kaus.",
+                    "eng": "It blew."
+                }
+            ]
+        },
+        {
+            "id": "dict_usi",
+            "kln": "Usi",
+            "eng": "Thread / String",
+            "phon": "U-si",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": "Usis",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_clothing",
+                "topic_objects"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Rat eng usi.",
+                    "eng": "Tie with a string."
+                }
+            ]
+        },
+        {
+            "id": "dict_usis",
+            "kln": "Usis",
+            "eng": "Wind",
+            "phon": "U-sis",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": "Usisiek",
+            "syn_ids": [
+                "dict_koristo"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_nature",
+                "topic_weather"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kim usis.",
+                    "eng": "The wind is strong."
+                }
+            ]
+        },
+        {
+            "id": "dict_ut",
+            "kln": "Ut",
+            "eng": "Puff Adder (Snake)",
+            "phon": "Ut",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": "Utik",
+            "syn_ids": [
+                "dict_daret"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_animals"
+            ],
+            "cult_id": "cult_nature",
+            "ex": []
+        },
+        {
+            "id": "dict_uui",
+            "kln": "Uui",
+            "eng": "Migrate / Move homestead",
+            "phon": "U-ui",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_hama"
+            ],
+            "ant_ids": [
+                "dict_meny"
+            ],
+            "topic_ids": [
+                "topic_movement",
+                "topic_home"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kauui.",
+                    "eng": "He has migrated."
+                }
+            ]
+        },
+        {
+            "id": "dict_uus",
+            "kln": "Uus",
+            "eng": "Hiss (Snake sound)",
+            "phon": "U-us",
+            "pos": "verb",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_eus"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_sounds"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kauus.",
+                    "eng": "It hissed."
+                }
+            ]
+        },
+        {
+            "id": "dict_uy",
+            "kln": "Uy",
+            "eng": "Refers to an area",
+            "phon": "Uy",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Uy missing.",
+                    "eng": "The area was greatly needed."
+                },
+                {
+                    "kln": "Miite Uy eng' yuto.",
+                    "eng": "There is area over there."
+                },
+                {
+                    "kln": "Tos igoochech Uy.",
+                    "eng": "Please give us the area."
+                }
+            ]
+        },
+        {
+            "id": "dict_uut",
+            "kln": "Uut",
+            "eng": "Refers to animals moo, wail, bleat",
+            "phon": "Uut",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_uy"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Uut.",
+                    "eng": "Please give us the animals moo, wail, bleat."
+                },
+                {
+                    "kln": "Kagibun Uut missing.",
+                    "eng": "The animals moo, wail, bleat was greatly needed."
+                },
+                {
+                    "kln": "Machei Uut nguno.",
+                    "eng": "He wants animals moo, wail, bleat now."
+                }
+            ]
+        },
+        {
+            "id": "dict_uurwa",
+            "kln": "Uurwa",
+            "eng": "Refers to a shade",
+            "phon": "Uurwa",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_uut",
+                "dict_uy"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Uurwa amut.",
+                    "eng": "We saw shade yesterday."
+                },
+                {
+                    "kln": "Kagibun Uurwa missing.",
+                    "eng": "The shade was greatly needed."
+                },
+                {
+                    "kln": "Miite Uurwa eng' yuto.",
+                    "eng": "There is shade over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_ulung",
+            "kln": "Ulung'",
+            "eng": "Refers to be at loss",
+            "phon": "Ulung'",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_uut",
+                "dict_u"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Ulung' nguno.",
+                    "eng": "He wants be at loss now."
+                },
+                {
+                    "kln": "Miite Ulung' eng' yuto.",
+                    "eng": "There is be at loss over there."
+                },
+                {
+                    "kln": "Kigeero Ulung' amut.",
+                    "eng": "We saw be at loss yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_ub",
+            "kln": "Ub",
+            "eng": "Refers to be shy, timid, wary or distrustful",
+            "phon": "Ub",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ulung",
+                "dict_uy"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Ub amut.",
+                    "eng": "We saw be shy, timid, wary or distrustful yesterday."
+                },
+                {
+                    "kln": "Tos igoochech Ub.",
+                    "eng": "Please give us the be shy, timid, wary or distrustful."
+                },
+                {
+                    "kln": "Machei Ub nguno.",
+                    "eng": "He wants be shy, timid, wary or distrustful now."
+                }
+            ]
+        },
+        {
+            "id": "dict_useet",
+            "kln": "Useet",
+            "eng": "A term for blowing wind",
+            "phon": "Useet",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Useet missing.",
+                    "eng": "The blowing wind was greatly needed."
+                },
+                {
+                    "kln": "Kigeero Useet amut.",
+                    "eng": "We saw blowing wind yesterday."
+                },
+                {
+                    "kln": "Miite Useet eng' yuto.",
+                    "eng": "There is blowing wind over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_unak",
+            "kln": "Unak",
+            "eng": "Refers to cause excessive bleedin",
+            "phon": "Unak",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ulung",
+                "dict_ub"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Unak amut.",
+                    "eng": "We saw cause excessive bleedin yesterday."
+                },
+                {
+                    "kln": "Miite Unak eng' yuto.",
+                    "eng": "There is cause excessive bleedin over there."
+                },
+                {
+                    "kln": "Machei Unak nguno.",
+                    "eng": "He wants cause excessive bleedin now."
+                }
+            ]
+        },
+        {
+            "id": "dict_uun",
+            "kln": "Uun",
+            "eng": "Refers to clean something with water",
+            "phon": "Uun",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ulung",
+                "dict_ub"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Uun.",
+                    "eng": "Please give us the clean something with water."
+                },
+                {
+                    "kln": "Machei Uun nguno.",
+                    "eng": "He wants clean something with water now."
+                },
+                {
+                    "kln": "Miite Uun eng' yuto.",
+                    "eng": "There is clean something with water over there."
+                }
+            ]
+        }
+    ]
+}

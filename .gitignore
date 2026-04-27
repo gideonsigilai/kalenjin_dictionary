@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+
+# Bun lockfile (keep bunx/bun.lock)
+bun.lockb
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# Build / dist
+dist/
+out/
+
+# Test artefacts
+coverage/
+junit.xml
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.venv/

@@ -1,0 +1,2754 @@
+{
+    "module_id": "core_dictionary_v1",
+    "version": 2.0,
+    "total_words": 73,
+    "entries": [
+        {
+            "id": "dict_pach",
+            "kln": "Pach",
+            "eng": "Refers to divide / split / share",
+            "phon": "Pach",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_par"
+            ],
+            "ant_ids": [
+                "dict_tui"
+            ],
+            "topic_ids": [
+                "topic_actions",
+                "topic_math"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Pach nguno.",
+                    "eng": "He wants divide / split / share now."
+                },
+                {
+                    "kln": "Tos igoochech Pach.",
+                    "eng": "Please give us the divide / split / share."
+                },
+                {
+                    "kln": "Miite Pach eng' yuto.",
+                    "eng": "There is divide / split / share over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_padut",
+            "kln": "Padut",
+            "eng": "Refers to footpath (dialect)",
+            "phon": "Pa-dut",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Padusiek",
+            "syn_ids": [
+                "dict_pach"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_movement",
+                "topic_places"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Padut eng' yuto.",
+                    "eng": "There is footpath (dialect) over there."
+                },
+                {
+                    "kln": "Tos igoochech Padut.",
+                    "eng": "Please give us the footpath (dialect)."
+                },
+                {
+                    "kln": "Kagibun Padut missing.",
+                    "eng": "The footpath (dialect) was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_pagach",
+            "kln": "Pagach",
+            "eng": "Refers to leave / abandon",
+            "phon": "Pa-gach",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_pach",
+                "dict_par"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Pagach amut.",
+                    "eng": "We saw leave / abandon yesterday."
+                },
+                {
+                    "kln": "Kagibun Pagach missing.",
+                    "eng": "The leave / abandon was greatly needed."
+                },
+                {
+                    "kln": "Machei Pagach nguno.",
+                    "eng": "He wants leave / abandon now."
+                }
+            ]
+        },
+        {
+            "id": "dict_paka",
+            "kln": "Paka",
+            "eng": "A term meaning cat",
+            "phon": "Pa-ka",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Pakas",
+            "syn_ids": [
+                "dict_mba"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_animals"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Paka eng' yuto.",
+                    "eng": "There is cat over there."
+                },
+                {
+                    "kln": "Machei Paka nguno.",
+                    "eng": "He wants cat now."
+                },
+                {
+                    "kln": "Kagibun Paka missing.",
+                    "eng": "The cat was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_pakach",
+            "kln": "Pakach",
+            "eng": "Refers to leave behind",
+            "phon": "Pa-kach",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": "dict_paka",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_pach",
+                "dict_padut"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Pakach nguno.",
+                    "eng": "He wants leave behind now."
+                },
+                {
+                    "kln": "Miite Pakach eng' yuto.",
+                    "eng": "There is leave behind over there."
+                },
+                {
+                    "kln": "Kigeero Pakach amut.",
+                    "eng": "We saw leave behind yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_pal",
+            "kln": "Pal",
+            "eng": "Refers to dig / excavate",
+            "phon": "Pal",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_par",
+                "dict_pakach"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_agriculture",
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Pal missing.",
+                    "eng": "The dig / excavate was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Pal.",
+                    "eng": "Please give us the dig / excavate."
+                },
+                {
+                    "kln": "Kigeero Pal amut.",
+                    "eng": "We saw dig / excavate yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_pan",
+            "kln": "Pan",
+            "eng": "The act of bewitch",
+            "phon": "Pan",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_pon"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_supernatural"
+            ],
+            "cult_id": "cult_witchcraft",
+            "ex": [
+                {
+                    "kln": "Kagibun Pan missing.",
+                    "eng": "The bewitch was greatly needed."
+                },
+                {
+                    "kln": "Miite Pan eng' yuto.",
+                    "eng": "There is bewitch over there."
+                },
+                {
+                    "kln": "Tos igoochech Pan.",
+                    "eng": "Please give us the bewitch."
+                }
+            ]
+        },
+        {
+            "id": "dict_panga",
+            "kln": "Panga",
+            "eng": "A term meaning machete",
+            "phon": "Pan-ga",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Pangas",
+            "syn_ids": [
+                "dict_paka"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_tools",
+                "topic_farm"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Panga eng' yuto.",
+                    "eng": "There is machete over there."
+                },
+                {
+                    "kln": "Tos igoochech Panga.",
+                    "eng": "Please give us the machete."
+                },
+                {
+                    "kln": "Kigeero Panga amut.",
+                    "eng": "We saw machete yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_pany",
+            "kln": "Pany",
+            "eng": "Refers to meat (variant)",
+            "phon": "Pany",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": "dict_beny",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Panyek",
+            "syn_ids": [
+                "dict_pakach",
+                "dict_pagach"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_food"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Pany missing.",
+                    "eng": "The meat (variant) was greatly needed."
+                },
+                {
+                    "kln": "Kigeero Pany amut.",
+                    "eng": "We saw meat (variant) yesterday."
+                },
+                {
+                    "kln": "Tos igoochech Pany.",
+                    "eng": "Please give us the meat (variant)."
+                }
+            ]
+        },
+        {
+            "id": "dict_par",
+            "kln": "Par",
+            "eng": "The act of kill / to hit hard",
+            "phon": "Par",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_pyu",
+                "dict_pagach"
+            ],
+            "ant_ids": [
+                "dict_sobe"
+            ],
+            "topic_ids": [
+                "topic_actions",
+                "topic_war"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Par missing.",
+                    "eng": "The kill / to hit hard was greatly needed."
+                },
+                {
+                    "kln": "Miite Par eng' yuto.",
+                    "eng": "There is kill / to hit hard over there."
+                },
+                {
+                    "kln": "Kigeero Par amut.",
+                    "eng": "We saw kill / to hit hard yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_para",
+            "kln": "Para",
+            "eng": "Refers to wide / broad",
+            "phon": "Pa-ra",
+            "pos": "adjective",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_par",
+                "dict_pakach"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_measurement"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Para amut.",
+                    "eng": "We saw wide / broad yesterday."
+                },
+                {
+                    "kln": "Machei Para nguno.",
+                    "eng": "He wants wide / broad now."
+                },
+                {
+                    "kln": "Tos igoochech Para.",
+                    "eng": "Please give us the wide / broad."
+                }
+            ]
+        },
+        {
+            "id": "dict_pas",
+            "kln": "Pas",
+            "eng": "Refers to pass (exam / go through)",
+            "phon": "Pas",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_par",
+                "dict_pakach"
+            ],
+            "ant_ids": [
+                "dict_bel"
+            ],
+            "topic_ids": [
+                "topic_actions",
+                "topic_school"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Pas eng' yuto.",
+                    "eng": "There is pass (exam / go through) over there."
+                },
+                {
+                    "kln": "Machei Pas nguno.",
+                    "eng": "He wants pass (exam / go through) now."
+                },
+                {
+                    "kln": "Kigeero Pas amut.",
+                    "eng": "We saw pass (exam / go through) yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_pata",
+            "kln": "Pata",
+            "eng": "Refers to hinge / joint",
+            "phon": "Pa-ta",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Patas",
+            "syn_ids": [
+                "dict_par",
+                "dict_pakach"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_tools",
+                "topic_body"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Pata missing.",
+                    "eng": "The hinge / joint was greatly needed."
+                },
+                {
+                    "kln": "Machei Pata nguno.",
+                    "eng": "He wants hinge / joint now."
+                },
+                {
+                    "kln": "Tos igoochech Pata.",
+                    "eng": "Please give us the hinge / joint."
+                }
+            ]
+        },
+        {
+            "id": "dict_patet",
+            "kln": "Patet",
+            "eng": "Denotes back (body)",
+            "phon": "Pa-tet",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Patet",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_body"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Patet nguno.",
+                    "eng": "He wants back (body) now."
+                },
+                {
+                    "kln": "Miite Patet eng' yuto.",
+                    "eng": "There is back (body) over there."
+                },
+                {
+                    "kln": "Tos igoochech Patet.",
+                    "eng": "Please give us the back (body)."
+                }
+            ]
+        },
+        {
+            "id": "dict_pe",
+            "kln": "Pe",
+            "eng": "Refers to go (variant)",
+            "phon": "Pe",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_be",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_pakach",
+                "dict_pagach"
+            ],
+            "ant_ids": [
+                "dict_nyo"
+            ],
+            "topic_ids": [
+                "topic_movement"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Pe missing.",
+                    "eng": "The go (variant) was greatly needed."
+                },
+                {
+                    "kln": "Machei Pe nguno.",
+                    "eng": "He wants go (variant) now."
+                },
+                {
+                    "kln": "Tos igoochech Pe.",
+                    "eng": "Please give us the go (variant)."
+                }
+            ]
+        },
+        {
+            "id": "dict_pek",
+            "kln": "Pek",
+            "eng": "Describes water (dialect)",
+            "phon": "Pek",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": "dict_bek",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_bek"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_nature",
+                "topic_drinks"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Pek eng' yuto.",
+                    "eng": "There is water (dialect) over there."
+                },
+                {
+                    "kln": "Tos igoochech Pek.",
+                    "eng": "Please give us the water (dialect)."
+                },
+                {
+                    "kln": "Kigeero Pek amut.",
+                    "eng": "We saw water (dialect) yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_pel",
+            "kln": "Pel",
+            "eng": "Refers to burn (variant)",
+            "phon": "Pel",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_bel",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_pakach",
+                "dict_pagach"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_fire",
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Pel amut.",
+                    "eng": "We saw burn (variant) yesterday."
+                },
+                {
+                    "kln": "Tos igoochech Pel.",
+                    "eng": "Please give us the burn (variant)."
+                },
+                {
+                    "kln": "Kagibun Pel missing.",
+                    "eng": "The burn (variant) was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_pele",
+            "kln": "Pele",
+            "eng": "Refers to elephant (variant)",
+            "phon": "Pe-le",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": "dict_belyo",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Pelek",
+            "syn_ids": [
+                "dict_pel",
+                "dict_pakach"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_animals"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Pele missing.",
+                    "eng": "The elephant (variant) was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Pele.",
+                    "eng": "Please give us the elephant (variant)."
+                },
+                {
+                    "kln": "Kigeero Pele amut.",
+                    "eng": "We saw elephant (variant) yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_penda",
+            "kln": "Penda",
+            "eng": "Refers to meat (dialect)",
+            "phon": "Pen-da",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": "dict_beny",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Pendik",
+            "syn_ids": [
+                "dict_pel",
+                "dict_pakach"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_food"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Penda amut.",
+                    "eng": "We saw meat (dialect) yesterday."
+                },
+                {
+                    "kln": "Kagibun Penda missing.",
+                    "eng": "The meat (dialect) was greatly needed."
+                },
+                {
+                    "kln": "Miite Penda eng' yuto.",
+                    "eng": "There is meat (dialect) over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_pendat",
+            "kln": "Pendat",
+            "eng": "A term meaning vest",
+            "phon": "Pen-dat",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": "dict_penda",
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Pendas",
+            "syn_ids": [
+                "dict_panga",
+                "dict_paka"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_clothing"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Pendat.",
+                    "eng": "Please give us the vest."
+                },
+                {
+                    "kln": "Kigeero Pendat amut.",
+                    "eng": "We saw vest yesterday."
+                },
+                {
+                    "kln": "Miite Pendat eng' yuto.",
+                    "eng": "There is vest over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_pesa",
+            "kln": "Pesa",
+            "eng": "A term meaning money",
+            "phon": "Pe-sa",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Pesas",
+            "syn_ids": [
+                "dict_pendat",
+                "dict_panga"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_money"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Pesa nguno.",
+                    "eng": "He wants money now."
+                },
+                {
+                    "kln": "Kigeero Pesa amut.",
+                    "eng": "We saw money yesterday."
+                },
+                {
+                    "kln": "Kagibun Pesa missing.",
+                    "eng": "The money was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_pet",
+            "kln": "Pet",
+            "eng": "Refers to day (variant)",
+            "phon": "Pet",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": "dict_betut",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Petusiek",
+            "syn_ids": [
+                "dict_pel",
+                "dict_pakach"
+            ],
+            "ant_ids": [
+                "dict_kemboi"
+            ],
+            "topic_ids": [
+                "topic_time"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Pet eng' yuto.",
+                    "eng": "There is day (variant) over there."
+                },
+                {
+                    "kln": "Tos igoochech Pet.",
+                    "eng": "Please give us the day (variant)."
+                },
+                {
+                    "kln": "Kigeero Pet amut.",
+                    "eng": "We saw day (variant) yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_pi",
+            "kln": "Pi",
+            "eng": "Refers to satisfy (hunger)",
+            "phon": "Pi",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_biy",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_pel",
+                "dict_pakach"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_food",
+                "topic_body"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Pi missing.",
+                    "eng": "The satisfy (hunger) was greatly needed."
+                },
+                {
+                    "kln": "Kigeero Pi amut.",
+                    "eng": "We saw satisfy (hunger) yesterday."
+                },
+                {
+                    "kln": "Machei Pi nguno.",
+                    "eng": "He wants satisfy (hunger) now."
+                }
+            ]
+        },
+        {
+            "id": "dict_picha",
+            "kln": "Picha",
+            "eng": "Refers to picture / photo",
+            "phon": "Pi-cha",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": "dict_pich",
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Pichas",
+            "syn_ids": [
+                "dict_par",
+                "dict_pel"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_objects"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Picha.",
+                    "eng": "Please give us the picture / photo."
+                },
+                {
+                    "kln": "Kigeero Picha amut.",
+                    "eng": "We saw picture / photo yesterday."
+                },
+                {
+                    "kln": "Machei Picha nguno.",
+                    "eng": "He wants picture / photo now."
+                }
+            ]
+        },
+        {
+            "id": "dict_pik",
+            "kln": "Pik",
+            "eng": "Describes people (variant)",
+            "phon": "Pik",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": "dict_bik",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Pik",
+            "syn_ids": [
+                "dict_pich"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_people"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Pik nguno.",
+                    "eng": "He wants people (variant) now."
+                },
+                {
+                    "kln": "Kigeero Pik amut.",
+                    "eng": "We saw people (variant) yesterday."
+                },
+                {
+                    "kln": "Tos igoochech Pik.",
+                    "eng": "Please give us the people (variant)."
+                }
+            ]
+        },
+        {
+            "id": "dict_pil",
+            "kln": "Pil",
+            "eng": "Refers to spear (variant)",
+            "phon": "Pil",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Pilik",
+            "syn_ids": [
+                "dict_pel",
+                "dict_pakach"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_weapons"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Pil amut.",
+                    "eng": "We saw spear (variant) yesterday."
+                },
+                {
+                    "kln": "Machei Pil nguno.",
+                    "eng": "He wants spear (variant) now."
+                },
+                {
+                    "kln": "Tos igoochech Pil.",
+                    "eng": "Please give us the spear (variant)."
+                }
+            ]
+        },
+        {
+            "id": "dict_pili",
+            "kln": "Pili",
+            "eng": "A term meaning pepper",
+            "phon": "Pi-li",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Pilis",
+            "syn_ids": [
+                "dict_pendat",
+                "dict_panga"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_food"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Pili eng' yuto.",
+                    "eng": "There is pepper over there."
+                },
+                {
+                    "kln": "Kigeero Pili amut.",
+                    "eng": "We saw pepper yesterday."
+                },
+                {
+                    "kln": "Kagibun Pili missing.",
+                    "eng": "The pepper was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_pip",
+            "kln": "Pip",
+            "eng": "Refers to shake off",
+            "phon": "Pip",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_pil",
+                "dict_pel"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Pip eng' yuto.",
+                    "eng": "There is shake off over there."
+                },
+                {
+                    "kln": "Kigeero Pip amut.",
+                    "eng": "We saw shake off yesterday."
+                },
+                {
+                    "kln": "Tos igoochech Pip.",
+                    "eng": "Please give us the shake off."
+                }
+            ]
+        },
+        {
+            "id": "dict_pir",
+            "kln": "Pir",
+            "eng": "Refers to beat / strike",
+            "phon": "Pir",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_pel",
+                "dict_pakach"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Pir missing.",
+                    "eng": "The beat / strike was greatly needed."
+                },
+                {
+                    "kln": "Miite Pir eng' yuto.",
+                    "eng": "There is beat / strike over there."
+                },
+                {
+                    "kln": "Kigeero Pir amut.",
+                    "eng": "We saw beat / strike yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_pirtit",
+            "kln": "Pirtit",
+            "eng": "Refers to bark (tree)",
+            "phon": "Pir-tit",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Pirtit",
+            "syn_ids": [
+                "dict_pel",
+                "dict_pakach"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_nature",
+                "topic_plants"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Pirtit eng' yuto.",
+                    "eng": "There is bark (tree) over there."
+                },
+                {
+                    "kln": "Tos igoochech Pirtit.",
+                    "eng": "Please give us the bark (tree)."
+                },
+                {
+                    "kln": "Kigeero Pirtit amut.",
+                    "eng": "We saw bark (tree) yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_pish",
+            "kln": "Pish",
+            "eng": "A term meaning sprinkle",
+            "phon": "Pish",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_pendat",
+                "dict_pili"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Pish eng' yuto.",
+                    "eng": "There is sprinkle over there."
+                },
+                {
+                    "kln": "Machei Pish nguno.",
+                    "eng": "He wants sprinkle now."
+                },
+                {
+                    "kln": "Kigeero Pish amut.",
+                    "eng": "We saw sprinkle yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_pit",
+            "kln": "Pit",
+            "eng": "Refers to grow / sprout",
+            "phon": "Pit",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_pel",
+                "dict_pakach"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_plants",
+                "topic_growth"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Pit.",
+                    "eng": "Please give us the grow / sprout."
+                },
+                {
+                    "kln": "Kigeero Pit amut.",
+                    "eng": "We saw grow / sprout yesterday."
+                },
+                {
+                    "kln": "Machei Pit nguno.",
+                    "eng": "He wants grow / sprout now."
+                }
+            ]
+        },
+        {
+            "id": "dict_piy",
+            "kln": "Piy",
+            "eng": "Refers to satisfy / full",
+            "phon": "Piy",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_pi",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_pel",
+                "dict_pakach"
+            ],
+            "ant_ids": [
+                "dict_rub"
+            ],
+            "topic_ids": [
+                "topic_food",
+                "topic_body"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Piy eng' yuto.",
+                    "eng": "There is satisfy / full over there."
+                },
+                {
+                    "kln": "Kigeero Piy amut.",
+                    "eng": "We saw satisfy / full yesterday."
+                },
+                {
+                    "kln": "Kagibun Piy missing.",
+                    "eng": "The satisfy / full was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_po",
+            "kln": "Po",
+            "eng": "Refers to of (variant)",
+            "phon": "Po",
+            "pos": "preposition",
+            "lvl": 1,
+            "root_id": "dict_bo",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_pel",
+                "dict_pakach"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Po eng' yuto.",
+                    "eng": "There is of (variant) over there."
+                },
+                {
+                    "kln": "Machei Po nguno.",
+                    "eng": "He wants of (variant) now."
+                },
+                {
+                    "kln": "Tos igoochech Po.",
+                    "eng": "Please give us the of (variant)."
+                }
+            ]
+        },
+        {
+            "id": "dict_poi",
+            "kln": "Poi",
+            "eng": "Refers to work (variant)",
+            "phon": "Poi",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_boisiet",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Poisiet",
+            "syn_ids": [
+                "dict_pel",
+                "dict_pakach"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_work"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Poi missing.",
+                    "eng": "The work (variant) was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Poi.",
+                    "eng": "Please give us the work (variant)."
+                },
+                {
+                    "kln": "Kigeero Poi amut.",
+                    "eng": "We saw work (variant) yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_pol",
+            "kln": "Pol",
+            "eng": "Refers to quarrel / noise",
+            "phon": "Pol",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_poi",
+                "dict_pel"
+            ],
+            "ant_ids": [
+                "dict_kaimet"
+            ],
+            "topic_ids": [
+                "topic_conflict"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Pol missing.",
+                    "eng": "The quarrel / noise was greatly needed."
+                },
+                {
+                    "kln": "Machei Pol nguno.",
+                    "eng": "He wants quarrel / noise now."
+                },
+                {
+                    "kln": "Miite Pol eng' yuto.",
+                    "eng": "There is quarrel / noise over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_polisi",
+            "kln": "Polisi",
+            "eng": "A term meaning police",
+            "phon": "Po-li-si",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Polisis",
+            "syn_ids": [
+                "dict_pendat",
+                "dict_pili"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_law"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Polisi eng' yuto.",
+                    "eng": "There is police over there."
+                },
+                {
+                    "kln": "Kigeero Polisi amut.",
+                    "eng": "We saw police yesterday."
+                },
+                {
+                    "kln": "Kagibun Polisi missing.",
+                    "eng": "The police was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_pon",
+            "kln": "Pon",
+            "eng": "Refers to bewitch (verb)",
+            "phon": "Pon",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": "dict_pan",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_poi",
+                "dict_pel"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_supernatural"
+            ],
+            "cult_id": "cult_witchcraft",
+            "ex": [
+                {
+                    "kln": "Kigeero Pon amut.",
+                    "eng": "We saw bewitch (verb) yesterday."
+                },
+                {
+                    "kln": "Machei Pon nguno.",
+                    "eng": "He wants bewitch (verb) now."
+                },
+                {
+                    "kln": "Tos igoochech Pon.",
+                    "eng": "Please give us the bewitch (verb)."
+                }
+            ]
+        },
+        {
+            "id": "dict_ponindet",
+            "kln": "Ponindet",
+            "eng": "Denotes witch / wizard",
+            "phon": "Po-nin-det",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": "dict_pon",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Ponik",
+            "syn_ids": [],
+            "ant_ids": [
+                "dict_lai"
+            ],
+            "topic_ids": [
+                "topic_supernatural"
+            ],
+            "cult_id": "cult_witchcraft",
+            "ex": [
+                {
+                    "kln": "Miite Ponindet eng' yuto.",
+                    "eng": "There is witch / wizard over there."
+                },
+                {
+                    "kln": "Kigeero Ponindet amut.",
+                    "eng": "We saw witch / wizard yesterday."
+                },
+                {
+                    "kln": "Tos igoochech Ponindet.",
+                    "eng": "Please give us the witch / wizard."
+                }
+            ]
+        },
+        {
+            "id": "dict_por",
+            "kln": "Por",
+            "eng": "Refers to body (variant)",
+            "phon": "Por",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": "dict_bor",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Porwet",
+            "syn_ids": [
+                "dict_poi",
+                "dict_pel"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_body"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Por missing.",
+                    "eng": "The body (variant) was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Por.",
+                    "eng": "Please give us the body (variant)."
+                },
+                {
+                    "kln": "Machei Por nguno.",
+                    "eng": "He wants body (variant) now."
+                }
+            ]
+        },
+        {
+            "id": "dict_poror",
+            "kln": "Poror",
+            "eng": "Refers to tribe / clan (variant)",
+            "phon": "Po-ror",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": "dict_boror",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Pororiet",
+            "syn_ids": [
+                "dict_poi",
+                "dict_pel"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_people",
+                "topic_culture"
+            ],
+            "cult_id": "cult_oret",
+            "ex": [
+                {
+                    "kln": "Miite Poror eng' yuto.",
+                    "eng": "There is tribe / clan (variant) over there."
+                },
+                {
+                    "kln": "Machei Poror nguno.",
+                    "eng": "He wants tribe / clan (variant) now."
+                },
+                {
+                    "kln": "Kigeero Poror amut.",
+                    "eng": "We saw tribe / clan (variant) yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_posta",
+            "kln": "Posta",
+            "eng": "Refers to post office",
+            "phon": "Pos-ta",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Postas",
+            "syn_ids": [
+                "dict_poi",
+                "dict_pel"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_places"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Posta nguno.",
+                    "eng": "He wants post office now."
+                },
+                {
+                    "kln": "Kigeero Posta amut.",
+                    "eng": "We saw post office yesterday."
+                },
+                {
+                    "kln": "Miite Posta eng' yuto.",
+                    "eng": "There is post office over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_pun",
+            "kln": "Pun",
+            "eng": "Refers to enemy (variant)",
+            "phon": "Pun",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": "dict_punyot",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Punik",
+            "syn_ids": [
+                "dict_poi",
+                "dict_posta"
+            ],
+            "ant_ids": [
+                "dict_chorwet"
+            ],
+            "topic_ids": [
+                "topic_conflict"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Pun eng' yuto.",
+                    "eng": "There is enemy (variant) over there."
+                },
+                {
+                    "kln": "Tos igoochech Pun.",
+                    "eng": "Please give us the enemy (variant)."
+                },
+                {
+                    "kln": "Kigeero Pun amut.",
+                    "eng": "We saw enemy (variant) yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_pur",
+            "kln": "Pur",
+            "eng": "Refers to rotten (variant)",
+            "phon": "Pur",
+            "pos": "adjective",
+            "lvl": 2,
+            "root_id": "dict_bur",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_poi",
+                "dict_posta"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_nature"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Pur amut.",
+                    "eng": "We saw rotten (variant) yesterday."
+                },
+                {
+                    "kln": "Tos igoochech Pur.",
+                    "eng": "Please give us the rotten (variant)."
+                },
+                {
+                    "kln": "Miite Pur eng' yuto.",
+                    "eng": "There is rotten (variant) over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_pus",
+            "kln": "Pus",
+            "eng": "Refers to flour (variant)",
+            "phon": "Pus",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": "dict_bus",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Pusik",
+            "syn_ids": [
+                "dict_poi",
+                "dict_posta"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_food"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Pus missing.",
+                    "eng": "The flour (variant) was greatly needed."
+                },
+                {
+                    "kln": "Machei Pus nguno.",
+                    "eng": "He wants flour (variant) now."
+                },
+                {
+                    "kln": "Tos igoochech Pus.",
+                    "eng": "Please give us the flour (variant)."
+                }
+            ]
+        },
+        {
+            "id": "dict_put",
+            "kln": "Put",
+            "eng": "Refers to fall (variant)",
+            "phon": "Put",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": "dict_but",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_poi",
+                "dict_posta"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Put missing.",
+                    "eng": "The fall (variant) was greatly needed."
+                },
+                {
+                    "kln": "Miite Put eng' yuto.",
+                    "eng": "There is fall (variant) over there."
+                },
+                {
+                    "kln": "Machei Put nguno.",
+                    "eng": "He wants fall (variant) now."
+                }
+            ]
+        },
+        {
+            "id": "dict_pwene",
+            "kln": "Pwene",
+            "eng": "Refers to breath / lungs",
+            "phon": "Pwe-ne",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": "dict_pwen",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Pwenesiek",
+            "syn_ids": [
+                "dict_poi",
+                "dict_posta"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_body"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Pwene eng' yuto.",
+                    "eng": "There is breath / lungs over there."
+                },
+                {
+                    "kln": "Kagibun Pwene missing.",
+                    "eng": "The breath / lungs was greatly needed."
+                },
+                {
+                    "kln": "Machei Pwene nguno.",
+                    "eng": "He wants breath / lungs now."
+                }
+            ]
+        },
+        {
+            "id": "dict_pwa",
+            "kln": "Pwa",
+            "eng": "Refers to come (variant)",
+            "phon": "Pwa",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_bwa",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_poi",
+                "dict_posta"
+            ],
+            "ant_ids": [
+                "dict_we"
+            ],
+            "topic_ids": [
+                "topic_movement"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Pwa nguno.",
+                    "eng": "He wants come (variant) now."
+                },
+                {
+                    "kln": "Kagibun Pwa missing.",
+                    "eng": "The come (variant) was greatly needed."
+                },
+                {
+                    "kln": "Kigeero Pwa amut.",
+                    "eng": "We saw come (variant) yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_pyat",
+            "kln": "Pyat",
+            "eng": "Refers to separate / different",
+            "phon": "Pyat",
+            "pos": "adjective",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_poi",
+                "dict_posta"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_math"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Pyat nguno.",
+                    "eng": "He wants separate / different now."
+                },
+                {
+                    "kln": "Kigeero Pyat amut.",
+                    "eng": "We saw separate / different yesterday."
+                },
+                {
+                    "kln": "Kagibun Pyat missing.",
+                    "eng": "The separate / different was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_pa",
+            "kln": "Pa",
+            "eng": "Refers to father (variant)",
+            "phon": "Pa",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": "dict_baa",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Painik",
+            "syn_ids": [
+                "dict_poi",
+                "dict_posta"
+            ],
+            "ant_ids": [
+                "dict_iyok"
+            ],
+            "topic_ids": [
+                "topic_family"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Pa.",
+                    "eng": "Please give us the father (variant)."
+                },
+                {
+                    "kln": "Miite Pa eng' yuto.",
+                    "eng": "There is father (variant) over there."
+                },
+                {
+                    "kln": "Kigeero Pa amut.",
+                    "eng": "We saw father (variant) yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_pag",
+            "kln": "Pag",
+            "eng": "A term meaning leave",
+            "phon": "Pag",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": "dict_pagach",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_pendat",
+                "dict_pili"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Pag missing.",
+                    "eng": "The leave was greatly needed."
+                },
+                {
+                    "kln": "Machei Pag nguno.",
+                    "eng": "He wants leave now."
+                },
+                {
+                    "kln": "Miite Pag eng' yuto.",
+                    "eng": "There is leave over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_pai",
+            "kln": "Pai",
+            "eng": "A term meaning feed",
+            "phon": "Pai",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_bai",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_pendat",
+                "dict_pili"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_food"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Pai amut.",
+                    "eng": "We saw feed yesterday."
+                },
+                {
+                    "kln": "Kagibun Pai missing.",
+                    "eng": "The feed was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Pai.",
+                    "eng": "Please give us the feed."
+                }
+            ]
+        },
+        {
+            "id": "dict_pak",
+            "kln": "Pak",
+            "eng": "A term meaning leave",
+            "phon": "Pak",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": "dict_pakach",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_pendat",
+                "dict_pili"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Pak missing.",
+                    "eng": "The leave was greatly needed."
+                },
+                {
+                    "kln": "Miite Pak eng' yuto.",
+                    "eng": "There is leave over there."
+                },
+                {
+                    "kln": "Kigeero Pak amut.",
+                    "eng": "We saw leave yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_parak",
+            "kln": "Parak",
+            "eng": "Refers to up / high / above",
+            "phon": "Pa-rak",
+            "pos": "adverb",
+            "lvl": 1,
+            "root_id": "dict_para",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_poi",
+                "dict_posta"
+            ],
+            "ant_ids": [
+                "dict_ngwony"
+            ],
+            "topic_ids": [
+                "topic_location"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Parak amut.",
+                    "eng": "We saw up / high / above yesterday."
+                },
+                {
+                    "kln": "Miite Parak eng' yuto.",
+                    "eng": "There is up / high / above over there."
+                },
+                {
+                    "kln": "Tos igoochech Parak.",
+                    "eng": "Please give us the up / high / above."
+                }
+            ]
+        },
+        {
+            "id": "dict_pay",
+            "kln": "Pay",
+            "eng": "Refers to feed (variant)",
+            "phon": "Pay",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": "dict_bai",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_poi",
+                "dict_posta"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_food"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Pay.",
+                    "eng": "Please give us the feed (variant)."
+                },
+                {
+                    "kln": "Kagibun Pay missing.",
+                    "eng": "The feed (variant) was greatly needed."
+                },
+                {
+                    "kln": "Miite Pay eng' yuto.",
+                    "eng": "There is feed (variant) over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_pen",
+            "kln": "Pen",
+            "eng": "Refers to press / squeeze (variant)",
+            "phon": "Pen",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": "dict_iny",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_poi",
+                "dict_posta"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Pen nguno.",
+                    "eng": "He wants press / squeeze (variant) now."
+                },
+                {
+                    "kln": "Kigeero Pen amut.",
+                    "eng": "We saw press / squeeze (variant) yesterday."
+                },
+                {
+                    "kln": "Kagibun Pen missing.",
+                    "eng": "The press / squeeze (variant) was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_per",
+            "kln": "Per",
+            "eng": "Refers to red (variant)",
+            "phon": "Per",
+            "pos": "adjective",
+            "lvl": 2,
+            "root_id": "dict_birir",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_poi",
+                "dict_posta"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_colors"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Per.",
+                    "eng": "Please give us the red (variant)."
+                },
+                {
+                    "kln": "Machei Per nguno.",
+                    "eng": "He wants red (variant) now."
+                },
+                {
+                    "kln": "Kagibun Per missing.",
+                    "eng": "The red (variant) was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_pes",
+            "kln": "Pes",
+            "eng": "Refers to money (loan)",
+            "phon": "Pes",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Pesas",
+            "syn_ids": [
+                "dict_poi",
+                "dict_posta"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_commerce"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Pes missing.",
+                    "eng": "The money (loan) was greatly needed."
+                },
+                {
+                    "kln": "Machei Pes nguno.",
+                    "eng": "He wants money (loan) now."
+                },
+                {
+                    "kln": "Tos igoochech Pes.",
+                    "eng": "Please give us the money (loan)."
+                }
+            ]
+        },
+        {
+            "id": "dict_pich",
+            "kln": "Pich",
+            "eng": "Refers to people (variant)",
+            "phon": "Pich",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": "dict_biik",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Pich",
+            "syn_ids": [
+                "dict_poi",
+                "dict_posta"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_people"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Pich amut.",
+                    "eng": "We saw people (variant) yesterday."
+                },
+                {
+                    "kln": "Kagibun Pich missing.",
+                    "eng": "The people (variant) was greatly needed."
+                },
+                {
+                    "kln": "Miite Pich eng' yuto.",
+                    "eng": "There is people (variant) over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_pik_v2",
+            "kln": "Pik",
+            "eng": "Denotes people (variant)",
+            "phon": "Pik",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": "dict_bik",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Pik",
+            "syn_ids": [
+                "dict_pich"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_people"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Pik nguno.",
+                    "eng": "He wants people (variant) now."
+                },
+                {
+                    "kln": "Tos igoochech Pik.",
+                    "eng": "Please give us the people (variant)."
+                },
+                {
+                    "kln": "Miite Pik eng' yuto.",
+                    "eng": "There is people (variant) over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_pis",
+            "kln": "Pis",
+            "eng": "A term meaning sprinkle",
+            "phon": "Pis",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": "dict_bis",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_pendat",
+                "dict_pili"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Pis eng' yuto.",
+                    "eng": "There is sprinkle over there."
+                },
+                {
+                    "kln": "Machei Pis nguno.",
+                    "eng": "He wants sprinkle now."
+                },
+                {
+                    "kln": "Kigeero Pis amut.",
+                    "eng": "We saw sprinkle yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_pos",
+            "kln": "Pos",
+            "eng": "Refers to flour (variant)",
+            "phon": "Pos",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": "dict_pus",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Posik",
+            "syn_ids": [
+                "dict_poi",
+                "dict_posta"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_food"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Pos amut.",
+                    "eng": "We saw flour (variant) yesterday."
+                },
+                {
+                    "kln": "Kagibun Pos missing.",
+                    "eng": "The flour (variant) was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Pos.",
+                    "eng": "Please give us the flour (variant)."
+                }
+            ]
+        },
+        {
+            "id": "dict_pot",
+            "kln": "Pot",
+            "eng": "Refers to lost (variant)",
+            "phon": "Pot",
+            "pos": "adjective",
+            "lvl": 2,
+            "root_id": "dict_bet",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_poi",
+                "dict_posta"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Pot amut.",
+                    "eng": "We saw lost (variant) yesterday."
+                },
+                {
+                    "kln": "Kagibun Pot missing.",
+                    "eng": "The lost (variant) was greatly needed."
+                },
+                {
+                    "kln": "Machei Pot nguno.",
+                    "eng": "He wants lost (variant) now."
+                }
+            ]
+        },
+        {
+            "id": "dict_pwen",
+            "kln": "Pwen",
+            "eng": "A term meaning breath",
+            "phon": "Pwen",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": "dict_pwene",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Pwenik",
+            "syn_ids": [
+                "dict_pendat",
+                "dict_pili"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_body"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Pwen.",
+                    "eng": "Please give us the breath."
+                },
+                {
+                    "kln": "Kigeero Pwen amut.",
+                    "eng": "We saw breath yesterday."
+                },
+                {
+                    "kln": "Kagibun Pwen missing.",
+                    "eng": "The breath was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_pye",
+            "kln": "Pye",
+            "eng": "Refers to satisfied (human)",
+            "phon": "Pye",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_piy",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_poi",
+                "dict_posta"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_food"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Pye eng' yuto.",
+                    "eng": "There is satisfied (human) over there."
+                },
+                {
+                    "kln": "Machei Pye nguno.",
+                    "eng": "He wants satisfied (human) now."
+                },
+                {
+                    "kln": "Kagibun Pye missing.",
+                    "eng": "The satisfied (human) was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_pyo",
+            "kln": "Pyo",
+            "eng": "A term meaning old",
+            "phon": "Pyo",
+            "pos": "adjective",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_pendat",
+                "dict_pili"
+            ],
+            "ant_ids": [
+                "dict_leel"
+            ],
+            "topic_ids": [
+                "topic_nature"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Pyo amut.",
+                    "eng": "We saw old yesterday."
+                },
+                {
+                    "kln": "Machei Pyo nguno.",
+                    "eng": "He wants old now."
+                },
+                {
+                    "kln": "Miite Pyo eng' yuto.",
+                    "eng": "There is old over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_pyong",
+            "kln": "Pyong",
+            "eng": "Refers to wet (variant)",
+            "phon": "Pyong",
+            "pos": "adjective",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_poi",
+                "dict_posta"
+            ],
+            "ant_ids": [
+                "dict_yam"
+            ],
+            "topic_ids": [
+                "topic_nature"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Pyong missing.",
+                    "eng": "The wet (variant) was greatly needed."
+                },
+                {
+                    "kln": "Miite Pyong eng' yuto.",
+                    "eng": "There is wet (variant) over there."
+                },
+                {
+                    "kln": "Kigeero Pyong amut.",
+                    "eng": "We saw wet (variant) yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_pyot",
+            "kln": "Pyot",
+            "eng": "Refers to sweat (noun)",
+            "phon": "Pyot",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Pyot",
+            "syn_ids": [
+                "dict_poi",
+                "dict_posta"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_body"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Pyot missing.",
+                    "eng": "The sweat (noun) was greatly needed."
+                },
+                {
+                    "kln": "Kigeero Pyot amut.",
+                    "eng": "We saw sweat (noun) yesterday."
+                },
+                {
+                    "kln": "Tos igoochech Pyot.",
+                    "eng": "Please give us the sweat (noun)."
+                }
+            ]
+        },
+        {
+            "id": "dict_pyu",
+            "kln": "Pyu",
+            "eng": "Refers to hard / difficult",
+            "phon": "Pyu",
+            "pos": "adjective",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_poi",
+                "dict_posta"
+            ],
+            "ant_ids": [
+                "dict_tangus"
+            ],
+            "topic_ids": [
+                "topic_nature"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Pyu nguno.",
+                    "eng": "He wants hard / difficult now."
+                },
+                {
+                    "kln": "Kigeero Pyu amut.",
+                    "eng": "We saw hard / difficult yesterday."
+                },
+                {
+                    "kln": "Tos igoochech Pyu.",
+                    "eng": "Please give us the hard / difficult."
+                }
+            ]
+        },
+        {
+            "id": "dict_pyuk",
+            "kln": "Pyuk",
+            "eng": "A term meaning escape",
+            "phon": "Pyuk",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_pendat",
+                "dict_pili"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Pyuk missing.",
+                    "eng": "The escape was greatly needed."
+                },
+                {
+                    "kln": "Kigeero Pyuk amut.",
+                    "eng": "We saw escape yesterday."
+                },
+                {
+                    "kln": "Tos igoochech Pyuk.",
+                    "eng": "Please give us the escape."
+                }
+            ]
+        },
+        {
+            "id": "dict_pyun",
+            "kln": "Pyun",
+            "eng": "A term meaning enemy",
+            "phon": "Pyun",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": "dict_punyot",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Pyunik",
+            "syn_ids": [
+                "dict_pendat",
+                "dict_pili"
+            ],
+            "ant_ids": [
+                "dict_chorwet"
+            ],
+            "topic_ids": [
+                "topic_people",
+                "topic_conflict"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Pyun missing.",
+                    "eng": "The enemy was greatly needed."
+                },
+                {
+                    "kln": "Machei Pyun nguno.",
+                    "eng": "He wants enemy now."
+                },
+                {
+                    "kln": "Miite Pyun eng' yuto.",
+                    "eng": "There is enemy over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_pyut",
+            "kln": "Pyut",
+            "eng": "A term meaning clean",
+            "phon": "Pyut",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_pendat",
+                "dict_pili"
+            ],
+            "ant_ids": [
+                "dict_sim"
+            ],
+            "topic_ids": [
+                "topic_hygiene"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Pyut amut.",
+                    "eng": "We saw clean yesterday."
+                },
+                {
+                    "kln": "Tos igoochech Pyut.",
+                    "eng": "Please give us the clean."
+                },
+                {
+                    "kln": "Miite Pyut eng' yuto.",
+                    "eng": "There is clean over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_pyuu",
+            "kln": "Pyuu",
+            "eng": "A term meaning smoke",
+            "phon": "Pyuu",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": "dict_iiyet",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Pyuusik",
+            "syn_ids": [
+                "dict_pendat",
+                "dict_pili"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_fire"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Pyuu missing.",
+                    "eng": "The smoke was greatly needed."
+                },
+                {
+                    "kln": "Machei Pyuu nguno.",
+                    "eng": "He wants smoke now."
+                },
+                {
+                    "kln": "Miite Pyuu eng' yuto.",
+                    "eng": "There is smoke over there."
+                }
+            ]
+        }
+    ]
+}

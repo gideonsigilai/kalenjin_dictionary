@@ -1,0 +1,1298 @@
+{
+    "module_id": "core_dictionary_v1",
+    "version": 1.2,
+    "total_words": 39,
+    "entries": [
+        {
+            "id": "dict_echek",
+            "kln": "Echek",
+            "eng": "We / Us",
+            "phon": "Eh-chek",
+            "pos": "pronoun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [
+                "dict_o"
+            ],
+            "topic_ids": [
+                "topic_people"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kibendi echek.",
+                    "eng": "We are going."
+                },
+                {
+                    "kln": "Bo echek.",
+                    "eng": "It belongs to us / It is ours."
+                },
+                {
+                    "kln": "Echek ko Kalenjin.",
+                    "eng": "We are Kalenjins."
+                }
+            ]
+        },
+        {
+            "id": "dict_echon",
+            "kln": "Echon",
+            "eng": "Wild Animals",
+            "phon": "Eh-chon",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": "Echon",
+            "syn_ids": [
+                "dict_tiondo"
+            ],
+            "ant_ids": [
+                "dict_tuga"
+            ],
+            "topic_ids": [
+                "topic_animals",
+                "topic_wildlife"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Keer echon.",
+                    "eng": "Look at the wild animals."
+                },
+                {
+                    "kln": "Echon ab timin.",
+                    "eng": "Animals of the forest."
+                },
+                {
+                    "kln": "Mwe echon.",
+                    "eng": "Run from the wild animals."
+                }
+            ]
+        },
+        {
+            "id": "dict_ee",
+            "kln": "Ee",
+            "eng": "Yes",
+            "phon": "Eh-eh",
+            "pos": "interjection",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [
+                "dict_achicha"
+            ],
+            "topic_ids": [
+                "topic_common_phrases"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Ee, achame.",
+                    "eng": "Yes, I agree."
+                },
+                {
+                    "kln": "Kamwa ale ee.",
+                    "eng": "He said yes."
+                }
+            ]
+        },
+        {
+            "id": "dict_egu",
+            "kln": "Egu",
+            "eng": "To become",
+            "phon": "Eh-gu",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Egu chito ne myee.",
+                    "eng": "Become a good person."
+                },
+                {
+                    "kln": "Kaegu boiyot.",
+                    "eng": "He has become an elder."
+                },
+                {
+                    "kln": "Mache egu daktari.",
+                    "eng": "He wants to become a doctor."
+                }
+            ]
+        },
+        {
+            "id": "dict_einik",
+            "kln": "Einik",
+            "eng": "Oxen (Plural of Eito)",
+            "phon": "Ay-nik",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": "dict_eito",
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_animals",
+                "topic_farm"
+            ],
+            "cult_id": "cult_cattle",
+            "ex": [
+                {
+                    "kln": "Einik che chang.",
+                    "eng": "Many oxen."
+                },
+                {
+                    "kln": "Yai baisio ak einik.",
+                    "eng": "Work with the oxen (ploughing)."
+                }
+            ]
+        },
+        {
+            "id": "dict_eito",
+            "kln": "Eito",
+            "eng": "Ox / Bull",
+            "phon": "Ay-to",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": "Einik",
+            "syn_ids": [
+                "dict_kirkit"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_animals",
+                "topic_farm"
+            ],
+            "cult_id": "cult_cattle",
+            "ex": [
+                {
+                    "kln": "Bo eito.",
+                    "eng": "It belongs to the ox."
+                },
+                {
+                    "kln": "Eito ne oo.",
+                    "eng": "A big ox."
+                },
+                {
+                    "kln": "Rip eito.",
+                    "eng": "Watch over the ox."
+                }
+            ]
+        },
+        {
+            "id": "dict_ekwang",
+            "kln": "Ekwang'",
+            "eng": "Different",
+            "phon": "Eh-kwang",
+            "pos": "adjective",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [
+                "dict_ker"
+            ],
+            "topic_ids": [
+                "topic_descriptors"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "U ekwang'.",
+                    "eng": "It looks different."
+                },
+                {
+                    "kln": "Tinye ng'ala che ekwang'.",
+                    "eng": "He has different words/ideas."
+                }
+            ]
+        },
+        {
+            "id": "dict_em",
+            "kln": "Em",
+            "eng": "Thigh",
+            "phon": "Em",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": "Emwet",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_body"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Name em.",
+                    "eng": "My thigh hurts."
+                },
+                {
+                    "kln": "Em ab teta.",
+                    "eng": "Thigh of a cow (Beef cut)."
+                }
+            ]
+        },
+        {
+            "id": "dict_emanet",
+            "kln": "Emanet",
+            "eng": "Gourd (Specific type)",
+            "phon": "Eh-ma-net",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_sotet"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_household"
+            ],
+            "cult_id": "cult_mursik",
+            "ex": [
+                {
+                    "kln": "Rat emanet.",
+                    "eng": "Tie the gourd."
+                },
+                {
+                    "kln": "Emanet ab chego.",
+                    "eng": "Milk gourd."
+                }
+            ]
+        },
+        {
+            "id": "dict_emestet",
+            "kln": "Emestet",
+            "eng": "District / Region",
+            "phon": "Eh-mes-tet",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": "dict_emet",
+            "dialects": [
+                "General"
+            ],
+            "plural": "Emosuek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_places",
+                "topic_politics"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Emestet nyo.",
+                    "eng": "Our district."
+                }
+            ]
+        },
+        {
+            "id": "dict_emet",
+            "kln": "Emet",
+            "eng": "Country / Land / Nation",
+            "phon": "Eh-met",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": "Emok",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_places"
+            ],
+            "cult_id": "cult_land",
+            "ex": [
+                {
+                    "kln": "Emetab Kalenjin.",
+                    "eng": "The land of the Kalenjin."
+                },
+                {
+                    "kln": "Cham emet ngung.",
+                    "eng": "Love your country."
+                },
+                {
+                    "kln": "Kwo emet age.",
+                    "eng": "He went to another country."
+                }
+            ]
+        },
+        {
+            "id": "dict_emi",
+            "kln": "Emi",
+            "eng": "To be present / Here",
+            "phon": "Eh-mi",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_mi"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Emi kaimet.",
+                    "eng": "There is a problem."
+                },
+                {
+                    "kln": "Emi chi?",
+                    "eng": "Is there anyone?"
+                },
+                {
+                    "kln": "Emi kimyet.",
+                    "eng": "There is food."
+                }
+            ]
+        },
+        {
+            "id": "dict_emok",
+            "kln": "Emok",
+            "eng": "Countries (Plural)",
+            "phon": "Eh-mok",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": "dict_emet",
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_places"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Emok che chang.",
+                    "eng": "Many countries."
+                },
+                {
+                    "kln": "Rip emok.",
+                    "eng": "Protect the countries."
+                }
+            ]
+        },
+        {
+            "id": "dict_en",
+            "kln": "En",
+            "eng": "In / At (Location)",
+            "phon": "En",
+            "pos": "preposition",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar",
+                "topic_location"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Mi en kainet.",
+                    "eng": "It is in the house."
+                },
+                {
+                    "kln": "Tebye en yu.",
+                    "eng": "Sit at this place."
+                },
+                {
+                    "kln": "Kigoito en Nairobi.",
+                    "eng": "He came from (at) Nairobi."
+                }
+            ]
+        },
+        {
+            "id": "dict_ene",
+            "kln": "Ene",
+            "eng": "Place / The place",
+            "phon": "Eh-neh",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ole",
+                "dict_ko"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_places",
+                "topic_direction"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Ene ye.",
+                    "eng": "This place."
+                },
+                {
+                    "kln": "Ene ne myee.",
+                    "eng": "A good place."
+                },
+                {
+                    "kln": "Ene nyo.",
+                    "eng": "Our place."
+                }
+            ]
+        },
+        {
+            "id": "dict_enek",
+            "kln": "Enek",
+            "eng": "Hands / Arms (Plural)",
+            "phon": "Eh-nek",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": "dict_eut",
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_body"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Un enek.",
+                    "eng": "Wash your hands."
+                },
+                {
+                    "kln": "Enek che tilyil.",
+                    "eng": "Clean hands."
+                }
+            ]
+        },
+        {
+            "id": "dict_eng",
+            "kln": "Eng'",
+            "eng": "With / From / And (Instrument/Association)",
+            "phon": "Eng",
+            "pos": "preposition",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ak"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Murenet eng' lakwet.",
+                    "eng": "The man and (with) the child."
+                },
+                {
+                    "kln": "Kiwe eng' gari.",
+                    "eng": "He went by (with) car."
+                },
+                {
+                    "kln": "Eng' kaa.",
+                    "eng": "From home."
+                }
+            ]
+        },
+        {
+            "id": "dict_engo",
+            "kln": "Eng'o",
+            "eng": "Who?",
+            "phon": "Eng-o",
+            "pos": "pronoun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ngo"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_questions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Eng'o ng'o?",
+                    "eng": "Who is it?"
+                },
+                {
+                    "kln": "Eng'o inye?",
+                    "eng": "Who are you?"
+                },
+                {
+                    "kln": "Bo eng'o?",
+                    "eng": "Whose is it?"
+                }
+            ]
+        },
+        {
+            "id": "dict_enguni",
+            "kln": "Eng'uni",
+            "eng": "Now",
+            "phon": "Eng-u-ni",
+            "pos": "adverb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_time"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Bwa eng'uni.",
+                    "eng": "Come now."
+                },
+                {
+                    "kln": "Ma eng'uni.",
+                    "eng": "Not now."
+                }
+            ]
+        },
+        {
+            "id": "dict_ete",
+            "kln": "Ete",
+            "eng": "Wait",
+            "phon": "Eh-teh",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_kany"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Ete kura.",
+                    "eng": "Wait a while."
+                },
+                {
+                    "kln": "Ete any.",
+                    "eng": "Wait then."
+                },
+                {
+                    "kln": "Kaete.",
+                    "eng": "I waited."
+                }
+            ]
+        },
+        {
+            "id": "dict_etyo",
+            "kln": "Etyo",
+            "eng": "Only / Just / Finished",
+            "phon": "Et-yo",
+            "pos": "adverb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_kityo"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_common_phrases"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Etyo.",
+                    "eng": "That is all / It is finished."
+                },
+                {
+                    "kln": "Akenge etyo.",
+                    "eng": "Just one / One only."
+                },
+                {
+                    "kln": "Kaage etyo.",
+                    "eng": "I am finished (I have nothing else)."
+                }
+            ]
+        },
+        {
+            "id": "dict_eu",
+            "kln": "Eu",
+            "eng": "To resemble / Look like",
+            "phon": "Eh-wu",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_u"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_descriptors"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Eu baa.",
+                    "eng": "He looks like his father."
+                },
+                {
+                    "kln": "Eu nee?",
+                    "eng": "What does it look like?"
+                }
+            ]
+        },
+        {
+            "id": "dict_eus",
+            "kln": "Eus",
+            "eng": "To hiss / To whistle",
+            "phon": "Eh-wus",
+            "pos": "verb",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_sounds"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Eusi tienda.",
+                    "eng": "The snake is hissing."
+                }
+            ]
+        },
+        {
+            "id": "dict_eut",
+            "kln": "Eut",
+            "eng": "Hand / Arm",
+            "phon": "Eh-woot",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": "Enek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_body"
+            ],
+            "cult_id": "cult_handshake_01",
+            "ex": [
+                {
+                    "kln": "Nam eundo.",
+                    "eng": "Hold the hand."
+                },
+                {
+                    "kln": "Name eut.",
+                    "eng": "My hand hurts."
+                },
+                {
+                    "kln": "Kone eundo.",
+                    "eng": "Give me a hand (Help me / Shake my hand)."
+                }
+            ]
+        },
+        {
+            "id": "dict_ewo",
+            "kln": "Ewo",
+            "eng": "Went (He/She went)",
+            "phon": "Eh-wo",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": "dict_wo",
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_kwo"
+            ],
+            "ant_ids": [
+                "dict_nyo"
+            ],
+            "topic_ids": [
+                "topic_actions",
+                "topic_movement"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Ewo kaimet.",
+                    "eng": "He went to the house."
+                },
+                {
+                    "kln": "Ewo igo?",
+                    "eng": "Where did he go?"
+                },
+                {
+                    "kln": "Kiewo.",
+                    "eng": "We went."
+                }
+            ]
+        },
+        {
+            "id": "dict_emyoom",
+            "kln": "Em. Yoom\u0113",
+            "eng": "A term meaning assemble",
+            "phon": "Em. Yoom\u0113",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Em.",
+                    "eng": "Please give us the assemble."
+                },
+                {
+                    "kln": "Kigeero Em amut.",
+                    "eng": "We saw assemble yesterday."
+                },
+                {
+                    "kln": "Miite Em eng' yuto.",
+                    "eng": "There is assemble over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_engnaaybo",
+            "kln": "Eng'. Naa. Y\u0113bo",
+            "eng": "A term meaning at",
+            "phon": "Eng'. Naa. Y\u0113bo",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": "dict_eng",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_emyoom"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Eng'.",
+                    "eng": "Please give us the at."
+                },
+                {
+                    "kln": "Miite Eng' eng' yuto.",
+                    "eng": "There is at over there."
+                },
+                {
+                    "kln": "Kagibun Eng' missing.",
+                    "eng": "The at was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ekkuykuyuu",
+            "kln": "Ek. Ku. Y\u0113ku. Yuu",
+            "eng": "A term meaning be",
+            "phon": "Ek. Ku. Y\u0113ku. Yuu",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_emyoom",
+                "dict_engnaaybo"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Ek nguno.",
+                    "eng": "He wants be now."
+                },
+                {
+                    "kln": "Tos igoochech Ek.",
+                    "eng": "Please give us the be."
+                },
+                {
+                    "kln": "Miite Ek eng' yuto.",
+                    "eng": "There is be over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_ekekuukwek",
+            "kln": "Ek. Ekuu. Kwek",
+            "eng": "Describes become",
+            "phon": "Ek. Ekuu. Kwek",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Ek missing.",
+                    "eng": "The become was greatly needed."
+                },
+                {
+                    "kln": "Kigeero Ek amut.",
+                    "eng": "We saw become yesterday."
+                },
+                {
+                    "kln": "Miite Ek eng' yuto.",
+                    "eng": "There is become over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_etmbur",
+            "kln": "E\u0113t. Mbur",
+            "eng": "Refers to become big",
+            "phon": "E\u0113t. Mbur",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_egu"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech E\u0113t.",
+                    "eng": "Please give us the become big."
+                },
+                {
+                    "kln": "Miite E\u0113t eng' yuto.",
+                    "eng": "There is become big over there."
+                },
+                {
+                    "kln": "Kagibun E\u0113t missing.",
+                    "eng": "The become big was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ech",
+            "kln": "Ech",
+            "eng": "Refers to beg persistently",
+            "phon": "Ech",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_etmbur"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ech eng' yuto.",
+                    "eng": "There is beg persistently over there."
+                },
+                {
+                    "kln": "Kagibun Ech missing.",
+                    "eng": "The beg persistently was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Ech.",
+                    "eng": "Please give us the beg persistently."
+                }
+            ]
+        },
+        {
+            "id": "dict_echeenwwych",
+            "kln": "Echeen. W\u014d\u014d. W\u014d\u014dy\u0113ch",
+            "eng": "A term meaning big",
+            "phon": "Echeen. W\u014d\u014d. W\u014d\u014dy\u0113ch",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ekkuykuyuu",
+                "dict_emyoom"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Echeen.",
+                    "eng": "Please give us the big."
+                },
+                {
+                    "kln": "Kagibun Echeen missing.",
+                    "eng": "The big was greatly needed."
+                },
+                {
+                    "kln": "Miite Echeen eng' yuto.",
+                    "eng": "There is big over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_etyakibsiirrrkttetiimt",
+            "kln": "E\u0113tya. Kibsiir\u0101. R\u014d\u014dr\u014d\u014dk\u0113\u0113t. T\u0113etiim\u0113\u0113t",
+            "eng": "A term meaning bridge",
+            "phon": "E\u0113tya. Kibsiir\u0101. R\u014d\u014dr\u014d\u014dk\u0113\u0113t. T\u0113etiim\u0113\u0113t",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_echeenwwych",
+                "dict_ekkuykuyuu"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun E\u0113tya missing.",
+                    "eng": "The bridge was greatly needed."
+                },
+                {
+                    "kln": "Machei E\u0113tya nguno.",
+                    "eng": "He wants bridge now."
+                },
+                {
+                    "kln": "Kigeero E\u0113tya amut.",
+                    "eng": "We saw bridge yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_eetyoosyaeetyoosyekrrkiisykrrksyk",
+            "kln": "Eetyoosya. Eetyoosyek. R\u014d\u014dr\u014d\u014dkiisy\u0113k. R\u014d\u014dr\u014d\u014dk\u014d\u014dsy\u0113k",
+            "eng": "A term meaning bridges",
+            "phon": "Eetyoosya. Eetyoosyek. R\u014d\u014dr\u014d\u014dkiisy\u0113k. R\u014d\u014dr\u014d\u014dk\u014d\u014dsy\u0113k",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": "dict_etyo",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_etyakibsiirrrkttetiimt",
+                "dict_emyoom"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Eetyoosya nguno.",
+                    "eng": "He wants bridges now."
+                },
+                {
+                    "kln": "Kagibun Eetyoosya missing.",
+                    "eng": "The bridges was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Eetyoosya.",
+                    "eng": "Please give us the bridges."
+                }
+            ]
+        },
+        {
+            "id": "dict_etysya",
+            "kln": "E\u0113ty\u014d\u014dsya",
+            "eng": "Bridges (also known as arches)",
+            "phon": "E\u0113ty\u014d\u014dsya",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero E\u0113ty\u014d\u014dsya amut.",
+                    "eng": "We saw bridges yesterday."
+                },
+                {
+                    "kln": "Tos igoochech E\u0113ty\u014d\u014dsya.",
+                    "eng": "Please give us the bridges."
+                },
+                {
+                    "kln": "Machei E\u0113ty\u014d\u014dsya nguno.",
+                    "eng": "He wants bridges now."
+                }
+            ]
+        },
+        {
+            "id": "dict_eelayyaat",
+            "kln": "Eelayyaat",
+            "eng": "A term meaning cent",
+            "phon": "Eelayyaat",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": "dict_eelayyaa",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_etyakibsiirrrkttetiimt",
+                "dict_emyoom"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Eelayyaat nguno.",
+                    "eng": "He wants cent now."
+                },
+                {
+                    "kln": "Miite Eelayyaat eng' yuto.",
+                    "eng": "There is cent over there."
+                },
+                {
+                    "kln": "Kagibun Eelayyaat missing.",
+                    "eng": "The cent was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ekuwalo",
+            "kln": "Eku. Walo",
+            "eng": "A term meaning change",
+            "phon": "Eku. Walo",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_etyakibsiirrrkttetiimt",
+                "dict_emyoom"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Eku missing.",
+                    "eng": "The change was greatly needed."
+                },
+                {
+                    "kln": "Machei Eku nguno.",
+                    "eng": "He wants change now."
+                },
+                {
+                    "kln": "Kigeero Eku amut.",
+                    "eng": "We saw change yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_ebton",
+            "kln": "Eb. Ton",
+            "eng": "A term meaning chop",
+            "phon": "Eb. Ton",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_etyakibsiirrrkttetiimt",
+                "dict_emyoom"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Eb missing.",
+                    "eng": "The chop was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Eb.",
+                    "eng": "Please give us the chop."
+                },
+                {
+                    "kln": "Machei Eb nguno.",
+                    "eng": "He wants chop now."
+                }
+            ]
+        },
+        {
+            "id": "dict_eelayyaa",
+            "kln": "Eelayyaa",
+            "eng": "A term meaning coin",
+            "phon": "Eelayyaa",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_etyakibsiirrrkttetiimt",
+                "dict_emyoom"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Eelayyaa amut.",
+                    "eng": "We saw coin yesterday."
+                },
+                {
+                    "kln": "Miite Eelayyaa eng' yuto.",
+                    "eng": "There is coin over there."
+                },
+                {
+                    "kln": "Kagibun Eelayyaa missing.",
+                    "eng": "The coin was greatly needed."
+                }
+            ]
+        }
+    ]
+}

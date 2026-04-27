@@ -1,0 +1,814 @@
+{
+    "topics": [
+        {
+            "id": "topic_action",
+            "title": "Action",
+            "description": "Words related to doing, making, and performing actions. Includes verbs of activity, creation, and execution. Essential for expressing what people do in daily life, from simple tasks to complex activities."
+        },
+        {
+            "id": "topic_actions",
+            "title": "Actions",
+            "description": "General action words and verbs describing various activities and behaviors. Encompasses physical movements, mental activities, and social interactions that form the basis of communication about human activity."
+        },
+        {
+            "id": "topic_age",
+            "title": "Age",
+            "description": "Words related to age, aging, and life stages. Includes terms for youth, adulthood, elderhood, and the passage of time through life. In Kalenjin culture, age grades and generational stages hold significant social importance."
+        },
+        {
+            "id": "topic_agreement",
+            "title": "Agreement",
+            "description": "Words related to agreeing, consenting, and approval. Includes expressions of consensus, acceptance, and mutual understanding. Important in community decision-making and social harmony, particularly in Kokwet (village council) settings."
+        },
+        {
+            "id": "topic_agriculture",
+            "title": "Agriculture",
+            "description": "Words related to farming, cultivation, and agricultural practices. Covers planting, harvesting, crop management, and farm work. Agriculture is fundamental to Kalenjin life, with the Imbaret (farm) being central to family sustenance and identity."
+        },
+        {
+            "id": "topic_analysis",
+            "title": "Analysis",
+            "description": "Words related to examining, analyzing, and critical thinking. Includes terms for investigation, evaluation, reasoning, and logical assessment. Used in problem-solving, decision-making, and understanding complex situations."
+        },
+        {
+            "id": "topic_animals",
+            "title": "Animals",
+            "description": "Words related to animals, livestock, and wildlife. Encompasses domestic animals like Tuga (cattle), Chepkut (goats), and wild animals. Animals hold deep cultural significance in Kalenjin society, representing wealth, totems, and spiritual connections."
+        },
+        {
+            "id": "topic_arts",
+            "title": "Arts",
+            "description": "Words related to artistic expression, crafts, and creativity. Includes traditional crafts, decorative arts, music, dance, and creative activities. Kalenjin artistic traditions include beadwork, pottery, and ceremonial decorations."
+        },
+        {
+            "id": "topic_astronomy",
+            "title": "Astronomy",
+            "description": "Words related to celestial bodies, stars, and the sky. Includes terms for the sun (Asis), moon, stars, and heavenly phenomena. Traditional Kalenjin cosmology viewed celestial bodies as having spiritual significance and used them for timekeeping."
+        },
+        {
+            "id": "topic_bad_manners",
+            "title": "Bad Manners",
+            "description": "Words related to impolite behavior and rudeness. Describes disrespectful actions, improper conduct, and violations of social etiquette. Kalenjin culture places high value on respect, especially toward elders and community members."
+        },
+        {
+            "id": "topic_birds",
+            "title": "Birds",
+            "description": "Words related to birds and avian species. Includes domestic fowl, wild birds, and their behaviors. Birds feature in Kalenjin folklore, omens, and traditional practices, with certain species holding symbolic meanings."
+        },
+        {
+            "id": "topic_body",
+            "title": "Body",
+            "description": "Words related to body parts and physical anatomy. Covers external and internal body parts, physical features, and bodily functions. Essential vocabulary for health discussions, descriptions, and understanding physical well-being."
+        },
+        {
+            "id": "topic_building",
+            "title": "Building",
+            "description": "Words related to construction and building structures. Includes terms for traditional houses (Kaa), modern buildings, construction materials, and building techniques. Reflects the evolution from traditional mud-and-thatch homes to modern architecture."
+        },
+        {
+            "id": "topic_business",
+            "title": "Business",
+            "description": "Words related to commerce, trade, and business activities. Encompasses entrepreneurship, market transactions, business operations, and economic activities. Reflects both traditional trade practices and modern business concepts."
+        },
+        {
+            "id": "topic_calendar",
+            "title": "Calendar",
+            "description": "Words related to dates, months, and calendar systems. Includes modern calendar terms and traditional time-reckoning methods. Kalenjin traditionally marked time by seasons, cattle movements, and significant events rather than fixed calendars."
+        },
+        {
+            "id": "topic_celebration",
+            "title": "Celebration",
+            "description": "Words related to festivities, ceremonies, and celebrations. Includes traditional ceremonies like Tumdo (initiation), weddings (Ratet), and communal gatherings. Celebrations are central to Kalenjin social life, marking important life transitions and community events."
+        },
+        {
+            "id": "topic_chores",
+            "title": "Chores",
+            "description": "Words related to household tasks and daily duties. Covers routine work like fetching water, herding cattle, collecting firewood, and maintaining the homestead. Daily chores are often divided by age and gender in traditional settings."
+        },
+        {
+            "id": "topic_cleaning",
+            "title": "Cleaning",
+            "description": "Words related to cleaning, washing, and hygiene maintenance. Includes terms for sweeping, washing clothes, bathing, and maintaining cleanliness. Cleanliness is valued in Kalenjin culture, with specific practices for personal and household hygiene."
+        },
+        {
+            "id": "topic_clothing",
+            "title": "Clothing",
+            "description": "Words related to garments, attire, and dress. Encompasses traditional wear like the Sambut (fur cloak) and modern clothing. Reflects the transition from animal-skin garments to contemporary fashion while maintaining cultural identity."
+        },
+        {
+            "id": "topic_cognition",
+            "title": "Cognition",
+            "description": "Words related to thinking, understanding, and mental processes. Includes terms for knowledge, wisdom, intelligence, memory, and reasoning. Intellectual capacity and wisdom are highly respected, especially in elders who serve as community advisors."
+        },
+        {
+            "id": "topic_colors",
+            "title": "Colors",
+            "description": "Words related to colors and shades. Includes basic color terms and descriptions of hues. Traditional Kalenjin color vocabulary often relates to natural objects - cattle colors, earth tones, and natural dyes used in traditional crafts."
+        },
+        {
+            "id": "topic_comm",
+            "title": "Communication",
+            "description": "Words related to communication and interaction. Covers various forms of exchanging information, from verbal speech to non-verbal signals. Communication is vital in Kalenjin oral tradition, where stories, history, and wisdom are passed down through generations."
+        },
+        {
+            "id": "topic_commerce",
+            "title": "Commerce",
+            "description": "Words related to buying, selling, and trade. Includes market terminology, pricing, bargaining, and exchange. Traditional barter systems have evolved into modern monetary transactions, but market culture remains vibrant in Kalenjin communities."
+        },
+        {
+            "id": "topic_common_phrases",
+            "title": "Common Phrases",
+            "description": "Frequently used expressions and phrases in everyday conversation. Includes greetings like 'Chamgei' (Is there peace?), farewells, common responses, and idiomatic expressions that are essential for natural communication."
+        },
+        {
+            "id": "topic_communication",
+            "title": "Communication",
+            "description": "Words related to speaking, listening, and conveying messages. Encompasses verbal and non-verbal communication, storytelling, and information sharing. Oral communication is particularly important in Kalenjin culture for preserving history and traditions."
+        },
+        {
+            "id": "topic_community",
+            "title": "Community",
+            "description": "Words related to social groups, villages, and communal life. Includes terms for Kokwet (village), Bororiet (clan), and community structures. Kalenjin society is deeply communal, with collective decision-making and shared responsibilities being fundamental values."
+        },
+        {
+            "id": "topic_competition",
+            "title": "Competition",
+            "description": "Words related to contests, rivalry, and competitive activities. Covers sporting competitions, challenges, and competitive spirit. The Kalenjin are renowned for competitive running, with athletic excellence being a source of community pride."
+        },
+        {
+            "id": "topic_competitions",
+            "title": "Competitions",
+            "description": "Words related to organized contests and tournaments. Includes athletic events, traditional competitions, and modern sporting activities. Reflects the Kalenjin's global reputation in distance running and track events."
+        },
+        {
+            "id": "topic_conflict",
+            "title": "Conflict",
+            "description": "Words related to disputes, disagreements, and conflict. Includes terms for arguments, fights, and resolution processes. Traditional conflict resolution through elder councils (Kokwet) emphasizes reconciliation and community harmony."
+        },
+        {
+            "id": "topic_construction",
+            "title": "Construction",
+            "description": "Words related to building, assembling, and construction work. Covers traditional house-building techniques and modern construction. Includes terms for materials, tools, and the process of creating structures from homesteads to modern buildings."
+        },
+        {
+            "id": "topic_containers",
+            "title": "Containers",
+            "description": "Words related to vessels, storage items, and containers. Includes traditional items like Sotet (gourd for Mursik), baskets, pots, and modern containers. Traditional containers were crafted from natural materials and served specific cultural purposes."
+        },
+        {
+            "id": "topic_conversation",
+            "title": "Conversation",
+            "description": "Words related to dialogue, discussion, and talking. Covers conversational phrases, discourse markers, and interactive speech. Conversation is an art in Kalenjin culture, with storytelling and oral history being important social activities."
+        },
+        {
+            "id": "topic_cooking",
+            "title": "Cooking",
+            "description": "Words related to food preparation and culinary activities. Includes cooking methods, kitchen activities, and food processing. Traditional cooking over three-stone fires and modern methods coexist in Kalenjin households."
+        },
+        {
+            "id": "topic_crime",
+            "title": "Crime",
+            "description": "Words related to illegal activities and wrongdoing. Covers theft, violence, and violations of community norms. Traditional justice systems handled crimes through elder councils, emphasizing restitution and community restoration."
+        },
+        {
+            "id": "topic_culture",
+            "title": "Culture",
+            "description": "Words related to cultural practices, traditions, and customs. Encompasses ceremonies, beliefs, social norms, and traditional knowledge. Kalenjin culture is rich with practices like Tumdo (initiation), clan systems, and respect for elders."
+        },
+        {
+            "id": "topic_days",
+            "title": "Days",
+            "description": "Words related to days of the week and daily cycles. Includes modern day names (often borrowed from Swahili or English) and traditional concepts of daily time periods like Mutai (morning), Kolong'o (afternoon), and Koim (evening)."
+        },
+        {
+            "id": "topic_death",
+            "title": "Death",
+            "description": "Words related to death, dying, and mourning. Covers funeral practices, grief, and ancestral beliefs. Death is treated with great reverence in Kalenjin culture, with elaborate burial ceremonies and respect for the deceased's connection to the land."
+        },
+        {
+            "id": "topic_desc",
+            "title": "Description",
+            "description": "Words used for describing and characterizing people, places, and things. Includes adjectives, descriptive phrases, and terms for expressing qualities, appearances, and attributes in detailed and nuanced ways."
+        },
+        {
+            "id": "topic_description",
+            "title": "Description",
+            "description": "Descriptive words and adjectives used to characterize objects, people, situations, and experiences. Essential for expressing observations, making comparisons, and providing detailed accounts of the world around us."
+        },
+        {
+            "id": "topic_descriptors",
+            "title": "Descriptors",
+            "description": "Words that describe qualities and characteristics of people, objects, and situations. Includes terms for size, texture, appearance, personality traits, and other distinguishing features that help identify and differentiate things."
+        },
+        {
+            "id": "topic_destruction",
+            "title": "Destruction",
+            "description": "Words related to breaking, destroying, and demolition. Includes terms for damage, ruin, tearing down, and dismantling. Covers both intentional destruction and accidental damage to property, structures, and objects."
+        },
+        {
+            "id": "topic_direction",
+            "title": "Direction",
+            "description": "Words related to directions, orientation, and navigation. Includes cardinal directions, spatial relationships, and wayfinding terms. Traditional navigation often referenced landmarks, cattle paths, and natural features rather than abstract compass directions."
+        },
+        {
+            "id": "topic_disaster",
+            "title": "Disaster",
+            "description": "Words related to calamities, catastrophes, and disasters. Covers natural disasters like drought, floods, and crop failures, as well as community tragedies. Such events often required communal response and support through traditional mutual aid systems."
+        },
+        {
+            "id": "topic_distance",
+            "title": "Distance",
+            "description": "Words related to measurement of space and proximity. Includes terms for near, far, and relative distances. Traditional distance measurement often used time-based references (e.g., 'a day's walk') rather than fixed units."
+        },
+        {
+            "id": "topic_drinks",
+            "title": "Drinks",
+            "description": "Words related to beverages and drinking. Includes traditional drinks like Mursik (fermented milk), Chepkiat (traditional beer), modern beverages, and terms for drinking actions. Sharing drinks is an important aspect of Kalenjin hospitality."
+        },
+        {
+            "id": "topic_education",
+            "title": "Education",
+            "description": "Words related to learning, teaching, and schooling. Covers formal education (Fomu - secondary school forms), traditional knowledge transmission, and learning processes. Education is highly valued, seen as a path to community advancement and personal development."
+        },
+        {
+            "id": "topic_emotions",
+            "title": "Emotions",
+            "description": "Words related to feelings, moods, and emotional states. Includes joy, sadness, anger, love, fear, and complex emotional experiences. Emotional expression in Kalenjin culture balances individual feelings with community harmony and social expectations."
+        },
+        {
+            "id": "topic_energy",
+            "title": "Energy",
+            "description": "Words related to power, strength, and vitality. Covers physical energy, stamina, vigor, and force. The Kalenjin's renowned athletic endurance reflects cultural values around physical strength and sustained effort."
+        },
+        {
+            "id": "topic_entertainment",
+            "title": "Entertainment",
+            "description": "Words related to leisure, fun, and amusement. Includes traditional entertainment like storytelling, singing, dancing, and modern forms of recreation. Community gatherings often feature entertainment that strengthens social bonds."
+        },
+        {
+            "id": "topic_events",
+            "title": "Events",
+            "description": "Words related to happenings, occasions, and events. Covers ceremonies, gatherings, incidents, and significant occurrences. Life events like births, initiations, weddings, and funerals are marked with elaborate community participation."
+        },
+        {
+            "id": "topic_family",
+            "title": "Family",
+            "description": "Words related to family members and kinship. Includes terms for parents, siblings, extended family, and complex kinship relationships. Kalenjin kinship is extensive, with specific terms for maternal uncles (Mami), paternal relationships, and clan connections (Oret)."
+        },
+        {
+            "id": "topic_farm",
+            "title": "Farm",
+            "description": "Words related to farming and agricultural land. Covers the Imbaret (farm), fields, plots, and agricultural spaces. The farm represents family sustenance, hard work, and connection to ancestral land (Emet)."
+        },
+        {
+            "id": "topic_farming",
+            "title": "Farming",
+            "description": "Words related to agricultural practices and cultivation. Includes planting, weeding, harvesting, crop rotation, and farm management. Farming is the backbone of Kalenjin economy and lifestyle, with seasonal agricultural cycles structuring community life."
+        },
+        {
+            "id": "topic_fate",
+            "title": "Fate",
+            "description": "Words related to destiny, fortune, and predetermined outcomes. Covers concepts of luck, divine will, and life's predetermined path. Traditional beliefs included consultation with diviners (Chepsageiyot) to understand one's fate."
+        },
+        {
+            "id": "topic_feelings",
+            "title": "Feelings",
+            "description": "Words related to emotions and sensations. Encompasses both emotional feelings (happiness, sadness) and physical sensations (pain, comfort). Expressing feelings appropriately within social contexts is an important aspect of Kalenjin communication."
+        },
+        {
+            "id": "topic_finance",
+            "title": "Finance",
+            "description": "Words related to money management and financial matters. Covers banking, savings, loans, investments, and financial planning. Modern financial concepts blend with traditional wealth concepts where cattle and land represented prosperity."
+        },
+        {
+            "id": "topic_fire",
+            "title": "Fire",
+            "description": "Words related to fire, flames, and burning. Includes terms for making fire, types of fires, and fire-related activities. Fire is central to Kalenjin life - for cooking, warmth, treating gourds (Sosiot), and as a gathering point for families."
+        },
+        {
+            "id": "topic_fishing",
+            "title": "Fishing",
+            "description": "Words related to catching fish and fishing activities. Covers fishing methods, equipment, and fish types. While less central than cattle-keeping, fishing is practiced in communities near rivers (Ainet) and lakes."
+        },
+        {
+            "id": "topic_folklore",
+            "title": "Folklore",
+            "description": "Words related to traditional stories, myths, and legends. Includes tales of the Chemosit (Nandi Bear), ancestral heroes, and moral stories. Folklore serves to teach values, explain natural phenomena, and preserve cultural memory."
+        },
+        {
+            "id": "topic_food",
+            "title": "Food",
+            "description": "Words related to food, meals, and eating. Covers traditional foods like Ugali, Mursik, vegetables, and modern cuisine. Food sharing is central to hospitality, with specific protocols for serving guests and elders."
+        },
+        {
+            "id": "topic_fruit",
+            "title": "Fruit",
+            "description": "Words related to fruits and fruit-bearing plants. Includes both indigenous fruits and introduced varieties. Traditional fruits were gathered from the wild, while modern agriculture has introduced cultivated fruit trees to homesteads."
+        },
+        {
+            "id": "topic_fuel",
+            "title": "Fuel",
+            "description": "Words related to energy sources and combustible materials. Covers firewood, charcoal, and modern fuels. Firewood collection is a traditional daily activity, and the Jiko (charcoal stove) remains common in many households."
+        },
+        {
+            "id": "topic_furniture",
+            "title": "Furniture",
+            "description": "Words related to household furnishings and fixtures. Includes traditional items like three-legged stools (Ng'echeret - symbol of elder authority) and modern furniture. Reflects the evolution from minimal traditional furnishings to contemporary home decor."
+        },
+        {
+            "id": "topic_general",
+            "title": "General",
+            "description": "General vocabulary and common words used across various contexts. Includes frequently used terms, basic concepts, and everyday language that doesn't fit into specific categories but is essential for general communication."
+        },
+        {
+            "id": "topic_geography",
+            "title": "Geography",
+            "description": "Words related to landforms, locations, and geographical features. Includes terms for mountains, valleys, rivers (Ainet), forests, and plains. The Kalenjin homeland features diverse geography from highlands to lowlands, each with specific terminology."
+        },
+        {
+            "id": "topic_grammar",
+            "title": "Grammar",
+            "description": "Words related to language structure and grammatical elements. Includes pronouns, prepositions, conjunctions, and particles that form the structural framework of Kalenjin language. Essential for constructing proper sentences and expressing relationships between ideas."
+        },
+        {
+            "id": "topic_greetings",
+            "title": "Greetings",
+            "description": "Words and phrases used for greeting and salutation. Includes 'Chamgei' (Is there peace?), 'Aiyebo' (Welcome), and various context-specific greetings. Greetings are vital in Kalenjin culture, often accompanied by handshakes and inquiries about family well-being."
+        },
+        {
+            "id": "topic_growth",
+            "title": "Growth",
+            "description": "Words related to growing, development, and expansion. Covers physical growth of children, plants, and animals, as well as metaphorical growth in knowledge, wealth, and community. Growth is valued as a sign of prosperity and blessing."
+        },
+        {
+            "id": "topic_health",
+            "title": "Health",
+            "description": "Words related to wellness, illness, and medical matters. Includes traditional healing practices, modern medicine, symptoms, and treatments. Traditional healers and modern healthcare coexist in Kalenjin communities, each addressing different aspects of well-being."
+        },
+        {
+            "id": "topic_history",
+            "title": "History",
+            "description": "Words related to past events and historical matters. Covers oral history, ancestral stories, and significant events. Kalenjin history is preserved through oral tradition, with elders serving as living libraries of community memory and genealogy."
+        },
+        {
+            "id": "topic_home",
+            "title": "Home",
+            "description": "Words related to dwelling, household, and domestic life. Includes Gaa (home/homestead) and Kaa (house). Home represents more than physical shelter - it's the ancestral center, burial place of forefathers, and spiritual heart of the family."
+        },
+        {
+            "id": "topic_household",
+            "title": "Household",
+            "description": "Words related to home management and domestic items. Covers household objects, daily routines, family organization, and domestic responsibilities. Traditional households were organized around the fire (Majendo) with specific spaces for different activities."
+        },
+        {
+            "id": "topic_hunting",
+            "title": "Hunting",
+            "description": "Words related to hunting and tracking animals. Includes traditional hunting practices, weapons, tracking skills, and game animals. While less common today, hunting was historically important for food and as a test of warrior skills."
+        },
+        {
+            "id": "topic_hygiene",
+            "title": "Hygiene",
+            "description": "Words related to cleanliness and personal care. Covers bathing, grooming, sanitation, and health maintenance. Traditional hygiene practices included specific protocols for cleanliness, with cultural significance attached to certain purification rituals."
+        },
+        {
+            "id": "topic_infrastructure",
+            "title": "Infrastructure",
+            "description": "Words related to public facilities and systems. Includes roads (Oret), bridges, water systems, and community structures. Modern infrastructure development has transformed Kalenjin areas while traditional pathways and gathering places remain culturally significant."
+        },
+        {
+            "id": "topic_insects",
+            "title": "Insects",
+            "description": "Words related to insects and small creatures. Includes beneficial insects, pests, and insects with cultural significance. Some insects feature in folklore and traditional beliefs, while others are important for agriculture or as food sources."
+        },
+        {
+            "id": "topic_intro",
+            "title": "Introduction",
+            "description": "Words used for introductions and basic interactions. Covers self-introduction, presenting others, and initial conversation starters. Proper introductions often include clan affiliation (Oret) to establish kinship connections and avoid marrying relatives."
+        },
+        {
+            "id": "topic_jobs",
+            "title": "Jobs",
+            "description": "Words related to occupations and employment. Includes traditional roles (herders, farmers, warriors) and modern professions. The term 'Fundi' (skilled worker) is widely used for artisans, mechanics, and technical specialists."
+        },
+        {
+            "id": "topic_kitchen",
+            "title": "Kitchen",
+            "description": "Words related to kitchen items and cooking spaces. Covers utensils, cookware, and kitchen organization. Traditional kitchens featured three-stone fires, while modern kitchens incorporate Jikos (charcoal stoves) and contemporary appliances."
+        },
+        {
+            "id": "topic_knowledge",
+            "title": "Knowledge",
+            "description": "Words related to information, wisdom, and understanding. Encompasses traditional wisdom passed by elders, practical knowledge, and modern education. Knowledge transmission through oral tradition is a cornerstone of Kalenjin culture."
+        },
+        {
+            "id": "topic_land",
+            "title": "Land",
+            "description": "Words related to earth, soil, and territory. Includes Emet (the land), which represents ancestral heritage, community identity, and life source. Land is sacred in Kalenjin culture, connecting people to ancestors and defining clan territories."
+        },
+        {
+            "id": "topic_law",
+            "title": "Law",
+            "description": "Words related to legal matters, rules, and justice. Covers traditional law administered by elder councils (Kokwet), customary practices, and modern legal systems. Traditional justice emphasized restitution, reconciliation, and community harmony."
+        },
+        {
+            "id": "topic_leadership",
+            "title": "Leadership",
+            "description": "Words related to leading, authority, and governance. Includes terms for elders (Boiyot), the Orkoiyot (prophet-leader), and modern leadership roles. Leadership is earned through wisdom, age, and service to the community."
+        },
+        {
+            "id": "topic_life",
+            "title": "Life",
+            "description": "Words related to living, existence, and life experiences. Encompasses birth, growth, daily living, and the journey through life stages. Life is viewed as a gift from Asis (God/Sun), with each stage marked by specific ceremonies and responsibilities."
+        },
+        {
+            "id": "topic_location",
+            "title": "Location",
+            "description": "Words related to places, positions, and whereabouts. Includes spatial terms, place names, and positional relationships. Traditional location references often used landmarks, homesteads, and natural features rather than abstract coordinates."
+        },
+        {
+            "id": "topic_materials",
+            "title": "Materials",
+            "description": "Words related to substances, raw materials, and matter. Includes traditional materials like leather, wood, clay, and modern materials like metal, plastic, and concrete. Material knowledge was essential for crafting tools, building homes, and creating cultural items."
+        },
+        {
+            "id": "topic_math",
+            "title": "Mathematics",
+            "description": "Words related to numbers, calculations, and mathematical concepts. Covers counting, arithmetic operations, and quantitative reasoning. Traditional mathematics was practical, used for counting cattle, measuring grain, and calculating bride price."
+        },
+        {
+            "id": "topic_maths",
+            "title": "Mathematics",
+            "description": "Words related to mathematical operations and concepts. Includes addition, subtraction, multiplication, division, and more complex mathematical ideas. Modern education has introduced formal mathematics while building on traditional numerical understanding."
+        },
+        {
+            "id": "topic_measurement",
+            "title": "Measurement",
+            "description": "Words related to measuring, quantities, and units. Covers traditional measurements (often body-based or container-based) and modern standard units. Traditional measurements were practical and contextual rather than standardized."
+        },
+        {
+            "id": "topic_media",
+            "title": "Media",
+            "description": "Words related to communication channels and mass media. Includes radio, television, newspapers, and digital media. Radio has been particularly important for reaching Kalenjin communities, with vernacular broadcasts preserving and promoting the language."
+        },
+        {
+            "id": "topic_mind",
+            "title": "Mind",
+            "description": "Words related to mental processes and consciousness. Covers thinking, memory, intelligence, and mental states. The mind is valued in Kalenjin culture, with wisdom and mental acuity being highly respected, especially in elders who serve as advisors."
+        },
+        {
+            "id": "topic_minerals",
+            "title": "Minerals",
+            "description": "Words related to rocks, minerals, and geological materials. Includes stones, metals, clay, and earth materials. Traditional uses included ochre for body decoration, stones for grinding, and clay for pottery. Salt was particularly valued for livestock."
+        },
+        {
+            "id": "topic_money",
+            "title": "Money",
+            "description": "Words related to currency, wealth, and financial transactions. Covers traditional wealth (Indo - cattle) and modern money (Pesa). The concept of wealth has evolved from livestock-based to include cash, but cattle remain symbolically important."
+        },
+        {
+            "id": "topic_motion",
+            "title": "Motion",
+            "description": "Words related to movement and physical motion. Includes various types of movement, speed, and manner of motion. The Kalenjin's renowned running ability reflects cultural values around physical movement and endurance."
+        },
+        {
+            "id": "topic_movement",
+            "title": "Movement",
+            "description": "Words related to moving, traveling, and locomotion. Covers walking, running (Labat), going, coming, and various forms of travel. Movement vocabulary is rich, reflecting a historically mobile pastoral lifestyle and contemporary athletic excellence."
+        },
+        {
+            "id": "topic_music",
+            "title": "Music",
+            "description": "Words related to songs, instruments, and musical activities. Includes traditional songs (Tuiyet), instruments, singing, and dancing. Music accompanies ceremonies, celebrations, and storytelling, serving as a vehicle for cultural transmission and community bonding."
+        },
+        {
+            "id": "topic_mythology",
+            "title": "Mythology",
+            "description": "Words related to myths, legends, and traditional beliefs. Includes stories of the Chemosit (Nandi Bear), ancestral heroes, creation myths, and supernatural beings. Mythology serves to explain natural phenomena, teach morals, and preserve cultural identity."
+        },
+        {
+            "id": "topic_names",
+            "title": "Names",
+            "description": "Words related to naming conventions and personal names. Includes prefixes like Kip- (male), Chep-/Jep- (female), and Arap (son of). Names reflect circumstances of birth, time, weather, or significant events, carrying deep meaning and family history."
+        },
+        {
+            "id": "topic_naming",
+            "title": "Naming",
+            "description": "Words related to the practice of giving names. Covers naming ceremonies, the significance of names, and naming traditions. Kalenjin names are meaningful, often describing birth circumstances, and connect individuals to their lineage and community."
+        },
+        {
+            "id": "topic_nature",
+            "title": "Nature",
+            "description": "Words related to the natural world and environment. Encompasses forests, rivers, mountains, weather, plants, and animals. Nature is deeply respected in Kalenjin culture, with specific natural sites holding spiritual significance and traditional ecological knowledge guiding resource use."
+        },
+        {
+            "id": "topic_numbers",
+            "title": "Numbers",
+            "description": "Words related to numerals and counting. Includes cardinal numbers, ordinal numbers, and counting systems. Traditional counting was essential for livestock management, with specific terms for counting cattle and other valuable items."
+        },
+        {
+            "id": "topic_objects",
+            "title": "Objects",
+            "description": "Words related to things, items, and physical objects. Covers everyday items, tools, possessions, and material goods. Includes both traditional objects (gourds, baskets) and modern items (phones, vehicles), reflecting cultural evolution."
+        },
+        {
+            "id": "topic_office",
+            "title": "Office",
+            "description": "Words related to workplace and office environments. Covers modern work settings, office equipment, and professional activities. Reflects the integration of Kalenjin people into contemporary professional and administrative roles."
+        },
+        {
+            "id": "topic_order",
+            "title": "Order",
+            "description": "Words related to sequence, arrangement, and organization. Includes terms for first, last, next, and organizational concepts. Social order in Kalenjin society follows age-grade systems and hierarchical structures based on wisdom and experience."
+        },
+        {
+            "id": "topic_people",
+            "title": "People",
+            "description": "Words related to persons, individuals, and human beings. Covers terms for people in general, groups, individuals, and human characteristics. Includes age-based categories (Lakwet - child, Murenet - warrior, Boiyot - elder) that structure social organization."
+        },
+        {
+            "id": "topic_perception",
+            "title": "Perception",
+            "description": "Words related to sensing, observing, and awareness. Covers the five senses, intuition, and understanding. Traditional Kalenjin culture valued keen observation skills for tracking, weather prediction, and reading social situations."
+        },
+        {
+            "id": "topic_place",
+            "title": "Place",
+            "description": "Words related to locations and specific places. Includes geographical locations, landmarks, and named places. Place names often carry historical significance, describing events, natural features, or ancestral connections to the land."
+        },
+        {
+            "id": "topic_places",
+            "title": "Places",
+            "description": "Words related to various locations and venues. Covers different types of places from natural settings to built environments, including markets, gathering spots, sacred sites, and modern establishments like schools and hospitals."
+        },
+        {
+            "id": "topic_plants",
+            "title": "Plants",
+            "description": "Words related to vegetation, flora, and plant life. Includes crops, wild plants, trees, and medicinal plants. Traditional botanical knowledge encompasses food plants, materials for construction, medicinal herbs, and plants with ritual significance."
+        },
+        {
+            "id": "topic_politics",
+            "title": "Politics",
+            "description": "Words related to government, governance, and political matters. Covers traditional governance through elder councils and modern political systems. Political participation has become important for community representation and resource allocation."
+        },
+        {
+            "id": "topic_possession",
+            "title": "Possession",
+            "description": "Words related to ownership, having, and belonging. Covers concepts of property, ownership rights, and possessive relationships. Traditional ownership emphasized communal land use and individual ownership of livestock, with complex inheritance rules."
+        },
+        {
+            "id": "topic_professions",
+            "title": "Professions",
+            "description": "Words related to careers, trades, and professional occupations. Includes traditional roles (herders, warriors, diviners) and modern professions (teachers, doctors, engineers). The Kalenjin have excelled in various fields, particularly athletics and education."
+        },
+        {
+            "id": "topic_pronouns",
+            "title": "Pronouns",
+            "description": "Words used to replace nouns in sentences. Includes personal pronouns (I, you, we), demonstrative pronouns (this, that), and possessive forms. Pronouns are essential grammatical elements that vary by dialect and context."
+        },
+        {
+            "id": "topic_qualities",
+            "title": "Qualities",
+            "description": "Words describing characteristics and attributes of people, objects, and situations. Covers personality traits, physical characteristics, and abstract qualities. Valued qualities include bravery, wisdom, generosity, and respect for tradition."
+        },
+        {
+            "id": "topic_quantities",
+            "title": "Quantities",
+            "description": "Words related to amounts and measurements. Includes terms for many, few, some, all, and specific quantities. Traditional quantity expressions were often relative and contextual rather than precisely numerical."
+        },
+        {
+            "id": "topic_quantity",
+            "title": "Quantity",
+            "description": "Words related to amounts, numbers, and volume. Covers expressions of how much or how many, from small amounts to large quantities. Important for trade, resource management, and describing abundance or scarcity."
+        },
+        {
+            "id": "topic_questions",
+            "title": "Questions",
+            "description": "Words used for asking and interrogation. Includes question words (who, what, where, when, why, how) and interrogative structures. Questioning is important for learning, clarification, and social interaction, though direct questioning of elders requires respectful framing."
+        },
+        {
+            "id": "topic_relationships",
+            "title": "Relationships",
+            "description": "Words related to connections between people. Covers friendships, romantic relationships, family bonds, and social connections. Kalenjin society emphasizes interconnectedness through kinship, clan membership, and age-grade systems."
+        },
+        {
+            "id": "topic_religion",
+            "title": "Religion",
+            "description": "Words related to faith, spirituality, and religious practices. Includes traditional beliefs in Asis (God/Sun), ancestral spirits, and Christianity which has deeply influenced modern Kalenjin culture. Religious vocabulary blends indigenous and Christian concepts."
+        },
+        {
+            "id": "topic_ritual",
+            "title": "Ritual",
+            "description": "Words related to ceremonies and traditional practices. Covers initiation (Tumdo), marriage ceremonies (Ratet), purification rites, and other ritual activities. Rituals mark important transitions and maintain spiritual and social order."
+        },
+        {
+            "id": "topic_romance",
+            "title": "Romance",
+            "description": "Words related to love, courtship, and romantic relationships. Includes expressions of affection like 'Achamin' (I love you), courtship practices, and romantic interactions. Traditional courtship followed specific protocols, with family involvement in relationship formation."
+        },
+        {
+            "id": "topic_school",
+            "title": "School",
+            "description": "Words related to educational institutions and learning. Covers terms for school levels (Fomu - secondary forms), classrooms, students, and academic activities. Education is highly valued as a path to community advancement and individual success."
+        },
+        {
+            "id": "topic_science",
+            "title": "Science",
+            "description": "Words related to scientific knowledge and research. Includes modern scientific concepts and traditional empirical knowledge. Kalenjin traditional knowledge includes astronomy, agriculture, medicine, and animal husbandry based on careful observation."
+        },
+        {
+            "id": "topic_security",
+            "title": "Security",
+            "description": "Words related to safety, protection, and defense. Covers personal safety, community protection, and traditional warrior roles (Murenet). Historically, warriors protected the community; today, security includes modern law enforcement and personal safety measures."
+        },
+        {
+            "id": "topic_senses",
+            "title": "Senses",
+            "description": "Words related to the five senses and sensory perception. Includes seeing, hearing, touching, tasting, and smelling. Sensory vocabulary is rich, reflecting the importance of keen observation in traditional pastoral and agricultural life."
+        },
+        {
+            "id": "topic_shapes",
+            "title": "Shapes",
+            "description": "Words related to geometric forms and configurations. Includes terms for round, square, straight, curved, and other shapes. Shape vocabulary is used in describing objects, construction, and traditional crafts like basket weaving and pottery."
+        },
+        {
+            "id": "topic_signals",
+            "title": "Signals",
+            "description": "Words related to signs, indicators, and communication signals. Covers non-verbal communication, warnings, and symbolic gestures. Traditional signaling included smoke signals, horn blowing, and specific calls for different purposes."
+        },
+        {
+            "id": "topic_slang",
+            "title": "Slang",
+            "description": "Informal words and colloquial expressions used in casual conversation. Includes youth language, playful terms, and contemporary expressions. Slang evolves rapidly, blending Kalenjin with Swahili, English, and Sheng influences."
+        },
+        {
+            "id": "topic_sleep",
+            "title": "Sleep",
+            "description": "Words related to sleeping, rest, and dreams. Covers bedtime, sleeping arrangements, dreams, and rest. Dreams held spiritual significance in traditional culture, sometimes interpreted by diviners (Chepsageiyot) for guidance."
+        },
+        {
+            "id": "topic_smell",
+            "title": "Smell",
+            "description": "Words related to odors, scents, and the sense of smell. Includes pleasant fragrances, unpleasant odors, and smell-related descriptions. Smell vocabulary is important for describing food, identifying plants, and detecting environmental changes."
+        },
+        {
+            "id": "topic_social",
+            "title": "Social",
+            "description": "Words related to society and social interactions. Covers community life, social norms, relationships, and collective activities. Kalenjin society is highly social, with communal values, shared responsibilities, and strong emphasis on social harmony."
+        },
+        {
+            "id": "topic_sound",
+            "title": "Sound",
+            "description": "Words related to noises, audio, and hearing. Includes various types of sounds, from natural sounds to human-made noises. Sound vocabulary is rich, describing animal calls, environmental sounds, and musical tones."
+        },
+        {
+            "id": "topic_sounds",
+            "title": "Sounds",
+            "description": "Words related to various types of noises and auditory phenomena. Covers onomatopoeia, sound descriptions, and acoustic experiences. Traditional life required keen attention to sounds for safety, communication, and understanding the environment."
+        },
+        {
+            "id": "topic_space",
+            "title": "Space",
+            "description": "Words related to area, room, and spatial concepts. Includes terms for open space, enclosed areas, and spatial relationships. Spatial organization in traditional homesteads followed specific cultural patterns with designated areas for different activities."
+        },
+        {
+            "id": "topic_speed",
+            "title": "Speed",
+            "description": "Words related to velocity, pace, and quickness. Covers fast, slow, and varying speeds of movement. Speed vocabulary is particularly rich given the Kalenjin's renowned running culture and historical need for swift movement in pastoral activities."
+        },
+        {
+            "id": "topic_sports",
+            "title": "Sports",
+            "description": "Words related to athletic activities and games. Covers running (Labat), traditional games, and modern sports. The Kalenjin are world-renowned for distance running, with athletic excellence being a source of immense community pride and international recognition."
+        },
+        {
+            "id": "topic_state",
+            "title": "State",
+            "description": "Words related to conditions and circumstances. Covers physical states, emotional states, and situational conditions. State vocabulary describes how things are, from health conditions to environmental states."
+        },
+        {
+            "id": "topic_states",
+            "title": "States",
+            "description": "Words related to various conditions and situations. Includes being, becoming, and different states of existence. Covers temporary and permanent conditions, transformations, and status descriptions."
+        },
+        {
+            "id": "topic_storage",
+            "title": "Storage",
+            "description": "Words related to keeping, storing, and preservation. Includes traditional storage methods (gourds, granaries) and modern storage. Proper storage of grain, milk, and other resources was essential for survival through seasons."
+        },
+        {
+            "id": "topic_substances",
+            "title": "Substances",
+            "description": "Words related to materials, matter, and chemical compounds. Covers liquids, solids, gases, and various materials. Traditional knowledge included understanding properties of different substances for medicine, construction, and daily use."
+        },
+        {
+            "id": "topic_supernatural",
+            "title": "Supernatural",
+            "description": "Words related to mystical, spiritual, and otherworldly phenomena. Includes spirits, magic, divination, and supernatural beings. Traditional beliefs encompassed ancestral spirits, the Orkoiyot's prophetic powers, and protective rituals against malevolent forces."
+        },
+        {
+            "id": "topic_taste",
+            "title": "Taste",
+            "description": "Words related to flavors and the sense of taste. Includes sweet, bitter, sour, salty, and other taste sensations. Taste vocabulary is important for describing food, identifying plants, and expressing preferences."
+        },
+        {
+            "id": "topic_technology",
+            "title": "Technology",
+            "description": "Words related to modern devices, tools, and technical innovations. Covers phones, computers, vehicles, and contemporary technology. Technology vocabulary often borrows from English and Swahili, adapted to Kalenjin phonetics."
+        },
+        {
+            "id": "topic_time",
+            "title": "Time",
+            "description": "Words related to temporal concepts, duration, and timing. Includes past (Tai - also meaning 'front'), present, future (Let - also meaning 'back'), and time periods. Traditional time concepts were cyclical and event-based rather than linear and clock-based."
+        },
+        {
+            "id": "topic_titles",
+            "title": "Titles",
+            "description": "Words related to honorifics, ranks, and formal designations. Includes traditional titles (Orkoiyot, Boiyot) and modern titles. Titles reflect social status, age, achievement, and respect within the community hierarchy."
+        },
+        {
+            "id": "topic_tools",
+            "title": "Tools",
+            "description": "Words related to implements, instruments, and equipment. Includes traditional tools (spears, knives, hoes) and modern tools. Tools were essential for farming, hunting, construction, and crafts, with specific tools having cultural significance."
+        },
+        {
+            "id": "topic_touch",
+            "title": "Touch",
+            "description": "Words related to tactile sensations and physical contact. Covers textures, temperatures, and touch-based experiences. Touch vocabulary describes material properties, physical interactions, and sensory experiences important in daily life."
+        },
+        {
+            "id": "topic_trade",
+            "title": "Trade",
+            "description": "Words related to commerce, exchange, and business transactions. Covers bartering, market activities, and commercial relationships. Traditional trade involved livestock exchange and barter; modern trade includes monetary transactions and market commerce."
+        },
+        {
+            "id": "topic_transport",
+            "title": "Transport",
+            "description": "Words related to vehicles and transportation methods. Includes traditional transport (walking, carrying) and modern vehicles (cars, buses, motorcycles). Transportation vocabulary reflects the evolution from foot travel to motorized transport."
+        },
+        {
+            "id": "topic_travel",
+            "title": "Travel",
+            "description": "Words related to journeys, trips, and moving from place to place. Covers traveling for various purposes - visiting family, attending ceremonies, going to market, or migration. Travel was historically on foot; modern travel includes various modes of transport."
+        },
+        {
+            "id": "topic_truth",
+            "title": "Truth",
+            "description": "Words related to honesty, facts, and veracity. Covers truthfulness, lies, honesty, and authenticity. Truth-telling is valued in Kalenjin culture, with elders serving as truth-keepers and witnesses in disputes. Oaths and truth rituals held serious consequences."
+        },
+        {
+            "id": "topic_virtues",
+            "title": "Virtues",
+            "description": "Words related to moral excellence and good character. Includes bravery, generosity, wisdom, respect, and other valued qualities. Virtues are taught through stories, proverbs, and example, with certain virtues like courage being essential for warriors."
+        },
+        {
+            "id": "topic_visual",
+            "title": "Visual",
+            "description": "Words related to sight, seeing, and visual perception. Covers looking, watching, observing, and visual experiences. Visual acuity was important for herding, hunting, and navigation, with keen observation being a valued skill."
+        },
+        {
+            "id": "topic_war",
+            "title": "War",
+            "description": "Words related to conflict, battle, and warfare. Covers traditional warfare, cattle raids (Luget), warrior culture, and conflict. Historically, warriors (Muren) defended the community and conducted raids, with warfare being a test of bravery and source of wealth."
+        },
+        {
+            "id": "topic_warfare",
+            "title": "Warfare",
+            "description": "Words related to military operations and combat. Includes weapons, tactics, warrior training, and battle terminology. Traditional warfare involved organized raids and defense, with specific rituals and preparations. The warrior age-grade was a crucial life stage for young men."
+        },
+        {
+            "id": "topic_water",
+            "title": "Water",
+            "description": "Words related to water, liquids, and aquatic environments. Includes rivers (Ainet), rain (Rob), wells, and water sources. Water is essential for life, livestock, and agriculture, with access to water sources historically determining settlement patterns."
+        },
+        {
+            "id": "topic_wealth",
+            "title": "Wealth",
+            "description": "Words related to riches, prosperity, and material abundance. Includes Indo (wealth/cattle), property, and prosperity indicators. Traditional wealth was measured in cattle; modern wealth includes money, land, and education, but cattle retain symbolic importance."
+        },
+        {
+            "id": "topic_weapons",
+            "title": "Weapons",
+            "description": "Words related to arms, armaments, and fighting implements. Includes traditional weapons (spears, shields, clubs) and modern weapons. Weapons were essential for warriors (Muren) in defense and raids, with specific weapons having ceremonial significance."
+        },
+        {
+            "id": "topic_weather",
+            "title": "Weather",
+            "description": "Words related to climate, atmospheric conditions, and meteorological phenomena. Includes rain (Rob), sun (Asis), wind, and seasons. Weather knowledge was crucial for agriculture and pastoralism, with weather patterns determining planting and grazing cycles."
+        },
+        {
+            "id": "topic_wedding",
+            "title": "Wedding",
+            "description": "Words related to marriage ceremonies and matrimonial customs. Includes Ratet (marriage - 'the tying'), dowry (Koito), wedding rituals, and marriage customs. Weddings unite two families and clans, involving elaborate negotiations and ceremonies."
+        },
+        {
+            "id": "topic_wildlife",
+            "title": "Wildlife",
+            "description": "Words related to wild animals and natural fauna. Includes animals like Ng'etuny (lion), Belyo (elephant), and various wild species. Wildlife features in totems, folklore, and traditional beliefs, with certain animals holding spiritual significance for specific clans."
+        },
+        {
+            "id": "topic_work",
+            "title": "Work",
+            "description": "Words related to labor, employment, and working activities. Covers farm work, herding, crafts, and modern employment. Work is valued as essential for family sustenance and community contribution, with different types of work assigned by age and gender in traditional settings."
+        }
+    ]
+}

@@ -1,0 +1,43 @@
+/**
+ * Parse pagination params from a URLSearchParams / plain object.
+ */
+export function parsePagination(params) {
+  const page = Math.max(1, parseInt(params.get?.('page') ?? params.page ?? '1', 10) || 1);
+  const limit = Math.min(100, Math.max(1, parseInt(params.get?.('limit') ?? params.limit ?? '20', 10) || 20));
+  const offset = (page - 1) * limit;
+  return { page, limit, offset };
+}
+
+/**
+ * Wrap data + count into the standard API envelope.
+ */
+export function paginate(data, total, page, limit) {
+  return {
+    data,
+    pagination: {
+      total,
+      page,
+      limit,
+      total_pages: Math.ceil(total / limit),
+      has_next: page * limit < total,
+      has_prev: page > 1,
+    },
+  };
+}
+
+/**
+ * Send a JSON response.
+ */
+export function json(body, status = 200) {
+  return new Response(JSON.stringify(body), {
+    status,
+    headers: { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' },
+  });
+}
+
+/**
+ * Extract search params from a Request URL.
+ */
+export function searchParams(req) {
+  return new URL(req.url).searchParams;
+}
