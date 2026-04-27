@@ -1,10 +1,10 @@
-import { getDb } from '../db.js';
-import { parsePagination, paginate, json, searchParams } from '../helpers.js';
+import { getDb } from '../db';
+import { parsePagination, paginate, json, searchParams } from '../helpers';
 
-// ---------------------------------------------------------------------------
-// GET /api/dialects
-// ---------------------------------------------------------------------------
-export function listDialects(_req) {
+/**
+ * GET /api/dialects
+ */
+export function listDialects(_req: Request) {
   const db = getDb();
   const rows = db
     .prepare(
@@ -18,22 +18,22 @@ export function listDialects(_req) {
   return json({ data: rows, total: rows.length });
 }
 
-// ---------------------------------------------------------------------------
-// GET /api/dialects/:dialect/words
-// ---------------------------------------------------------------------------
-export function listDialectWords(req, dialect) {
+/**
+ * GET /api/dialects/:dialect/words
+ */
+export function listDialectWords(req: Request, dialect: string) {
   const db = getDb();
   const sp = searchParams(req);
   const { page, limit, offset } = parsePagination(sp);
 
-  const total = db
+  const total = (db
     .prepare(
       `SELECT COUNT(*) as cnt
        FROM words w
        JOIN dialects d ON w.id = d.word_id
        WHERE d.dialect = ?`
     )
-    .get(dialect).cnt;
+    .get(dialect) as any).cnt;
 
   const rows = db
     .prepare(

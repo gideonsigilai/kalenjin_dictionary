@@ -1,10 +1,10 @@
-import { getDb } from '../db.js';
-import { parsePagination, paginate, json, searchParams } from '../helpers.js';
+import { getDb } from '../db';
+import { parsePagination, paginate, json, searchParams } from '../helpers';
 
-// ---------------------------------------------------------------------------
-// GET /api/topics
-// ---------------------------------------------------------------------------
-export function listTopics(_req) {
+/**
+ * GET /api/topics
+ */
+export function listTopics(_req: Request) {
   const db = getDb();
   const rows = db
     .prepare(
@@ -18,22 +18,22 @@ export function listTopics(_req) {
   return json({ data: rows, total: rows.length });
 }
 
-// ---------------------------------------------------------------------------
-// GET /api/topics/:topicId/words
-// ---------------------------------------------------------------------------
-export function listTopicWords(req, topicId) {
+/**
+ * GET /api/topics/:topicId/words
+ */
+export function listTopicWords(req: Request, topicId: string) {
   const db = getDb();
   const sp = searchParams(req);
   const { page, limit, offset } = parsePagination(sp);
 
-  const total = db
+  const total = (db
     .prepare(
       `SELECT COUNT(*) as cnt
        FROM words w
        JOIN topics t ON w.id = t.word_id
        WHERE t.topic_id = ?`
     )
-    .get(topicId).cnt;
+    .get(topicId) as any).cnt;
 
   const rows = db
     .prepare(

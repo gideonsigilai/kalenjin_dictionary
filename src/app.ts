@@ -1,15 +1,16 @@
-import { json } from './helpers.js';
-import { listWords, randomWord, getWord } from './routes/words.js';
-import { searchWords } from './routes/search.js';
-import { listTopics, listTopicWords } from './routes/topics.js';
-import { listDialects, listDialectWords } from './routes/dialects.js';
-import { getMetadata, getLettersMetadata } from './routes/metadata.js';
+import { json, html } from './helpers';
+import { listWords, randomWord, getWord } from './routes/words';
+import { searchWords } from './routes/search';
+import { listTopics, listTopicWords } from './routes/topics';
+import { listDialects, listDialectWords } from './routes/dialects';
+import { getMetadata, getLettersMetadata } from './routes/metadata';
+import { renderHomePage } from './views/index';
 
 /**
  * Main request dispatcher — matches URL patterns to handler functions.
  * Returns a Response for every request.
  */
-export async function handleRequest(req) {
+export async function handleRequest(req: Request): Promise<Response> {
   const url = new URL(req.url);
   const { pathname } = url;
 
@@ -19,17 +20,22 @@ export async function handleRequest(req) {
       status: 204,
       headers: {
         'Access-Control-Allow-Origin': '*',
-        'Access-Control-Allow-Methods': 'GET, OPTIONS',
+        'Access-Control-Allow-Methods': 'GET, POST, OPTIONS',
         'Access-Control-Allow-Headers': 'Content-Type',
       },
     });
   }
 
-  if (req.method !== 'GET') {
-    return json({ error: 'Method not allowed' }, 405);
-  }
-
   try {
+    // ── UI Home ─────────────────────────────────────────────────────────────
+    if (pathname === '/') {
+      return html(renderHomePage());
+    }
+
+    if (req.method !== 'GET') {
+      return json({ error: 'Method not allowed' }, 405);
+    }
+
     // ── Health ──────────────────────────────────────────────────────────────
     if (pathname === '/api/health') {
       return json({ status: 'ok', timestamp: new Date().toISOString() });
@@ -66,7 +72,7 @@ export async function handleRequest(req) {
 
     // ── 404 ─────────────────────────────────────────────────────────────────
     return json({ error: 'Route not found' }, 404);
-  } catch (err) {
+  } catch (err: any) {
     console.error(err);
     return json({ error: 'Internal server error', message: err.message }, 500);
   }

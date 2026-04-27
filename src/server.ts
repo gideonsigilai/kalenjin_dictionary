@@ -1,4 +1,4 @@
-import { handleRequest } from './app.js';
+import { handleRequest } from './app';
 
 const PORT = parseInt(process.env.PORT ?? '3000', 10);
 
@@ -8,6 +8,7 @@ const server = Bun.serve({
 });
 
 console.log(`Kale Dictionary API running on http://localhost:${server.port}`);
+console.log(`  UI:       http://localhost:${server.port}/`);
 console.log(`  Health:   GET /api/health`);
 console.log(`  Words:    GET /api/words`);
 console.log(`  Search:   GET /api/search?q=<term>`);

@@ -1,12 +1,19 @@
 {
   "name": "kale-dictionary-api",
   "version": "1.0.0",
+  "type": "module",
   "description": "REST API for the Kale Dictionary SQLite database — powered by Bun",
-  "module": "src/server.js",
+  "module": "src/server.ts",
   "scripts": {
-    "start": "bun run src/server.js",
-    "dev": "bun --watch src/server.js",
+    "start": "bun run src/server.ts",
+    "dev": "bun --watch src/server.ts",
     "test": "bun test"
   },
-  "dependencies": {}
+  "devDependencies": {
+    "@types/bun": "^1.3.13",
+    "bun-types": "^1.3.13"
+  },
+  "dependencies": {
+    "lucide": "^1.11.0"
+  }
 }

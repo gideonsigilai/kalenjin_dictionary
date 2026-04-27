@@ -1,10 +1,10 @@
-import { getDb } from '../db.js';
-import { parsePagination, paginate, json, searchParams } from '../helpers.js';
+import { getDb } from '../db';
+import { parsePagination, paginate, json, searchParams } from '../helpers';
 
-// ---------------------------------------------------------------------------
-// GET /api/search?q=<term>&page&limit&pos&lvl
-// ---------------------------------------------------------------------------
-export function searchWords(req) {
+/**
+ * GET /api/search?q=<term>&page&limit&pos&lvl
+ */
+export function searchWords(req: Request) {
   const db = getDb();
   const sp = searchParams(req);
   const q = (sp.get('q') ?? '').trim();
@@ -15,7 +15,7 @@ export function searchWords(req) {
   const term = `%${q}%`;
 
   const conditions = ['(w.kln LIKE ? OR w.eng LIKE ?)'];
-  const params = [term, term];
+  const params: any[] = [term, term];
 
   const pos = sp.get('pos');
   const lvl = sp.get('lvl');
@@ -34,9 +34,9 @@ export function searchWords(req) {
 
   const where = `WHERE ${conditions.join(' AND ')}`;
 
-  const total = db
+  const total = (db
     .prepare(`SELECT COUNT(*) as cnt FROM words w ${where}`)
-    .get(...params).cnt;
+    .get(...params) as any).cnt;
 
   const rows = db
     .prepare(

@@ -1,14 +1,15 @@
-import { getDb } from '../db.js';
-import { parsePagination, paginate, json, searchParams } from '../helpers.js';
+import { getDb } from '../db';
+import { parsePagination, paginate, json, searchParams } from '../helpers';
+import type { Database } from 'bun:sqlite';
 
-// ---------------------------------------------------------------------------
-// Helper: fetch related rows for a word
-// ---------------------------------------------------------------------------
-function getWordDetails(db, wordId) {
+/**
+ * Helper: fetch related rows for a word
+ */
+function getWordDetails(db: Database, wordId: string) {
   const dialects = db
     .prepare('SELECT dialect FROM dialects WHERE word_id = ?')
     .all(wordId)
-    .map((r) => r.dialect);
+    .map((r: any) => r.dialect);
 
   const synonyms = db
     .prepare(
@@ -31,7 +32,7 @@ function getWordDetails(db, wordId) {
   const topics = db
     .prepare('SELECT topic_id FROM topics WHERE word_id = ?')
     .all(wordId)
-    .map((r) => r.topic_id);
+    .map((r: any) => r.topic_id);
 
   const examples = db
     .prepare('SELECT kln, eng FROM examples WHERE word_id = ?')
@@ -40,10 +41,10 @@ function getWordDetails(db, wordId) {
   return { dialects, synonyms, antonyms, topics, examples };
 }
 
-// ---------------------------------------------------------------------------
-// GET /api/words — list with pagination + filters
-// ---------------------------------------------------------------------------
-export function listWords(req) {
+/**
+ * GET /api/words — list with pagination + filters
+ */
+export function listWords(req: Request) {
   const db = getDb();
   const sp = searchParams(req);
   const { page, limit, offset } = parsePagination(sp);
@@ -57,11 +58,11 @@ export function listWords(req) {
   const order    = sp.get('order');
 
   const ALLOWED_SORT = new Set(['kln', 'eng', 'lvl', 'id']);
-  const sortCol = ALLOWED_SORT.has(sort) ? sort : 'kln';
+  const sortCol = ALLOWED_SORT.has(sort!) ? sort : 'kln';
   const sortDir = order === 'desc' ? 'DESC' : 'ASC';
 
-  const conditions = [];
-  const params = [];
+  const conditions: string[] = [];
+  const params: any[] = [];
 
   if (letter) {
     conditions.push('w.kln LIKE ?');
@@ -96,9 +97,9 @@ export function listWords(req) {
   const where = conditions.length ? `WHERE ${conditions.join(' AND ')}` : '';
   const baseQuery = `FROM words w ${topicJoin} ${dialectJoin} ${where}`;
 
-  const total = db
+  const total = (db
     .prepare(`SELECT COUNT(DISTINCT w.id) as cnt ${baseQuery}`)
-    .get(...params).cnt;
+    .get(...params) as any).cnt;
 
   const rows = db
     .prepare(
@@ -112,26 +113,26 @@ export function listWords(req) {
   return json(paginate(rows, total, page, limit));
 }
 
-// ---------------------------------------------------------------------------
-// GET /api/words/random
-// ---------------------------------------------------------------------------
-export function randomWord(_req) {
+/**
+ * GET /api/words/random
+ */
+export function randomWord(_req: Request) {
   const db = getDb();
   const word = db
     .prepare('SELECT id, kln, eng, phon, pos, lvl, plural FROM words ORDER BY RANDOM() LIMIT 1')
-    .get();
+    .get() as any;
 
   if (!word) return json({ error: 'No words found' }, 404);
 
   return json({ ...word, ...getWordDetails(db, word.id) });
 }
 
-// ---------------------------------------------------------------------------
-// GET /api/words/:id
-// ---------------------------------------------------------------------------
-export function getWord(req, id) {
+/**
+ * GET /api/words/:id
+ */
+export function getWord(req: Request, id: string) {
   const db = getDb();
-  const word = db.prepare('SELECT * FROM words WHERE id = ?').get(id);
+  const word = db.prepare('SELECT * FROM words WHERE id = ?').get(id) as any;
 
   if (!word) return json({ error: 'Word not found' }, 404);
 

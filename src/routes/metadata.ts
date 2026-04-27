@@ -1,18 +1,18 @@
-import { getDb } from '../db.js';
-import { json } from '../helpers.js';
+import { getDb } from '../db';
+import { json } from '../helpers';
 
-// ---------------------------------------------------------------------------
-// GET /api/metadata
-// ---------------------------------------------------------------------------
-export function getMetadata(_req) {
+/**
+ * GET /api/metadata
+ */
+export function getMetadata(_req: Request) {
   const db = getDb();
 
-  const total_words    = db.prepare('SELECT COUNT(*) as cnt FROM words').get().cnt;
-  const total_dialects = db.prepare('SELECT COUNT(*) as cnt FROM dialects').get().cnt;
-  const total_synonyms = db.prepare('SELECT COUNT(*) as cnt FROM synonyms').get().cnt;
-  const total_antonyms = db.prepare('SELECT COUNT(*) as cnt FROM antonyms').get().cnt;
-  const total_topics   = db.prepare('SELECT COUNT(*) as cnt FROM topics').get().cnt;
-  const total_examples = db.prepare('SELECT COUNT(*) as cnt FROM examples').get().cnt;
+  const total_words    = (db.prepare('SELECT COUNT(*) as cnt FROM words').get() as any).cnt;
+  const total_dialects = (db.prepare('SELECT COUNT(*) as cnt FROM dialects').get() as any).cnt;
+  const total_synonyms = (db.prepare('SELECT COUNT(*) as cnt FROM synonyms').get() as any).cnt;
+  const total_antonyms = (db.prepare('SELECT COUNT(*) as cnt FROM antonyms').get() as any).cnt;
+  const total_topics   = (db.prepare('SELECT COUNT(*) as cnt FROM topics').get() as any).cnt;
+  const total_examples = (db.prepare('SELECT COUNT(*) as cnt FROM examples').get() as any).cnt;
 
   const pos_breakdown = db
     .prepare(
@@ -44,10 +44,10 @@ export function getMetadata(_req) {
   });
 }
 
-// ---------------------------------------------------------------------------
-// GET /api/metadata/letters
-// ---------------------------------------------------------------------------
-export function getLettersMetadata(_req) {
+/**
+ * GET /api/metadata/letters
+ */
+export function getLettersMetadata(_req: Request) {
   const db = getDb();
 
   const rows = db
@@ -56,7 +56,7 @@ export function getLettersMetadata(_req) {
        FROM metadata
        ORDER BY letter ASC`
     )
-    .all();
+    .all() as any[];
 
   const liveCounts = db
     .prepare(
@@ -65,7 +65,7 @@ export function getLettersMetadata(_req) {
        WHERE kln IS NOT NULL AND kln != ''
        GROUP BY letter`
     )
-    .all();
+    .all() as any[];
 
   const liveMap = Object.fromEntries(liveCounts.map((r) => [r.letter, r.live_count]));
 
