@@ -809,6 +809,46 @@
             "id": "topic_work",
             "title": "Work",
             "description": "Words related to labor, employment, and working activities. Covers farm work, herding, crafts, and modern employment. Work is valued as essential for family sustenance and community contribution, with different types of work assigned by age and gender in traditional settings."
+        },
+        {
+            "id": "topic_ageset",
+            "title": "Age-Sets",
+            "description": "Words relating to the Kalenjin age-set system (ibinwek), the named generational sets, initiation cohorts and the social ordering of time."
+        },
+        {
+            "id": "topic_initiation",
+            "title": "Initiation & Rites of Passage",
+            "description": "Vocabulary of initiation (tumdo), circumcision, seclusion, mentorship and the rites that mark the passage from childhood to adulthood."
+        },
+        {
+            "id": "topic_proverbs",
+            "title": "Proverbs & Wisdom",
+            "description": "Proverbs, sayings, riddles and words of traditional wisdom used to teach values and preserve oral history."
+        },
+        {
+            "id": "topic_ancestors",
+            "title": "Ancestors & Spirits",
+            "description": "Terms for ancestral spirits, the departed, blessings and curses, and the unseen world in traditional belief."
+        },
+        {
+            "id": "topic_ornaments",
+            "title": "Ornaments & Adornment",
+            "description": "Beadwork, jewellery, traditional dress, cloaks and body adornment marking age, status and ceremony."
+        },
+        {
+            "id": "topic_herding",
+            "title": "Herding & Pastoralism",
+            "description": "Words for herding, grazing, cattle by age and colour, milking, and the pastoral way of life."
+        },
+        {
+            "id": "topic_dance",
+            "title": "Dance",
+            "description": "Traditional dances, dance songs and the movements performed at celebrations, courtship and ceremonies."
+        },
+        {
+            "id": "topic_seasons",
+            "title": "Seasons",
+            "description": "The traditional seasons, the naming of moons and the agricultural calendar of planting, weeding and harvest."
         }
     ]
 }

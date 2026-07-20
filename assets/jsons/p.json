@@ -1,7 +1,7 @@
 {
     "module_id": "core_dictionary_v1",
-    "version": 2.0,
-    "total_words": 73,
+    "version": 2.5,
+    "total_words": 171,
     "entries": [
         {
             "id": "dict_pach",
@@ -537,7 +537,7 @@
             "phon": "Pe",
             "pos": "verb",
             "lvl": 1,
-            "root_id": "dict_be",
+            "root_id": null,
             "dialects": [
                 "Nandi",
                 "Kipsigis"
@@ -840,7 +840,7 @@
             "phon": "Pi",
             "pos": "verb",
             "lvl": 1,
-            "root_id": "dict_biy",
+            "root_id": null,
             "dialects": [
                 "Nandi",
                 "Kipsigis"
@@ -1291,7 +1291,7 @@
             "phon": "Poi",
             "pos": "verb",
             "lvl": 1,
-            "root_id": "dict_boisiet",
+            "root_id": null,
             "dialects": [
                 "Nandi",
                 "Kipsigis"
@@ -1515,7 +1515,7 @@
             "phon": "Po-ror",
             "pos": "noun",
             "lvl": 1,
-            "root_id": "dict_boror",
+            "root_id": null,
             "dialects": [
                 "Nandi",
                 "Kipsigis"
@@ -1591,7 +1591,7 @@
             "phon": "Pun",
             "pos": "noun",
             "lvl": 2,
-            "root_id": "dict_punyot",
+            "root_id": null,
             "dialects": [
                 "Nandi",
                 "Kipsigis"
@@ -1930,7 +1930,7 @@
             "phon": "Pai",
             "pos": "verb",
             "lvl": 1,
-            "root_id": "dict_bai",
+            "root_id": null,
             "dialects": [
                 "Nandi",
                 "Kipsigis"
@@ -2043,7 +2043,7 @@
             "phon": "Pay",
             "pos": "verb",
             "lvl": 2,
-            "root_id": "dict_bai",
+            "root_id": null,
             "dialects": [
                 "Nandi",
                 "Kipsigis"
@@ -2080,7 +2080,7 @@
             "phon": "Pen",
             "pos": "verb",
             "lvl": 2,
-            "root_id": "dict_iny",
+            "root_id": null,
             "dialects": [
                 "Nandi",
                 "Kipsigis"
@@ -2641,7 +2641,7 @@
             "phon": "Pyun",
             "pos": "noun",
             "lvl": 1,
-            "root_id": "dict_punyot",
+            "root_id": null,
             "dialects": [
                 "Nandi",
                 "Kipsigis"
@@ -2720,7 +2720,7 @@
             "phon": "Pyuu",
             "pos": "noun",
             "lvl": 1,
-            "root_id": "dict_iiyet",
+            "root_id": null,
             "dialects": [
                 "Nandi",
                 "Kipsigis"
@@ -2747,6 +2747,2856 @@
                 {
                     "kln": "Miite Pyuu eng' yuto.",
                     "eng": "There is smoke over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_peiyot",
+            "kln": "Peiyot",
+            "eng": "Pool / sheet of water",
+            "phon": "Peiyot",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Beek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_water"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Peiyot eng' yuto.",
+                    "eng": "There is pool over there."
+                },
+                {
+                    "kln": "Kagibun Peiyot missing.",
+                    "eng": "The pool was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_poldet",
+            "kln": "Poldet",
+            "eng": "Cloud",
+            "phon": "Poldet",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Polik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_weather"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Poldet eng' yuto.",
+                    "eng": "There is cloud over there."
+                },
+                {
+                    "kln": "Kagibun Poldet missing.",
+                    "eng": "The cloud was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_pureto",
+            "kln": "Pureto",
+            "eng": "Mist / fog",
+            "phon": "Pureto",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_weather"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Pureto eng' yuto.",
+                    "eng": "There is mist over there."
+                },
+                {
+                    "kln": "Kagibun Pureto missing.",
+                    "eng": "The mist was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_puondet",
+            "kln": "Puondet",
+            "eng": "Lung",
+            "phon": "Puondet",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Puonik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_body"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Puondet eng' yuto.",
+                    "eng": "There is lung over there."
+                },
+                {
+                    "kln": "Kagibun Puondet missing.",
+                    "eng": "The lung was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_porto",
+            "kln": "Porto",
+            "eng": "Body",
+            "phon": "Porto",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Poruek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_body"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Porto eng' yuto.",
+                    "eng": "There is body over there."
+                },
+                {
+                    "kln": "Kagibun Porto missing.",
+                    "eng": "The body was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_parpet",
+            "kln": "Parpet",
+            "eng": "Afterbirth / placenta",
+            "phon": "Parpet",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Parpasiek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_health"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Parpet eng' yuto.",
+                    "eng": "There is afterbirth over there."
+                },
+                {
+                    "kln": "Kagibun Parpet missing.",
+                    "eng": "The afterbirth was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_perutiet",
+            "kln": "Perutiet",
+            "eng": "Scar / old wound",
+            "phon": "Perutiet",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Perutik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_health"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Perutiet eng' yuto.",
+                    "eng": "There is scar over there."
+                },
+                {
+                    "kln": "Kagibun Perutiet missing.",
+                    "eng": "The scar was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_pendo",
+            "kln": "Pendo",
+            "eng": "Meat",
+            "phon": "Pendo",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Pendonik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_food"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Pendo eng' yuto.",
+                    "eng": "There is meat over there."
+                },
+                {
+                    "kln": "Kagibun Pendo missing.",
+                    "eng": "The meat was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_porokek",
+            "kln": "Porokek",
+            "eng": "Palm wine",
+            "phon": "Porokek",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_drinks"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Porokek eng' yuto.",
+                    "eng": "There is palm wine over there."
+                },
+                {
+                    "kln": "Kagibun Porokek missing.",
+                    "eng": "The palm wine was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_pondet",
+            "kln": "Pondet",
+            "eng": "Beehive (in a tree)",
+            "phon": "Pondet",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Pondok",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_plants",
+                "topic_food"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Pondet eng' yuto.",
+                    "eng": "There is beehive over there."
+                },
+                {
+                    "kln": "Kagibun Pondet missing.",
+                    "eng": "The beehive was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_porowet",
+            "kln": "Porowet",
+            "eng": "Rope / string",
+            "phon": "Porowet",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Poroonik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_household"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Porowet eng' yuto.",
+                    "eng": "There is rope over there."
+                },
+                {
+                    "kln": "Kagibun Porowet missing.",
+                    "eng": "The rope was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_peut",
+            "kln": "Peut",
+            "eng": "Cattle-kraal near the home",
+            "phon": "Peut",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Peusiek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_building"
+            ],
+            "cult_id": "cult_cattle",
+            "ex": [
+                {
+                    "kln": "Miite Peut eng' yuto.",
+                    "eng": "There is cattle-kraal near the home over there."
+                },
+                {
+                    "kln": "Kagibun Peut missing.",
+                    "eng": "The cattle-kraal near the home was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_punyot",
+            "kln": "Punyot",
+            "eng": "Enemy",
+            "phon": "Punyot",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Punyek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_community"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Punyot eng' yuto.",
+                    "eng": "There is enemy over there."
+                },
+                {
+                    "kln": "Kagibun Punyot missing.",
+                    "eng": "The enemy was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ponisiet",
+            "kln": "Ponisiet",
+            "eng": "Witchcraft",
+            "phon": "Ponisiet",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_religion"
+            ],
+            "cult_id": "cult_witchcraft",
+            "ex": [
+                {
+                    "kln": "Miite Ponisiet eng' yuto.",
+                    "eng": "There is witchcraft over there."
+                },
+                {
+                    "kln": "Kagibun Ponisiet missing.",
+                    "eng": "The witchcraft was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_panan",
+            "kln": "Panan",
+            "eng": "Poor person",
+            "phon": "Panan",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Ponon",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_community"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Panan eng' yuto.",
+                    "eng": "There is poor person over there."
+                },
+                {
+                    "kln": "Kagibun Panan missing.",
+                    "eng": "The poor person was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_polisiot",
+            "kln": "Polisiot",
+            "eng": "Police officer",
+            "phon": "Polisiot",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Polisiek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_general"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Polisiot eng' yuto.",
+                    "eng": "There is police officer over there."
+                },
+                {
+                    "kln": "Kagibun Polisiot missing.",
+                    "eng": "The police officer was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_poroch",
+            "kln": "Poroch",
+            "eng": "To finish, complete",
+            "phon": "Poroch",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Poroch eng' yuto.",
+                    "eng": "There is finish over there."
+                },
+                {
+                    "kln": "Kagibun Poroch missing.",
+                    "eng": "The finish was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_potan",
+            "kln": "Potan",
+            "eng": "To tremble, shiver, quake",
+            "phon": "Potan",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Potan eng' yuto.",
+                    "eng": "There is tremble over there."
+                },
+                {
+                    "kln": "Kagibun Potan missing.",
+                    "eng": "The tremble was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_puch",
+            "kln": "Puch",
+            "eng": "Empty, naked",
+            "phon": "Puch",
+            "pos": "adjective",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_description"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Puch eng' yuto.",
+                    "eng": "There is empty over there."
+                },
+                {
+                    "kln": "Kagibun Puch missing.",
+                    "eng": "The empty was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_pusien",
+            "kln": "Pusien",
+            "eng": "Black and white, pied",
+            "phon": "Pusien",
+            "pos": "adjective",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_colors"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Pusien eng' yuto.",
+                    "eng": "There is black and white over there."
+                },
+                {
+                    "kln": "Kagibun Pusien missing.",
+                    "eng": "The black and white was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_paiyuat",
+            "kln": "Paiyuat",
+            "eng": "Eleusine, finger-millet",
+            "phon": "Paiyuat",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Pak",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_agriculture"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Paiyuat eng' yuto.",
+                    "eng": "There is eleusine over there."
+                },
+                {
+                    "kln": "Kagibun Paiyuat missing.",
+                    "eng": "The eleusine was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ponin",
+            "kln": "Ponin",
+            "eng": "Witch, sorcerer",
+            "phon": "Ponin",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Ponik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_folklore"
+            ],
+            "cult_id": "cult_witchcraft",
+            "ex": [
+                {
+                    "kln": "Miite Ponin eng' yuto.",
+                    "eng": "There is witch over there."
+                },
+                {
+                    "kln": "Kagibun Ponin missing.",
+                    "eng": "The witch was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_pesendo",
+            "kln": "Pesendo",
+            "eng": "Debt",
+            "phon": "Pesendo",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Pesenuek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_commerce"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Pesendo eng' yuto.",
+                    "eng": "There is debt over there."
+                },
+                {
+                    "kln": "Kagibun Pesendo missing.",
+                    "eng": "The debt was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_pokol",
+            "kln": "Pokol",
+            "eng": "Hundred",
+            "phon": "Pokol",
+            "pos": "number",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Pokolaiik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_math"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Pokol eng' yuto.",
+                    "eng": "There is hundred over there."
+                },
+                {
+                    "kln": "Kagibun Pokol missing.",
+                    "eng": "The hundred was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_pesaiyat",
+            "kln": "Pesaiyat",
+            "eng": "Small coin, cash",
+            "phon": "Pesaiyat",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Pesaiinik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_commerce"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Pesaiyat eng' yuto.",
+                    "eng": "There is small coin over there."
+                },
+                {
+                    "kln": "Kagibun Pesaiyat missing.",
+                    "eng": "The small coin was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_pororiet",
+            "kln": "Pororiet",
+            "eng": "Regiment, military division of warriors",
+            "phon": "Pororiet",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Pororosiek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_conflict"
+            ],
+            "cult_id": "cult_warrior",
+            "ex": [
+                {
+                    "kln": "Miite Pororiet eng' yuto.",
+                    "eng": "There is regiment over there."
+                },
+                {
+                    "kln": "Kagibun Pororiet missing.",
+                    "eng": "The regiment was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_poriet",
+            "kln": "Poriet",
+            "eng": "War, battle",
+            "phon": "Poriet",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Poriosiek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_conflict"
+            ],
+            "cult_id": "cult_warrior",
+            "ex": [
+                {
+                    "kln": "Miite Poriet eng' yuto.",
+                    "eng": "There is war over there."
+                },
+                {
+                    "kln": "Kagibun Poriet missing.",
+                    "eng": "The war was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_parindet",
+            "kln": "Parindet",
+            "eng": "Man who has killed a foreign enemy (praise-name)",
+            "phon": "Parindet",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_conflict"
+            ],
+            "cult_id": "cult_warrior",
+            "ex": [
+                {
+                    "kln": "Miite Parindet eng' yuto.",
+                    "eng": "There is man who has killed a foreign enemy over there."
+                },
+                {
+                    "kln": "Kagibun Parindet missing.",
+                    "eng": "The man who has killed a foreign enemy was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_paoriot",
+            "kln": "Paoriot",
+            "eng": "Witness",
+            "phon": "Paoriot",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Paoriinik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_law"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Paoriot eng' yuto.",
+                    "eng": "There is witness over there."
+                },
+                {
+                    "kln": "Kagibun Paoriot missing.",
+                    "eng": "The witness was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_piitondo",
+            "kln": "Piitondo",
+            "eng": "Custom, customary usage",
+            "phon": "Piitondo",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Piitonwek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_law"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Piitondo eng' yuto.",
+                    "eng": "There is custom over there."
+                },
+                {
+                    "kln": "Kagibun Piitondo missing.",
+                    "eng": "The custom was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_poriot",
+            "kln": "Poriot",
+            "eng": "war, fight, battle",
+            "phon": "Poriot",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Poriosiek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_conflict"
+            ],
+            "cult_id": "cult_warrior",
+            "ex": [
+                {
+                    "kln": "Miite Poriot eng' yuto.",
+                    "eng": "There is war over there."
+                },
+                {
+                    "kln": "Kagibun Poriot missing.",
+                    "eng": "The war was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_poiisiet",
+            "kln": "Poiisiet",
+            "eng": "work, labour",
+            "phon": "Poiisiet",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Poiisionik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Poiisiet eng' yuto.",
+                    "eng": "There is work over there."
+                },
+                {
+                    "kln": "Kagibun Poiisiet missing.",
+                    "eng": "The work was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_polet",
+            "kln": "Polet",
+            "eng": "noise, sound",
+            "phon": "Polet",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Polosiek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Polet eng' yuto.",
+                    "eng": "There is noise over there."
+                },
+                {
+                    "kln": "Kagibun Polet missing.",
+                    "eng": "The noise was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_polotet",
+            "kln": "Polotet",
+            "eng": "great noise, uproar",
+            "phon": "Polotet",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Polotet eng' yuto.",
+                    "eng": "There is great noise over there."
+                },
+                {
+                    "kln": "Kagibun Polotet missing.",
+                    "eng": "The great noise was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_puresto",
+            "kln": "Puresto",
+            "eng": "a thing of no value, worthless thing",
+            "phon": "Puresto",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Puresto eng' yuto.",
+                    "eng": "There is thing of no value over there."
+                },
+                {
+                    "kln": "Kagibun Puresto missing.",
+                    "eng": "The thing of no value was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_panda",
+            "kln": "Panda",
+            "eng": "permission, leave",
+            "phon": "Panda",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Panda eng' yuto.",
+                    "eng": "There is permission over there."
+                },
+                {
+                    "kln": "Kagibun Panda missing.",
+                    "eng": "The permission was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_pomany",
+            "kln": "Pomany",
+            "eng": "indeed, truly",
+            "phon": "Pomany",
+            "pos": "adverb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Pomany eng' yuto.",
+                    "eng": "There is indeed over there."
+                },
+                {
+                    "kln": "Kagibun Pomany missing.",
+                    "eng": "The indeed was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_pongo",
+            "kln": "Pongo",
+            "eng": "whose?",
+            "phon": "Pongo",
+            "pos": "pronoun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Pongo eng' yuto.",
+                    "eng": "There is whose? over there."
+                },
+                {
+                    "kln": "Kagibun Pongo missing.",
+                    "eng": "The whose? was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_periper",
+            "kln": "Periper",
+            "eng": "Stupid; foolish; ignorant",
+            "phon": "Periper",
+            "pos": "adjective",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Periperen",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_emotions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Periper eng' yuto.",
+                    "eng": "There is stupid over there."
+                },
+                {
+                    "kln": "Kagibun Periper missing.",
+                    "eng": "The stupid was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_porio",
+            "kln": "Porio",
+            "eng": "Quarrel; fight; battle; war",
+            "phon": "Porio",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Poriosiek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_conflict"
+            ],
+            "cult_id": "cult_warrior",
+            "ex": [
+                {
+                    "kln": "Miite Porio eng' yuto.",
+                    "eng": "There is quarrel over there."
+                },
+                {
+                    "kln": "Kagibun Porio missing.",
+                    "eng": "The quarrel was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_pireyuot",
+            "kln": "Pireyuot",
+            "eng": "belt / girdle (men's)",
+            "phon": "Pireyuot",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Pireyuosiek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_clothing"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Pireyuot eng' yuto.",
+                    "eng": "There is belt over there."
+                },
+                {
+                    "kln": "Kagibun Pireyuot missing.",
+                    "eng": "The belt was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_pusaruk",
+            "kln": "Pusaruk",
+            "eng": "amulet / charm (women's)",
+            "phon": "Pusaruk",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_clothing"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Pusaruk eng' yuto.",
+                    "eng": "There is amulet over there."
+                },
+                {
+                    "kln": "Kagibun Pusaruk missing.",
+                    "eng": "The amulet was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_pusiek",
+            "kln": "Pusiek",
+            "eng": "Flour, meal (ground grain)",
+            "phon": "Pusiek",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_geography",
+                "topic_food"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Pusiek eng' yuto.",
+                    "eng": "There is flour over there."
+                },
+                {
+                    "kln": "Kagibun Pusiek missing.",
+                    "eng": "The flour was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_popat",
+            "kln": "Popat",
+            "eng": "Mushroom",
+            "phon": "Popat",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Popek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_food"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Popat eng' yuto.",
+                    "eng": "There is mushroom over there."
+                },
+                {
+                    "kln": "Kagibun Popat missing.",
+                    "eng": "The mushroom was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_pokiet",
+            "kln": "Pokiet",
+            "eng": "Honeycomb full of honey",
+            "phon": "Pokiet",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Pokik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_food"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Pokiet eng' yuto.",
+                    "eng": "There is honeycomb full of honey over there."
+                },
+                {
+                    "kln": "Kagibun Pokiet missing.",
+                    "eng": "The honeycomb full of honey was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_pakte",
+            "kln": "Pakte",
+            "eng": "To grind coarsely",
+            "phon": "Pakte",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_jobs"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Pakte eng' yuto.",
+                    "eng": "There is grind coarsely over there."
+                },
+                {
+                    "kln": "Kagibun Pakte missing.",
+                    "eng": "The grind coarsely was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_puruch",
+            "kln": "Puruch",
+            "eng": "To mix (blend together)",
+            "phon": "Puruch",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_food"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Puruch eng' yuto.",
+                    "eng": "There is mix over there."
+                },
+                {
+                    "kln": "Kagibun Puruch missing.",
+                    "eng": "The mix was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_poisiechi",
+            "kln": "Poisiechi",
+            "eng": "To serve (dish out to someone)",
+            "phon": "Poisiechi",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_food"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Poisiechi eng' yuto.",
+                    "eng": "There is serve over there."
+                },
+                {
+                    "kln": "Kagibun Poisiechi missing.",
+                    "eng": "The serve was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_palu",
+            "kln": "Palu",
+            "eng": "To dig out",
+            "phon": "Palu",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_jobs"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Palu eng' yuto.",
+                    "eng": "There is dig out over there."
+                },
+                {
+                    "kln": "Kagibun Palu missing.",
+                    "eng": "The dig out was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_pulot",
+            "kln": "Pulot",
+            "eng": "Rotten, decayed",
+            "phon": "Pulot",
+            "pos": "adjective",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Pulotin",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_food"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Pulot eng' yuto.",
+                    "eng": "There is rotten over there."
+                },
+                {
+                    "kln": "Kagibun Pulot missing.",
+                    "eng": "The rotten was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_posto",
+            "kln": "Posto",
+            "eng": "baldness",
+            "phon": "Posto",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Posuek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_health"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Posto eng' yuto.",
+                    "eng": "There is baldness over there."
+                },
+                {
+                    "kln": "Kagibun Posto missing.",
+                    "eng": "The baldness was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_purasta",
+            "kln": "Purasta",
+            "eng": "dropsy",
+            "phon": "Purasta",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_health"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Purasta eng' yuto.",
+                    "eng": "There is dropsy over there."
+                },
+                {
+                    "kln": "Kagibun Purasta missing.",
+                    "eng": "The dropsy was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_pallet",
+            "kln": "Pallet",
+            "eng": "groin",
+            "phon": "Pallet",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Paliok",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_health"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Pallet eng' yuto.",
+                    "eng": "There is groin over there."
+                },
+                {
+                    "kln": "Kagibun Pallet missing.",
+                    "eng": "The groin was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_pend_ap_kelek",
+            "kln": "Pend-ap-kelek",
+            "eng": "gum (of the teeth)",
+            "phon": "Pend-ap-kelek",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_health"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Pend-ap-kelek eng' yuto.",
+                    "eng": "There is gum over there."
+                },
+                {
+                    "kln": "Kagibun Pend-ap-kelek missing.",
+                    "eng": "The gum was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_purutek",
+            "kln": "Purutek",
+            "eng": "pus",
+            "phon": "Purutek",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_health"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Purutek eng' yuto.",
+                    "eng": "There is pus over there."
+                },
+                {
+                    "kln": "Kagibun Purutek missing.",
+                    "eng": "The pus was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_papa",
+            "kln": "Papa",
+            "eng": "Own father (child speaking)",
+            "phon": "Papa",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Akutpapa",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_family"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Papa eng' yuto.",
+                    "eng": "There is own father over there."
+                },
+                {
+                    "kln": "Kagibun Papa missing.",
+                    "eng": "The own father was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_pakwa",
+            "kln": "Pakwa",
+            "eng": "Own father (woman speaking, address)",
+            "phon": "Pakwa",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Angutpakwa",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_family"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Pakwa eng' yuto.",
+                    "eng": "There is own father over there."
+                },
+                {
+                    "kln": "Kagibun Pakwa missing.",
+                    "eng": "The own father was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_piikaboret",
+            "kln": "Piikaboret",
+            "eng": "Distant cousins / people of the same family lineage",
+            "phon": "Piikaboret",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_family"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Piikaboret eng' yuto.",
+                    "eng": "There is distant cousins over there."
+                },
+                {
+                    "kln": "Kagibun Piikaboret missing.",
+                    "eng": "The distant cousins was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_pamongo",
+            "kln": "Pamongo",
+            "eng": "Father-in-law (woman's, husband's father)",
+            "phon": "Pamongo",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Pamonget",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_family"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Pamongo eng' yuto.",
+                    "eng": "There is father-in-law over there."
+                },
+                {
+                    "kln": "Kagibun Pamongo missing.",
+                    "eng": "The father-in-law was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_pokirto",
+            "kln": "Pokirto",
+            "eng": "Mother-in-law (woman's, husband's mother)",
+            "phon": "Pokirto",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_insects",
+                "topic_family"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Pokirto eng' yuto.",
+                    "eng": "There is mother-in-law over there."
+                },
+                {
+                    "kln": "Kagibun Pokirto missing.",
+                    "eng": "The mother-in-law was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_pukir",
+            "kln": "Pukir",
+            "eng": "Own mother-in-law (woman's, address); son's wife (woman's term)",
+            "phon": "Pukir",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_insects",
+                "topic_family"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Pukir eng' yuto.",
+                    "eng": "There is own mother-in-law over there."
+                },
+                {
+                    "kln": "Kagibun Pukir missing.",
+                    "eng": "The own mother-in-law was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_pamurto",
+            "kln": "Pamurto",
+            "eng": "Brother-in-law (husband's brother); brother's wife",
+            "phon": "Pamurto",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_family"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Pamurto eng' yuto.",
+                    "eng": "There is brother-in-law over there."
+                },
+                {
+                    "kln": "Kagibun Pamurto missing.",
+                    "eng": "The brother-in-law was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_pamuru",
+            "kln": "Pamuru",
+            "eng": "Wife's sister / brother-in-law's spouse (address)",
+            "phon": "Pamuru",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_family"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Pamuru eng' yuto.",
+                    "eng": "There is wife's sister over there."
+                },
+                {
+                    "kln": "Kagibun Pamuru missing.",
+                    "eng": "The wife's sister was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_pokinit",
+            "kln": "Pokinit",
+            "eng": "Husband's brother's wife (co-sister-in-law)",
+            "phon": "Pokinit",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_family"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Pokinit eng' yuto.",
+                    "eng": "There is husband's brother's wife over there."
+                },
+                {
+                    "kln": "Kagibun Pokinit missing.",
+                    "eng": "The husband's brother's wife was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_poiyot",
+            "kln": "Poiyot",
+            "eng": "Old man; elder",
+            "phon": "Poiyot",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": "Poiisiek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_family"
+            ],
+            "cult_id": "cult_council",
+            "ex": [
+                {
+                    "kln": "Miite Poiyot eng' yuto.",
+                    "eng": "There is old man over there."
+                },
+                {
+                    "kln": "Kagibun Poiyot missing.",
+                    "eng": "The old man was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_pei",
+            "kln": "Pei",
+            "eng": "water",
+            "phon": "Pei",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Pek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_geography"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Pei eng' yuto.",
+                    "eng": "There is water over there."
+                },
+                {
+                    "kln": "Kagibun Pei missing.",
+                    "eng": "The water was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_peiyo",
+            "kln": "Peiyo",
+            "eng": "sheet of water, swamp",
+            "phon": "Peiyo",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Pei",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_water"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Peiyo eng' yuto.",
+                    "eng": "There is sheet of water over there."
+                },
+                {
+                    "kln": "Kagibun Peiyo missing.",
+                    "eng": "The sheet of water was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_parpar",
+            "kln": "Parpar",
+            "eng": "stones used for divining purposes",
+            "phon": "Parpar",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_geography"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Parpar eng' yuto.",
+                    "eng": "There is stones used for divining purposes over there."
+                },
+                {
+                    "kln": "Kagibun Parpar missing.",
+                    "eng": "The stones used for divining purposes was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_parakut",
+            "kln": "Parakut",
+            "eng": "the top, summit, upper part",
+            "phon": "Parakut",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_geography"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Parakut eng' yuto.",
+                    "eng": "There is top over there."
+                },
+                {
+                    "kln": "Kagibun Parakut missing.",
+                    "eng": "The top was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_pondo",
+            "kln": "Pondo",
+            "eng": "hollow (in a tree)",
+            "phon": "Pondo",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_geography"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Pondo eng' yuto.",
+                    "eng": "There is hollow over there."
+                },
+                {
+                    "kln": "Kagibun Pondo missing.",
+                    "eng": "The hollow was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_pinyinyet",
+            "kln": "Pinyinyet",
+            "eng": "Leech",
+            "phon": "Pinyinyet",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Pinyinyik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_insects"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Pinyinyet eng' yuto.",
+                    "eng": "There is leech over there."
+                },
+                {
+                    "kln": "Kagibun Pinyinyet missing.",
+                    "eng": "The leech was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_pirenet",
+            "kln": "Pirenet",
+            "eng": "sheath-belt (sword belt)",
+            "phon": "Pirenet",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Pirenaiik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_conflict"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Pirenet eng' yuto.",
+                    "eng": "There is sheath-belt over there."
+                },
+                {
+                    "kln": "Kagibun Pirenet missing.",
+                    "eng": "The sheath-belt was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_pionet",
+            "kln": "Pionet",
+            "eng": "fire-stick (fire-drill)",
+            "phon": "Pionet",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Pionik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_household"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Pionet eng' yuto.",
+                    "eng": "There is fire-stick over there."
+                },
+                {
+                    "kln": "Kagibun Pionet missing.",
+                    "eng": "The fire-stick was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_pertet",
+            "kln": "Pertet",
+            "eng": "bark of a tree",
+            "phon": "Pertet",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Perik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_household"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Pertet eng' yuto.",
+                    "eng": "There is bark of a tree over there."
+                },
+                {
+                    "kln": "Kagibun Pertet missing.",
+                    "eng": "The bark of a tree was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_poitapkechei",
+            "kln": "Poitapkechei",
+            "eng": "the Milky Way (lit. 'sea of stars')",
+            "phon": "Poitapkechei",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_astronomy",
+                "topic_food"
+            ],
+            "cult_id": "cult_mursik",
+            "ex": [
+                {
+                    "kln": "Miite Poitapkechei eng' yuto.",
+                    "eng": "There is milky way over there."
+                },
+                {
+                    "kln": "Kagibun Poitapkechei missing.",
+                    "eng": "The milky way was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_petut",
+            "kln": "Petut",
+            "eng": "day (daytime, later morning to afternoon)",
+            "phon": "Petut",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_weather"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Petut eng' yuto.",
+                    "eng": "There is day over there."
+                },
+                {
+                    "kln": "Kagibun Petut missing.",
+                    "eng": "The day was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_pumbun",
+            "kln": "Pumbun",
+            "eng": "To dig easily (as in light soil)",
+            "phon": "Pumbun",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_geography"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Pumbun eng' yuto.",
+                    "eng": "There is dig easily over there."
+                },
+                {
+                    "kln": "Kagibun Pumbun missing.",
+                    "eng": "The dig easily was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_poiisiechi",
+            "kln": "Poiisiechi",
+            "eng": "To serve, to work for",
+            "phon": "Poiisiechi",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_jobs"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Poiisiechi eng' yuto.",
+                    "eng": "There is serve over there."
+                },
+                {
+                    "kln": "Kagibun Poiisiechi missing.",
+                    "eng": "The serve was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_poiisio",
+            "kln": "Poiisio",
+            "eng": "Work, labour, task",
+            "phon": "Poiisio",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Poiisionik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_jobs"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Poiisio eng' yuto.",
+                    "eng": "There is work over there."
+                },
+                {
+                    "kln": "Kagibun Poiisio missing.",
+                    "eng": "The work was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ponisio",
+            "kln": "Ponisio",
+            "eng": "Witchcraft",
+            "phon": "Ponisio",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_folklore"
+            ],
+            "cult_id": "cult_witchcraft",
+            "ex": [
+                {
+                    "kln": "Miite Ponisio eng' yuto.",
+                    "eng": "There is witchcraft over there."
+                },
+                {
+                    "kln": "Kagibun Ponisio missing.",
+                    "eng": "The witchcraft was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_poiyo",
+            "kln": "Poiyo",
+            "eng": "Elder, old man",
+            "phon": "Poiyo",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Poiisiek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_jobs"
+            ],
+            "cult_id": "cult_council",
+            "ex": [
+                {
+                    "kln": "Miite Poiyo eng' yuto.",
+                    "eng": "There is elder over there."
+                },
+                {
+                    "kln": "Kagibun Poiyo missing.",
+                    "eng": "The elder was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_paorio",
+            "kln": "Paorio",
+            "eng": "Witness",
+            "phon": "Paorio",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Paorinik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_jobs"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Paorio eng' yuto.",
+                    "eng": "There is witness over there."
+                },
+                {
+                    "kln": "Kagibun Paorio missing.",
+                    "eng": "The witness was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_punu",
+            "kln": "Punu",
+            "eng": "To come from",
+            "phon": "Punu",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_jobs"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Punu eng' yuto.",
+                    "eng": "There is come from over there."
+                },
+                {
+                    "kln": "Kagibun Punu missing.",
+                    "eng": "The come from was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_pakakte",
+            "kln": "Pakakte",
+            "eng": "To go away from, to leave",
+            "phon": "Pakakte",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_jobs"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Pakakte eng' yuto.",
+                    "eng": "There is go away from over there."
+                },
+                {
+                    "kln": "Kagibun Pakakte missing.",
+                    "eng": "The go away from was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_pul",
+            "kln": "Pul",
+            "eng": "To go bad, to rot",
+            "phon": "Pul",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_jobs"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Pul eng' yuto.",
+                    "eng": "There is go bad over there."
+                },
+                {
+                    "kln": "Kagibun Pul missing.",
+                    "eng": "The go bad was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_pungungwet",
+            "kln": "Pungungwet",
+            "eng": "Mole / mole-rat",
+            "phon": "Pungungwet",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Kipsigis, Nandi"
+            ],
+            "plural": "Pungungonik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_animals"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Pungungwet eng' yuto.",
+                    "eng": "There is mole over there."
+                },
+                {
+                    "kln": "Kagibun Pungungwet missing.",
+                    "eng": "The mole was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_pirirmet",
+            "kln": "Pirirmet",
+            "eng": "white cow with a brown head",
+            "phon": "Pirirmet",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_animals"
+            ],
+            "cult_id": "cult_cattle",
+            "ex": [
+                {
+                    "kln": "Miite Pirirmet eng' yuto.",
+                    "eng": "There is white cow with a brown head over there."
+                },
+                {
+                    "kln": "Kagibun Pirirmet missing.",
+                    "eng": "The white cow with a brown head was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_puruk",
+            "kln": "Puruk",
+            "eng": "cow with horns pointing forward",
+            "phon": "Puruk",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_animals"
+            ],
+            "cult_id": "cult_cattle",
+            "ex": [
+                {
+                    "kln": "Miite Puruk eng' yuto.",
+                    "eng": "There is cow with horns pointing forward over there."
+                },
+                {
+                    "kln": "Kagibun Puruk missing.",
+                    "eng": "The cow with horns pointing forward was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_parar",
+            "kln": "Parar",
+            "eng": "to bellow (of oxen)",
+            "phon": "Parar",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_animals"
+            ],
+            "cult_id": "cult_cattle",
+            "ex": [
+                {
+                    "kln": "Miite Parar eng' yuto.",
+                    "eng": "There is bellow over there."
+                },
+                {
+                    "kln": "Kagibun Parar missing.",
+                    "eng": "The bellow was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_patiem",
+            "kln": "Patiem",
+            "eng": "grandmother",
+            "phon": "Patiem",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_family"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Patiem eng' yuto.",
+                    "eng": "There is grandmother over there."
+                },
+                {
+                    "kln": "Kagibun Patiem missing.",
+                    "eng": "The grandmother was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_pegoo",
+            "kln": "Pegoo",
+            "eng": "water",
+            "phon": "Pegoo",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Sabaot"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_general"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Pegoo eng' yuto.",
+                    "eng": "There is water over there."
+                },
+                {
+                    "kln": "Kagibun Pegoo missing.",
+                    "eng": "The water was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_purpuretiet",
+            "kln": "Purpuretiet",
+            "eng": "A sedge (Carex sp.)",
+            "phon": "Purpuretiet",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Purpuretik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_plants"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Purpuretiet eng' yuto.",
+                    "eng": "There is sedge over there."
+                },
+                {
+                    "kln": "Kagibun Purpuretiet missing.",
+                    "eng": "The sedge was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_patkawa",
+            "kln": "Patkawa",
+            "eng": "Pokeweed (Phytolacca decandra)",
+            "phon": "Patkawa",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Keiyo"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_plants"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Patkawa eng' yuto.",
+                    "eng": "There is pokeweed over there."
+                },
+                {
+                    "kln": "Kagibun Patkawa missing.",
+                    "eng": "The pokeweed was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_pichengwo",
+            "kln": "Pichengwo",
+            "eng": "A fleabane (Conyza stricta)",
+            "phon": "Pichengwo",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Marakwet"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_insects"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Pichengwo eng' yuto.",
+                    "eng": "There is fleabane over there."
+                },
+                {
+                    "kln": "Kagibun Pichengwo missing.",
+                    "eng": "The fleabane was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_polot",
+            "kln": "Polot",
+            "eng": "a great noise, loud din",
+            "phon": "Polot",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_description"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Polot eng' yuto.",
+                    "eng": "There is great noise over there."
+                },
+                {
+                    "kln": "Kagibun Polot missing.",
+                    "eng": "The great noise was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_puret",
+            "kln": "Puret",
+            "eng": "mist, haze",
+            "phon": "Puret",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_weather"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Puret eng' yuto.",
+                    "eng": "There is mist over there."
+                },
+                {
+                    "kln": "Kagibun Puret missing.",
+                    "eng": "The mist was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_puka",
+            "kln": "Puka",
+            "eng": "foam, froth",
+            "phon": "Puka",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_description"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Puka eng' yuto.",
+                    "eng": "There is foam over there."
+                },
+                {
+                    "kln": "Kagibun Puka missing.",
+                    "eng": "The foam was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_pukaandet",
+            "kln": "Pukaandet",
+            "eng": "froth, foam (mass of)",
+            "phon": "Pukaandet",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_description"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Pukaandet eng' yuto.",
+                    "eng": "There is froth over there."
+                },
+                {
+                    "kln": "Kagibun Pukaandet missing.",
+                    "eng": "The froth was greatly needed."
                 }
             ]
         }

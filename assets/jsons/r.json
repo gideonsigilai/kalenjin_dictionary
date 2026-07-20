@@ -1,7 +1,7 @@
 {
     "module_id": "core_dictionary_v1",
-    "version": 2.0,
-    "total_words": 133,
+    "version": 2.6,
+    "total_words": 219,
     "entries": [
         {
             "id": "dict_ra",
@@ -1686,7 +1686,7 @@
             "phon": "Run",
             "pos": "verb",
             "lvl": 2,
-            "root_id": "dict_arung",
+            "root_id": null,
             "dialects": [
                 "Nandi",
                 "Kipsigis"
@@ -2322,7 +2322,7 @@
             "phon": "Rek",
             "pos": "noun",
             "lvl": 1,
-            "root_id": "dict_moiek",
+            "root_id": null,
             "dialects": [
                 "Nandi",
                 "Kipsigis"
@@ -2360,7 +2360,7 @@
             "phon": "Ren",
             "pos": "verb",
             "lvl": 2,
-            "root_id": "dict_nge",
+            "root_id": null,
             "dialects": [
                 "Nandi",
                 "Kipsigis"
@@ -2434,7 +2434,7 @@
             "phon": "Ri",
             "pos": "verb",
             "lvl": 2,
-            "root_id": "dict_geer",
+            "root_id": null,
             "dialects": [
                 "Nandi",
                 "Kipsigis"
@@ -2471,7 +2471,7 @@
             "phon": "Rig",
             "pos": "verb",
             "lvl": 2,
-            "root_id": "dict_mugul",
+            "root_id": null,
             "dialects": [
                 "Nandi",
                 "Kipsigis"
@@ -2623,7 +2623,7 @@
             "phon": "Ris",
             "pos": "verb",
             "lvl": 2,
-            "root_id": "dict_iges",
+            "root_id": null,
             "dialects": [
                 "Nandi",
                 "Kipsigis"
@@ -2812,7 +2812,7 @@
             "phon": "Rup",
             "pos": "verb",
             "lvl": 2,
-            "root_id": "dict_isup",
+            "root_id": null,
             "dialects": [
                 "Nandi",
                 "Kipsigis"
@@ -2999,7 +2999,7 @@
             "phon": "Rwi",
             "pos": "verb",
             "lvl": 2,
-            "root_id": "dict_arwi",
+            "root_id": null,
             "dialects": [
                 "Nandi",
                 "Kipsigis"
@@ -3384,76 +3384,6 @@
             ]
         },
         {
-            "id": "dict_rrkiisykrrksyk",
-            "kln": "R\u014d\u014dr\u014d\u014dkiisy\u0113k. R\u014d\u014dr\u014d\u014dk\u014d\u014dsy\u0113k",
-            "eng": "Refers to areas between rivers",
-            "phon": "R\u014d\u014dr\u014d\u014dkiisy\u0113k. R\u014d\u014dr\u014d\u014dk\u014d\u014dsy\u0113k",
-            "pos": "noun",
-            "lvl": 1,
-            "root_id": null,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_rech",
-                "dict_ratia"
-            ],
-            "ant_ids": [],
-            "topic_ids": [],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Machei R\u014d\u014dr\u014d\u014dkiisy\u0113k nguno.",
-                    "eng": "He wants areas between rivers now."
-                },
-                {
-                    "kln": "Tos igoochech R\u014d\u014dr\u014d\u014dkiisy\u0113k.",
-                    "eng": "Please give us the areas between rivers."
-                },
-                {
-                    "kln": "Kigeero R\u014d\u014dr\u014d\u014dkiisy\u0113k amut.",
-                    "eng": "We saw areas between rivers yesterday."
-                }
-            ]
-        },
-        {
-            "id": "dict_rootrooteet",
-            "kln": "Root. Rooteet",
-            "eng": "A term for backbone",
-            "phon": "Root. Rooteet",
-            "pos": "noun",
-            "lvl": 1,
-            "root_id": null,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_roteek",
-                "dict_rwaam"
-            ],
-            "ant_ids": [],
-            "topic_ids": [],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Miite Root eng' yuto.",
-                    "eng": "There is backbone over there."
-                },
-                {
-                    "kln": "Tos igoochech Root.",
-                    "eng": "Please give us the backbone."
-                },
-                {
-                    "kln": "Kagibun Root missing.",
-                    "eng": "The backbone was greatly needed."
-                }
-            ]
-        },
-        {
             "id": "dict_rootoon",
             "kln": "Rootoon",
             "eng": "A term meaning backbones",
@@ -3467,7 +3397,7 @@
             ],
             "plural": null,
             "syn_ids": [
-                "dict_rootrooteet",
+                "dict_root",
                 "dict_roteek"
             ],
             "ant_ids": [],
@@ -3534,7 +3464,7 @@
             ],
             "plural": null,
             "syn_ids": [
-                "dict_rootrooteet",
+                "dict_root",
                 "dict_roteek"
             ],
             "ant_ids": [],
@@ -3591,45 +3521,10 @@
             ]
         },
         {
-            "id": "dict_reruuasteaastatoong",
-            "kln": "Reruu. Aste. Aasta. Toong'",
-            "eng": "Refers to become less",
-            "phon": "Reruu. Aste. Aasta. Toong'",
-            "pos": "noun",
-            "lvl": 1,
-            "root_id": null,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_rech",
-                "dict_ratia"
-            ],
-            "ant_ids": [],
-            "topic_ids": [],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Machei Reruu nguno.",
-                    "eng": "He wants become less now."
-                },
-                {
-                    "kln": "Kigeero Reruu amut.",
-                    "eng": "We saw become less yesterday."
-                },
-                {
-                    "kln": "Miite Reruu eng' yuto.",
-                    "eng": "There is become less over there."
-                }
-            ]
-        },
-        {
             "id": "dict_rbr",
-            "kln": "R\u014d\u014db\u0113r",
+            "kln": "Rōōbēr",
             "eng": "Refers to become second to get something",
-            "phon": "R\u014d\u014db\u0113r",
+            "phon": "Rōōbēr",
             "pos": "noun",
             "lvl": 1,
             "root_id": null,
@@ -3647,24 +3542,24 @@
             "cult_id": null,
             "ex": [
                 {
-                    "kln": "Tos igoochech R\u014d\u014db\u0113r.",
+                    "kln": "Tos igoochech Rōōbēr.",
                     "eng": "Please give us the become second to get something."
                 },
                 {
-                    "kln": "Machei R\u014d\u014db\u0113r nguno.",
+                    "kln": "Machei Rōōbēr nguno.",
                     "eng": "He wants become second to get something now."
                 },
                 {
-                    "kln": "Kigeero R\u014d\u014db\u0113r amut.",
+                    "kln": "Kigeero Rōōbēr amut.",
                     "eng": "We saw become second to get something yesterday."
                 }
             ]
         },
         {
             "id": "dict_rwnoot",
-            "kln": "R\u0113w\u0113noot",
+            "kln": "Rēwēnoot",
             "eng": "Refers to become thin",
-            "phon": "R\u0113w\u0113noot",
+            "phon": "Rēwēnoot",
             "pos": "noun",
             "lvl": 1,
             "root_id": null,
@@ -3682,15 +3577,15 @@
             "cult_id": null,
             "ex": [
                 {
-                    "kln": "Machei R\u0113w\u0113noot nguno.",
+                    "kln": "Machei Rēwēnoot nguno.",
                     "eng": "He wants become thin now."
                 },
                 {
-                    "kln": "Kigeero R\u0113w\u0113noot amut.",
+                    "kln": "Kigeero Rēwēnoot amut.",
                     "eng": "We saw become thin yesterday."
                 },
                 {
-                    "kln": "Miite R\u0113w\u0113noot eng' yuto.",
+                    "kln": "Miite Rēwēnoot eng' yuto.",
                     "eng": "There is become thin over there."
                 }
             ]
@@ -3744,7 +3639,7 @@
             ],
             "plural": null,
             "syn_ids": [
-                "dict_rootrooteet",
+                "dict_root",
                 "dict_roteek"
             ],
             "ant_ids": [],
@@ -3800,41 +3695,6 @@
             ]
         },
         {
-            "id": "dict_rooktw",
-            "kln": "Rook. Tw\u0101",
-            "eng": "Refers to be finished",
-            "phon": "Rook. Tw\u0101",
-            "pos": "noun",
-            "lvl": 1,
-            "root_id": "dict_rook",
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_rech",
-                "dict_ratia"
-            ],
-            "ant_ids": [],
-            "topic_ids": [],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Tos igoochech Rook.",
-                    "eng": "Please give us the be finished."
-                },
-                {
-                    "kln": "Kigeero Rook amut.",
-                    "eng": "We saw be finished yesterday."
-                },
-                {
-                    "kln": "Miite Rook eng' yuto.",
-                    "eng": "There is be finished over there."
-                }
-            ]
-        },
-        {
             "id": "dict_ribis",
             "kln": "Ribis",
             "eng": "Refers to bent low",
@@ -3871,9 +3731,9 @@
         },
         {
             "id": "dict_rwn",
-            "kln": "R\u0113\u0113w\u0113n",
+            "kln": "Rēēwēn",
             "eng": "Refers to be thin",
-            "phon": "R\u0113\u0113w\u0113n",
+            "phon": "Rēēwēn",
             "pos": "noun",
             "lvl": 1,
             "root_id": null,
@@ -3891,15 +3751,15 @@
             "cult_id": null,
             "ex": [
                 {
-                    "kln": "Miite R\u0113\u0113w\u0113n eng' yuto.",
+                    "kln": "Miite Rēēwēn eng' yuto.",
                     "eng": "There is be thin over there."
                 },
                 {
-                    "kln": "Kigeero R\u0113\u0113w\u0113n amut.",
+                    "kln": "Kigeero Rēēwēn amut.",
                     "eng": "We saw be thin yesterday."
                 },
                 {
-                    "kln": "Machei R\u0113\u0113w\u0113n nguno.",
+                    "kln": "Machei Rēēwēn nguno.",
                     "eng": "He wants be thin now."
                 }
             ]
@@ -3940,38 +3800,6 @@
             ]
         },
         {
-            "id": "dict_rootyoonrootyoonayrootyoonayiikrootyoonet",
-            "kln": "Rootyoon. Rootyoonay. Rootyoonayiik. Rootyoonet",
-            "eng": "Denotes biceps and triceps",
-            "phon": "Rootyoon. Rootyoonay. Rootyoonayiik. Rootyoonet",
-            "pos": "noun",
-            "lvl": 1,
-            "root_id": null,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [],
-            "ant_ids": [],
-            "topic_ids": [],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Miite Rootyoon eng' yuto.",
-                    "eng": "There is biceps and triceps over there."
-                },
-                {
-                    "kln": "Kigeero Rootyoon amut.",
-                    "eng": "We saw biceps and triceps yesterday."
-                },
-                {
-                    "kln": "Kagibun Rootyoon missing.",
-                    "eng": "The biceps and triceps was greatly needed."
-                }
-            ]
-        },
-        {
             "id": "dict_ryech",
             "kln": "Ryech",
             "eng": "Refers to brew beer",
@@ -4003,76 +3831,6 @@
                 {
                     "kln": "Kigeero Ryech amut.",
                     "eng": "We saw brew beer yesterday."
-                }
-            ]
-        },
-        {
-            "id": "dict_reetoreewuree",
-            "kln": "Reeto. Reewu. Ree",
-            "eng": "Refers to bring close",
-            "phon": "Reeto. Reewu. Ree",
-            "pos": "noun",
-            "lvl": 1,
-            "root_id": "dict_reewu",
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_ratia",
-                "dict_rarweet"
-            ],
-            "ant_ids": [],
-            "topic_ids": [],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Miite Reeto eng' yuto.",
-                    "eng": "There is bring close over there."
-                },
-                {
-                    "kln": "Machei Reeto nguno.",
-                    "eng": "He wants bring close now."
-                },
-                {
-                    "kln": "Kigeero Reeto amut.",
-                    "eng": "We saw bring close yesterday."
-                }
-            ]
-        },
-        {
-            "id": "dict_rkuchekcheeku",
-            "kln": "R\u0113\u0113ku. Chekcheeku",
-            "eng": "Refers to bring down",
-            "phon": "R\u0113\u0113ku. Chekcheeku",
-            "pos": "noun",
-            "lvl": 1,
-            "root_id": null,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_ratia",
-                "dict_rarweet"
-            ],
-            "ant_ids": [],
-            "topic_ids": [],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Machei R\u0113\u0113ku nguno.",
-                    "eng": "He wants bring down now."
-                },
-                {
-                    "kln": "Miite R\u0113\u0113ku eng' yuto.",
-                    "eng": "There is bring down over there."
-                },
-                {
-                    "kln": "Kagibun R\u0113\u0113ku missing.",
-                    "eng": "The bring down was greatly needed."
                 }
             ]
         },
@@ -4148,9 +3906,9 @@
         },
         {
             "id": "dict_ririmyt",
-            "kln": "Ririmy\u0101\u0101t",
+            "kln": "Ririmyāāt",
             "eng": "Refers to brownish ant that live in colony",
-            "phon": "Ririmy\u0101\u0101t",
+            "phon": "Ririmyāāt",
             "pos": "noun",
             "lvl": 1,
             "root_id": "dict_ririm",
@@ -4168,15 +3926,15 @@
             "cult_id": null,
             "ex": [
                 {
-                    "kln": "Miite Ririmy\u0101\u0101t eng' yuto.",
+                    "kln": "Miite Ririmyāāt eng' yuto.",
                     "eng": "There is brownish ant that live in colony over there."
                 },
                 {
-                    "kln": "Tos igoochech Ririmy\u0101\u0101t.",
+                    "kln": "Tos igoochech Ririmyāāt.",
                     "eng": "Please give us the brownish ant that live in colony."
                 },
                 {
-                    "kln": "Machei Ririmy\u0101\u0101t nguno.",
+                    "kln": "Machei Ririmyāāt nguno.",
                     "eng": "He wants brownish ant that live in colony now."
                 }
             ]
@@ -4218,9 +3976,9 @@
         },
         {
             "id": "dict_riiriichn",
-            "kln": "Riiriich\u0113n",
+            "kln": "Riiriichēn",
             "eng": "Refers to bubble up",
-            "phon": "Riiriich\u0113n",
+            "phon": "Riiriichēn",
             "pos": "noun",
             "lvl": 1,
             "root_id": "dict_riich",
@@ -4238,24 +3996,24 @@
             "cult_id": null,
             "ex": [
                 {
-                    "kln": "Kigeero Riiriich\u0113n amut.",
+                    "kln": "Kigeero Riiriichēn amut.",
                     "eng": "We saw bubble up yesterday."
                 },
                 {
-                    "kln": "Machei Riiriich\u0113n nguno.",
+                    "kln": "Machei Riiriichēn nguno.",
                     "eng": "He wants bubble up now."
                 },
                 {
-                    "kln": "Miite Riiriich\u0113n eng' yuto.",
+                    "kln": "Miite Riiriichēn eng' yuto.",
                     "eng": "There is bubble up over there."
                 }
             ]
         },
         {
             "id": "dict_rwu",
-            "kln": "R\u0113\u0113wu",
+            "kln": "Rēēwu",
             "eng": "Refers to cause something to happen",
-            "phon": "R\u0113\u0113wu",
+            "phon": "Rēēwu",
             "pos": "noun",
             "lvl": 1,
             "root_id": null,
@@ -4273,24 +4031,24 @@
             "cult_id": null,
             "ex": [
                 {
-                    "kln": "Kagibun R\u0113\u0113wu missing.",
+                    "kln": "Kagibun Rēēwu missing.",
                     "eng": "The cause something to happen was greatly needed."
                 },
                 {
-                    "kln": "Miite R\u0113\u0113wu eng' yuto.",
+                    "kln": "Miite Rēēwu eng' yuto.",
                     "eng": "There is cause something to happen over there."
                 },
                 {
-                    "kln": "Kigeero R\u0113\u0113wu amut.",
+                    "kln": "Kigeero Rēēwu amut.",
                     "eng": "We saw cause something to happen yesterday."
                 }
             ]
         },
         {
             "id": "dict_rt",
-            "kln": "R\u0113\u0113t",
+            "kln": "Rēēt",
             "eng": "Refers to cause something to move",
-            "phon": "R\u0113\u0113t",
+            "phon": "Rēēt",
             "pos": "noun",
             "lvl": 1,
             "root_id": null,
@@ -4308,24 +4066,24 @@
             "cult_id": null,
             "ex": [
                 {
-                    "kln": "Machei R\u0113\u0113t nguno.",
+                    "kln": "Machei Rēēt nguno.",
                     "eng": "He wants cause something to move now."
                 },
                 {
-                    "kln": "Kigeero R\u0113\u0113t amut.",
+                    "kln": "Kigeero Rēēt amut.",
                     "eng": "We saw cause something to move yesterday."
                 },
                 {
-                    "kln": "Miite R\u0113\u0113t eng' yuto.",
+                    "kln": "Miite Rēēt eng' yuto.",
                     "eng": "There is cause something to move over there."
                 }
             ]
         },
         {
             "id": "dict_rwoon",
-            "kln": "R\u0113\u0113woon",
+            "kln": "Rēēwoon",
             "eng": "Refers to cause to be slim",
-            "phon": "R\u0113\u0113woon",
+            "phon": "Rēēwoon",
             "pos": "noun",
             "lvl": 1,
             "root_id": null,
@@ -4343,15 +4101,15 @@
             "cult_id": null,
             "ex": [
                 {
-                    "kln": "Tos igoochech R\u0113\u0113woon.",
+                    "kln": "Tos igoochech Rēēwoon.",
                     "eng": "Please give us the cause to be slim."
                 },
                 {
-                    "kln": "Kigeero R\u0113\u0113woon amut.",
+                    "kln": "Kigeero Rēēwoon amut.",
                     "eng": "We saw cause to be slim yesterday."
                 },
                 {
-                    "kln": "Machei R\u0113\u0113woon nguno.",
+                    "kln": "Machei Rēēwoon nguno.",
                     "eng": "He wants cause to be slim now."
                 }
             ]
@@ -4393,9 +4151,9 @@
         },
         {
             "id": "dict_rrooku",
-            "kln": "R\u0101rooku",
+            "kln": "Rārooku",
             "eng": "Refers to cause to fall down",
-            "phon": "R\u0101rooku",
+            "phon": "Rārooku",
             "pos": "noun",
             "lvl": 1,
             "root_id": "dict_rook",
@@ -4413,15 +4171,15 @@
             "cult_id": null,
             "ex": [
                 {
-                    "kln": "Tos igoochech R\u0101rooku.",
+                    "kln": "Tos igoochech Rārooku.",
                     "eng": "Please give us the cause to fall down."
                 },
                 {
-                    "kln": "Miite R\u0101rooku eng' yuto.",
+                    "kln": "Miite Rārooku eng' yuto.",
                     "eng": "There is cause to fall down over there."
                 },
                 {
-                    "kln": "Kigeero R\u0101rooku amut.",
+                    "kln": "Kigeero Rārooku amut.",
                     "eng": "We saw cause to fall down yesterday."
                 }
             ]
@@ -4673,9 +4431,9 @@
         },
         {
             "id": "dict_rrt",
-            "kln": "R\u014d\u014dr\u014d\u014dt",
+            "kln": "Rōōrōōt",
             "eng": "Refers to climb up slowly",
-            "phon": "R\u014d\u014dr\u014d\u014dt",
+            "phon": "Rōōrōōt",
             "pos": "noun",
             "lvl": 1,
             "root_id": null,
@@ -4693,15 +4451,15 @@
             "cult_id": null,
             "ex": [
                 {
-                    "kln": "Machei R\u014d\u014dr\u014d\u014dt nguno.",
+                    "kln": "Machei Rōōrōōt nguno.",
                     "eng": "He wants climb up slowly now."
                 },
                 {
-                    "kln": "Kagibun R\u014d\u014dr\u014d\u014dt missing.",
+                    "kln": "Kagibun Rōōrōōt missing.",
                     "eng": "The climb up slowly was greatly needed."
                 },
                 {
-                    "kln": "Kigeero R\u014d\u014dr\u014d\u014dt amut.",
+                    "kln": "Kigeero Rōōrōōt amut.",
                     "eng": "We saw climb up slowly yesterday."
                 }
             ]
@@ -4720,7 +4478,7 @@
             ],
             "plural": null,
             "syn_ids": [
-                "dict_rootrooteet",
+                "dict_root",
                 "dict_roteek"
             ],
             "ant_ids": [],
@@ -4738,41 +4496,6 @@
                 {
                     "kln": "Tos igoochech Reereet.",
                     "eng": "Please give us the clunking noise."
-                }
-            ]
-        },
-        {
-            "id": "dict_rakumyum",
-            "kln": "Rak. Um. Yum",
-            "eng": "A term meaning collect",
-            "phon": "Rak. Um. Yum",
-            "pos": "noun",
-            "lvl": 1,
-            "root_id": null,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_rootrooteet",
-                "dict_roteek"
-            ],
-            "ant_ids": [],
-            "topic_ids": [],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Machei Rak nguno.",
-                    "eng": "He wants collect now."
-                },
-                {
-                    "kln": "Tos igoochech Rak.",
-                    "eng": "Please give us the collect."
-                },
-                {
-                    "kln": "Kigeero Rak amut.",
-                    "eng": "We saw collect yesterday."
                 }
             ]
         },
@@ -4878,6 +4601,2923 @@
                 {
                     "kln": "Miite Rwoorwoon eng' yuto.",
                     "eng": "There is comfort to sleep over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_ree",
+            "kln": "Ree",
+            "eng": "A term meaning attract",
+            "phon": "Ree",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_chamak",
+                "dict_kaabkaab"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Chamak eng' yuto.",
+                    "eng": "There is attract over there."
+                },
+                {
+                    "kln": "Tos igoochech Chamak.",
+                    "eng": "Please give us the attract."
+                },
+                {
+                    "kln": "Machei Chamak nguno.",
+                    "eng": "He wants attract now."
+                }
+            ]
+        },
+        {
+            "id": "dict_rubiyaanik",
+            "kln": "Rubiyaanik",
+            "eng": "A term for coins",
+            "phon": "Rubiyaanik",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_cheebkoontook",
+                "dict_cheebkoontooy",
+                "dict_rubiyeet"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Cheebkoontook.",
+                    "eng": "Please give us the coins."
+                },
+                {
+                    "kln": "Kigeero Cheebkoontook amut.",
+                    "eng": "We saw coins yesterday."
+                },
+                {
+                    "kln": "Miite Cheebkoontook eng' yuto.",
+                    "eng": "There is coins over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_rubiyeet",
+            "kln": "Rubiyeet",
+            "eng": "A term for coins",
+            "phon": "Rubiyeet",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_cheebkoontook",
+                "dict_cheebkoontooy",
+                "dict_rubiyaanik"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Cheebkoontook.",
+                    "eng": "Please give us the coins."
+                },
+                {
+                    "kln": "Kigeero Cheebkoontook amut.",
+                    "eng": "We saw coins yesterday."
+                },
+                {
+                    "kln": "Miite Cheebkoontook eng' yuto.",
+                    "eng": "There is coins over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_rek_1",
+            "kln": "Rek",
+            "eng": "Refers to come down",
+            "phon": "Rek",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_choorky",
+                "dict_rekuu",
+                "dict_rku"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Choorkēēy missing.",
+                    "eng": "The come down was greatly needed."
+                },
+                {
+                    "kln": "Machei Choorkēēy nguno.",
+                    "eng": "He wants come down now."
+                },
+                {
+                    "kln": "Kigeero Choorkēēy amut.",
+                    "eng": "We saw come down yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_rekuu",
+            "kln": "Rekuu",
+            "eng": "Refers to come down",
+            "phon": "Rekuu",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_choorky",
+                "dict_rek_1",
+                "dict_rku"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Choorkēēy missing.",
+                    "eng": "The come down was greatly needed."
+                },
+                {
+                    "kln": "Machei Choorkēēy nguno.",
+                    "eng": "He wants come down now."
+                },
+                {
+                    "kln": "Kigeero Choorkēēy amut.",
+                    "eng": "We saw come down yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_rku",
+            "kln": "Rēku",
+            "eng": "Refers to come down",
+            "phon": "Rēku",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_choorky",
+                "dict_rek_1",
+                "dict_rekuu"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Choorkēēy missing.",
+                    "eng": "The come down was greatly needed."
+                },
+                {
+                    "kln": "Machei Choorkēēy nguno.",
+                    "eng": "He wants come down now."
+                },
+                {
+                    "kln": "Kigeero Choorkēēy amut.",
+                    "eng": "We saw come down yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_rrkt",
+            "kln": "Rōōrōōkēēt",
+            "eng": "A term meaning bridge",
+            "phon": "Rōōrōōkēēt",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_etya",
+                "dict_kibsiir",
+                "dict_tetiimt"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Eētya missing.",
+                    "eng": "The bridge was greatly needed."
+                },
+                {
+                    "kln": "Machei Eētya nguno.",
+                    "eng": "He wants bridge now."
+                },
+                {
+                    "kln": "Kigeero Eētya amut.",
+                    "eng": "We saw bridge yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_rrkiisyk",
+            "kln": "Rōōrōōkiisyēk",
+            "eng": "A term meaning bridges",
+            "phon": "Rōōrōōkiisyēk",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_eetyoosya",
+                "dict_eetyoosyek",
+                "dict_rrksyk"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Eetyoosya nguno.",
+                    "eng": "He wants bridges now."
+                },
+                {
+                    "kln": "Kagibun Eetyoosya missing.",
+                    "eng": "The bridges was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Eetyoosya.",
+                    "eng": "Please give us the bridges."
+                }
+            ]
+        },
+        {
+            "id": "dict_rrksyk",
+            "kln": "Rōōrōōkōōsyēk",
+            "eng": "A term meaning bridges",
+            "phon": "Rōōrōōkōōsyēk",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_eetyoosya",
+                "dict_eetyoosyek",
+                "dict_rrkiisyk"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Eetyoosya nguno.",
+                    "eng": "He wants bridges now."
+                },
+                {
+                    "kln": "Kagibun Eetyoosya missing.",
+                    "eng": "The bridges was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Eetyoosya.",
+                    "eng": "Please give us the bridges."
+                }
+            ]
+        },
+        {
+            "id": "dict_rweeruunek",
+            "kln": "Rweeruunek",
+            "eng": "A term for babies",
+            "phon": "Rweeruunek",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_maanyoroonik"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Maany'oroonik missing.",
+                    "eng": "The babies was greatly needed."
+                },
+                {
+                    "kln": "Miite Maany'oroonik eng' yuto.",
+                    "eng": "There is babies over there."
+                },
+                {
+                    "kln": "Tos igoochech Maany'oroonik.",
+                    "eng": "Please give us the babies."
+                }
+            ]
+        },
+        {
+            "id": "dict_rataarat",
+            "kln": "Rataarat",
+            "eng": "Refers to become dark",
+            "phon": "Rataarat",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_mirmiriit"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Mirmiriit eng' yuto.",
+                    "eng": "There is become dark over there."
+                },
+                {
+                    "kln": "Tos igoochech Mirmiriit.",
+                    "eng": "Please give us the become dark."
+                },
+                {
+                    "kln": "Kagibun Mirmiriit missing.",
+                    "eng": "The become dark was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_rabeet",
+            "kln": "Rabeet",
+            "eng": "A term for canoe",
+            "phon": "Rabeet",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_mayiinket_2",
+                "dict_muyiinket_1",
+                "dict_mwnkt_1"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Mayiinket missing.",
+                    "eng": "The canoe was greatly needed."
+                },
+                {
+                    "kln": "Miite Mayiinket eng' yuto.",
+                    "eng": "There is canoe over there."
+                },
+                {
+                    "kln": "Kigeero Mayiinket amut.",
+                    "eng": "We saw canoe yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_raanysaay",
+            "kln": "Raany'saay",
+            "eng": "Denotes circumcision",
+            "phon": "Raany'saay",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_murootniisyt",
+                "dict_yaatiteet"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Murootāniisyēēt missing.",
+                    "eng": "The circumcision was greatly needed."
+                },
+                {
+                    "kln": "Miite Murootāniisyēēt eng' yuto.",
+                    "eng": "There is circumcision over there."
+                },
+                {
+                    "kln": "Machei Murootāniisyēēt nguno.",
+                    "eng": "He wants circumcision now."
+                }
+            ]
+        },
+        {
+            "id": "dict_raarte",
+            "kln": "Raarte",
+            "eng": "A term meaning abort",
+            "phon": "Raarte",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_os_1",
+                "dict_ws"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Oōs nguno.",
+                    "eng": "He wants abort now."
+                },
+                {
+                    "kln": "Miite Oōs eng' yuto.",
+                    "eng": "There is abort over there."
+                },
+                {
+                    "kln": "Kagibun Oōs missing.",
+                    "eng": "The abort was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_rrkiisyk_1",
+            "kln": "Rōōrōōkiisyēk",
+            "eng": "Refers to areas between rivers",
+            "phon": "Rōōrōōkiisyēk",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_rrksyk_1"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Rōōrōōkiisyēk nguno.",
+                    "eng": "He wants areas between rivers now."
+                },
+                {
+                    "kln": "Tos igoochech Rōōrōōkiisyēk.",
+                    "eng": "Please give us the areas between rivers."
+                },
+                {
+                    "kln": "Kigeero Rōōrōōkiisyēk amut.",
+                    "eng": "We saw areas between rivers yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_rrksyk_1",
+            "kln": "Rōōrōōkōōsyēk",
+            "eng": "Refers to areas between rivers",
+            "phon": "Rōōrōōkōōsyēk",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_rrkiisyk_1"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Rōōrōōkiisyēk nguno.",
+                    "eng": "He wants areas between rivers now."
+                },
+                {
+                    "kln": "Tos igoochech Rōōrōōkiisyēk.",
+                    "eng": "Please give us the areas between rivers."
+                },
+                {
+                    "kln": "Kigeero Rōōrōōkiisyēk amut.",
+                    "eng": "We saw areas between rivers yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_root",
+            "kln": "Root",
+            "eng": "A term for backbone",
+            "phon": "Root",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_rooteet"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Root eng' yuto.",
+                    "eng": "There is backbone over there."
+                },
+                {
+                    "kln": "Tos igoochech Root.",
+                    "eng": "Please give us the backbone."
+                },
+                {
+                    "kln": "Kagibun Root missing.",
+                    "eng": "The backbone was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_rooteet",
+            "kln": "Rooteet",
+            "eng": "A term for backbone",
+            "phon": "Rooteet",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_root"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Root eng' yuto.",
+                    "eng": "There is backbone over there."
+                },
+                {
+                    "kln": "Tos igoochech Root.",
+                    "eng": "Please give us the backbone."
+                },
+                {
+                    "kln": "Kagibun Root missing.",
+                    "eng": "The backbone was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_reruu",
+            "kln": "Reruu",
+            "eng": "Refers to become less",
+            "phon": "Reruu",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_aasta",
+                "dict_aste",
+                "dict_toong"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Reruu nguno.",
+                    "eng": "He wants become less now."
+                },
+                {
+                    "kln": "Kigeero Reruu amut.",
+                    "eng": "We saw become less yesterday."
+                },
+                {
+                    "kln": "Miite Reruu eng' yuto.",
+                    "eng": "There is become less over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_rook_1",
+            "kln": "Rook",
+            "eng": "Refers to be finished",
+            "phon": "Rook",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_tw"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Rook.",
+                    "eng": "Please give us the be finished."
+                },
+                {
+                    "kln": "Kigeero Rook amut.",
+                    "eng": "We saw be finished yesterday."
+                },
+                {
+                    "kln": "Miite Rook eng' yuto.",
+                    "eng": "There is be finished over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_rootyoon",
+            "kln": "Rootyoon",
+            "eng": "Denotes biceps and triceps",
+            "phon": "Rootyoon",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_rootyoonay",
+                "dict_rootyoonayiik",
+                "dict_rootyoonet"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Rootyoon eng' yuto.",
+                    "eng": "There is biceps and triceps over there."
+                },
+                {
+                    "kln": "Kigeero Rootyoon amut.",
+                    "eng": "We saw biceps and triceps yesterday."
+                },
+                {
+                    "kln": "Kagibun Rootyoon missing.",
+                    "eng": "The biceps and triceps was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_rootyoonay",
+            "kln": "Rootyoonay",
+            "eng": "Denotes biceps and triceps",
+            "phon": "Rootyoonay",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_rootyoon",
+                "dict_rootyoonayiik",
+                "dict_rootyoonet"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Rootyoon eng' yuto.",
+                    "eng": "There is biceps and triceps over there."
+                },
+                {
+                    "kln": "Kigeero Rootyoon amut.",
+                    "eng": "We saw biceps and triceps yesterday."
+                },
+                {
+                    "kln": "Kagibun Rootyoon missing.",
+                    "eng": "The biceps and triceps was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_rootyoonayiik",
+            "kln": "Rootyoonayiik",
+            "eng": "Denotes biceps and triceps",
+            "phon": "Rootyoonayiik",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_rootyoon",
+                "dict_rootyoonay",
+                "dict_rootyoonet"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Rootyoon eng' yuto.",
+                    "eng": "There is biceps and triceps over there."
+                },
+                {
+                    "kln": "Kigeero Rootyoon amut.",
+                    "eng": "We saw biceps and triceps yesterday."
+                },
+                {
+                    "kln": "Kagibun Rootyoon missing.",
+                    "eng": "The biceps and triceps was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_rootyoonet",
+            "kln": "Rootyoonet",
+            "eng": "Denotes biceps and triceps",
+            "phon": "Rootyoonet",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_rootyoon",
+                "dict_rootyoonay",
+                "dict_rootyoonayiik"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Rootyoon eng' yuto.",
+                    "eng": "There is biceps and triceps over there."
+                },
+                {
+                    "kln": "Kigeero Rootyoon amut.",
+                    "eng": "We saw biceps and triceps yesterday."
+                },
+                {
+                    "kln": "Kagibun Rootyoon missing.",
+                    "eng": "The biceps and triceps was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_reeto",
+            "kln": "Reeto",
+            "eng": "Refers to bring close",
+            "phon": "Reeto",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ree_1",
+                "dict_reewu_1"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Reeto eng' yuto.",
+                    "eng": "There is bring close over there."
+                },
+                {
+                    "kln": "Machei Reeto nguno.",
+                    "eng": "He wants bring close now."
+                },
+                {
+                    "kln": "Kigeero Reeto amut.",
+                    "eng": "We saw bring close yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_reewu_1",
+            "kln": "Reewu",
+            "eng": "Refers to bring close",
+            "phon": "Reewu",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ree_1",
+                "dict_reeto"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Reeto eng' yuto.",
+                    "eng": "There is bring close over there."
+                },
+                {
+                    "kln": "Machei Reeto nguno.",
+                    "eng": "He wants bring close now."
+                },
+                {
+                    "kln": "Kigeero Reeto amut.",
+                    "eng": "We saw bring close yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_ree_1",
+            "kln": "Ree",
+            "eng": "Refers to bring close",
+            "phon": "Ree",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_reeto",
+                "dict_reewu_1"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Reeto eng' yuto.",
+                    "eng": "There is bring close over there."
+                },
+                {
+                    "kln": "Machei Reeto nguno.",
+                    "eng": "He wants bring close now."
+                },
+                {
+                    "kln": "Kigeero Reeto amut.",
+                    "eng": "We saw bring close yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_rku_1",
+            "kln": "Rēēku",
+            "eng": "Refers to bring down",
+            "phon": "Rēēku",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_chekcheeku"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Rēēku nguno.",
+                    "eng": "He wants bring down now."
+                },
+                {
+                    "kln": "Miite Rēēku eng' yuto.",
+                    "eng": "There is bring down over there."
+                },
+                {
+                    "kln": "Kagibun Rēēku missing.",
+                    "eng": "The bring down was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_rak",
+            "kln": "Rak",
+            "eng": "A term meaning collect",
+            "phon": "Rak",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_um_1",
+                "dict_yum_2"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Rak nguno.",
+                    "eng": "He wants collect now."
+                },
+                {
+                    "kln": "Tos igoochech Rak.",
+                    "eng": "Please give us the collect."
+                },
+                {
+                    "kln": "Kigeero Rak amut.",
+                    "eng": "We saw collect yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_rikir_1",
+            "kln": "Rikir",
+            "eng": "Refers to be nervous",
+            "phon": "Rikir",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_tobtoben"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Tobtoben nguno.",
+                    "eng": "He wants be nervous now."
+                },
+                {
+                    "kln": "Kigeero Tobtoben amut.",
+                    "eng": "We saw be nervous yesterday."
+                },
+                {
+                    "kln": "Kagibun Tobtoben missing.",
+                    "eng": "The be nervous was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_rikir_2",
+            "kln": "Rikir",
+            "eng": "A term meaning block",
+            "phon": "Rikir",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_tekel",
+                "dict_teken",
+                "dict_tml_2"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Tekel amut.",
+                    "eng": "We saw block yesterday."
+                },
+                {
+                    "kln": "Machei Tekel nguno.",
+                    "eng": "He wants block now."
+                },
+                {
+                    "kln": "Miite Tekel eng' yuto.",
+                    "eng": "There is block over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_rirek",
+            "kln": "Rirek",
+            "eng": "Tears / Crying",
+            "phon": "Ri-rek",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_emotions",
+                "topic_body"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Konyo rirek.",
+                    "eng": "Tears came (he wept)."
+                }
+            ]
+        },
+        {
+            "id": "dict_rongorik",
+            "kln": "Rongorik",
+            "eng": "Porridge",
+            "phon": "Ro-ngo-rik",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_food"
+            ],
+            "cult_id": "cult_food",
+            "ex": [
+                {
+                    "kln": "Kaam rongorik.",
+                    "eng": "I ate porridge."
+                }
+            ]
+        },
+        {
+            "id": "dict_riret",
+            "kln": "Riret",
+            "eng": "Marsh / large swamp",
+            "phon": "Riret",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Rirosiek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_water"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Riret eng' yuto.",
+                    "eng": "There is marsh over there."
+                },
+                {
+                    "kln": "Kagibun Riret missing.",
+                    "eng": "The marsh was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_robta",
+            "kln": "Robta",
+            "eng": "Rain",
+            "phon": "Robta",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": "Robwek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_weather"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Robta eng' yuto.",
+                    "eng": "There is rain over there."
+                },
+                {
+                    "kln": "Kagibun Robta missing.",
+                    "eng": "The rain was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_rewot",
+            "kln": "Rewot",
+            "eng": "Dew",
+            "phon": "Rewot",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_weather"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Rewot eng' yuto.",
+                    "eng": "There is dew over there."
+                },
+                {
+                    "kln": "Kagibun Rewot missing.",
+                    "eng": "The dew was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_rwait",
+            "kln": "Rwait",
+            "eng": "Acacia tree",
+            "phon": "Rwait",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_plants"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Rwait eng' yuto.",
+                    "eng": "There is acacia tree over there."
+                },
+                {
+                    "kln": "Kagibun Rwait missing.",
+                    "eng": "The acacia tree was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_rogoyueet",
+            "kln": "Rogoyueet",
+            "eng": "Eland",
+            "phon": "Rogoyueet",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_animals"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Rogoyueet eng' yuto.",
+                    "eng": "There is eland over there."
+                },
+                {
+                    "kln": "Kagibun Rogoyueet missing.",
+                    "eng": "The eland was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_riryaat",
+            "kln": "Riryaat",
+            "eng": "Oxpecker",
+            "phon": "Riryaat",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_birds"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Riryaat eng' yuto.",
+                    "eng": "There is oxpecker over there."
+                },
+                {
+                    "kln": "Kagibun Riryaat missing.",
+                    "eng": "The oxpecker was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_rorta",
+            "kln": "Rorta",
+            "eng": "Heifer",
+            "phon": "Rorta",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_animals"
+            ],
+            "cult_id": "cult_cattle",
+            "ex": [
+                {
+                    "kln": "Miite Rorta eng' yuto.",
+                    "eng": "There is heifer over there."
+                },
+                {
+                    "kln": "Kagibun Rorta missing.",
+                    "eng": "The heifer was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_rubeito",
+            "kln": "Rubeito",
+            "eng": "Palm of hand",
+            "phon": "Rubeito",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Rubeiuagik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_body"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Rubeito eng' yuto.",
+                    "eng": "There is palm of hand over there."
+                },
+                {
+                    "kln": "Kagibun Rubeito missing.",
+                    "eng": "The palm of hand was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_rabwonik",
+            "kln": "Rabwonik",
+            "eng": "Sweet potatoes",
+            "phon": "Rabwonik",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Rabwonik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_food"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Rabwonik eng' yuto.",
+                    "eng": "There is sweet potatoes over there."
+                },
+                {
+                    "kln": "Kagibun Rabwonik missing.",
+                    "eng": "The sweet potatoes was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_rotuet",
+            "kln": "Rotuet",
+            "eng": "Sword",
+            "phon": "Rotuet",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Rotoik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_conflict"
+            ],
+            "cult_id": "cult_warrior",
+            "ex": [
+                {
+                    "kln": "Miite Rotuet eng' yuto.",
+                    "eng": "There is sword over there."
+                },
+                {
+                    "kln": "Kagibun Rotuet missing.",
+                    "eng": "The sword was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_rulait",
+            "kln": "Rulait",
+            "eng": "Ruler (measuring)",
+            "phon": "Rulait",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_education"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Rulait eng' yuto.",
+                    "eng": "There is ruler over there."
+                },
+                {
+                    "kln": "Kagibun Rulait missing.",
+                    "eng": "The ruler was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_riep",
+            "kln": "Riep",
+            "eng": "To push",
+            "phon": "Riep",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Riep eng' yuto.",
+                    "eng": "There is push over there."
+                },
+                {
+                    "kln": "Kagibun Riep missing.",
+                    "eng": "The push was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_rongu",
+            "kln": "Rongu",
+            "eng": "To pour",
+            "phon": "Rongu",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Rongu eng' yuto.",
+                    "eng": "There is pour over there."
+                },
+                {
+                    "kln": "Kagibun Rongu missing.",
+                    "eng": "The pour was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_rurot",
+            "kln": "Rurot",
+            "eng": "Ripe",
+            "phon": "Rurot",
+            "pos": "adjective",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_description"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Rurot eng' yuto.",
+                    "eng": "There is ripe over there."
+                },
+                {
+                    "kln": "Kagibun Rurot missing.",
+                    "eng": "The ripe was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_roret",
+            "kln": "Roret",
+            "eng": "Harvested field",
+            "phon": "Roret",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Rorotinuek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_agriculture"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Roret eng' yuto.",
+                    "eng": "There is harvested field over there."
+                },
+                {
+                    "kln": "Kagibun Roret missing.",
+                    "eng": "The harvested field was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_rapach",
+            "kln": "Rapach",
+            "eng": "To clap the hands",
+            "phon": "Rapach",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_music"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Rapach eng' yuto.",
+                    "eng": "There is clap the hands over there."
+                },
+                {
+                    "kln": "Kagibun Rapach missing.",
+                    "eng": "The clap the hands was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_rorio",
+            "kln": "Rorio",
+            "eng": "Laughter, a laugh",
+            "phon": "Rorio",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_music"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Rorio eng' yuto.",
+                    "eng": "There is laughter over there."
+                },
+                {
+                    "kln": "Kagibun Rorio missing.",
+                    "eng": "The laughter was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_rupiet",
+            "kln": "Rupiet",
+            "eng": "Rupee (former money unit)",
+            "phon": "Rupiet",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Rupiesiek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_commerce"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Rupiet eng' yuto.",
+                    "eng": "There is rupee over there."
+                },
+                {
+                    "kln": "Kagibun Rupiet missing.",
+                    "eng": "The rupee was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_rumbindet",
+            "kln": "Rumbindet",
+            "eng": "Man who has murdered a fellow tribesman",
+            "phon": "Rumbindet",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_law"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Rumbindet eng' yuto.",
+                    "eng": "There is man who has murdered a fellow tribesman over there."
+                },
+                {
+                    "kln": "Kagibun Rumbindet missing.",
+                    "eng": "The man who has murdered a fellow tribesman was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_rotion",
+            "kln": "Rotion",
+            "eng": "Sausage tree (Kigelia africana)",
+            "phon": "Rotion",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Marakwet"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_plants"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Rotion eng' yuto.",
+                    "eng": "There is sausage tree over there."
+                },
+                {
+                    "kln": "Kagibun Rotion missing.",
+                    "eng": "The sausage tree was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_runyiret",
+            "kln": "Runyiret",
+            "eng": "Dogwood (Rhamnus prinoides)",
+            "phon": "Runyiret",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Tugen"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_plants"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Runyiret eng' yuto.",
+                    "eng": "There is dogwood over there."
+                },
+                {
+                    "kln": "Kagibun Runyiret missing.",
+                    "eng": "The dogwood was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ruondo",
+            "kln": "Ruondo",
+            "eng": "sleep",
+            "phon": "Ruondo",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ruondo eng' yuto.",
+                    "eng": "There is sleep over there."
+                },
+                {
+                    "kln": "Kagibun Ruondo missing.",
+                    "eng": "The sleep was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ronget",
+            "kln": "Ronget",
+            "eng": "longing, desire",
+            "phon": "Ronget",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ronget eng' yuto.",
+                    "eng": "There is longing over there."
+                },
+                {
+                    "kln": "Kagibun Ronget missing.",
+                    "eng": "The longing was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_raigootiit",
+            "kln": "Raigootiit",
+            "eng": "Marabou stork",
+            "phon": "Raigootiit",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Kipsigis"
+            ],
+            "plural": "Raigootik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_birds"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Raigootiit eng' yuto.",
+                    "eng": "There is marabou stork over there."
+                },
+                {
+                    "kln": "Kagibun Raigootiit missing.",
+                    "eng": "The marabou stork was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_reny",
+            "kln": "Reny",
+            "eng": "To dislike; to loathe",
+            "phon": "Reny",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_emotions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Reny eng' yuto.",
+                    "eng": "There is dislike over there."
+                },
+                {
+                    "kln": "Kagibun Reny missing.",
+                    "eng": "The dislike was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_rorechi",
+            "kln": "Rorechi",
+            "eng": "To laugh at; to mock",
+            "phon": "Rorechi",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_emotions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Rorechi eng' yuto.",
+                    "eng": "There is laugh at over there."
+                },
+                {
+                    "kln": "Kagibun Rorechi missing.",
+                    "eng": "The laugh at was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_rong",
+            "kln": "Rong",
+            "eng": "Longing; craving",
+            "phon": "Rong",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_emotions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Rong eng' yuto.",
+                    "eng": "There is longing over there."
+                },
+                {
+                    "kln": "Kagibun Rong missing.",
+                    "eng": "The longing was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_rautio",
+            "kln": "Rautio",
+            "eng": "Quietly; calmly",
+            "phon": "Rautio",
+            "pos": "adverb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_emotions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Rautio eng' yuto.",
+                    "eng": "There is quietly over there."
+                },
+                {
+                    "kln": "Kagibun Rautio missing.",
+                    "eng": "The quietly was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_regesto",
+            "kln": "Regesto",
+            "eng": "Blood used as food (drunk or cooked)",
+            "phon": "Regesto",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Regesuek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_food"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Regesto eng' yuto.",
+                    "eng": "There is blood used as food over there."
+                },
+                {
+                    "kln": "Kagibun Regesto missing.",
+                    "eng": "The blood used as food was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_rotik",
+            "kln": "Rotik",
+            "eng": "Mursik variant of milk mixed with cattle blood",
+            "phon": "Rotik",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_food"
+            ],
+            "cult_id": "cult_cattle",
+            "ex": [
+                {
+                    "kln": "Miite Rotik eng' yuto.",
+                    "eng": "There is mursik variant of milk mixed with cattle blood over there."
+                },
+                {
+                    "kln": "Kagibun Rotik missing.",
+                    "eng": "The mursik variant of milk mixed with cattle blood was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_riech",
+            "kln": "Riech",
+            "eng": "To brew (beer, etc.)",
+            "phon": "Riech",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_food",
+                "topic_insects"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Riech eng' yuto.",
+                    "eng": "There is brew over there."
+                },
+                {
+                    "kln": "Kagibun Riech missing.",
+                    "eng": "The brew was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_riseyuot",
+            "kln": "Riseyuot",
+            "eng": "Small pot for boiling malt",
+            "phon": "Riseyuot",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_household",
+                "topic_health"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Riseyuot eng' yuto.",
+                    "eng": "There is small pot for boiling malt over there."
+                },
+                {
+                    "kln": "Kagibun Riseyuot missing.",
+                    "eng": "The small pot for boiling malt was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ruand_am_mo",
+            "kln": "Ruand-am-mo",
+            "eng": "womb",
+            "phon": "Ruand-am-mo",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_health"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ruand-am-mo eng' yuto.",
+                    "eng": "There is womb over there."
+                },
+                {
+                    "kln": "Kagibun Ruand-am-mo missing.",
+                    "eng": "The womb was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_rotionet",
+            "kln": "Rotionet",
+            "eng": "upper arm",
+            "phon": "Rotionet",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Rotionaiik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_health"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Rotionet eng' yuto.",
+                    "eng": "There is upper arm over there."
+                },
+                {
+                    "kln": "Kagibun Rotionet missing.",
+                    "eng": "The upper arm was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_rumoke",
+            "kln": "Rumoke",
+            "eng": "to be nearly dead, to be at the point of death",
+            "phon": "Rumoke",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_death"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Rumoke eng' yuto.",
+                    "eng": "There is be nearly dead over there."
+                },
+                {
+                    "kln": "Kagibun Rumoke missing.",
+                    "eng": "The be nearly dead was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_rutetabkarik",
+            "kln": "Rutetabkarik",
+            "eng": "First-pregnancy feast ('the boring of iron') held after conception",
+            "phon": "Rutetabkarik",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_family"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Rutetabkarik eng' yuto.",
+                    "eng": "There is first-pregnancy feast over there."
+                },
+                {
+                    "kln": "Kagibun Rutetabkarik missing.",
+                    "eng": "The first-pregnancy feast was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_riro",
+            "kln": "Riro",
+            "eng": "large swamp",
+            "phon": "Riro",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Riron",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_water"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Riro eng' yuto.",
+                    "eng": "There is large swamp over there."
+                },
+                {
+                    "kln": "Kagibun Riro missing.",
+                    "eng": "The large swamp was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ririmiot",
+            "kln": "Ririmiot",
+            "eng": "Ant (a small brownish ant that lives in colony)",
+            "phon": "Ririmiot",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Ririmek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_insects"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ririmiot eng' yuto.",
+                    "eng": "There is ant over there."
+                },
+                {
+                    "kln": "Kagibun Ririmiot missing.",
+                    "eng": "The ant was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_raraita",
+            "kln": "Raraita",
+            "eng": "leather hand-guard on the midrib of a shield",
+            "phon": "Raraita",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Raraiuek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_conflict"
+            ],
+            "cult_id": "cult_warrior",
+            "ex": [
+                {
+                    "kln": "Miite Raraita eng' yuto.",
+                    "eng": "There is leather hand-guard on the midrib of a shield over there."
+                },
+                {
+                    "kln": "Kagibun Raraita missing.",
+                    "eng": "The leather hand-guard on the midrib of a shield was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_rupeitit",
+            "kln": "Rupeitit",
+            "eng": "tube-end of a smith's bellows",
+            "phon": "Rupeitit",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_household"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Rupeitit eng' yuto.",
+                    "eng": "There is tube-end of a smith's bellows over there."
+                },
+                {
+                    "kln": "Kagibun Rupeitit missing.",
+                    "eng": "The tube-end of a smith's bellows was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_roteyuot",
+            "kln": "Roteyuot",
+            "eng": "slender pole",
+            "phon": "Roteyuot",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Roteyuek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_household"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Roteyuot eng' yuto.",
+                    "eng": "There is slender pole over there."
+                },
+                {
+                    "kln": "Kagibun Roteyuot missing.",
+                    "eng": "The slender pole was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_robon",
+            "kln": "Robon",
+            "eng": "to rain, to pour down (of rain)",
+            "phon": "Robon",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_weather"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Robon eng' yuto.",
+                    "eng": "There is rain over there."
+                },
+                {
+                    "kln": "Kagibun Robon missing.",
+                    "eng": "The rain was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_rooptui",
+            "kln": "Rooptui",
+            "eng": "fifth lunar month, ~June (lit. 'black rain / black clouds')",
+            "phon": "Rooptui",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_weather"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Rooptui eng' yuto.",
+                    "eng": "There is fifth lunar month over there."
+                },
+                {
+                    "kln": "Kagibun Rooptui missing.",
+                    "eng": "The fifth lunar month was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_rimborio",
+            "kln": "Rimborio",
+            "eng": "A heap of dried weeds",
+            "phon": "Rimborio",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Rimboronik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_jobs"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Rimborio eng' yuto.",
+                    "eng": "There is heap of dried weeds over there."
+                },
+                {
+                    "kln": "Kagibun Rimborio missing.",
+                    "eng": "The heap of dried weeds was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ripin",
+            "kln": "Ripin",
+            "eng": "Guard, watchman",
+            "phon": "Ripin",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Ripik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_jobs"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ripin eng' yuto.",
+                    "eng": "There is guard over there."
+                },
+                {
+                    "kln": "Kagibun Ripin missing.",
+                    "eng": "The guard was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_reku",
+            "kln": "Reku",
+            "eng": "To descend hither, to come down",
+            "phon": "Reku",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_jobs"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Reku eng' yuto.",
+                    "eng": "There is descend hither over there."
+                },
+                {
+                    "kln": "Kagibun Reku missing.",
+                    "eng": "The descend hither was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_rekte",
+            "kln": "Rekte",
+            "eng": "To descend thither, to go down",
+            "phon": "Rekte",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_jobs"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Rekte eng' yuto.",
+                    "eng": "There is descend thither over there."
+                },
+                {
+                    "kln": "Kagibun Rekte missing.",
+                    "eng": "The descend thither was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_rorokchi",
+            "kln": "Rorokchi",
+            "eng": "To fall from a tree or into a hole",
+            "phon": "Rorokchi",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_jobs"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Rorokchi eng' yuto.",
+                    "eng": "There is fall from a tree or into a hole over there."
+                },
+                {
+                    "kln": "Kagibun Rorokchi missing.",
+                    "eng": "The fall from a tree or into a hole was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_rolaon",
+            "kln": "Rolaon",
+            "eng": "To fall like rain",
+            "phon": "Rolaon",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_weather"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Rolaon eng' yuto.",
+                    "eng": "There is fall like rain over there."
+                },
+                {
+                    "kln": "Kagibun Rolaon missing.",
+                    "eng": "The fall like rain was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_rutoi",
+            "kln": "Rutoi",
+            "eng": "A journey",
+            "phon": "Rutoi",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Rutoiuek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_jobs"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Rutoi eng' yuto.",
+                    "eng": "There is journey over there."
+                },
+                {
+                    "kln": "Kagibun Rutoi missing.",
+                    "eng": "The journey was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ripis",
+            "kln": "Ripis",
+            "eng": "To stoop",
+            "phon": "Ripis",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_jobs"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ripis eng' yuto.",
+                    "eng": "There is stoop over there."
+                },
+                {
+                    "kln": "Kagibun Ripis missing.",
+                    "eng": "The stoop was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_rute",
+            "kln": "Rute",
+            "eng": "To travel",
+            "phon": "Rute",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_jobs"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Rute eng' yuto.",
+                    "eng": "There is travel over there."
+                },
+                {
+                    "kln": "Kagibun Rute missing.",
+                    "eng": "The travel was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_reresiet",
+            "kln": "Reresiet",
+            "eng": "Bat",
+            "phon": "Reresiet",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Reresik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_animals"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Reresiet eng' yuto.",
+                    "eng": "There is bat over there."
+                },
+                {
+                    "kln": "Kagibun Reresiet missing.",
+                    "eng": "The bat was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ringoi",
+            "kln": "Ringoi",
+            "eng": "Snake (as used in personal names)",
+            "phon": "Ringoi",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Kipsigis, Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_insects"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ringoi eng' yuto.",
+                    "eng": "There is snake over there."
+                },
+                {
+                    "kln": "Kagibun Ringoi missing.",
+                    "eng": "The snake was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_roriat",
+            "kln": "Roriat",
+            "eng": "Heifer (young cow)",
+            "phon": "Roriat",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_animals"
+            ],
+            "cult_id": "cult_cattle",
+            "ex": [
+                {
+                    "kln": "Miite Roriat eng' yuto.",
+                    "eng": "There is heifer over there."
+                },
+                {
+                    "kln": "Kagibun Roriat missing.",
+                    "eng": "The heifer was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ririet",
+            "kln": "Ririet",
+            "eng": "Oxpecker (tick-bird)",
+            "phon": "Ririet",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Ririk",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_birds",
+                "topic_animals"
+            ],
+            "cult_id": "cult_cattle",
+            "ex": [
+                {
+                    "kln": "Miite Ririet eng' yuto.",
+                    "eng": "There is oxpecker over there."
+                },
+                {
+                    "kln": "Kagibun Ririet missing.",
+                    "eng": "The oxpecker was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_rapkoni",
+            "kln": "Rapkoni",
+            "eng": "sweet potatoes",
+            "phon": "Rapkoni",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Marakwet"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_household"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Rapkoni eng' yuto.",
+                    "eng": "There is sweet potatoes over there."
+                },
+                {
+                    "kln": "Kagibun Rapkoni missing.",
+                    "eng": "The sweet potatoes was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_robwonik",
+            "kln": "Robwonik",
+            "eng": "sweet potatoes",
+            "phon": "Robwonik",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Keiyo"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_household"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Robwonik eng' yuto.",
+                    "eng": "There is sweet potatoes over there."
+                },
+                {
+                    "kln": "Kagibun Robwonik missing.",
+                    "eng": "The sweet potatoes was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_rotinuet",
+            "kln": "Rotinuet",
+            "eng": "Sausage tree (Kigelia aethiopica)",
+            "phon": "Rotinuet",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Rotinonik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_plants"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Rotinuet eng' yuto.",
+                    "eng": "There is sausage tree over there."
+                },
+                {
+                    "kln": "Kagibun Rotinuet missing.",
+                    "eng": "The sausage tree was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_rewo",
+            "kln": "Rewo",
+            "eng": "dew",
+            "phon": "Rewo",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_weather"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Rewo eng' yuto.",
+                    "eng": "There is dew over there."
+                },
+                {
+                    "kln": "Kagibun Rewo missing.",
+                    "eng": "The dew was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_reri",
+            "kln": "Reri",
+            "eng": "to suck (of animals), to suckle",
+            "phon": "Reri",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_description"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Reri eng' yuto.",
+                    "eng": "There is suck over there."
+                },
+                {
+                    "kln": "Kagibun Reri missing.",
+                    "eng": "The suck was greatly needed."
                 }
             ]
         }

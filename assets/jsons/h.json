@@ -1,7 +1,7 @@
 {
     "module_id": "core_dictionary_v1",
-    "version": 1.3,
-    "total_words": 28,
+    "version": 1.5,
+    "total_words": 30,
     "entries": [
         {
             "id": "dict_habari",
@@ -1079,6 +1079,64 @@
                 {
                     "kln": "Machei Huruma nguno.",
                     "eng": "He wants mercy / pity (loan - swa) now."
+                }
+            ]
+        },
+        {
+            "id": "dict_he",
+            "kln": "He",
+            "eng": "oh! (exclamation of surprise)",
+            "phon": "He",
+            "pos": "interjection",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite He eng' yuto.",
+                    "eng": "There is oh! over there."
+                },
+                {
+                    "kln": "Kagibun He missing.",
+                    "eng": "The oh! was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_hangangeet",
+            "kln": "Hang'ang'eet",
+            "eng": "Hornbill",
+            "phon": "Hang'ang'eet",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_birds"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Hang'ang'eet eng' yuto.",
+                    "eng": "There is hornbill over there."
+                },
+                {
+                    "kln": "Kagibun Hang'ang'eet missing.",
+                    "eng": "The hornbill was greatly needed."
                 }
             ]
         }

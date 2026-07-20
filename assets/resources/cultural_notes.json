@@ -43,7 +43,7 @@
             "img": "assets/images/culture/chemosit.png"
         },
         {
-            "id": "cult_naming",
+            "id": "cult_naming_chep",
             "title": "Naming Prefix (Chep/Chem)",
             "content": "The prefixes 'Chep-' or 'Chem-' are predominantly used for female names (e.g., Cheptoo, Chemutai), indicating 'daughter of' or related to the time/circumstance of birth.",
             "img": "assets/images/culture/names.png"
@@ -75,7 +75,7 @@
         {
             "id": "cult_fundi",
             "title": "The Role of the 'Fundi'",
-            "content": "The term 'Fundi' (from Swahili) has been universally adopted to mean anyone with technical skill\u2014from masons and carpenters to tailors and mechanics. They are essential community members for maintaining modern life.",
+            "content": "The term 'Fundi' (from Swahili) has been universally adopted to mean anyone with technical skill—from masons and carpenters to tailors and mechanics. They are essential community members for maintaining modern life.",
             "img": "assets/images/culture/fundi.png"
         },
         {
@@ -145,7 +145,7 @@
             "img": "assets/images/culture/jiko.png"
         },
         {
-            "id": "cult_naming",
+            "id": "cult_naming_kip",
             "title": "Kalenjin Names (Kip-)",
             "content": "Most Kalenjin male names start with 'Kip-' (e.g., Kipchoge, Kiprop). This prefix traditionally means 'Born during...' followed by the time or event (e.g., 'Rop' = Rain). Female names traditionally start with 'Chep-' or 'Jep-'.",
             "img": "assets/images/culture/naming.png"
@@ -187,7 +187,7 @@
             "img": "assets/images/culture/warrior.png"
         },
         {
-            "id": "cult_naming",
+            "id": "cult_children",
             "title": "Lakwet (The Child)",
             "content": "Children are seen as a blessing from Asis (God). Naming ceremonies are significant, and names often reflect the circumstances of birth (e.g., time of day, weather, or location).",
             "img": "assets/images/culture/child.png"
@@ -205,7 +205,7 @@
             "img": "assets/images/culture/family.png"
         },
         {
-            "id": "cult_initiation",
+            "id": "cult_mentor",
             "title": "Motiriot (The Mentor)",
             "content": "During initiation (Tumdo), the 'Motiriot' acts as the teacher and guide for the initiates, passing down secret knowledge and wisdom required for adulthood.",
             "img": "assets/images/culture/initiation.png"
@@ -217,7 +217,7 @@
             "img": "assets/images/culture/lion.png"
         },
         {
-            "id": "cult_elders",
+            "id": "cult_authority",
             "title": "Ng'echeret (Authority)",
             "content": "The 'Ng'echeret' (Chair) is not just furniture; it symbolizes authority. Traditionally, only elders (Boiboik) sat on three-legged stools during council meetings.",
             "img": "assets/images/culture/stool.png"
@@ -265,7 +265,7 @@
             "img": "assets/images/culture/rain.png"
         },
         {
-            "id": "cult_mursik",
+            "id": "cult_sotet",
             "title": "Sotet & Mursik",
             "content": "The 'Sotet' (gourd) is central to Kalenjin hospitality. It is used to store and ferment milk into 'Mursik'. The gourd is cleaned with a burning stick (Sosiot) to give the milk its distinct charcoal flavor.",
             "img": "assets/images/culture/mursik.png"
@@ -277,7 +277,7 @@
             "img": "assets/images/culture/clothing.png"
         },
         {
-            "id": "cult_cattle",
+            "id": "cult_livestock",
             "title": "Tuga (Cattle)",
             "content": "Cattle are the heart of Kalenjin culture. They are used for dowry (Koito), milk (Mursik), and meat. A man's wealth is traditionally measured by the size of his herd.",
             "img": "assets/images/culture/cattle.png"
@@ -295,7 +295,7 @@
             "img": "assets/images/culture/time.png"
         },
         {
-            "id": "cult_elders",
+            "id": "cult_council",
             "title": "Urwet (The Council Tree)",
             "content": "Elders (Boiboik) traditionally hold meetings (Kokwet) under the shade of a large tree, often a fig tree. 'Urwet' implies a place of rest, judgment, and community decisions.",
             "img": "assets/images/culture/tree_shade.png"
@@ -307,7 +307,7 @@
             "img": "assets/images/culture/phonetics_v.png"
         },
         {
-            "id": "cult_initiation",
+            "id": "cult_son",
             "title": "Werit (The Son)",
             "content": "In Kalenjin culture, the birth of a 'Werit' (son) ensures the continuity of the clan lineage (Oret). After initiation, he becomes a 'Murenet' (Warrior) and takes on family responsibilities.",
             "img": "assets/images/culture/boy.png"
@@ -319,7 +319,7 @@
             "img": "assets/images/culture/phonetics_x.png"
         },
         {
-            "id": "cult_initiation",
+            "id": "cult_ceremony",
             "title": "Yatet (The Ceremony)",
             "content": "Yatet refers to the opening ceremony of any major event, but particularly the initiation rites (Tumdo). It marks the beginning of a new phase of life.",
             "img": "assets/images/culture/initiation.png"
@@ -329,6 +329,198 @@
             "title": "The Letter Z",
             "content": "The 'Z' sound is foreign to native Kalenjin dialects. It is almost exclusively found in loanwords from Swahili and English. In native speech, 'Z' is often replaced by 'S'.",
             "img": "assets/images/culture/phonetics_z.png"
+        },
+        {
+            "id": "cult_religion",
+            "title": "Asis (The Sun God)",
+            "content": "Traditional Kalenjin religion is monotheistic, centred on Asis (also called Cheptalilet or Cheptalel), the Supreme Being whose visible sign is the sun. He is also addressed as Tororot. Prayers and offerings were traditionally made facing east, toward the rising sun.",
+            "img": "assets/images/culture/religion.png"
+        },
+        {
+            "id": "cult_farming",
+            "title": "Finger Millet & Cultivation",
+            "content": "Before maize, the Kalenjin staple crops were finger millet (paek) and sorghum (mosongik), grown alongside herding. Cultivation of the imbaret (farm) was often communal, with neighbours joining in work parties (kibagenge) to plant and harvest together.",
+            "img": "assets/images/culture/farming.png"
+        },
+        {
+            "id": "cult_kinship",
+            "title": "Kinship & Clan (Oret)",
+            "content": "Kalenjin kinship is organised around the oret (clan/lineage). Clans are exogamous, so one may not marry within one's own oret. When strangers meet they trace their oret to discover how they are related before any bond is formed.",
+            "img": "assets/images/culture/kinship.png"
+        },
+        {
+            "id": "cult_family",
+            "title": "The Family (Kaa)",
+            "content": "The family is the core of Kalenjin society. Households were traditionally polygynous, and each wife had her own house and granary within the homestead (kaa). Children were raised communally, and every adult held authority over any child of the village.",
+            "img": "assets/images/culture/family.png"
+        },
+        {
+            "id": "cult_nature",
+            "title": "Land, Rivers & Forests (Emet)",
+            "content": "The Kalenjin hold a deep reverence for the natural world. Rivers (ainosiek), hills and forests were treated as sources of life and sometimes as sacred sites. Certain groves and fig trees were protected and used for prayer and sacrifice.",
+            "img": "assets/images/culture/nature.png"
+        },
+        {
+            "id": "cult_medicine",
+            "title": "Traditional Medicine (Kerichek)",
+            "content": "Healing was the work of the herbalist (chepkerichot), who knew the medicinal plants (kerichek) of the forest. Specialists also set broken bones and treated ailments. Knowledge of remedies was passed down carefully within families.",
+            "img": "assets/images/culture/medicine.png"
+        },
+        {
+            "id": "cult_hospitality",
+            "title": "Hospitality",
+            "content": "A guest is honoured among the Kalenjin. Visitors are welcomed and offered food or mursik, and to send a guest away hungry brings shame on the host. Sharing a gourd of fermented milk is the classic gesture of welcome and friendship.",
+            "img": "assets/images/culture/hospitality.png"
+        },
+        {
+            "id": "cult_respect",
+            "title": "Respect (Konyit)",
+            "content": "Konyit — respect and honour — is a central Kalenjin virtue. It governs how the young address elders, how age-sets relate to one another, and how in-laws behave. A person 'with konyit' is one of good upbringing and standing.",
+            "img": "assets/images/culture/respect.png"
+        },
+        {
+            "id": "cult_warrior",
+            "title": "Warriors (Murenik)",
+            "content": "After initiation a young man became a murenet (warrior). The murenik defended the community and its herds, and historically conducted cattle raids. They were organised into fighting units and formed the military strength of the community.",
+            "img": "assets/images/culture/warrior.png"
+        },
+        {
+            "id": "cult_curses",
+            "title": "Blessings & Curses (Chubisiet)",
+            "content": "Words of elders and parents carry spiritual power. A blessing brings prosperity, while a curse (chubisiet) is greatly feared and believed to bring misfortune. Only elders could lift a curse, usually through ritual and reconciliation.",
+            "img": "assets/images/culture/curses.png"
+        },
+        {
+            "id": "cult_prayer",
+            "title": "Prayer (Saaet)",
+            "content": "Prayers (saaet) were offered to Asis at the family altar (mabwaita) and at hilltop shrines, usually facing east at dawn or dusk. Libations of milk or traditional brew accompanied petitions for rain, health, fertility and peace.",
+            "img": "assets/images/culture/prayer.png"
+        },
+        {
+            "id": "cult_time",
+            "title": "Time & the Moons (Arawet)",
+            "content": "Traditional time was reckoned by the moons (arawet), the farming seasons, and the succession of age-sets. Months were named for the natural events that marked them — planting, weeding, harvest, and the movement of the herds.",
+            "img": "assets/images/culture/time.png"
+        },
+        {
+            "id": "cult_housing",
+            "title": "The Traditional House (Koot)",
+            "content": "The traditional Kalenjin house (koot) was round, with mud-and-wattle walls and a conical grass-thatched roof. Building was a communal task; men raised the frame and walls while women thatched and plastered with mud.",
+            "img": "assets/images/culture/housing.png"
+        },
+        {
+            "id": "cult_rituals",
+            "title": "Rituals & Ceremonies",
+            "content": "Life among the Kalenjin was marked by ritual — birth, naming, initiation, marriage and death each had its ceremony. Anointing, sacrifice and blessing were performed by elders, often at the mabwaita or at a hilltop shrine (kapkoros).",
+            "img": "assets/images/culture/rituals.png"
+        },
+        {
+            "id": "cult_tribes",
+            "title": "The Kalenjin Sub-Tribes",
+            "content": "'Kalenjin' is a cluster of related peoples who speak dialects of one language. The main sub-tribes are the Nandi, Kipsigis, Keiyo, Tugen, Marakwet, Pokot, Sabaot and Terik (with the Sebei/Kupsabiny in Uganda). The name 'Kalenjin' — 'I tell you' — was adopted in the mid-20th century to unite them.",
+            "img": "assets/images/culture/tribes.png"
+        },
+        {
+            "id": "cult_astronomy",
+            "title": "Stars & the Sky (Kokesta)",
+            "content": "The Kalenjin read the sky to guide farming and travel. The morning star, Venus (Tapotyot), announced dawn, and the appearance of certain stars signalled the time to plant. The heavens were the dwelling of Asis.",
+            "img": "assets/images/culture/astronomy.png"
+        },
+        {
+            "id": "cult_trade",
+            "title": "Trade & Barter",
+            "content": "Before money, exchange was by barter. Livestock, grain, honey, hides, tobacco and iron tools changed hands at markets and between neighbours. Cattle were the great store of wealth and the standard by which value was measured.",
+            "img": "assets/images/culture/trade.png"
+        },
+        {
+            "id": "cult_osnet",
+            "title": "In-Laws (Osotik)",
+            "content": "Marriage bound two clans, and the relationship between in-laws (osotik) was governed by careful rules of respect and avoidance. A man treated his wife's parents with special deference, and certain in-laws avoided direct familiarity.",
+            "img": "assets/images/culture/osnet.png"
+        },
+        {
+            "id": "cult_koot",
+            "title": "Home & Homestead (Koot)",
+            "content": "Koot means both the house and, more broadly, the home and household within the wider homestead (gaa). It is the private domain of the family, centred on the hearth, and stands for belonging and lineage.",
+            "img": "assets/images/culture/koot.png"
+        },
+        {
+            "id": "cult_music",
+            "title": "Music & Dance",
+            "content": "Music accompanied work, courtship, war and every ceremony. Instruments included the lyre (chepkong'/kibugandet), drums, flutes and the horn (oduung'). Songs preserved history and praise, and dances such as those of the warriors marked celebrations.",
+            "img": "assets/images/culture/music.png"
+        },
+        {
+            "id": "cult_food",
+            "title": "Food (Kimyet)",
+            "content": "The staple food is kimyet — a firm ugali traditionally made from finger-millet or sorghum flour. It is eaten with milk, vegetables such as isaget (kale) and sochot (nightshade), and with meat at ceremonies. Mursik, fermented milk, is the signature drink.",
+            "img": "assets/images/culture/food.png"
+        },
+        {
+            "id": "cult_prophecy",
+            "title": "Prophecy (Ng'oret)",
+            "content": "Seers and diviners foretold rain, war and misfortune. The Orkoiyot, the supreme ritual leader of the Nandi and Kipsigis, was above all a prophet whose foresight guided the community in peace and in war.",
+            "img": "assets/images/culture/prophecy.png"
+        },
+        {
+            "id": "cult_maiyo",
+            "title": "Traditional Brew (Maiywek)",
+            "content": "Maiywek is the traditional finger-millet or honey beer brewed for ceremonies, dowry negotiations and elders' councils. It was drunk communally from a large pot through long reed tubes, and offering it was a mark of respect to elders.",
+            "img": "assets/images/culture/maiyo.png"
+        },
+        {
+            "id": "cult_fire",
+            "title": "Fire & the Hearth (Maat)",
+            "content": "Fire (maat) was the heart of the home. It was kindled by drilling a fire-stick, and a household's fire was ideally never allowed to die out. The hearth (koima) was where food was cooked and where family gathered and taught the young.",
+            "img": "assets/images/culture/fire.png"
+        },
+        {
+            "id": "cult_tobacco",
+            "title": "Tobacco & Snuff (Mosoget)",
+            "content": "Tobacco, taken mostly as snuff, was used by elders and shared as a social courtesy. Offering snuff was part of greeting and of sealing goodwill in a gathering, and it featured in the etiquette of the elders' council.",
+            "img": "assets/images/culture/tobacco.png"
+        },
+        {
+            "id": "cult_ageset",
+            "title": "Age-Sets (Ibinwek)",
+            "content": "Kalenjin society is ordered by a cycle of age-sets (ibinwek): Maina, Chumo, Sawe, Kipkoimet, Kaplelach, Kipnyigei and Nyongi (the Korongoro set was retired after being wiped out in war). All men circumcised together belong to one set (ibinda), which recurs in a roughly 100-year cycle and once governed political and military life.",
+            "img": "assets/images/culture/ageset.png"
+        },
+        {
+            "id": "cult_mabwaita",
+            "title": "Mabwaita (The Family Altar)",
+            "content": "The mabwaita is the sacred family altar — a prayer tree or post set to the east of the house, on the side of the rising sun. Here the family gathered for blessing, prayer to Asis and the key moments of ritual life.",
+            "img": "assets/images/culture/mabwaita.png"
+        },
+        {
+            "id": "cult_koito",
+            "title": "Koito (The Dowry Ceremony)",
+            "content": "Koito is the Kalenjin engagement and bride-price ceremony. The groom's family visits the bride's home for introductions and dowry negotiations, traditionally reckoned in cattle. Once agreed, the union is sealed by sharing mursik.",
+            "img": "assets/images/culture/koito.png"
+        },
+        {
+            "id": "cult_kapkoros",
+            "title": "Kapkoros (The Hilltop Shrine)",
+            "content": "Kapkoros were hilltop places of sacrifice chosen by the elders, where offerings were made to Asis on behalf of the whole community — for rain, for good harvest, or to avert calamity. They were among the most sacred of Kalenjin sites.",
+            "img": "assets/images/culture/kapkoros.png"
+        },
+        {
+            "id": "cult_blessing",
+            "title": "Blessing by Spitting",
+            "content": "Among the Kalenjin a blessing is often given by lightly spitting — a spray of saliva, milk or traditional brew — toward the person or thing being blessed. Far from an insult, it is a powerful benediction bestowing luck, health and favour.",
+            "img": "assets/images/culture/blessing.png"
+        },
+        {
+            "id": "cult_proverbs",
+            "title": "Proverbs & Wisdom (Ng'alek)",
+            "content": "Wisdom was carried in proverbs, riddles and stories told at the fireside and during seclusion at initiation. Elders taught the young the values of the community through this oral literature rather than through writing.",
+            "img": "assets/images/culture/proverbs.png"
+        },
+        {
+            "id": "cult_seret",
+            "title": "Ornaments & Dress",
+            "content": "Dress and ornament marked age, status and occasion. Warriors and initiates wore distinctive decoration; elders wore the fur cloak (sambut). Beadwork, iron and brass coils, and ear ornaments were worn especially by women and at ceremonies.",
+            "img": "assets/images/culture/seret.png"
         }
     ]
 }

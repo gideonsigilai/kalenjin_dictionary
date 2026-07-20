@@ -1,7 +1,7 @@
 {
     "module_id": "core_dictionary_v1",
-    "version": 1.1,
-    "total_words": 28,
+    "version": 1.6,
+    "total_words": 56,
     "entries": [
         {
             "id": "dict_u",
@@ -39,7 +39,7 @@
             "phon": "Ui",
             "pos": "verb",
             "lvl": 1,
-            "root_id": "dict_wo",
+            "root_id": null,
             "dialects": [
                 "General"
             ],
@@ -807,6 +807,872 @@
                 {
                     "kln": "Miite Uun eng' yuto.",
                     "eng": "There is clean something with water over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_um",
+            "kln": "Um",
+            "eng": "A term meaning accumulate",
+            "phon": "Um",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_bas_1",
+                "dict_yoom_1",
+                "dict_yum_1"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Bas amut.",
+                    "eng": "We saw accumulate yesterday."
+                },
+                {
+                    "kln": "Miite Bas eng' yuto.",
+                    "eng": "There is accumulate over there."
+                },
+                {
+                    "kln": "Tos igoochech Bas.",
+                    "eng": "Please give us the accumulate."
+                }
+            ]
+        },
+        {
+            "id": "dict_un_1",
+            "kln": "Un",
+            "eng": "A term meaning bleed",
+            "phon": "Un",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_been_1",
+                "dict_say"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Been amut.",
+                    "eng": "We saw bleed yesterday."
+                },
+                {
+                    "kln": "Tos igoochech Been.",
+                    "eng": "Please give us the bleed."
+                },
+                {
+                    "kln": "Kagibun Been missing.",
+                    "eng": "The bleed was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_uut_1",
+            "kln": "Uut",
+            "eng": "A term meaning burn",
+            "phon": "Uut",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_beel",
+                "dict_lach_1",
+                "dict_lal_1"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Beel amut.",
+                    "eng": "We saw burn yesterday."
+                },
+                {
+                    "kln": "Machei Beel nguno.",
+                    "eng": "He wants burn now."
+                },
+                {
+                    "kln": "Miite Beel eng' yuto.",
+                    "eng": "There is burn over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_us_1",
+            "kln": "Us",
+            "eng": "A term meaning abuse",
+            "phon": "Us",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_chup",
+                "dict_mor_1",
+                "dict_nyeem",
+                "dict_sees",
+                "dict_suluum"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Chup missing.",
+                    "eng": "The abuse was greatly needed."
+                },
+                {
+                    "kln": "Kigeero Chup amut.",
+                    "eng": "We saw abuse yesterday."
+                },
+                {
+                    "kln": "Miite Chup eng' yuto.",
+                    "eng": "There is abuse over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_uu",
+            "kln": "Uu",
+            "eng": "A term meaning alike",
+            "phon": "Uu",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_kerkeey_1"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Kerkeey nguno.",
+                    "eng": "He wants alike now."
+                },
+                {
+                    "kln": "Tos igoochech Kerkeey.",
+                    "eng": "Please give us the alike."
+                },
+                {
+                    "kln": "Miite Kerkeey eng' yuto.",
+                    "eng": "There is alike over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_utaat",
+            "kln": "Utaat",
+            "eng": "A term meaning clever",
+            "phon": "Utaat",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_choboonyeen_1",
+                "dict_ngm",
+                "dict_ngoomeen"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Ng'ōōm nguno.",
+                    "eng": "He wants clever now."
+                },
+                {
+                    "kln": "Tos igoochech Ng'ōōm.",
+                    "eng": "Please give us the clever."
+                },
+                {
+                    "kln": "Miite Ng'ōōm eng' yuto.",
+                    "eng": "There is clever over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_um_1",
+            "kln": "Um",
+            "eng": "A term meaning collect",
+            "phon": "Um",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_rak",
+                "dict_yum_2"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Rak nguno.",
+                    "eng": "He wants collect now."
+                },
+                {
+                    "kln": "Tos igoochech Rak.",
+                    "eng": "Please give us the collect."
+                },
+                {
+                    "kln": "Kigeero Rak amut.",
+                    "eng": "We saw collect yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_ur_1",
+            "kln": "Ur",
+            "eng": "Refers to bustle about",
+            "phon": "Ur",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_seerseeren"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Seerseeren.",
+                    "eng": "Please give us the bustle about."
+                },
+                {
+                    "kln": "Kagibun Seerseeren missing.",
+                    "eng": "The bustle about was greatly needed."
+                },
+                {
+                    "kln": "Kigeero Seerseeren amut.",
+                    "eng": "We saw bustle about yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_usoonet",
+            "kln": "Usoonet",
+            "eng": "Wind",
+            "phon": "Usoonet",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Usoonik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_weather"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Usoonet eng' yuto.",
+                    "eng": "There is wind over there."
+                },
+                {
+                    "kln": "Kagibun Usoonet missing.",
+                    "eng": "The wind was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_uruet",
+            "kln": "Uruet",
+            "eng": "Shadow / shade",
+            "phon": "Uruet",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Uruondok",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_nature"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Uruet eng' yuto.",
+                    "eng": "There is shadow over there."
+                },
+                {
+                    "kln": "Kagibun Uruet missing.",
+                    "eng": "The shadow was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_undiriet",
+            "kln": "Undiriet",
+            "eng": "Boil (skin)",
+            "phon": "Undiriet",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Undirik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_health",
+                "topic_body"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Undiriet eng' yuto.",
+                    "eng": "There is boil over there."
+                },
+                {
+                    "kln": "Kagibun Undiriet missing.",
+                    "eng": "The boil was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_uch",
+            "kln": "Uch",
+            "eng": "To tie a knot",
+            "phon": "Uch",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Uch eng' yuto.",
+                    "eng": "There is tie a knot over there."
+                },
+                {
+                    "kln": "Kagibun Uch missing.",
+                    "eng": "The tie a knot was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_utie",
+            "kln": "Utie",
+            "eng": "To forget",
+            "phon": "Utie",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Utie eng' yuto.",
+                    "eng": "There is forget over there."
+                },
+                {
+                    "kln": "Kagibun Utie missing.",
+                    "eng": "The forget was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_uny",
+            "kln": "Uny",
+            "eng": "To hide, conceal",
+            "phon": "Uny",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_animals"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Uny eng' yuto.",
+                    "eng": "There is hide over there."
+                },
+                {
+                    "kln": "Kagibun Uny missing.",
+                    "eng": "The hide was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ureriet",
+            "kln": "Ureriet",
+            "eng": "Game",
+            "phon": "Ureriet",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_competition"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ureriet eng' yuto.",
+                    "eng": "There is game over there."
+                },
+                {
+                    "kln": "Kagibun Ureriet missing.",
+                    "eng": "The game was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ureren",
+            "kln": "Ureren",
+            "eng": "To play",
+            "phon": "Ureren",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_competition"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ureren eng' yuto.",
+                    "eng": "There is play over there."
+                },
+                {
+                    "kln": "Kagibun Ureren missing.",
+                    "eng": "The play was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_uswo",
+            "kln": "Uswo",
+            "eng": "Magic guarri (Euclea divinorum)",
+            "phon": "Uswo",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Marakwet"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_plants"
+            ],
+            "cult_id": "cult_witchcraft",
+            "ex": [
+                {
+                    "kln": "Miite Uswo eng' yuto.",
+                    "eng": "There is magic guarri over there."
+                },
+                {
+                    "kln": "Kagibun Uswo missing.",
+                    "eng": "The magic guarri was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_uimet",
+            "kln": "Uimet",
+            "eng": "Obstinate; stubborn",
+            "phon": "Uimet",
+            "pos": "adjective",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Ueumet",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_emotions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Uimet eng' yuto.",
+                    "eng": "There is obstinate over there."
+                },
+                {
+                    "kln": "Kagibun Uimet missing.",
+                    "eng": "The obstinate was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_utio",
+            "kln": "Utio",
+            "eng": "To forget",
+            "phon": "Utio",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_emotions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Utio eng' yuto.",
+                    "eng": "There is forget over there."
+                },
+                {
+                    "kln": "Kagibun Utio missing.",
+                    "eng": "The forget was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_uindo",
+            "kln": "Uindo",
+            "eng": "health, strength",
+            "phon": "Uindo",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_health"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Uindo eng' yuto.",
+                    "eng": "There is health over there."
+                },
+                {
+                    "kln": "Kagibun Uindo missing.",
+                    "eng": "The health was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_umama",
+            "kln": "Umama",
+            "eng": "One's actual maternal uncle (mother's own brother)",
+            "phon": "Umama",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_insects",
+                "topic_family"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Umama eng' yuto.",
+                    "eng": "There is one's actual maternal uncle over there."
+                },
+                {
+                    "kln": "Kagibun Umama missing.",
+                    "eng": "The one's actual maternal uncle was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_unonio",
+            "kln": "Unonio",
+            "eng": "A traveller",
+            "phon": "Unonio",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Unonik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_jobs"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Unonio eng' yuto.",
+                    "eng": "There is traveller over there."
+                },
+                {
+                    "kln": "Kagibun Unonio missing.",
+                    "eng": "The traveller was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_uite",
+            "kln": "Uite",
+            "eng": "To stretch a skin",
+            "phon": "Uite",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_jobs"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Uite eng' yuto.",
+                    "eng": "There is stretch a skin over there."
+                },
+                {
+                    "kln": "Kagibun Uite missing.",
+                    "eng": "The stretch a skin was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ureryet",
+            "kln": "Ureryet",
+            "eng": "Mane (along the neck)",
+            "phon": "Ureryet",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Urerik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_animals"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ureryet eng' yuto.",
+                    "eng": "There is mane over there."
+                },
+                {
+                    "kln": "Kagibun Ureryet missing.",
+                    "eng": "The mane was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_uk",
+            "kln": "Uk",
+            "eng": "hump of an ox",
+            "phon": "Uk",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Ukwek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_animals"
+            ],
+            "cult_id": "cult_cattle",
+            "ex": [
+                {
+                    "kln": "Miite Uk eng' yuto.",
+                    "eng": "There is hump of an ox over there."
+                },
+                {
+                    "kln": "Kagibun Uk missing.",
+                    "eng": "The hump of an ox was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_uswet",
+            "kln": "Uswet",
+            "eng": "Magic guarri (Euclea divinorum)",
+            "phon": "Uswet",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Marakwet"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_plants"
+            ],
+            "cult_id": "cult_witchcraft",
+            "ex": [
+                {
+                    "kln": "Miite Uswet eng' yuto.",
+                    "eng": "There is magic guarri over there."
+                },
+                {
+                    "kln": "Kagibun Uswet missing.",
+                    "eng": "The magic guarri was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_urua",
+            "kln": "Urua",
+            "eng": "shadow, shade (of inanimate objects)",
+            "phon": "Urua",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Uruondet",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_description"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Urua eng' yuto.",
+                    "eng": "There is shadow over there."
+                },
+                {
+                    "kln": "Kagibun Urua missing.",
+                    "eng": "The shadow was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_urot",
+            "kln": "Urot",
+            "eng": "cool, cold (to the touch)",
+            "phon": "Urot",
+            "pos": "adjective",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Urotin",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_description"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Urot eng' yuto.",
+                    "eng": "There is cool over there."
+                },
+                {
+                    "kln": "Kagibun Urot missing.",
+                    "eng": "The cool was greatly needed."
                 }
             ]
         }

@@ -1,7 +1,7 @@
 {
     "module_id": "core_dictionary_v1",
-    "version": 2.1,
-    "total_words": 153,
+    "version": 2.7,
+    "total_words": 241,
     "entries": [
         {
             "id": "dict_achamin",
@@ -65,7 +65,7 @@
             "phon": "A-wen-di",
             "pos": "verb",
             "lvl": 1,
-            "root_id": "dict_wo",
+            "root_id": null,
             "dialects": [
                 "General"
             ],
@@ -522,8 +522,7 @@
             ],
             "plural": null,
             "syn_ids": [
-                "dict_akenge",
-                "dict_agenge"
+                "dict_akenge"
             ],
             "ant_ids": [],
             "topic_ids": [
@@ -971,7 +970,7 @@
             "phon": "A-lip",
             "pos": "verb",
             "lvl": 1,
-            "root_id": "dict_lipa",
+            "root_id": null,
             "dialects": [
                 "General"
             ],
@@ -1775,7 +1774,7 @@
             "phon": "A-rir",
             "pos": "adjective",
             "lvl": 1,
-            "root_id": "dict_pirir",
+            "root_id": null,
             "dialects": [
                 "General"
             ],
@@ -2127,7 +2126,7 @@
             ],
             "plural": null,
             "syn_ids": [
-                "dict_aroorbawoor"
+                "dict_aroor"
             ],
             "ant_ids": [],
             "topic_ids": [],
@@ -2285,9 +2284,9 @@
         },
         {
             "id": "dict_aty",
-            "kln": "Aty\u0101",
+            "kln": "Atyā",
             "eng": "Refers to after there",
-            "phon": "Aty\u0101",
+            "phon": "Atyā",
             "pos": "noun",
             "lvl": 1,
             "root_id": null,
@@ -2305,15 +2304,15 @@
             "cult_id": null,
             "ex": [
                 {
-                    "kln": "Tos igoochech Aty\u0101.",
+                    "kln": "Tos igoochech Atyā.",
                     "eng": "Please give us the after there."
                 },
                 {
-                    "kln": "Miite Aty\u0101 eng' yuto.",
+                    "kln": "Miite Atyā eng' yuto.",
                     "eng": "There is after there over there."
                 },
                 {
-                    "kln": "Kagibun Aty\u0101 missing.",
+                    "kln": "Kagibun Atyā missing.",
                     "eng": "The after there was greatly needed."
                 }
             ]
@@ -2458,111 +2457,6 @@
             ]
         },
         {
-            "id": "dict_ankotnkaa",
-            "kln": "Ankot. Nkaa",
-            "eng": "A term meaning although",
-            "phon": "Ankot. Nkaa",
-            "pos": "noun",
-            "lvl": 1,
-            "root_id": null,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_atiintoonik",
-                "dict_arookeneet"
-            ],
-            "ant_ids": [],
-            "topic_ids": [],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Machei Ankot nguno.",
-                    "eng": "He wants although now."
-                },
-                {
-                    "kln": "Kigeero Ankot amut.",
-                    "eng": "We saw although yesterday."
-                },
-                {
-                    "kln": "Miite Ankot eng' yuto.",
-                    "eng": "There is although over there."
-                }
-            ]
-        },
-        {
-            "id": "dict_aniikeeynkitnkity",
-            "kln": "Aniikeey. Nkit. Nkity\u014d",
-            "eng": "A term meaning alone",
-            "phon": "Aniikeey. Nkit. Nkity\u014d",
-            "pos": "noun",
-            "lvl": 1,
-            "root_id": null,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_atiintoonik",
-                "dict_ankotnkaa"
-            ],
-            "ant_ids": [],
-            "topic_ids": [],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Kagibun Aniikeey missing.",
-                    "eng": "The alone was greatly needed."
-                },
-                {
-                    "kln": "Miite Aniikeey eng' yuto.",
-                    "eng": "There is alone over there."
-                },
-                {
-                    "kln": "Tos igoochech Aniikeey.",
-                    "eng": "Please give us the alone."
-                }
-            ]
-        },
-        {
-            "id": "dict_atketukulkibtaman",
-            "kln": "Atketukul. Kibtaman",
-            "eng": "Refers to all times",
-            "phon": "Atketukul. Kibtaman",
-            "pos": "noun",
-            "lvl": 1,
-            "root_id": null,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_ankut",
-                "dict_abuseet"
-            ],
-            "ant_ids": [],
-            "topic_ids": [],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Kagibun Atketukul missing.",
-                    "eng": "The all times was greatly needed."
-                },
-                {
-                    "kln": "Kigeero Atketukul amut.",
-                    "eng": "We saw all times yesterday."
-                },
-                {
-                    "kln": "Miite Atketukul eng' yuto.",
-                    "eng": "There is all times over there."
-                }
-            ]
-        },
-        {
             "id": "dict_aweesyo",
             "kln": "Aweesyo",
             "eng": "A term meaning aggression",
@@ -2576,7 +2470,7 @@
             ],
             "plural": null,
             "syn_ids": [
-                "dict_aniikeeynkitnkity",
+                "dict_aniikeey",
                 "dict_atiintoonik"
             ],
             "ant_ids": [],
@@ -2626,111 +2520,6 @@
                 {
                     "kln": "Machei Aweesyeet nguno.",
                     "eng": "He wants aggression now."
-                }
-            ]
-        },
-        {
-            "id": "dict_angoonykorynykoryoony",
-            "kln": "Ang'oony'. Kory\u0101\u0101ny'. Koryoony'",
-            "eng": "A term meaning aggressive",
-            "phon": "Ang'oony'. Kory\u0101\u0101ny'. Koryoony'",
-            "pos": "noun",
-            "lvl": 1,
-            "root_id": null,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_aweesyo",
-                "dict_atiintoonik"
-            ],
-            "ant_ids": [],
-            "topic_ids": [],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Miite Ang'oony' eng' yuto.",
-                    "eng": "There is aggressive over there."
-                },
-                {
-                    "kln": "Kagibun Ang'oony' missing.",
-                    "eng": "The aggressive was greatly needed."
-                },
-                {
-                    "kln": "Tos igoochech Ang'oony'.",
-                    "eng": "Please give us the aggressive."
-                }
-            ]
-        },
-        {
-            "id": "dict_aroorbawoor",
-            "kln": "Aroor. Bawoor",
-            "eng": "Refers to account for",
-            "phon": "Aroor. Bawoor",
-            "pos": "noun",
-            "lvl": 1,
-            "root_id": null,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_ankut",
-                "dict_abuseet"
-            ],
-            "ant_ids": [],
-            "topic_ids": [],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Kagibun Aroor missing.",
-                    "eng": "The account for was greatly needed."
-                },
-                {
-                    "kln": "Kigeero Aroor amut.",
-                    "eng": "We saw account for yesterday."
-                },
-                {
-                    "kln": "Machei Aroor nguno.",
-                    "eng": "He wants account for now."
-                }
-            ]
-        },
-        {
-            "id": "dict_amambu",
-            "kln": "Am. Ambu",
-            "eng": "A term meaning among",
-            "phon": "Am. Ambu",
-            "pos": "noun",
-            "lvl": 1,
-            "root_id": null,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_aweesyo",
-                "dict_atiintoonik"
-            ],
-            "ant_ids": [],
-            "topic_ids": [],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Machei Am nguno.",
-                    "eng": "He wants among now."
-                },
-                {
-                    "kln": "Kagibun Am missing.",
-                    "eng": "The among was greatly needed."
-                },
-                {
-                    "kln": "Tos igoochech Am.",
-                    "eng": "Please give us the among."
                 }
             ]
         },
@@ -2840,41 +2629,6 @@
             ]
         },
         {
-            "id": "dict_akakoonto",
-            "kln": "Ak. Akoo. Nto",
-            "eng": "A term meaning and",
-            "phon": "Ak. Akoo. Nto",
-            "pos": "noun",
-            "lvl": 1,
-            "root_id": null,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_aweesyo",
-                "dict_atiintoonik"
-            ],
-            "ant_ids": [],
-            "topic_ids": [],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Machei Ak nguno.",
-                    "eng": "He wants and now."
-                },
-                {
-                    "kln": "Kagibun Ak missing.",
-                    "eng": "The and was greatly needed."
-                },
-                {
-                    "kln": "Kigeero Ak amut.",
-                    "eng": "We saw and yesterday."
-                }
-            ]
-        },
-        {
             "id": "dict_ankoo",
             "kln": "Ankoo",
             "eng": "Refers to and even if",
@@ -2911,9 +2665,9 @@
         },
         {
             "id": "dict_ambr",
-            "kln": "Am\u0113\u0113b\u0113r\u0113",
+            "kln": "Amēēbērē",
             "eng": "Refers to and not",
-            "phon": "Am\u0113\u0113b\u0113r\u0113",
+            "phon": "Amēēbērē",
             "pos": "noun",
             "lvl": 1,
             "root_id": null,
@@ -2931,59 +2685,24 @@
             "cult_id": null,
             "ex": [
                 {
-                    "kln": "Machei Am\u0113\u0113b\u0113r\u0113 nguno.",
+                    "kln": "Machei Amēēbērē nguno.",
                     "eng": "He wants and not now."
                 },
                 {
-                    "kln": "Kigeero Am\u0113\u0113b\u0113r\u0113 amut.",
+                    "kln": "Kigeero Amēēbērē amut.",
                     "eng": "We saw and not yesterday."
                 },
                 {
-                    "kln": "Kagibun Am\u0113\u0113b\u0113r\u0113 missing.",
+                    "kln": "Kagibun Amēēbērē missing.",
                     "eng": "The and not was greatly needed."
                 }
             ]
         },
         {
-            "id": "dict_akuybyy",
-            "kln": "Akuy. B\u0101\u0101yy\u0101\u0101",
-            "eng": "Refers to and elder",
-            "phon": "Akuy. B\u0101\u0101yy\u0101\u0101",
-            "pos": "noun",
-            "lvl": 1,
-            "root_id": null,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_arooruneet",
-                "dict_ankut"
-            ],
-            "ant_ids": [],
-            "topic_ids": [],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Miite Akuy eng' yuto.",
-                    "eng": "There is and elder over there."
-                },
-                {
-                    "kln": "Machei Akuy nguno.",
-                    "eng": "He wants and elder now."
-                },
-                {
-                    "kln": "Kagibun Akuy missing.",
-                    "eng": "The and elder was greatly needed."
-                }
-            ]
-        },
-        {
             "id": "dict_aas",
-            "kln": "Aas\u0113",
+            "kln": "Aasē",
             "eng": "Refers to an embrace during a greeting",
-            "phon": "Aas\u0113",
+            "phon": "Aasē",
             "pos": "noun",
             "lvl": 1,
             "root_id": null,
@@ -3001,86 +2720,16 @@
             "cult_id": null,
             "ex": [
                 {
-                    "kln": "Miite Aas\u0113 eng' yuto.",
+                    "kln": "Miite Aasē eng' yuto.",
                     "eng": "There is embrace during a greeting over there."
                 },
                 {
-                    "kln": "Kagibun Aas\u0113 missing.",
+                    "kln": "Kagibun Aasē missing.",
                     "eng": "The embrace during a greeting was greatly needed."
                 },
                 {
-                    "kln": "Tos igoochech Aas\u0113.",
+                    "kln": "Tos igoochech Aasē.",
                     "eng": "Please give us the embrace during a greeting."
-                }
-            ]
-        },
-        {
-            "id": "dict_amtaamteebaraastabaraaste",
-            "kln": "Amta. Amtee. Baraasta. Baraaste",
-            "eng": "A term meaning announce",
-            "phon": "Amta. Amtee. Baraasta. Baraaste",
-            "pos": "noun",
-            "lvl": 1,
-            "root_id": null,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_akakoonto",
-                "dict_aweesyo"
-            ],
-            "ant_ids": [],
-            "topic_ids": [],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Miite Amta eng' yuto.",
-                    "eng": "There is announce over there."
-                },
-                {
-                    "kln": "Machei Amta nguno.",
-                    "eng": "He wants announce now."
-                },
-                {
-                    "kln": "Kigeero Amta amut.",
-                    "eng": "We saw announce yesterday."
-                }
-            ]
-        },
-        {
-            "id": "dict_amtayeetkaamaartawokaamaartayeet",
-            "kln": "Amtayeet. Kaamaartawo. Kaamaartayeet",
-            "eng": "A term for announcement",
-            "phon": "Amtayeet. Kaamaartawo. Kaamaartayeet",
-            "pos": "noun",
-            "lvl": 1,
-            "root_id": null,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_akakoonto",
-                "dict_aweesyo"
-            ],
-            "ant_ids": [],
-            "topic_ids": [],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Kagibun Amtayeet missing.",
-                    "eng": "The announcement was greatly needed."
-                },
-                {
-                    "kln": "Machei Amtayeet nguno.",
-                    "eng": "He wants announcement now."
-                },
-                {
-                    "kln": "Tos igoochech Amtayeet.",
-                    "eng": "Please give us the announcement."
                 }
             ]
         },
@@ -3132,7 +2781,7 @@
             ],
             "plural": null,
             "syn_ids": [
-                "dict_akakoonto",
+                "dict_ak_1",
                 "dict_aweesyo"
             ],
             "ant_ids": [],
@@ -3167,7 +2816,7 @@
             ],
             "plural": null,
             "syn_ids": [
-                "dict_akakoonto",
+                "dict_ak_1",
                 "dict_aweesyo"
             ],
             "ant_ids": [],
@@ -3202,7 +2851,7 @@
             ],
             "plural": null,
             "syn_ids": [
-                "dict_akakoonto",
+                "dict_ak_1",
                 "dict_aweesyo"
             ],
             "ant_ids": [],
@@ -3225,9 +2874,9 @@
         },
         {
             "id": "dict_awnt",
-            "kln": "Aw\u0113n\u0113\u0113t",
+            "kln": "Awēnēēt",
             "eng": "Refers to armed rescue",
-            "phon": "Aw\u0113n\u0113\u0113t",
+            "phon": "Awēnēēt",
             "pos": "noun",
             "lvl": 1,
             "root_id": null,
@@ -3245,15 +2894,15 @@
             "cult_id": null,
             "ex": [
                 {
-                    "kln": "Kigeero Aw\u0113n\u0113\u0113t amut.",
+                    "kln": "Kigeero Awēnēēt amut.",
                     "eng": "We saw armed rescue yesterday."
                 },
                 {
-                    "kln": "Kagibun Aw\u0113n\u0113\u0113t missing.",
+                    "kln": "Kagibun Awēnēēt missing.",
                     "eng": "The armed rescue was greatly needed."
                 },
                 {
-                    "kln": "Miite Aw\u0113n\u0113\u0113t eng' yuto.",
+                    "kln": "Miite Awēnēēt eng' yuto.",
                     "eng": "There is armed rescue over there."
                 }
             ]
@@ -3272,7 +2921,7 @@
             ],
             "plural": null,
             "syn_ids": [
-                "dict_akakoonto",
+                "dict_ak_1",
                 "dict_aweesyo"
             ],
             "ant_ids": [],
@@ -3329,45 +2978,10 @@
             ]
         },
         {
-            "id": "dict_alkaatytychi",
-            "kln": "Alkaat. Y\u0113\u0113ty\u0113\u0113chi",
-            "eng": "A term meaning assist",
-            "phon": "Alkaat. Y\u0113\u0113ty\u0113\u0113chi",
-            "pos": "noun",
-            "lvl": 1,
-            "root_id": null,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_akakoonto",
-                "dict_aweesyo"
-            ],
-            "ant_ids": [],
-            "topic_ids": [],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Machei Alkaat nguno.",
-                    "eng": "He wants assist now."
-                },
-                {
-                    "kln": "Tos igoochech Alkaat.",
-                    "eng": "Please give us the assist."
-                },
-                {
-                    "kln": "Kigeero Alkaat amut.",
-                    "eng": "We saw assist yesterday."
-                }
-            ]
-        },
-        {
             "id": "dict_ankurwt",
-            "kln": "Ankurw\u0113\u0113t",
+            "kln": "Ankurwēēt",
             "eng": "Refers to a tree that grows in the sacred alter",
-            "phon": "Ankurw\u0113\u0113t",
+            "phon": "Ankurwēēt",
             "pos": "noun",
             "lvl": 1,
             "root_id": null,
@@ -3385,15 +2999,15 @@
             "cult_id": null,
             "ex": [
                 {
-                    "kln": "Miite Ankurw\u0113\u0113t eng' yuto.",
+                    "kln": "Miite Ankurwēēt eng' yuto.",
                     "eng": "There is tree that grows in the sacred alter over there."
                 },
                 {
-                    "kln": "Tos igoochech Ankurw\u0113\u0113t.",
+                    "kln": "Tos igoochech Ankurwēēt.",
                     "eng": "Please give us the tree that grows in the sacred alter."
                 },
                 {
-                    "kln": "Kigeero Ankurw\u0113\u0113t amut.",
+                    "kln": "Kigeero Ankurwēēt amut.",
                     "eng": "We saw tree that grows in the sacred alter yesterday."
                 }
             ]
@@ -3540,9 +3154,9 @@
         },
         {
             "id": "dict_ayw",
-            "kln": "Ayw\u0101",
+            "kln": "Aywā",
             "eng": "A term meaning axe",
-            "phon": "Ayw\u0101",
+            "phon": "Aywā",
             "pos": "noun",
             "lvl": 1,
             "root_id": null,
@@ -3552,91 +3166,24 @@
             ],
             "plural": null,
             "syn_ids": [
-                "dict_akakoonto",
-                "dict_alkaatytychi"
+                "dict_ak_1",
+                "dict_alkaat"
             ],
             "ant_ids": [],
             "topic_ids": [],
             "cult_id": null,
             "ex": [
                 {
-                    "kln": "Machei Ayw\u0101 nguno.",
+                    "kln": "Machei Aywā nguno.",
                     "eng": "He wants axe now."
                 },
                 {
-                    "kln": "Miite Ayw\u0101 eng' yuto.",
+                    "kln": "Miite Aywā eng' yuto.",
                     "eng": "There is axe over there."
                 },
                 {
-                    "kln": "Kagibun Ayw\u0101 missing.",
+                    "kln": "Kagibun Aywā missing.",
                     "eng": "The axe was greatly needed."
-                }
-            ]
-        },
-        {
-            "id": "dict_ayoonikaywoonikblootook",
-            "kln": "Ayoonik. Aywoonik. Blootook",
-            "eng": "A term meaning axes",
-            "phon": "Ayoonik. Aywoonik. Blootook",
-            "pos": "noun",
-            "lvl": 1,
-            "root_id": null,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_akakoonto",
-                "dict_alkaatytychi"
-            ],
-            "ant_ids": [],
-            "topic_ids": [],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Machei Ayoonik nguno.",
-                    "eng": "He wants axes now."
-                },
-                {
-                    "kln": "Miite Ayoonik eng' yuto.",
-                    "eng": "There is axes over there."
-                },
-                {
-                    "kln": "Kagibun Ayoonik missing.",
-                    "eng": "The axes was greatly needed."
-                }
-            ]
-        },
-        {
-            "id": "dict_arbubmasakismasakisyeet",
-            "kln": "Arbub. Masakis. Masakisyeet",
-            "eng": "Denotes bad luck",
-            "phon": "Arbub. Masakis. Masakisyeet",
-            "pos": "noun",
-            "lvl": 1,
-            "root_id": null,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [],
-            "ant_ids": [],
-            "topic_ids": [],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Machei Arbub nguno.",
-                    "eng": "He wants bad luck now."
-                },
-                {
-                    "kln": "Tos igoochech Arbub.",
-                    "eng": "Please give us the bad luck."
-                },
-                {
-                    "kln": "Kagibun Arbub missing.",
-                    "eng": "The bad luck was greatly needed."
                 }
             ]
         },
@@ -3711,76 +3258,6 @@
             ]
         },
         {
-            "id": "dict_amuamuukuuyu",
-            "kln": "Amu. Amuu. Kuuyu",
-            "eng": "A term meaning beacause",
-            "phon": "Amu. Amuu. Kuuyu",
-            "pos": "noun",
-            "lvl": 1,
-            "root_id": "dict_amuukuuyu",
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_akakoonto",
-                "dict_alkaatytychi"
-            ],
-            "ant_ids": [],
-            "topic_ids": [],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Kagibun Amu missing.",
-                    "eng": "The beacause was greatly needed."
-                },
-                {
-                    "kln": "Tos igoochech Amu.",
-                    "eng": "Please give us the beacause."
-                },
-                {
-                    "kln": "Miite Amu eng' yuto.",
-                    "eng": "There is beacause over there."
-                }
-            ]
-        },
-        {
-            "id": "dict_abayyiintt",
-            "kln": "Aba. Y\u0113yiint\u0113\u0113t",
-            "eng": "A term meaning begetter",
-            "phon": "Aba. Y\u0113yiint\u0113\u0113t",
-            "pos": "noun",
-            "lvl": 1,
-            "root_id": null,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_akakoonto",
-                "dict_alkaatytychi"
-            ],
-            "ant_ids": [],
-            "topic_ids": [],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Tos igoochech Aba.",
-                    "eng": "Please give us the begetter."
-                },
-                {
-                    "kln": "Kagibun Aba missing.",
-                    "eng": "The begetter was greatly needed."
-                },
-                {
-                    "kln": "Kigeero Aba amut.",
-                    "eng": "We saw begetter yesterday."
-                }
-            ]
-        },
-        {
             "id": "dict_abus",
             "kln": "Abus",
             "eng": "Beguile (also known as bluff)",
@@ -3811,41 +3288,6 @@
                 {
                     "kln": "Tos igoochech Abus.",
                     "eng": "Please give us the beguile."
-                }
-            ]
-        },
-        {
-            "id": "dict_atbtoatbuutkbiiteet",
-            "kln": "At\u0113bto. At\u0113buut\u0113k. Biiteet.",
-            "eng": "A term meaning behaviour",
-            "phon": "At\u0113bto. At\u0113buut\u0113k. Biiteet.",
-            "pos": "noun",
-            "lvl": 1,
-            "root_id": null,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_amtayeetkaamaartawokaamaartayeet",
-                "dict_amtaamteebaraastabaraaste"
-            ],
-            "ant_ids": [],
-            "topic_ids": [],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Kigeero At\u0113bto amut.",
-                    "eng": "We saw behaviour yesterday."
-                },
-                {
-                    "kln": "Tos igoochech At\u0113bto.",
-                    "eng": "Please give us the behaviour."
-                },
-                {
-                    "kln": "Machei At\u0113bto nguno.",
-                    "eng": "He wants behaviour now."
                 }
             ]
         },
@@ -3886,9 +3328,9 @@
         },
         {
             "id": "dict_abriin",
-            "kln": "Ab\u0113\u0113riin",
+            "kln": "Abēēriin",
             "eng": "Refers to (birds)of, youthful",
-            "phon": "Ab\u0113\u0113riin",
+            "phon": "Abēēriin",
             "pos": "noun",
             "lvl": 1,
             "root_id": null,
@@ -3906,15 +3348,15 @@
             "cult_id": null,
             "ex": [
                 {
-                    "kln": "Machei Ab\u0113\u0113riin nguno.",
+                    "kln": "Machei Abēēriin nguno.",
                     "eng": "He wants (birds)of, youthful now."
                 },
                 {
-                    "kln": "Tos igoochech Ab\u0113\u0113riin.",
+                    "kln": "Tos igoochech Abēēriin.",
                     "eng": "Please give us the (birds)of, youthful."
                 },
                 {
-                    "kln": "Kagibun Ab\u0113\u0113riin missing.",
+                    "kln": "Kagibun Abēēriin missing.",
                     "eng": "The (birds)of, youthful was greatly needed."
                 }
             ]
@@ -3986,41 +3428,6 @@
                 {
                     "kln": "Machei Aryeembun nguno.",
                     "eng": "He wants blow horn to signal people now."
-                }
-            ]
-        },
-        {
-            "id": "dict_amsaamseetamsookamsooy",
-            "kln": "Amsa. Amseet. Amsook. Amsooy",
-            "eng": "Refers to bone marrow",
-            "phon": "Amsa. Amseet. Amsook. Amsooy",
-            "pos": "noun",
-            "lvl": 1,
-            "root_id": null,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_akot",
-                "dict_arareen"
-            ],
-            "ant_ids": [],
-            "topic_ids": [],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Miite Amsa eng' yuto.",
-                    "eng": "There is bone marrow over there."
-                },
-                {
-                    "kln": "Machei Amsa nguno.",
-                    "eng": "He wants bone marrow now."
-                },
-                {
-                    "kln": "Kigeero Amsa amut.",
-                    "eng": "We saw bone marrow yesterday."
                 }
             ]
         },
@@ -4156,41 +3563,6 @@
             ]
         },
         {
-            "id": "dict_almeeryeetalmryaa",
-            "kln": "Almeeryeet. Alm\u0113\u0113ryaa",
-            "eng": "A term meaning bravery",
-            "phon": "Almeeryeet. Alm\u0113\u0113ryaa",
-            "pos": "noun",
-            "lvl": 1,
-            "root_id": null,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_amtayeetkaamaartawokaamaartayeet",
-                "dict_amtaamteebaraastabaraaste"
-            ],
-            "ant_ids": [],
-            "topic_ids": [],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Kagibun Almeeryeet missing.",
-                    "eng": "The bravery was greatly needed."
-                },
-                {
-                    "kln": "Kigeero Almeeryeet amut.",
-                    "eng": "We saw bravery yesterday."
-                },
-                {
-                    "kln": "Tos igoochech Almeeryeet.",
-                    "eng": "Please give us the bravery."
-                }
-            ]
-        },
-        {
             "id": "dict_arooken",
             "kln": "Arooken",
             "eng": "Break the heart of (also known as distress)",
@@ -4296,41 +3668,6 @@
             ]
         },
         {
-            "id": "dict_akweyaaakweyaan",
-            "kln": "Akweyaa. Akweyaan",
-            "eng": "Refers to bull's or ram's testicles",
-            "phon": "Akweyaa. Akweyaan",
-            "pos": "noun",
-            "lvl": 1,
-            "root_id": null,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_akot",
-                "dict_arareen"
-            ],
-            "ant_ids": [],
-            "topic_ids": [],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Miite Akweyaa eng' yuto.",
-                    "eng": "There is bull's or ram's testicles over there."
-                },
-                {
-                    "kln": "Kagibun Akweyaa missing.",
-                    "eng": "The bull's or ram's testicles was greatly needed."
-                },
-                {
-                    "kln": "Machei Akweyaa nguno.",
-                    "eng": "He wants bull's or ram's testicles now."
-                }
-            ]
-        },
-        {
             "id": "dict_anger",
             "kln": "Ang'er",
             "eng": "A term meaning burdensome",
@@ -4344,8 +3681,8 @@
             ],
             "plural": null,
             "syn_ids": [
-                "dict_amtayeetkaamaartawokaamaartayeet",
-                "dict_amtaamteebaraastabaraaste"
+                "dict_amtayeet",
+                "dict_amta"
             ],
             "ant_ids": [],
             "topic_ids": [],
@@ -4468,41 +3805,6 @@
             ]
         },
         {
-            "id": "dict_amuukuuyu",
-            "kln": "Amuu. Kuuyu",
-            "eng": "Refers to by reason of",
-            "phon": "Amuu. Kuuyu",
-            "pos": "noun",
-            "lvl": 1,
-            "root_id": null,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_akot",
-                "dict_arareen"
-            ],
-            "ant_ids": [],
-            "topic_ids": [],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Machei Amuu nguno.",
-                    "eng": "He wants by reason of now."
-                },
-                {
-                    "kln": "Kigeero Amuu amut.",
-                    "eng": "We saw by reason of yesterday."
-                },
-                {
-                    "kln": "Kagibun Amuu missing.",
-                    "eng": "The by reason of was greatly needed."
-                }
-            ]
-        },
-        {
             "id": "dict_ay",
             "kln": "Ay",
             "eng": "Refers to calf of leg",
@@ -4551,8 +3853,8 @@
             ],
             "plural": null,
             "syn_ids": [
-                "dict_amtayeetkaamaartawokaamaartayeet",
-                "dict_amtaamteebaraastabaraaste"
+                "dict_amtayeet",
+                "dict_amta"
             ],
             "ant_ids": [],
             "topic_ids": [],
@@ -4569,76 +3871,6 @@
                 {
                     "kln": "Kagibun Areeren missing.",
                     "eng": "The challenge was greatly needed."
-                }
-            ]
-        },
-        {
-            "id": "dict_atbtokasa",
-            "kln": "At\u0113bto. Kasa",
-            "eng": "A term meaning chance",
-            "phon": "At\u0113bto. Kasa",
-            "pos": "noun",
-            "lvl": 1,
-            "root_id": null,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_amtayeetkaamaartawokaamaartayeet",
-                "dict_amtaamteebaraastabaraaste"
-            ],
-            "ant_ids": [],
-            "topic_ids": [],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Miite At\u0113bto eng' yuto.",
-                    "eng": "There is chance over there."
-                },
-                {
-                    "kln": "Kagibun At\u0113bto missing.",
-                    "eng": "The chance was greatly needed."
-                },
-                {
-                    "kln": "Kigeero At\u0113bto amut.",
-                    "eng": "We saw chance yesterday."
-                }
-            ]
-        },
-        {
-            "id": "dict_awoosawoositawoostiin",
-            "kln": "Awoos. Awoosit. Awoostiin",
-            "eng": "A term meaning carving",
-            "phon": "Awoos. Awoosit. Awoostiin",
-            "pos": "noun",
-            "lvl": 1,
-            "root_id": null,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_amtayeetkaamaartawokaamaartayeet",
-                "dict_amtaamteebaraastabaraaste"
-            ],
-            "ant_ids": [],
-            "topic_ids": [],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Tos igoochech Awoos.",
-                    "eng": "Please give us the carving."
-                },
-                {
-                    "kln": "Kagibun Awoos missing.",
-                    "eng": "The carving was greatly needed."
-                },
-                {
-                    "kln": "Miite Awoos eng' yuto.",
-                    "eng": "There is carving over there."
                 }
             ]
         },
@@ -4780,41 +4012,6 @@
             ]
         },
         {
-            "id": "dict_araarakeeri",
-            "kln": "Araara. Keeri",
-            "eng": "A term meaning cheetah",
-            "phon": "Araara. Keeri",
-            "pos": "noun",
-            "lvl": 1,
-            "root_id": null,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_amtayeetkaamaartawokaamaartayeet",
-                "dict_amtaamteebaraastabaraaste"
-            ],
-            "ant_ids": [],
-            "topic_ids": [],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Kagibun Araara missing.",
-                    "eng": "The cheetah was greatly needed."
-                },
-                {
-                    "kln": "Miite Araara eng' yuto.",
-                    "eng": "There is cheetah over there."
-                },
-                {
-                    "kln": "Kigeero Araara amut.",
-                    "eng": "We saw cheetah yesterday."
-                }
-            ]
-        },
-        {
             "id": "dict_aroorook",
             "kln": "Aroorook",
             "eng": "A term meaning cheetahs",
@@ -4828,8 +4025,8 @@
             ],
             "plural": null,
             "syn_ids": [
-                "dict_amtayeetkaamaartawokaamaartayeet",
-                "dict_amtaamteebaraastabaraaste"
+                "dict_amtayeet",
+                "dict_amta"
             ],
             "ant_ids": [],
             "topic_ids": [],
@@ -4920,76 +4117,6 @@
             ]
         },
         {
-            "id": "dict_aareknkkk",
-            "kln": "Aarek. Nk\u014dk\u014d\u014dk",
-            "eng": "A term meaning chickens",
-            "phon": "Aarek. Nk\u014dk\u014d\u014dk",
-            "pos": "noun",
-            "lvl": 1,
-            "root_id": "dict_arek",
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_amtayeetkaamaartawokaamaartayeet",
-                "dict_amtaamteebaraastabaraaste"
-            ],
-            "ant_ids": [],
-            "topic_ids": [],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Miite Aarek eng' yuto.",
-                    "eng": "There is chickens over there."
-                },
-                {
-                    "kln": "Kagibun Aarek missing.",
-                    "eng": "The chickens was greatly needed."
-                },
-                {
-                    "kln": "Kigeero Aarek amut.",
-                    "eng": "We saw chickens yesterday."
-                }
-            ]
-        },
-        {
-            "id": "dict_arekkeenyekkiinyiinyiiyeenik",
-            "kln": "Arek. Keeny'ek. Kiiny'iiny'iiyeenik",
-            "eng": "Refers to chicks",
-            "phon": "Arek. Keeny'ek. Kiiny'iiny'iiyeenik",
-            "pos": "noun",
-            "lvl": 1,
-            "root_id": "dict_arek",
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_akot",
-                "dict_amaalta"
-            ],
-            "ant_ids": [],
-            "topic_ids": [],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Machei Arek nguno.",
-                    "eng": "He wants chicks now."
-                },
-                {
-                    "kln": "Tos igoochech Arek.",
-                    "eng": "Please give us the chicks."
-                },
-                {
-                    "kln": "Kigeero Arek amut.",
-                    "eng": "We saw chicks yesterday."
-                }
-            ]
-        },
-        {
             "id": "dict_amtaawuut",
             "kln": "Amtaawuut",
             "eng": "Refers to child's birth mark",
@@ -5059,38 +4186,6 @@
             ]
         },
         {
-            "id": "dict_atintyontetatiintyoonteet",
-            "kln": "Atintyontet. Atiintyoonteet",
-            "eng": "Denotes chronicle",
-            "phon": "Atintyontet. Atiintyoonteet",
-            "pos": "noun",
-            "lvl": 1,
-            "root_id": "dict_atiintyoonteet",
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [],
-            "ant_ids": [],
-            "topic_ids": [],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Machei Atintyontet nguno.",
-                    "eng": "He wants chronicle now."
-                },
-                {
-                    "kln": "Kagibun Atintyontet missing.",
-                    "eng": "The chronicle was greatly needed."
-                },
-                {
-                    "kln": "Kigeero Atintyontet amut.",
-                    "eng": "We saw chronicle yesterday."
-                }
-            ]
-        },
-        {
             "id": "dict_atiintoon",
             "kln": "Atiintoon",
             "eng": "A term meaning chronicles",
@@ -5104,8 +4199,8 @@
             ],
             "plural": null,
             "syn_ids": [
-                "dict_amtayeetkaamaartawokaamaartayeet",
-                "dict_amtaamteebaraastabaraaste"
+                "dict_amtayeet",
+                "dict_amta"
             ],
             "ant_ids": [],
             "topic_ids": [],
@@ -5161,80 +4256,10 @@
             ]
         },
         {
-            "id": "dict_aroorarooru",
-            "kln": "Aroor. Arooru",
-            "eng": "A term meaning clarify",
-            "phon": "Aroor. Arooru",
-            "pos": "noun",
-            "lvl": 1,
-            "root_id": null,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_amtayeetkaamaartawokaamaartayeet",
-                "dict_amtaamteebaraastabaraaste"
-            ],
-            "ant_ids": [],
-            "topic_ids": [],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Kagibun Aroor missing.",
-                    "eng": "The clarify was greatly needed."
-                },
-                {
-                    "kln": "Kigeero Aroor amut.",
-                    "eng": "We saw clarify yesterday."
-                },
-                {
-                    "kln": "Miite Aroor eng' yuto.",
-                    "eng": "There is clarify over there."
-                }
-            ]
-        },
-        {
-            "id": "dict_aroornguruuryaataat",
-            "kln": "Aroor. Ng'uruur. Yaataat",
-            "eng": "A term meaning clear",
-            "phon": "Aroor. Ng'uruur. Yaataat",
-            "pos": "noun",
-            "lvl": 1,
-            "root_id": null,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_amtayeetkaamaartawokaamaartayeet",
-                "dict_amtaamteebaraastabaraaste"
-            ],
-            "ant_ids": [],
-            "topic_ids": [],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Kigeero Aroor amut.",
-                    "eng": "We saw clear yesterday."
-                },
-                {
-                    "kln": "Kagibun Aroor missing.",
-                    "eng": "The clear was greatly needed."
-                },
-                {
-                    "kln": "Tos igoochech Aroor.",
-                    "eng": "Please give us the clear."
-                }
-            ]
-        },
-        {
             "id": "dict_ankurwk",
-            "kln": "Ankurw\u0101\u0101k",
+            "kln": "Ankurwāāk",
             "eng": "Refers to colleus barbetus",
-            "phon": "Ankurw\u0101\u0101k",
+            "phon": "Ankurwāāk",
             "pos": "noun",
             "lvl": 1,
             "root_id": null,
@@ -5252,15 +4277,15 @@
             "cult_id": null,
             "ex": [
                 {
-                    "kln": "Miite Ankurw\u0101\u0101k eng' yuto.",
+                    "kln": "Miite Ankurwāāk eng' yuto.",
                     "eng": "There is colleus barbetus over there."
                 },
                 {
-                    "kln": "Tos igoochech Ankurw\u0101\u0101k.",
+                    "kln": "Tos igoochech Ankurwāāk.",
                     "eng": "Please give us the colleus barbetus."
                 },
                 {
-                    "kln": "Kigeero Ankurw\u0101\u0101k amut.",
+                    "kln": "Kigeero Ankurwāāk amut.",
                     "eng": "We saw colleus barbetus yesterday."
                 }
             ]
@@ -5297,6 +4322,3647 @@
                 {
                     "kln": "Miite Areereet eng' yuto.",
                     "eng": "There is comedy over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_ankot",
+            "kln": "Ankot",
+            "eng": "A term meaning although",
+            "phon": "Ankot",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_nkaa"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Ankot nguno.",
+                    "eng": "He wants although now."
+                },
+                {
+                    "kln": "Kigeero Ankot amut.",
+                    "eng": "We saw although yesterday."
+                },
+                {
+                    "kln": "Miite Ankot eng' yuto.",
+                    "eng": "There is although over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_aniikeey",
+            "kln": "Aniikeey",
+            "eng": "A term meaning alone",
+            "phon": "Aniikeey",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_nkit",
+                "dict_nkity"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Aniikeey missing.",
+                    "eng": "The alone was greatly needed."
+                },
+                {
+                    "kln": "Miite Aniikeey eng' yuto.",
+                    "eng": "There is alone over there."
+                },
+                {
+                    "kln": "Tos igoochech Aniikeey.",
+                    "eng": "Please give us the alone."
+                }
+            ]
+        },
+        {
+            "id": "dict_atketukul",
+            "kln": "Atketukul",
+            "eng": "Refers to all times",
+            "phon": "Atketukul",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_kibtaman"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Atketukul missing.",
+                    "eng": "The all times was greatly needed."
+                },
+                {
+                    "kln": "Kigeero Atketukul amut.",
+                    "eng": "We saw all times yesterday."
+                },
+                {
+                    "kln": "Miite Atketukul eng' yuto.",
+                    "eng": "There is all times over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_angoony",
+            "kln": "Ang'oony'",
+            "eng": "A term meaning aggressive",
+            "phon": "Ang'oony'",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_koryny",
+                "dict_koryoony"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ang'oony' eng' yuto.",
+                    "eng": "There is aggressive over there."
+                },
+                {
+                    "kln": "Kagibun Ang'oony' missing.",
+                    "eng": "The aggressive was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Ang'oony'.",
+                    "eng": "Please give us the aggressive."
+                }
+            ]
+        },
+        {
+            "id": "dict_aroor",
+            "kln": "Aroor",
+            "eng": "Refers to account for",
+            "phon": "Aroor",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_bawoor"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Aroor missing.",
+                    "eng": "The account for was greatly needed."
+                },
+                {
+                    "kln": "Kigeero Aroor amut.",
+                    "eng": "We saw account for yesterday."
+                },
+                {
+                    "kln": "Machei Aroor nguno.",
+                    "eng": "He wants account for now."
+                }
+            ]
+        },
+        {
+            "id": "dict_am_1",
+            "kln": "Am",
+            "eng": "A term meaning among",
+            "phon": "Am",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ambu"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Am nguno.",
+                    "eng": "He wants among now."
+                },
+                {
+                    "kln": "Kagibun Am missing.",
+                    "eng": "The among was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Am.",
+                    "eng": "Please give us the among."
+                }
+            ]
+        },
+        {
+            "id": "dict_ambu",
+            "kln": "Ambu",
+            "eng": "A term meaning among",
+            "phon": "Ambu",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_am_1"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Am nguno.",
+                    "eng": "He wants among now."
+                },
+                {
+                    "kln": "Kagibun Am missing.",
+                    "eng": "The among was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Am.",
+                    "eng": "Please give us the among."
+                }
+            ]
+        },
+        {
+            "id": "dict_ak_1",
+            "kln": "Ak",
+            "eng": "A term meaning and",
+            "phon": "Ak",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_akoo",
+                "dict_nto"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Ak nguno.",
+                    "eng": "He wants and now."
+                },
+                {
+                    "kln": "Kagibun Ak missing.",
+                    "eng": "The and was greatly needed."
+                },
+                {
+                    "kln": "Kigeero Ak amut.",
+                    "eng": "We saw and yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_akoo",
+            "kln": "Akoo",
+            "eng": "A term meaning and",
+            "phon": "Akoo",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ak_1",
+                "dict_nto"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Ak nguno.",
+                    "eng": "He wants and now."
+                },
+                {
+                    "kln": "Kagibun Ak missing.",
+                    "eng": "The and was greatly needed."
+                },
+                {
+                    "kln": "Kigeero Ak amut.",
+                    "eng": "We saw and yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_akuy",
+            "kln": "Akuy",
+            "eng": "Refers to and elder",
+            "phon": "Akuy",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_byy"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Akuy eng' yuto.",
+                    "eng": "There is and elder over there."
+                },
+                {
+                    "kln": "Machei Akuy nguno.",
+                    "eng": "He wants and elder now."
+                },
+                {
+                    "kln": "Kagibun Akuy missing.",
+                    "eng": "The and elder was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_amta",
+            "kln": "Amta",
+            "eng": "A term meaning announce",
+            "phon": "Amta",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_amtee",
+                "dict_baraasta",
+                "dict_baraaste"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Amta eng' yuto.",
+                    "eng": "There is announce over there."
+                },
+                {
+                    "kln": "Machei Amta nguno.",
+                    "eng": "He wants announce now."
+                },
+                {
+                    "kln": "Kigeero Amta amut.",
+                    "eng": "We saw announce yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_amtee",
+            "kln": "Amtee",
+            "eng": "A term meaning announce",
+            "phon": "Amtee",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_amta",
+                "dict_baraasta",
+                "dict_baraaste"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Amta eng' yuto.",
+                    "eng": "There is announce over there."
+                },
+                {
+                    "kln": "Machei Amta nguno.",
+                    "eng": "He wants announce now."
+                },
+                {
+                    "kln": "Kigeero Amta amut.",
+                    "eng": "We saw announce yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_amtayeet",
+            "kln": "Amtayeet",
+            "eng": "A term for announcement",
+            "phon": "Amtayeet",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_kaamaartawo",
+                "dict_kaamaartayeet_1"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Amtayeet missing.",
+                    "eng": "The announcement was greatly needed."
+                },
+                {
+                    "kln": "Machei Amtayeet nguno.",
+                    "eng": "He wants announcement now."
+                },
+                {
+                    "kln": "Tos igoochech Amtayeet.",
+                    "eng": "Please give us the announcement."
+                }
+            ]
+        },
+        {
+            "id": "dict_alkaat",
+            "kln": "Alkaat",
+            "eng": "A term meaning assist",
+            "phon": "Alkaat",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ytychi"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Alkaat nguno.",
+                    "eng": "He wants assist now."
+                },
+                {
+                    "kln": "Tos igoochech Alkaat.",
+                    "eng": "Please give us the assist."
+                },
+                {
+                    "kln": "Kigeero Alkaat amut.",
+                    "eng": "We saw assist yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_ayoonik",
+            "kln": "Ayoonik",
+            "eng": "A term meaning axes",
+            "phon": "Ayoonik",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_aywoonik",
+                "dict_blootook"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Ayoonik nguno.",
+                    "eng": "He wants axes now."
+                },
+                {
+                    "kln": "Miite Ayoonik eng' yuto.",
+                    "eng": "There is axes over there."
+                },
+                {
+                    "kln": "Kagibun Ayoonik missing.",
+                    "eng": "The axes was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_aywoonik",
+            "kln": "Aywoonik",
+            "eng": "A term meaning axes",
+            "phon": "Aywoonik",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ayoonik",
+                "dict_blootook"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Ayoonik nguno.",
+                    "eng": "He wants axes now."
+                },
+                {
+                    "kln": "Miite Ayoonik eng' yuto.",
+                    "eng": "There is axes over there."
+                },
+                {
+                    "kln": "Kagibun Ayoonik missing.",
+                    "eng": "The axes was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_arbub",
+            "kln": "Arbub",
+            "eng": "Denotes bad luck",
+            "phon": "Arbub",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_masakis",
+                "dict_masakisyeet"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Arbub nguno.",
+                    "eng": "He wants bad luck now."
+                },
+                {
+                    "kln": "Tos igoochech Arbub.",
+                    "eng": "Please give us the bad luck."
+                },
+                {
+                    "kln": "Kagibun Arbub missing.",
+                    "eng": "The bad luck was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_amu_1",
+            "kln": "Amu",
+            "eng": "A term meaning beacause",
+            "phon": "Amu",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_amuu",
+                "dict_kuuyu"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Amu missing.",
+                    "eng": "The beacause was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Amu.",
+                    "eng": "Please give us the beacause."
+                },
+                {
+                    "kln": "Miite Amu eng' yuto.",
+                    "eng": "There is beacause over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_amuu",
+            "kln": "Amuu",
+            "eng": "A term meaning beacause",
+            "phon": "Amuu",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_amu_1",
+                "dict_kuuyu"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Amu missing.",
+                    "eng": "The beacause was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Amu.",
+                    "eng": "Please give us the beacause."
+                },
+                {
+                    "kln": "Miite Amu eng' yuto.",
+                    "eng": "There is beacause over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_aba",
+            "kln": "Aba",
+            "eng": "A term meaning begetter",
+            "phon": "Aba",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yyiintt_1"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Aba.",
+                    "eng": "Please give us the begetter."
+                },
+                {
+                    "kln": "Kagibun Aba missing.",
+                    "eng": "The begetter was greatly needed."
+                },
+                {
+                    "kln": "Kigeero Aba amut.",
+                    "eng": "We saw begetter yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_atbto",
+            "kln": "Atēbto",
+            "eng": "A term meaning behaviour",
+            "phon": "Atēbto",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_atbuutk",
+                "dict_biiteet"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Atēbto amut.",
+                    "eng": "We saw behaviour yesterday."
+                },
+                {
+                    "kln": "Tos igoochech Atēbto.",
+                    "eng": "Please give us the behaviour."
+                },
+                {
+                    "kln": "Machei Atēbto nguno.",
+                    "eng": "He wants behaviour now."
+                }
+            ]
+        },
+        {
+            "id": "dict_atbuutk",
+            "kln": "Atēbuutēk",
+            "eng": "A term meaning behaviour",
+            "phon": "Atēbuutēk",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_atbto",
+                "dict_biiteet"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Atēbto amut.",
+                    "eng": "We saw behaviour yesterday."
+                },
+                {
+                    "kln": "Tos igoochech Atēbto.",
+                    "eng": "Please give us the behaviour."
+                },
+                {
+                    "kln": "Machei Atēbto nguno.",
+                    "eng": "He wants behaviour now."
+                }
+            ]
+        },
+        {
+            "id": "dict_amsa",
+            "kln": "Amsa",
+            "eng": "Refers to bone marrow",
+            "phon": "Amsa",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_amseet",
+                "dict_amsook",
+                "dict_amsooy"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Amsa eng' yuto.",
+                    "eng": "There is bone marrow over there."
+                },
+                {
+                    "kln": "Machei Amsa nguno.",
+                    "eng": "He wants bone marrow now."
+                },
+                {
+                    "kln": "Kigeero Amsa amut.",
+                    "eng": "We saw bone marrow yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_amseet",
+            "kln": "Amseet",
+            "eng": "Refers to bone marrow",
+            "phon": "Amseet",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_amsa",
+                "dict_amsook",
+                "dict_amsooy"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Amsa eng' yuto.",
+                    "eng": "There is bone marrow over there."
+                },
+                {
+                    "kln": "Machei Amsa nguno.",
+                    "eng": "He wants bone marrow now."
+                },
+                {
+                    "kln": "Kigeero Amsa amut.",
+                    "eng": "We saw bone marrow yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_amsook",
+            "kln": "Amsook",
+            "eng": "Refers to bone marrow",
+            "phon": "Amsook",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_amsa",
+                "dict_amseet",
+                "dict_amsooy"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Amsa eng' yuto.",
+                    "eng": "There is bone marrow over there."
+                },
+                {
+                    "kln": "Machei Amsa nguno.",
+                    "eng": "He wants bone marrow now."
+                },
+                {
+                    "kln": "Kigeero Amsa amut.",
+                    "eng": "We saw bone marrow yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_amsooy",
+            "kln": "Amsooy",
+            "eng": "Refers to bone marrow",
+            "phon": "Amsooy",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_amsa",
+                "dict_amseet",
+                "dict_amsook"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Amsa eng' yuto.",
+                    "eng": "There is bone marrow over there."
+                },
+                {
+                    "kln": "Machei Amsa nguno.",
+                    "eng": "He wants bone marrow now."
+                },
+                {
+                    "kln": "Kigeero Amsa amut.",
+                    "eng": "We saw bone marrow yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_almeeryeet",
+            "kln": "Almeeryeet",
+            "eng": "A term meaning bravery",
+            "phon": "Almeeryeet",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_almryaa"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Almeeryeet missing.",
+                    "eng": "The bravery was greatly needed."
+                },
+                {
+                    "kln": "Kigeero Almeeryeet amut.",
+                    "eng": "We saw bravery yesterday."
+                },
+                {
+                    "kln": "Tos igoochech Almeeryeet.",
+                    "eng": "Please give us the bravery."
+                }
+            ]
+        },
+        {
+            "id": "dict_almryaa",
+            "kln": "Almēēryaa",
+            "eng": "A term meaning bravery",
+            "phon": "Almēēryaa",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_almeeryeet"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Almeeryeet missing.",
+                    "eng": "The bravery was greatly needed."
+                },
+                {
+                    "kln": "Kigeero Almeeryeet amut.",
+                    "eng": "We saw bravery yesterday."
+                },
+                {
+                    "kln": "Tos igoochech Almeeryeet.",
+                    "eng": "Please give us the bravery."
+                }
+            ]
+        },
+        {
+            "id": "dict_akweyaa",
+            "kln": "Akweyaa",
+            "eng": "Refers to bull's or ram's testicles",
+            "phon": "Akweyaa",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_akweyaan"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Akweyaa eng' yuto.",
+                    "eng": "There is bull's or ram's testicles over there."
+                },
+                {
+                    "kln": "Kagibun Akweyaa missing.",
+                    "eng": "The bull's or ram's testicles was greatly needed."
+                },
+                {
+                    "kln": "Machei Akweyaa nguno.",
+                    "eng": "He wants bull's or ram's testicles now."
+                }
+            ]
+        },
+        {
+            "id": "dict_akweyaan",
+            "kln": "Akweyaan",
+            "eng": "Refers to bull's or ram's testicles",
+            "phon": "Akweyaan",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_akweyaa"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Akweyaa eng' yuto.",
+                    "eng": "There is bull's or ram's testicles over there."
+                },
+                {
+                    "kln": "Kagibun Akweyaa missing.",
+                    "eng": "The bull's or ram's testicles was greatly needed."
+                },
+                {
+                    "kln": "Machei Akweyaa nguno.",
+                    "eng": "He wants bull's or ram's testicles now."
+                }
+            ]
+        },
+        {
+            "id": "dict_amuu_1",
+            "kln": "Amuu",
+            "eng": "Refers to by reason of",
+            "phon": "Amuu",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_kuuyu_1"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Amuu nguno.",
+                    "eng": "He wants by reason of now."
+                },
+                {
+                    "kln": "Kigeero Amuu amut.",
+                    "eng": "We saw by reason of yesterday."
+                },
+                {
+                    "kln": "Kagibun Amuu missing.",
+                    "eng": "The by reason of was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_atbto_1",
+            "kln": "Atēbto",
+            "eng": "A term meaning chance",
+            "phon": "Atēbto",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_kasa"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Atēbto eng' yuto.",
+                    "eng": "There is chance over there."
+                },
+                {
+                    "kln": "Kagibun Atēbto missing.",
+                    "eng": "The chance was greatly needed."
+                },
+                {
+                    "kln": "Kigeero Atēbto amut.",
+                    "eng": "We saw chance yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_awoos",
+            "kln": "Awoos",
+            "eng": "A term meaning carving",
+            "phon": "Awoos",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_awoosit",
+                "dict_awoostiin"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Awoos.",
+                    "eng": "Please give us the carving."
+                },
+                {
+                    "kln": "Kagibun Awoos missing.",
+                    "eng": "The carving was greatly needed."
+                },
+                {
+                    "kln": "Miite Awoos eng' yuto.",
+                    "eng": "There is carving over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_awoosit",
+            "kln": "Awoosit",
+            "eng": "A term meaning carving",
+            "phon": "Awoosit",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_awoos",
+                "dict_awoostiin"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Awoos.",
+                    "eng": "Please give us the carving."
+                },
+                {
+                    "kln": "Kagibun Awoos missing.",
+                    "eng": "The carving was greatly needed."
+                },
+                {
+                    "kln": "Miite Awoos eng' yuto.",
+                    "eng": "There is carving over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_awoostiin",
+            "kln": "Awoostiin",
+            "eng": "A term meaning carving",
+            "phon": "Awoostiin",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_awoos",
+                "dict_awoosit"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Awoos.",
+                    "eng": "Please give us the carving."
+                },
+                {
+                    "kln": "Kagibun Awoos missing.",
+                    "eng": "The carving was greatly needed."
+                },
+                {
+                    "kln": "Miite Awoos eng' yuto.",
+                    "eng": "There is carving over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_araara",
+            "kln": "Araara",
+            "eng": "A term meaning cheetah",
+            "phon": "Araara",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_keeri"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Araara missing.",
+                    "eng": "The cheetah was greatly needed."
+                },
+                {
+                    "kln": "Miite Araara eng' yuto.",
+                    "eng": "There is cheetah over there."
+                },
+                {
+                    "kln": "Kigeero Araara amut.",
+                    "eng": "We saw cheetah yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_aarek",
+            "kln": "Aarek",
+            "eng": "A term meaning chickens",
+            "phon": "Aarek",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_nkkk"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Aarek eng' yuto.",
+                    "eng": "There is chickens over there."
+                },
+                {
+                    "kln": "Kagibun Aarek missing.",
+                    "eng": "The chickens was greatly needed."
+                },
+                {
+                    "kln": "Kigeero Aarek amut.",
+                    "eng": "We saw chickens yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_arek_1",
+            "kln": "Arek",
+            "eng": "Refers to chicks",
+            "phon": "Arek",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_keenyek_1",
+                "dict_kiinyiinyiiyeenik"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Arek nguno.",
+                    "eng": "He wants chicks now."
+                },
+                {
+                    "kln": "Tos igoochech Arek.",
+                    "eng": "Please give us the chicks."
+                },
+                {
+                    "kln": "Kigeero Arek amut.",
+                    "eng": "We saw chicks yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_atintyontet",
+            "kln": "Atintyontet",
+            "eng": "Denotes chronicle",
+            "phon": "Atintyontet",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_atiintyoonteet_1"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Atintyontet nguno.",
+                    "eng": "He wants chronicle now."
+                },
+                {
+                    "kln": "Kagibun Atintyontet missing.",
+                    "eng": "The chronicle was greatly needed."
+                },
+                {
+                    "kln": "Kigeero Atintyontet amut.",
+                    "eng": "We saw chronicle yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_atiintyoonteet_1",
+            "kln": "Atiintyoonteet",
+            "eng": "Denotes chronicle",
+            "phon": "Atiintyoonteet",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_atintyontet"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Atintyontet nguno.",
+                    "eng": "He wants chronicle now."
+                },
+                {
+                    "kln": "Kagibun Atintyontet missing.",
+                    "eng": "The chronicle was greatly needed."
+                },
+                {
+                    "kln": "Kigeero Atintyontet amut.",
+                    "eng": "We saw chronicle yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_aroor_1",
+            "kln": "Aroor",
+            "eng": "A term meaning clarify",
+            "phon": "Aroor",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_arooru"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Aroor missing.",
+                    "eng": "The clarify was greatly needed."
+                },
+                {
+                    "kln": "Kigeero Aroor amut.",
+                    "eng": "We saw clarify yesterday."
+                },
+                {
+                    "kln": "Miite Aroor eng' yuto.",
+                    "eng": "There is clarify over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_arooru",
+            "kln": "Arooru",
+            "eng": "A term meaning clarify",
+            "phon": "Arooru",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_aroor_1"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Aroor missing.",
+                    "eng": "The clarify was greatly needed."
+                },
+                {
+                    "kln": "Kigeero Aroor amut.",
+                    "eng": "We saw clarify yesterday."
+                },
+                {
+                    "kln": "Miite Aroor eng' yuto.",
+                    "eng": "There is clarify over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_aroor_2",
+            "kln": "Aroor",
+            "eng": "A term meaning clear",
+            "phon": "Aroor",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_nguruur",
+                "dict_yaataat"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Aroor amut.",
+                    "eng": "We saw clear yesterday."
+                },
+                {
+                    "kln": "Kagibun Aroor missing.",
+                    "eng": "The clear was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Aroor.",
+                    "eng": "Please give us the clear."
+                }
+            ]
+        },
+        {
+            "id": "dict_antayiisyeet",
+            "kln": "Antayiisyeet",
+            "eng": "A term meaning business",
+            "phon": "Antayiisyeet",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_mukaara",
+                "dict_mukaareet",
+                "dict_mungaara"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Mung'aara.",
+                    "eng": "Please give us the business."
+                },
+                {
+                    "kln": "Machei Mung'aara nguno.",
+                    "eng": "He wants business now."
+                },
+                {
+                    "kln": "Kigeero Mung'aara amut.",
+                    "eng": "We saw business yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_alte",
+            "kln": "Alte",
+            "eng": "A term meaning betray",
+            "phon": "Alte",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_baarkaan",
+                "dict_ngaanta"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Ng'aanta missing.",
+                    "eng": "The betray was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Ng'aanta.",
+                    "eng": "Please give us the betray."
+                },
+                {
+                    "kln": "Machei Ng'aanta nguno.",
+                    "eng": "He wants betray now."
+                }
+            ]
+        },
+        {
+            "id": "dict_acheeryoon",
+            "kln": "Acheeryoon",
+            "eng": "A term meaning boy",
+            "phon": "Acheeryoon",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ngeeteet",
+                "dict_soomyaa",
+                "dict_wriit"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Ng'eeteet.",
+                    "eng": "Please give us the boy."
+                },
+                {
+                    "kln": "Machei Ng'eeteet nguno.",
+                    "eng": "He wants boy now."
+                },
+                {
+                    "kln": "Miite Ng'eeteet eng' yuto.",
+                    "eng": "There is boy over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_aste",
+            "kln": "Aste",
+            "eng": "Refers to become less",
+            "phon": "Aste",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_aasta",
+                "dict_reruu",
+                "dict_toong"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Reruu nguno.",
+                    "eng": "He wants become less now."
+                },
+                {
+                    "kln": "Kigeero Reruu amut.",
+                    "eng": "We saw become less yesterday."
+                },
+                {
+                    "kln": "Miite Reruu eng' yuto.",
+                    "eng": "There is become less over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_aasta",
+            "kln": "Aasta",
+            "eng": "Refers to become less",
+            "phon": "Aasta",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_aste",
+                "dict_reruu",
+                "dict_toong"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Reruu nguno.",
+                    "eng": "He wants become less now."
+                },
+                {
+                    "kln": "Kigeero Reruu amut.",
+                    "eng": "We saw become less yesterday."
+                },
+                {
+                    "kln": "Miite Reruu eng' yuto.",
+                    "eng": "There is become less over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_asinkay",
+            "kln": "Asinkay",
+            "eng": "A term meaning chain",
+            "phon": "Asinkay",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_asinkaan",
+                "dict_nyrrt",
+                "dict_sirimto"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Sirimto eng' yuto.",
+                    "eng": "There is chain over there."
+                },
+                {
+                    "kln": "Kagibun Sirimto missing.",
+                    "eng": "The chain was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Sirimto.",
+                    "eng": "Please give us the chain."
+                }
+            ]
+        },
+        {
+            "id": "dict_asinkaan",
+            "kln": "Asinkaan",
+            "eng": "A term meaning chain",
+            "phon": "Asinkaan",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_asinkay",
+                "dict_nyrrt",
+                "dict_sirimto"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Sirimto eng' yuto.",
+                    "eng": "There is chain over there."
+                },
+                {
+                    "kln": "Kagibun Sirimto missing.",
+                    "eng": "The chain was greatly needed."
+                },
+                {
+                    "kln": "Tos igoochech Sirimto.",
+                    "eng": "Please give us the chain."
+                }
+            ]
+        },
+        {
+            "id": "dict_amochin",
+            "kln": "Amochin",
+            "eng": "I need you / I want you",
+            "phon": "A-mo-chin",
+            "pos": "phrase",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_romance",
+                "topic_emotions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Amochin mising.",
+                    "eng": "I need you very much."
+                }
+            ]
+        },
+        {
+            "id": "dict_atunin",
+            "kln": "Atunin",
+            "eng": "I will marry you",
+            "phon": "A-tu-nin",
+            "pos": "phrase",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_romance"
+            ],
+            "cult_id": "cult_wedding",
+            "ex": [
+                {
+                    "kln": "Atunin koron.",
+                    "eng": "I will marry you tomorrow."
+                }
+            ]
+        },
+        {
+            "id": "dict_ataachin",
+            "kln": "Ataachin",
+            "eng": "I welcome you",
+            "phon": "A-taa-chin",
+            "pos": "phrase",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_greetings"
+            ],
+            "cult_id": "cult_hospitality",
+            "ex": [
+                {
+                    "kln": "Ataachin en gaa.",
+                    "eng": "I welcome you to my home."
+                }
+            ]
+        },
+        {
+            "id": "dict_awendo",
+            "kln": "Awendo",
+            "eng": "Warriors (armed)",
+            "phon": "A-wen-do",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_conflict"
+            ],
+            "cult_id": "cult_warrior",
+            "ex": [
+                {
+                    "kln": "Awendo ab boriet.",
+                    "eng": "The warriors of the war."
+                }
+            ]
+        },
+        {
+            "id": "dict_akwaindo",
+            "kln": "Akwaindo",
+            "eng": "Fertility",
+            "phon": "A-kwa-in-do",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_life"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Akwaindo ab ng'ony.",
+                    "eng": "The fertility of the land."
+                }
+            ]
+        },
+        {
+            "id": "dict_amset",
+            "kln": "Amset",
+            "eng": "Marrow",
+            "phon": "Amset",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Amsok",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_body"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Amset eng' yuto.",
+                    "eng": "There is marrow over there."
+                },
+                {
+                    "kln": "Kagibun Amset missing.",
+                    "eng": "The marrow was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_aiyuet",
+            "kln": "Aiyuet",
+            "eng": "Axe",
+            "phon": "Aiyuet",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Aunok",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_household"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Aiyuet eng' yuto.",
+                    "eng": "There is axe over there."
+                },
+                {
+                    "kln": "Kagibun Aiyuet missing.",
+                    "eng": "The axe was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_aposanet",
+            "kln": "Aposanet",
+            "eng": "Fool",
+            "phon": "Aposanet",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_emotions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Aposanet eng' yuto.",
+                    "eng": "There is fool over there."
+                },
+                {
+                    "kln": "Kagibun Aposanet missing.",
+                    "eng": "The fool was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_aruny",
+            "kln": "Aruny",
+            "eng": "To fold, wrap",
+            "phon": "Aruny",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Aruny eng' yuto.",
+                    "eng": "There is fold over there."
+                },
+                {
+                    "kln": "Kagibun Aruny missing.",
+                    "eng": "The fold was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_aite",
+            "kln": "Aite",
+            "eng": "To make, prepare, mend",
+            "phon": "Aite",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Aite eng' yuto.",
+                    "eng": "There is make over there."
+                },
+                {
+                    "kln": "Kagibun Aite missing.",
+                    "eng": "The make was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_amma",
+            "kln": "Amma",
+            "eng": "Hot",
+            "phon": "Amma",
+            "pos": "adjective",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_description"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Amma eng' yuto.",
+                    "eng": "There is hot over there."
+                },
+                {
+                    "kln": "Kagibun Amma missing.",
+                    "eng": "The hot was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_arus",
+            "kln": "Arus",
+            "eng": "Blue",
+            "phon": "Arus",
+            "pos": "adjective",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_colors"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Arus eng' yuto.",
+                    "eng": "There is blue over there."
+                },
+                {
+                    "kln": "Kagibun Arus missing.",
+                    "eng": "The blue was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_aruwet",
+            "kln": "Aruwet",
+            "eng": "Kid, young of goats/sheep",
+            "phon": "Aruwet",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Arek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_animals"
+            ],
+            "cult_id": "cult_cattle",
+            "ex": [
+                {
+                    "kln": "Miite Aruwet eng' yuto.",
+                    "eng": "There is kid over there."
+                },
+                {
+                    "kln": "Kagibun Aruwet missing.",
+                    "eng": "The kid was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_arwet",
+            "kln": "Arwet",
+            "eng": "Lamb",
+            "phon": "Arwet",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Arek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_animals"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Arwet eng' yuto.",
+                    "eng": "There is lamb over there."
+                },
+                {
+                    "kln": "Kagibun Arwet missing.",
+                    "eng": "The lamb was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_akwet",
+            "kln": "Akwet",
+            "eng": "Herd of cattle",
+            "phon": "Akwet",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Akwotisiek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_animals"
+            ],
+            "cult_id": "cult_cattle",
+            "ex": [
+                {
+                    "kln": "Miite Akwet eng' yuto.",
+                    "eng": "There is herd of cattle over there."
+                },
+                {
+                    "kln": "Kagibun Akwet missing.",
+                    "eng": "The herd of cattle was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_arogen",
+            "kln": "Arogen",
+            "eng": "To mourn",
+            "phon": "Arogen",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_death"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Arogen eng' yuto.",
+                    "eng": "There is mourn over there."
+                },
+                {
+                    "kln": "Kagibun Arogen missing.",
+                    "eng": "The mourn was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_atindio",
+            "kln": "Atindio",
+            "eng": "Proverb",
+            "phon": "Atindio",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Atindonik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_folklore"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Atindio eng' yuto.",
+                    "eng": "There is proverb over there."
+                },
+                {
+                    "kln": "Kagibun Atindio missing.",
+                    "eng": "The proverb was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_alin",
+            "kln": "Alin",
+            "eng": "Buyer",
+            "phon": "Alin",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Alik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_commerce"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Alin eng' yuto.",
+                    "eng": "There is buyer over there."
+                },
+                {
+                    "kln": "Kagibun Alin missing.",
+                    "eng": "The buyer was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_altoin",
+            "kln": "Altoin",
+            "eng": "Seller",
+            "phon": "Altoin",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Altoik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_commerce"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Altoin eng' yuto.",
+                    "eng": "There is seller over there."
+                },
+                {
+                    "kln": "Kagibun Altoin missing.",
+                    "eng": "The seller was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_artam",
+            "kln": "Artam",
+            "eng": "Forty",
+            "phon": "Artam",
+            "pos": "number",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_conflict",
+                "topic_math"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Artam eng' yuto.",
+                    "eng": "There is forty over there."
+                },
+                {
+                    "kln": "Kagibun Artam missing.",
+                    "eng": "The forty was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_adomeyon",
+            "kln": "Adomeyon",
+            "eng": "Grey-leaved cordia (Cordia sinensis)",
+            "phon": "Adomeyon",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Marakwet"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_religion",
+                "topic_colors"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Adomeyon eng' yuto.",
+                    "eng": "There is grey-leaved cordia over there."
+                },
+                {
+                    "kln": "Kagibun Adomeyon missing.",
+                    "eng": "The grey-leaved cordia was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_achecha",
+            "kln": "Achecha",
+            "eng": "no",
+            "phon": "Achecha",
+            "pos": "interjection",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Achecha eng' yuto.",
+                    "eng": "There is no over there."
+                },
+                {
+                    "kln": "Kagibun Achecha missing.",
+                    "eng": "The no was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_aiya",
+            "kln": "Aiya",
+            "eng": "all right! (assent), yes, agreed",
+            "phon": "Aiya",
+            "pos": "interjection",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Aiya eng' yuto.",
+                    "eng": "There is all right! over there."
+                },
+                {
+                    "kln": "Kagibun Aiya missing.",
+                    "eng": "The all right! was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_asai",
+            "kln": "Asai",
+            "eng": "thanks",
+            "phon": "Asai",
+            "pos": "interjection",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Asai eng' yuto.",
+                    "eng": "There is thanks over there."
+                },
+                {
+                    "kln": "Kagibun Asai missing.",
+                    "eng": "The thanks was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_atkai",
+            "kln": "Atkai",
+            "eng": "lately, just now, a short while ago",
+            "phon": "Atkai",
+            "pos": "adverb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Atkai eng' yuto.",
+                    "eng": "There is lately over there."
+                },
+                {
+                    "kln": "Kagibun Atkai missing.",
+                    "eng": "The lately was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ata",
+            "kln": "Ata",
+            "eng": "how much? how many?",
+            "phon": "Ata",
+            "pos": "adverb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ata eng' yuto.",
+                    "eng": "There is how much? how many? over there."
+                },
+                {
+                    "kln": "Kagibun Ata missing.",
+                    "eng": "The how much? how many? was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_au",
+            "kln": "Au",
+            "eng": "when?",
+            "phon": "Au",
+            "pos": "adverb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Au eng' yuto.",
+                    "eng": "There is when? over there."
+                },
+                {
+                    "kln": "Kagibun Au missing.",
+                    "eng": "The when? was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ang",
+            "kln": "Ang",
+            "eng": "what sort of? what kind of?",
+            "phon": "Ang",
+            "pos": "pronoun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ang eng' yuto.",
+                    "eng": "There is what sort of? what kind of? over there."
+                },
+                {
+                    "kln": "Kagibun Ang missing.",
+                    "eng": "The what sort of? what kind of? was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_aneke",
+            "kln": "Aneke",
+            "eng": "myself, by myself",
+            "phon": "Aneke",
+            "pos": "pronoun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Aneke eng' yuto.",
+                    "eng": "There is myself over there."
+                },
+                {
+                    "kln": "Kagibun Aneke missing.",
+                    "eng": "The myself was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_annan",
+            "kln": "Annan",
+            "eng": "or; neither...nor",
+            "phon": "Annan",
+            "pos": "conjunction",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Annan eng' yuto.",
+                    "eng": "There is or over there."
+                },
+                {
+                    "kln": "Kagibun Annan missing.",
+                    "eng": "The or was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ako",
+            "kln": "Ako",
+            "eng": "but, although, however",
+            "phon": "Ako",
+            "pos": "conjunction",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ako eng' yuto.",
+                    "eng": "There is but over there."
+                },
+                {
+                    "kln": "Kagibun Ako missing.",
+                    "eng": "The but was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ani",
+            "kln": "Ani",
+            "eng": "if (conditional particle)",
+            "phon": "Ani",
+            "pos": "particle",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ani eng' yuto.",
+                    "eng": "There is if over there."
+                },
+                {
+                    "kln": "Kagibun Ani missing.",
+                    "eng": "The if was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ap",
+            "kln": "Ap",
+            "eng": "of (genitive particle)",
+            "phon": "Ap",
+            "pos": "particle",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ap eng' yuto.",
+                    "eng": "There is of over there."
+                },
+                {
+                    "kln": "Kagibun Ap missing.",
+                    "eng": "The of was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_aposou",
+            "kln": "Aposou",
+            "eng": "Fool; foolish person",
+            "phon": "Aposou",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Aposouik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_emotions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Aposou eng' yuto.",
+                    "eng": "There is fool over there."
+                },
+                {
+                    "kln": "Kagibun Aposou missing.",
+                    "eng": "The fool was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_apusan",
+            "kln": "Apusan",
+            "eng": "A stupid person; simpleton",
+            "phon": "Apusan",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Apusanik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_emotions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Apusan eng' yuto.",
+                    "eng": "There is stupid person over there."
+                },
+                {
+                    "kln": "Kagibun Apusan missing.",
+                    "eng": "The stupid person was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_apiman",
+            "kln": "Apiman",
+            "eng": "True; truthful",
+            "phon": "Apiman",
+            "pos": "adjective",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_emotions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Apiman eng' yuto.",
+                    "eng": "There is true over there."
+                },
+                {
+                    "kln": "Kagibun Apiman missing.",
+                    "eng": "The true was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_apwakutiet",
+            "kln": "Apwakutiet",
+            "eng": "Quarrelsome person",
+            "phon": "Apwakutiet",
+            "pos": "adjective",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_emotions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Apwakutiet eng' yuto.",
+                    "eng": "There is quarrelsome person over there."
+                },
+                {
+                    "kln": "Kagibun Apwakutiet missing.",
+                    "eng": "The quarrelsome person was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_anget",
+            "kln": "Anget",
+            "eng": "cloth; length of white or coloured cloth worn flowing from the neck",
+            "phon": "Anget",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Angasiek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_clothing"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Anget eng' yuto.",
+                    "eng": "There is cloth over there."
+                },
+                {
+                    "kln": "Kagibun Anget missing.",
+                    "eng": "The cloth was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_anongoiyot",
+            "kln": "Anongoiyot",
+            "eng": "a kind of bead (used in necklaces)",
+            "phon": "Anongoiyot",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Anongoiinik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_clothing"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Anongoiyot eng' yuto.",
+                    "eng": "There is kind of bead over there."
+                },
+                {
+                    "kln": "Kagibun Anongoiyot missing.",
+                    "eng": "The kind of bead was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_asielda",
+            "kln": "Asielda",
+            "eng": "iron armlet worn by a man who has lost his next elder sibling; also a twins' ornament",
+            "phon": "Asielda",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Asielwagik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_clothing"
+            ],
+            "cult_id": "cult_council",
+            "ex": [
+                {
+                    "kln": "Miite Asielda eng' yuto.",
+                    "eng": "There is iron armlet worn by a man who has lost his next elder sibling over there."
+                },
+                {
+                    "kln": "Kagibun Asielda missing.",
+                    "eng": "The iron armlet worn by a man who has lost his next elder sibling was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_asingaiit",
+            "kln": "Asingaiit",
+            "eng": "iron bracelet/necklace bound with small iron rings (worn by boys and warriors)",
+            "phon": "Asingaiit",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Asingaiinik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_conflict",
+                "topic_clothing"
+            ],
+            "cult_id": "cult_warrior",
+            "ex": [
+                {
+                    "kln": "Miite Asingaiit eng' yuto.",
+                    "eng": "There is iron bracelet over there."
+                },
+                {
+                    "kln": "Kagibun Asingaiit missing.",
+                    "eng": "The iron bracelet was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_asuleyot",
+            "kln": "Asuleyot",
+            "eng": "small circular ear-ring worn by old women",
+            "phon": "Asuleyot",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Asuleinik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_clothing"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Asuleyot eng' yuto.",
+                    "eng": "There is small circular ear-ring worn by old women over there."
+                },
+                {
+                    "kln": "Kagibun Asuleyot missing.",
+                    "eng": "The small circular ear-ring worn by old women was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_anuet",
+            "kln": "Anuet",
+            "eng": "strip of ox-hide",
+            "phon": "Anuet",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Anok",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_clothing"
+            ],
+            "cult_id": "cult_cattle",
+            "ex": [
+                {
+                    "kln": "Miite Anuet eng' yuto.",
+                    "eng": "There is strip of ox-hide over there."
+                },
+                {
+                    "kln": "Kagibun Anuet missing.",
+                    "eng": "The strip of ox-hide was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_akaniat",
+            "kln": "Akaniat",
+            "eng": "Yam",
+            "phon": "Akaniat",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Akanek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_food"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Akaniat eng' yuto.",
+                    "eng": "There is yam over there."
+                },
+                {
+                    "kln": "Kagibun Akaniat missing.",
+                    "eng": "The yam was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_aita",
+            "kln": "Aita",
+            "eng": "calf of the leg",
+            "phon": "Aita",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Aisaiik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_health"
+            ],
+            "cult_id": "cult_cattle",
+            "ex": [
+                {
+                    "kln": "Miite Aita eng' yuto.",
+                    "eng": "There is calf of the leg over there."
+                },
+                {
+                    "kln": "Kagibun Aita missing.",
+                    "eng": "The calf of the leg was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_apoiyo",
+            "kln": "Apoiyo",
+            "eng": "Own father / respected male elder (man addressing)",
+            "phon": "Apoiyo",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Akutapoiyo",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_family"
+            ],
+            "cult_id": "cult_council",
+            "ex": [
+                {
+                    "kln": "Miite Apoiyo eng' yuto.",
+                    "eng": "There is own father over there."
+                },
+                {
+                    "kln": "Kagibun Apoiyo missing.",
+                    "eng": "The own father was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_agwi",
+            "kln": "Agwi",
+            "eng": "Own grandfather (address)",
+            "phon": "Agwi",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Akutagwi",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_family"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Agwi eng' yuto.",
+                    "eng": "There is own grandfather over there."
+                },
+                {
+                    "kln": "Kagibun Agwi missing.",
+                    "eng": "The own grandfather was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ayintet",
+            "kln": "Ayintet",
+            "eng": "Ancestor; ancestral spirit",
+            "phon": "Ayintet",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": "Ayintosiek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_family"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ayintet eng' yuto.",
+                    "eng": "There is ancestor over there."
+                },
+                {
+                    "kln": "Kagibun Ayintet missing.",
+                    "eng": "The ancestor was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_aina",
+            "kln": "Aina",
+            "eng": "river, stream",
+            "phon": "Aina",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Ainos",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_water"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Aina eng' yuto.",
+                    "eng": "There is river over there."
+                },
+                {
+                    "kln": "Kagibun Aina missing.",
+                    "eng": "The river was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_asurur",
+            "kln": "Asurur",
+            "eng": "waterfall",
+            "phon": "Asurur",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Asururai",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_water"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Asurur eng' yuto.",
+                    "eng": "There is waterfall over there."
+                },
+                {
+                    "kln": "Kagibun Asurur missing.",
+                    "eng": "The waterfall was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ap_tai",
+            "kln": "Ap-tai",
+            "eng": "right (hand, side)",
+            "phon": "Ap-tai",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_geography"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ap-tai eng' yuto.",
+                    "eng": "There is right over there."
+                },
+                {
+                    "kln": "Kagibun Ap-tai missing.",
+                    "eng": "The right was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ap_katam",
+            "kln": "Ap-katam",
+            "eng": "left (hand, side)",
+            "phon": "Ap-katam",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_geography"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ap-katam eng' yuto.",
+                    "eng": "There is left over there."
+                },
+                {
+                    "kln": "Kagibun Ap-katam missing.",
+                    "eng": "The left was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_aunok",
+            "kln": "Aunok",
+            "eng": "axes (plural of aiyuet)",
+            "phon": "Aunok",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_household"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Aunok eng' yuto.",
+                    "eng": "There is axes over there."
+                },
+                {
+                    "kln": "Kagibun Aunok missing.",
+                    "eng": "The axes was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_araket",
+            "kln": "Araket",
+            "eng": "empty sword-sheath, scabbard",
+            "phon": "Araket",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Arakaiik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_conflict"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Araket eng' yuto.",
+                    "eng": "There is empty sword-sheath over there."
+                },
+                {
+                    "kln": "Kagibun Araket missing.",
+                    "eng": "The empty sword-sheath was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_akwot",
+            "kln": "Akwot",
+            "eng": "bag",
+            "phon": "Akwot",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Akwaiik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_household"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Akwot eng' yuto.",
+                    "eng": "There is bag over there."
+                },
+                {
+                    "kln": "Kagibun Akwot missing.",
+                    "eng": "The bag was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ammat",
+            "kln": "Ammat",
+            "eng": "heat; hot thing",
+            "phon": "Ammat",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_weather"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ammat eng' yuto.",
+                    "eng": "There is heat over there."
+                },
+                {
+                    "kln": "Kagibun Ammat missing.",
+                    "eng": "The heat was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_asururiet",
+            "kln": "Asururiet",
+            "eng": "waterfall",
+            "phon": "Asururiet",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Asururaiik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_water"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Asururiet eng' yuto.",
+                    "eng": "There is waterfall over there."
+                },
+                {
+                    "kln": "Kagibun Asururiet missing.",
+                    "eng": "The waterfall was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_appek",
+            "kln": "Appek",
+            "eng": "wet",
+            "phon": "Appek",
+            "pos": "adjective",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_weather"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Appek eng' yuto.",
+                    "eng": "There is wet over there."
+                },
+                {
+                    "kln": "Kagibun Appek missing.",
+                    "eng": "The wet was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_alaku",
+            "kln": "Alaku",
+            "eng": "To come round",
+            "phon": "Alaku",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_jobs"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Alaku eng' yuto.",
+                    "eng": "There is come round over there."
+                },
+                {
+                    "kln": "Kagibun Alaku missing.",
+                    "eng": "The come round was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_awenji",
+            "kln": "Awenji",
+            "eng": "To run after, to chase",
+            "phon": "Awenji",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_jobs"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Awenji eng' yuto.",
+                    "eng": "There is run after over there."
+                },
+                {
+                    "kln": "Kagibun Awenji missing.",
+                    "eng": "The run after was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_arak",
+            "kln": "Arak",
+            "eng": "cow whose calf has died",
+            "phon": "Arak",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Arakwek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_death",
+                "topic_animals"
+            ],
+            "cult_id": "cult_cattle",
+            "ex": [
+                {
+                    "kln": "Miite Arak eng' yuto.",
+                    "eng": "There is cow whose calf has died over there."
+                },
+                {
+                    "kln": "Kagibun Arak missing.",
+                    "eng": "The cow whose calf has died was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_aboiyo",
+            "kln": "Aboiyo",
+            "eng": "father",
+            "phon": "Aboiyo",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_family"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Aboiyo eng' yuto.",
+                    "eng": "There is father over there."
+                },
+                {
+                    "kln": "Kagibun Aboiyo missing.",
+                    "eng": "The father was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_aboo",
+            "kln": "Aboo",
+            "eng": "father",
+            "phon": "Aboo",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Marakwet"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_family"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Aboo eng' yuto.",
+                    "eng": "There is father over there."
+                },
+                {
+                    "kln": "Kagibun Aboo missing.",
+                    "eng": "The father was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_akui",
+            "kln": "Akui",
+            "eng": "grandfather",
+            "phon": "Akui",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_family"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Akui eng' yuto.",
+                    "eng": "There is grandfather over there."
+                },
+                {
+                    "kln": "Kagibun Akui missing.",
+                    "eng": "The grandfather was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_amiik",
+            "kln": "Amiik",
+            "eng": "food",
+            "phon": "Amiik",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Sabaot"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_food"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Amiik eng' yuto.",
+                    "eng": "There is food over there."
+                },
+                {
+                    "kln": "Kagibun Amiik missing.",
+                    "eng": "The food was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_anyinyat",
+            "kln": "Anyinyat",
+            "eng": "Egyptian crowfoot grass (Dactyloctenium aegyptium)",
+            "phon": "Anyinyat",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Marakwet"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_plants"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Anyinyat eng' yuto.",
+                    "eng": "There is egyptian crowfoot grass over there."
+                },
+                {
+                    "kln": "Kagibun Anyinyat missing.",
+                    "eng": "The egyptian crowfoot grass was greatly needed."
                 }
             ]
         }

@@ -1,6 +1,6 @@
 import { handleRequest } from './app';
 
-const PORT = parseInt(process.env.PORT ?? '3000', 10);
+const PORT = parseInt(process.env.PORT ?? '4242', 10);
 
 const server = Bun.serve({
   port: PORT,

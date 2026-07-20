@@ -1,7 +1,7 @@
 {
     "module_id": "core_dictionary_v1",
-    "version": 1.2,
-    "total_words": 46,
+    "version": 1.8,
+    "total_words": 255,
     "entries": [
         {
             "id": "dict_ib",
@@ -45,13 +45,12 @@
             "phon": "E-go-chi",
             "pos": "verb",
             "lvl": 1,
-            "root_id": "dict_koochi",
+            "root_id": null,
             "dialects": [
                 "General"
             ],
             "plural": null,
             "syn_ids": [
-                "dict_ko",
                 "dict_ko"
             ],
             "ant_ids": [
@@ -1170,41 +1169,6 @@
             ]
         },
         {
-            "id": "dict_ituyit",
-            "kln": "Itu. Yit",
-            "eng": "Refers to arrive at",
-            "phon": "Itu. Yit",
-            "pos": "noun",
-            "lvl": 1,
-            "root_id": null,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_ityi",
-                "dict_itchi"
-            ],
-            "ant_ids": [],
-            "topic_ids": [],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Tos igoochech Itu.",
-                    "eng": "Please give us the arrive at."
-                },
-                {
-                    "kln": "Kigeero Itu amut.",
-                    "eng": "We saw arrive at yesterday."
-                },
-                {
-                    "kln": "Kagibun Itu missing.",
-                    "eng": "The arrive at was greatly needed."
-                }
-            ]
-        },
-        {
             "id": "dict_itchi",
             "kln": "Itchi",
             "eng": "Refers to arrive or reach at",
@@ -1240,80 +1204,10 @@
             ]
         },
         {
-            "id": "dict_isenkeetsenke",
-            "kln": "Isenkeet. Senke",
-            "eng": "A term meaning aunt",
-            "phon": "Isenkeet. Senke",
-            "pos": "noun",
-            "lvl": 1,
-            "root_id": null,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_ibin",
-                "dict_ibinwa"
-            ],
-            "ant_ids": [],
-            "topic_ids": [],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Tos igoochech Isenkeet.",
-                    "eng": "Please give us the aunt."
-                },
-                {
-                    "kln": "Machei Isenkeet nguno.",
-                    "eng": "He wants aunt now."
-                },
-                {
-                    "kln": "Kagibun Isenkeet missing.",
-                    "eng": "The aunt was greatly needed."
-                }
-            ]
-        },
-        {
-            "id": "dict_isenkeenisenkeenik",
-            "kln": "Isenkeen. Isenkeenik",
-            "eng": "Refers to aunties",
-            "phon": "Isenkeen. Isenkeenik",
-            "pos": "noun",
-            "lvl": 1,
-            "root_id": null,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_itchi",
-                "dict_iiten"
-            ],
-            "ant_ids": [],
-            "topic_ids": [],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Kigeero Isenkeen amut.",
-                    "eng": "We saw aunties yesterday."
-                },
-                {
-                    "kln": "Miite Isenkeen eng' yuto.",
-                    "eng": "There is aunties over there."
-                },
-                {
-                    "kln": "Tos igoochech Isenkeen.",
-                    "eng": "Please give us the aunties."
-                }
-            ]
-        },
-        {
             "id": "dict_imn",
-            "kln": "Im\u0113n",
+            "kln": "Imēn",
             "eng": "Refers to become dark late in the evening",
-            "phon": "Im\u0113n",
+            "phon": "Imēn",
             "pos": "noun",
             "lvl": 1,
             "root_id": null,
@@ -1323,7 +1217,7 @@
             ],
             "plural": null,
             "syn_ids": [
-                "dict_isenkeenisenkeenik",
+                "dict_isenkeen",
                 "dict_itchi"
             ],
             "ant_ids": [],
@@ -1331,15 +1225,15 @@
             "cult_id": null,
             "ex": [
                 {
-                    "kln": "Tos igoochech Im\u0113n.",
+                    "kln": "Tos igoochech Imēn.",
                     "eng": "Please give us the become dark late in the evening."
                 },
                 {
-                    "kln": "Kigeero Im\u0113n amut.",
+                    "kln": "Kigeero Imēn amut.",
                     "eng": "We saw become dark late in the evening yesterday."
                 },
                 {
-                    "kln": "Miite Im\u0113n eng' yuto.",
+                    "kln": "Miite Imēn eng' yuto.",
                     "eng": "There is become dark late in the evening over there."
                 }
             ]
@@ -1358,7 +1252,7 @@
             ],
             "plural": null,
             "syn_ids": [
-                "dict_isenkeenisenkeenik",
+                "dict_isenkeen",
                 "dict_itchi"
             ],
             "ant_ids": [],
@@ -1380,76 +1274,6 @@
             ]
         },
         {
-            "id": "dict_itookitookuut",
-            "kln": "Itook. Itookuut.",
-            "eng": "A term meaning bed",
-            "phon": "Itook. Itookuut.",
-            "pos": "noun",
-            "lvl": 1,
-            "root_id": "dict_itookitookuut_1",
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_ibin",
-                "dict_ibinwa"
-            ],
-            "ant_ids": [],
-            "topic_ids": [],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Kagibun Itook missing.",
-                    "eng": "The bed was greatly needed."
-                },
-                {
-                    "kln": "Machei Itook nguno.",
-                    "eng": "He wants bed now."
-                },
-                {
-                    "kln": "Miite Itook eng' yuto.",
-                    "eng": "There is bed over there."
-                }
-            ]
-        },
-        {
-            "id": "dict_itookitookuut_1",
-            "kln": "Itook. Itookuut",
-            "eng": "A term meaning bedroom",
-            "phon": "Itook. Itookuut",
-            "pos": "noun",
-            "lvl": 1,
-            "root_id": null,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_ibin",
-                "dict_ibinwa"
-            ],
-            "ant_ids": [],
-            "topic_ids": [],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Kagibun Itook missing.",
-                    "eng": "The bedroom was greatly needed."
-                },
-                {
-                    "kln": "Miite Itook eng' yuto.",
-                    "eng": "There is bedroom over there."
-                },
-                {
-                    "kln": "Kigeero Itook amut.",
-                    "eng": "We saw bedroom yesterday."
-                }
-            ]
-        },
-        {
             "id": "dict_imeeneen",
             "kln": "Imeeneen",
             "eng": "A term meaning blurred",
@@ -1464,7 +1288,7 @@
             "plural": null,
             "syn_ids": [
                 "dict_ibin",
-                "dict_itookitookuut_1"
+                "dict_itook_1"
             ],
             "ant_ids": [],
             "topic_ids": [],
@@ -1485,10 +1309,45 @@
             ]
         },
         {
-            "id": "dict_ilngtilnyiistiltuyyyyii",
-            "kln": "Il. Ng'\u0113til. Ny'iis. Til. Tuy. Yy\u0113yii",
-            "eng": "A term meaning break",
-            "phon": "Il. Ng'\u0113til. Ny'iis. Til. Tuy. Yy\u0113yii",
+            "id": "dict_iitiiten",
+            "kln": "Iitiiten",
+            "eng": "Refers to call out loudly",
+            "phon": "Iitiiten",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": "dict_iiten",
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_isenkeen",
+                "dict_itchi"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Iitiiten nguno.",
+                    "eng": "He wants call out loudly now."
+                },
+                {
+                    "kln": "Kagibun Iitiiten missing.",
+                    "eng": "The call out loudly was greatly needed."
+                },
+                {
+                    "kln": "Miite Iitiiten eng' yuto.",
+                    "eng": "There is call out loudly over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_it_1",
+            "kln": "It",
+            "eng": "A term meaning arrive",
+            "phon": "It",
             "pos": "noun",
             "lvl": 1,
             "root_id": null,
@@ -1498,8 +1357,318 @@
             ],
             "plural": null,
             "syn_ids": [
-                "dict_ibin",
-                "dict_itookitookuut_1"
+                "dict_bwa_2",
+                "dict_chun"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Bwa.",
+                    "eng": "Please give us the arrive."
+                },
+                {
+                    "kln": "Machei Bwa nguno.",
+                    "eng": "He wants arrive now."
+                },
+                {
+                    "kln": "Miite Bwa eng' yuto.",
+                    "eng": "There is arrive over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_itu_1",
+            "kln": "Itu",
+            "eng": "Refers to arrive at",
+            "phon": "Itu",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_yit_2"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Itu.",
+                    "eng": "Please give us the arrive at."
+                },
+                {
+                    "kln": "Kigeero Itu amut.",
+                    "eng": "We saw arrive at yesterday."
+                },
+                {
+                    "kln": "Kagibun Itu missing.",
+                    "eng": "The arrive at was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_isenkeet",
+            "kln": "Isenkeet",
+            "eng": "A term meaning aunt",
+            "phon": "Isenkeet",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_senke"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tos igoochech Isenkeet.",
+                    "eng": "Please give us the aunt."
+                },
+                {
+                    "kln": "Machei Isenkeet nguno.",
+                    "eng": "He wants aunt now."
+                },
+                {
+                    "kln": "Kagibun Isenkeet missing.",
+                    "eng": "The aunt was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_isenkeen",
+            "kln": "Isenkeen",
+            "eng": "Refers to aunties",
+            "phon": "Isenkeen",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_isenkeenik"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Isenkeen amut.",
+                    "eng": "We saw aunties yesterday."
+                },
+                {
+                    "kln": "Miite Isenkeen eng' yuto.",
+                    "eng": "There is aunties over there."
+                },
+                {
+                    "kln": "Tos igoochech Isenkeen.",
+                    "eng": "Please give us the aunties."
+                }
+            ]
+        },
+        {
+            "id": "dict_isenkeenik",
+            "kln": "Isenkeenik",
+            "eng": "Refers to aunties",
+            "phon": "Isenkeenik",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_isenkeen"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Isenkeen amut.",
+                    "eng": "We saw aunties yesterday."
+                },
+                {
+                    "kln": "Miite Isenkeen eng' yuto.",
+                    "eng": "There is aunties over there."
+                },
+                {
+                    "kln": "Tos igoochech Isenkeen.",
+                    "eng": "Please give us the aunties."
+                }
+            ]
+        },
+        {
+            "id": "dict_itook",
+            "kln": "Itook",
+            "eng": "A term meaning bed",
+            "phon": "Itook",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_itookuut"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Itook missing.",
+                    "eng": "The bed was greatly needed."
+                },
+                {
+                    "kln": "Machei Itook nguno.",
+                    "eng": "He wants bed now."
+                },
+                {
+                    "kln": "Miite Itook eng' yuto.",
+                    "eng": "There is bed over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_itookuut",
+            "kln": "Itookuut",
+            "eng": "A term meaning bed",
+            "phon": "Itookuut",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_itook"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Itook missing.",
+                    "eng": "The bed was greatly needed."
+                },
+                {
+                    "kln": "Machei Itook nguno.",
+                    "eng": "He wants bed now."
+                },
+                {
+                    "kln": "Miite Itook eng' yuto.",
+                    "eng": "There is bed over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_itook_1",
+            "kln": "Itook",
+            "eng": "A term meaning bedroom",
+            "phon": "Itook",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_itookuut_1"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Itook missing.",
+                    "eng": "The bedroom was greatly needed."
+                },
+                {
+                    "kln": "Miite Itook eng' yuto.",
+                    "eng": "There is bedroom over there."
+                },
+                {
+                    "kln": "Kigeero Itook amut.",
+                    "eng": "We saw bedroom yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_itookuut_1",
+            "kln": "Itookuut",
+            "eng": "A term meaning bedroom",
+            "phon": "Itookuut",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_itook_1"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagibun Itook missing.",
+                    "eng": "The bedroom was greatly needed."
+                },
+                {
+                    "kln": "Miite Itook eng' yuto.",
+                    "eng": "There is bedroom over there."
+                },
+                {
+                    "kln": "Kigeero Itook amut.",
+                    "eng": "We saw bedroom yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_il",
+            "kln": "Il",
+            "eng": "A term meaning break",
+            "phon": "Il",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_ngtil",
+                "dict_nyiis",
+                "dict_til_1",
+                "dict_tuy_1",
+                "dict_yyyii_1"
             ],
             "ant_ids": [],
             "topic_ids": [],
@@ -1520,37 +1689,5949 @@
             ]
         },
         {
-            "id": "dict_iitiiten",
-            "kln": "Iitiiten",
-            "eng": "Refers to call out loudly",
-            "phon": "Iitiiten",
-            "pos": "noun",
-            "lvl": 1,
-            "root_id": "dict_iiten",
+            "id": "dict_inenyun",
+            "kln": "Inenyun",
+            "eng": "You are mine",
+            "phon": "I-ne-nyun",
+            "pos": "phrase",
+            "lvl": 2,
+            "root_id": null,
             "dialects": [
-                "Nandi",
-                "Kipsigis"
+                "General"
             ],
             "plural": null,
-            "syn_ids": [
-                "dict_isenkeenisenkeenik",
-                "dict_itchi"
-            ],
+            "syn_ids": [],
             "ant_ids": [],
-            "topic_ids": [],
+            "topic_ids": [
+                "topic_romance"
+            ],
             "cult_id": null,
             "ex": [
                 {
-                    "kln": "Machei Iitiiten nguno.",
-                    "eng": "He wants call out loudly now."
+                    "kln": "Inenyun, chamanenyun.",
+                    "eng": "You are mine, my love."
+                }
+            ]
+        },
+        {
+            "id": "dict_inchoor",
+            "kln": "Inchoor",
+            "eng": "Sitting room",
+            "phon": "In-choor",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_home"
+            ],
+            "cult_id": "cult_housing",
+            "ex": [
+                {
+                    "kln": "Inchoor ab gaa.",
+                    "eng": "The sitting room of the house."
+                }
+            ]
+        },
+        {
+            "id": "dict_iyeto",
+            "kln": "Iyeto",
+            "eng": "Smoke",
+            "phon": "Iyeto",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Iyetwagik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_fire"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Iyeto eng' yuto.",
+                    "eng": "There is smoke over there."
                 },
                 {
-                    "kln": "Kagibun Iitiiten missing.",
-                    "eng": "The call out loudly was greatly needed."
+                    "kln": "Kagibun Iyeto missing.",
+                    "eng": "The smoke was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_isageek",
+            "kln": "Isageek",
+            "eng": "Spider plant (vegetable)",
+            "phon": "Isageek",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": "Isageek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_plants"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Isageek eng' yuto.",
+                    "eng": "There is spider plant over there."
                 },
                 {
-                    "kln": "Miite Iitiiten eng' yuto.",
-                    "eng": "There is call out loudly over there."
+                    "kln": "Kagibun Isageek missing.",
+                    "eng": "The spider plant was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_iitit",
+            "kln": "Iitit",
+            "eng": "Ear",
+            "phon": "Iitit",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Iitik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_body"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Iitit eng' yuto.",
+                    "eng": "There is ear over there."
+                },
+                {
+                    "kln": "Kagibun Iitit missing.",
+                    "eng": "The ear was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ingoraiet",
+            "kln": "Ingoraiet",
+            "eng": "Hip",
+            "phon": "Ingoraiet",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Ingoraiinik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_body"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ingoraiet eng' yuto.",
+                    "eng": "There is hip over there."
+                },
+                {
+                    "kln": "Kagibun Ingoraiet missing.",
+                    "eng": "The hip was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_iririot",
+            "kln": "Iririot",
+            "eng": "Skin",
+            "phon": "Iririot",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Irirenik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_body"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Iririot eng' yuto.",
+                    "eng": "There is skin over there."
+                },
+                {
+                    "kln": "Kagibun Iririot missing.",
+                    "eng": "The skin was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_itet",
+            "kln": "Itet",
+            "eng": "Cassia tree (used to flavour milk gourds)",
+            "phon": "Itet",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_plants",
+                "topic_food"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Itet eng' yuto.",
+                    "eng": "There is cassia tree over there."
+                },
+                {
+                    "kln": "Kagibun Itet missing.",
+                    "eng": "The cassia tree was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ingorit",
+            "kln": "Ingorit",
+            "eng": "Skin garment",
+            "phon": "Ingorit",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_clothing",
+                "topic_body"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ingorit eng' yuto.",
+                    "eng": "There is skin garment over there."
+                },
+                {
+                    "kln": "Kagibun Ingorit missing.",
+                    "eng": "The skin garment was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_inguget",
+            "kln": "Inguget",
+            "eng": "Grandfather",
+            "phon": "Inguget",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_family"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Inguget eng' yuto.",
+                    "eng": "There is grandfather over there."
+                },
+                {
+                    "kln": "Kagibun Inguget missing.",
+                    "eng": "The grandfather was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ingoget",
+            "kln": "Ingoget",
+            "eng": "Grandmother",
+            "phon": "Ingoget",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_family"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ingoget eng' yuto.",
+                    "eng": "There is grandmother over there."
+                },
+                {
+                    "kln": "Kagibun Ingoget missing.",
+                    "eng": "The grandmother was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ibinda",
+            "kln": "Ibinda",
+            "eng": "Age-set",
+            "phon": "Ibinda",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": "Ibinwek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_initiation"
+            ],
+            "cult_id": "cult_initiation",
+            "ex": [
+                {
+                    "kln": "Miite Ibinda eng' yuto.",
+                    "eng": "There is age-set over there."
+                },
+                {
+                    "kln": "Kagibun Ibinda missing.",
+                    "eng": "The age-set was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_indoit",
+            "kln": "Indoit",
+            "eng": "Bucket / pail",
+            "phon": "Indoit",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_containers"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Indoit eng' yuto.",
+                    "eng": "There is bucket over there."
+                },
+                {
+                    "kln": "Kagibun Indoit missing.",
+                    "eng": "The bucket was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_iput",
+            "kln": "Iput",
+            "eng": "To fall, drop",
+            "phon": "Iput",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Iput eng' yuto.",
+                    "eng": "There is fall over there."
+                },
+                {
+                    "kln": "Kagibun Iput missing.",
+                    "eng": "The fall was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_isup",
+            "kln": "Isup",
+            "eng": "To follow, pursue",
+            "phon": "Isup",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Isup eng' yuto.",
+                    "eng": "There is follow over there."
+                },
+                {
+                    "kln": "Kagibun Isup missing.",
+                    "eng": "The follow was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_indoi",
+            "kln": "Indoi",
+            "eng": "To lead, go before",
+            "phon": "Indoi",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Indoi eng' yuto.",
+                    "eng": "There is lead over there."
+                },
+                {
+                    "kln": "Kagibun Indoi missing.",
+                    "eng": "The lead was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ichut",
+            "kln": "Ichut",
+            "eng": "To pull, drag, draw",
+            "phon": "Ichut",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ichut eng' yuto.",
+                    "eng": "There is pull over there."
+                },
+                {
+                    "kln": "Kagibun Ichut missing.",
+                    "eng": "The pull was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_itiach",
+            "kln": "Itiach",
+            "eng": "To untie, loosen, free",
+            "phon": "Itiach",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Itiach eng' yuto.",
+                    "eng": "There is untie over there."
+                },
+                {
+                    "kln": "Kagibun Itiach missing.",
+                    "eng": "The untie was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ipuch",
+            "kln": "Ipuch",
+            "eng": "To sweep, wipe",
+            "phon": "Ipuch",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ipuch eng' yuto.",
+                    "eng": "There is sweep over there."
+                },
+                {
+                    "kln": "Kagibun Ipuch missing.",
+                    "eng": "The sweep was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_inyit",
+            "kln": "Inyit",
+            "eng": "To fill",
+            "phon": "Inyit",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Inyit eng' yuto.",
+                    "eng": "There is fill over there."
+                },
+                {
+                    "kln": "Kagibun Inyit missing.",
+                    "eng": "The fill was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ie",
+            "kln": "Ie",
+            "eng": "To drink",
+            "phon": "Ie",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ie eng' yuto.",
+                    "eng": "There is drink over there."
+                },
+                {
+                    "kln": "Kagibun Ie missing.",
+                    "eng": "The drink was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ingungu",
+            "kln": "Ingungu",
+            "eng": "To vomit",
+            "phon": "Ingungu",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ingungu eng' yuto.",
+                    "eng": "There is vomit over there."
+                },
+                {
+                    "kln": "Kagibun Ingungu missing.",
+                    "eng": "The vomit was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ipus",
+            "kln": "Ipus",
+            "eng": "To breathe",
+            "phon": "Ipus",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ipus eng' yuto.",
+                    "eng": "There is breathe over there."
+                },
+                {
+                    "kln": "Kagibun Ipus missing.",
+                    "eng": "The breathe was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_irion",
+            "kln": "Irion",
+            "eng": "To sneeze",
+            "phon": "Irion",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Irion eng' yuto.",
+                    "eng": "There is sneeze over there."
+                },
+                {
+                    "kln": "Kagibun Irion missing.",
+                    "eng": "The sneeze was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ime",
+            "kln": "Ime",
+            "eng": "To yawn",
+            "phon": "Ime",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ime eng' yuto.",
+                    "eng": "There is yawn over there."
+                },
+                {
+                    "kln": "Kagibun Ime missing.",
+                    "eng": "The yawn was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_iro",
+            "kln": "Iro",
+            "eng": "To see, look, notice",
+            "phon": "Iro",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Iro eng' yuto.",
+                    "eng": "There is see over there."
+                },
+                {
+                    "kln": "Kagibun Iro missing.",
+                    "eng": "The see was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ingu",
+            "kln": "Ingu",
+            "eng": "To smell",
+            "phon": "Ingu",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ingu eng' yuto.",
+                    "eng": "There is smell over there."
+                },
+                {
+                    "kln": "Kagibun Ingu missing.",
+                    "eng": "The smell was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ipwat",
+            "kln": "Ipwat",
+            "eng": "To think, remember",
+            "phon": "Ipwat",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ipwat eng' yuto.",
+                    "eng": "There is think over there."
+                },
+                {
+                    "kln": "Kagibun Ipwat missing.",
+                    "eng": "The think was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_inet",
+            "kln": "Inet",
+            "eng": "To teach, instruct",
+            "phon": "Inet",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Inet eng' yuto.",
+                    "eng": "There is teach over there."
+                },
+                {
+                    "kln": "Kagibun Inet missing.",
+                    "eng": "The teach was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_inetke",
+            "kln": "Inetke",
+            "eng": "To learn",
+            "phon": "Inetke",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Inetke eng' yuto.",
+                    "eng": "There is learn over there."
+                },
+                {
+                    "kln": "Kagibun Inetke missing.",
+                    "eng": "The learn was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_iyan",
+            "kln": "Iyan",
+            "eng": "To answer when called",
+            "phon": "Iyan",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Iyan eng' yuto.",
+                    "eng": "There is answer when called over there."
+                },
+                {
+                    "kln": "Kagibun Iyan missing.",
+                    "eng": "The answer when called was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_itar",
+            "kln": "Itar",
+            "eng": "To name, mention",
+            "phon": "Itar",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Itar eng' yuto.",
+                    "eng": "There is name over there."
+                },
+                {
+                    "kln": "Kagibun Itar missing.",
+                    "eng": "The name was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ikat",
+            "kln": "Ikat",
+            "eng": "To greet, salute",
+            "phon": "Ikat",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ikat eng' yuto.",
+                    "eng": "There is greet over there."
+                },
+                {
+                    "kln": "Kagibun Ikat missing.",
+                    "eng": "The greet was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_iperiper",
+            "kln": "Iperiper",
+            "eng": "To deceive, cheat",
+            "phon": "Iperiper",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Iperiper eng' yuto.",
+                    "eng": "There is deceive over there."
+                },
+                {
+                    "kln": "Kagibun Iperiper missing.",
+                    "eng": "The deceive was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ipet",
+            "kln": "Ipet",
+            "eng": "To lose",
+            "phon": "Ipet",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ipet eng' yuto.",
+                    "eng": "There is lose over there."
+                },
+                {
+                    "kln": "Kagibun Ipet missing.",
+                    "eng": "The lose was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ikochi",
+            "kln": "Ikochi",
+            "eng": "To give, present",
+            "phon": "Ikochi",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ikochi eng' yuto.",
+                    "eng": "There is give over there."
+                },
+                {
+                    "kln": "Kagibun Ikochi missing.",
+                    "eng": "The give was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_itany",
+            "kln": "Itany",
+            "eng": "To forge, work metal",
+            "phon": "Itany",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Itany eng' yuto.",
+                    "eng": "There is forge over there."
+                },
+                {
+                    "kln": "Kagibun Itany missing.",
+                    "eng": "The forge was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ioi",
+            "kln": "Ioi",
+            "eng": "To cook",
+            "phon": "Ioi",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ioi eng' yuto.",
+                    "eng": "There is cook over there."
+                },
+                {
+                    "kln": "Kagibun Ioi missing.",
+                    "eng": "The cook was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_isus",
+            "kln": "Isus",
+            "eng": "To roast, fry",
+            "phon": "Isus",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Isus eng' yuto.",
+                    "eng": "There is roast over there."
+                },
+                {
+                    "kln": "Kagibun Isus missing.",
+                    "eng": "The roast was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ilal",
+            "kln": "Ilal",
+            "eng": "To light a fire, kindle",
+            "phon": "Ilal",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ilal eng' yuto.",
+                    "eng": "There is light a fire over there."
+                },
+                {
+                    "kln": "Kagibun Ilal missing.",
+                    "eng": "The light a fire was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ium",
+            "kln": "Ium",
+            "eng": "To collect, assemble",
+            "phon": "Ium",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ium eng' yuto.",
+                    "eng": "There is collect over there."
+                },
+                {
+                    "kln": "Kagibun Ium missing.",
+                    "eng": "The collect was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ilis",
+            "kln": "Ilis",
+            "eng": "To dive, sink, immerse",
+            "phon": "Ilis",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_religion"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ilis eng' yuto.",
+                    "eng": "There is dive over there."
+                },
+                {
+                    "kln": "Kagibun Ilis missing.",
+                    "eng": "The dive was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ii",
+            "kln": "Ii",
+            "eng": "To bear, beget, give birth",
+            "phon": "Ii",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ii eng' yuto.",
+                    "eng": "There is bear over there."
+                },
+                {
+                    "kln": "Kagibun Ii missing.",
+                    "eng": "The bear was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_isach",
+            "kln": "Isach",
+            "eng": "To shake, agitate",
+            "phon": "Isach",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Isach eng' yuto.",
+                    "eng": "There is shake over there."
+                },
+                {
+                    "kln": "Kagibun Isach missing.",
+                    "eng": "The shake was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ilul",
+            "kln": "Ilul",
+            "eng": "To fell trees",
+            "phon": "Ilul",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ilul eng' yuto.",
+                    "eng": "There is fell trees over there."
+                },
+                {
+                    "kln": "Kagibun Ilul missing.",
+                    "eng": "The fell trees was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_iken",
+            "kln": "Iken",
+            "eng": "To wait, expect, await",
+            "phon": "Iken",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Iken eng' yuto.",
+                    "eng": "There is wait over there."
+                },
+                {
+                    "kln": "Kagibun Iken missing.",
+                    "eng": "The wait was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_illo",
+            "kln": "Illo",
+            "eng": "Six",
+            "phon": "Illo",
+            "pos": "number",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_math"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Illo eng' yuto.",
+                    "eng": "There is six over there."
+                },
+                {
+                    "kln": "Kagibun Illo missing.",
+                    "eng": "The six was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_iak",
+            "kln": "Iak",
+            "eng": "To graze, herd, tend",
+            "phon": "Iak",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_animals",
+                "topic_math"
+            ],
+            "cult_id": "cult_cattle",
+            "ex": [
+                {
+                    "kln": "Miite Iak eng' yuto.",
+                    "eng": "There is graze over there."
+                },
+                {
+                    "kln": "Kagibun Iak missing.",
+                    "eng": "The graze was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_inak",
+            "kln": "Inak",
+            "eng": "To water cattle",
+            "phon": "Inak",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_animals"
+            ],
+            "cult_id": "cult_cattle",
+            "ex": [
+                {
+                    "kln": "Miite Inak eng' yuto.",
+                    "eng": "There is water cattle over there."
+                },
+                {
+                    "kln": "Kagibun Inak missing.",
+                    "eng": "The water cattle was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_irot",
+            "kln": "Irot",
+            "eng": "To return cattle to the kraal",
+            "phon": "Irot",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_animals"
+            ],
+            "cult_id": "cult_cattle",
+            "ex": [
+                {
+                    "kln": "Miite Irot eng' yuto.",
+                    "eng": "There is return cattle to the kraal over there."
+                },
+                {
+                    "kln": "Kagibun Irot missing.",
+                    "eng": "The return cattle to the kraal was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ipat",
+            "kln": "Ipat",
+            "eng": "To cultivate, till",
+            "phon": "Ipat",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_agriculture"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ipat eng' yuto.",
+                    "eng": "There is cultivate over there."
+                },
+                {
+                    "kln": "Kagibun Ipat missing.",
+                    "eng": "The cultivate was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ilet_ne_mie",
+            "kln": "Ilet Ne-Mie",
+            "eng": "The good thunder-god",
+            "phon": "Ilet Ne-Mie",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_religion"
+            ],
+            "cult_id": "cult_prayer",
+            "ex": [
+                {
+                    "kln": "Miite Ilet Ne-Mie eng' yuto.",
+                    "eng": "There is good thunder-god over there."
+                },
+                {
+                    "kln": "Kagibun Ilet Ne-Mie missing.",
+                    "eng": "The good thunder-god was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ilet_ne_ya",
+            "kln": "Ilet Ne-Ya",
+            "eng": "The bad thunder-god",
+            "phon": "Ilet Ne-Ya",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_religion"
+            ],
+            "cult_id": "cult_prayer",
+            "ex": [
+                {
+                    "kln": "Miite Ilet Ne-Ya eng' yuto.",
+                    "eng": "There is bad thunder-god over there."
+                },
+                {
+                    "kln": "Kagibun Ilet Ne-Ya missing.",
+                    "eng": "The bad thunder-god was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_isich",
+            "kln": "Isich",
+            "eng": "To sing a lullaby to a child",
+            "phon": "Isich",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_religion",
+                "topic_music"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Isich eng' yuto.",
+                    "eng": "There is sing a lullaby to a child over there."
+                },
+                {
+                    "kln": "Kagibun Isich missing.",
+                    "eng": "The sing a lullaby to a child was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ipoten",
+            "kln": "Ipoten",
+            "eng": "To amuse, entertain",
+            "phon": "Ipoten",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_music"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ipoten eng' yuto.",
+                    "eng": "There is amuse over there."
+                },
+                {
+                    "kln": "Kagibun Ipoten missing.",
+                    "eng": "The amuse was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ikwa",
+            "kln": "Ikwa",
+            "eng": "To measure",
+            "phon": "Ikwa",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_measurement"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ikwa eng' yuto.",
+                    "eng": "There is measure over there."
+                },
+                {
+                    "kln": "Kagibun Ikwa missing.",
+                    "eng": "The measure was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ichangit",
+            "kln": "Ichangit",
+            "eng": "To multiply, make numerous",
+            "phon": "Ichangit",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_commerce"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ichangit eng' yuto.",
+                    "eng": "There is multiply over there."
+                },
+                {
+                    "kln": "Kagibun Ichangit missing.",
+                    "eng": "The multiply was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ipel",
+            "kln": "Ipel",
+            "eng": "To conquer, defeat",
+            "phon": "Ipel",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_law"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ipel eng' yuto.",
+                    "eng": "There is conquer over there."
+                },
+                {
+                    "kln": "Kagibun Ipel missing.",
+                    "eng": "The conquer was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_irimet",
+            "kln": "Irimet",
+            "eng": "Fort, stronghold",
+            "phon": "Irimet",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Irimonik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_conflict"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Irimet eng' yuto.",
+                    "eng": "There is fort over there."
+                },
+                {
+                    "kln": "Kagibun Irimet missing.",
+                    "eng": "The fort was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_injoket",
+            "kln": "Injoket",
+            "eng": "Communal punishment for incest",
+            "phon": "Injoket",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_law"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Injoket eng' yuto.",
+                    "eng": "There is communal punishment for incest over there."
+                },
+                {
+                    "kln": "Kagibun Injoket missing.",
+                    "eng": "The communal punishment for incest was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ililwo",
+            "kln": "Ililwo",
+            "eng": "African star-chestnut (Sterculia africana)",
+            "phon": "Ililwo",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Marakwet"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_plants"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ililwo eng' yuto.",
+                    "eng": "There is african star-chestnut over there."
+                },
+                {
+                    "kln": "Kagibun Ililwo missing.",
+                    "eng": "The african star-chestnut was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_imanet",
+            "kln": "Imanet",
+            "eng": "the truth",
+            "phon": "Imanet",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Imanet eng' yuto.",
+                    "eng": "There is truth over there."
+                },
+                {
+                    "kln": "Kagibun Imanet missing.",
+                    "eng": "The truth was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_isiset",
+            "kln": "Isiset",
+            "eng": "silence",
+            "phon": "Isiset",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Isiset eng' yuto.",
+                    "eng": "There is silence over there."
+                },
+                {
+                    "kln": "Kagibun Isiset missing.",
+                    "eng": "The silence was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_igo",
+            "kln": "Igo",
+            "eng": "reply to a greeting (fem.)",
+            "phon": "Igo",
+            "pos": "interjection",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Igo eng' yuto.",
+                    "eng": "There is reply to a greeting over there."
+                },
+                {
+                    "kln": "Kagibun Igo missing.",
+                    "eng": "The reply to a greeting was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_isteke",
+            "kln": "Isteke",
+            "eng": "make way! out of the way!",
+            "phon": "Isteke",
+            "pos": "interjection",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Isteke eng' yuto.",
+                    "eng": "There is make way! out of the way! over there."
+                },
+                {
+                    "kln": "Kagibun Isteke missing.",
+                    "eng": "The make way! out of the way! was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ingwe",
+            "kln": "Ingwe",
+            "eng": "call/address to a man; hey! (you there)",
+            "phon": "Ingwe",
+            "pos": "interjection",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ingwe eng' yuto.",
+                    "eng": "There is call over there."
+                },
+                {
+                    "kln": "Kagibun Ingwe missing.",
+                    "eng": "The call was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_inuan",
+            "kln": "Inuan",
+            "eng": "truly, indeed",
+            "phon": "Inuan",
+            "pos": "adverb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Inuan eng' yuto.",
+                    "eng": "There is truly over there."
+                },
+                {
+                    "kln": "Kagibun Inuan missing.",
+                    "eng": "The truly was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_inendet",
+            "kln": "Inendet",
+            "eng": "he, she, it, him, her",
+            "phon": "Inendet",
+            "pos": "pronoun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Inendet eng' yuto.",
+                    "eng": "There is he over there."
+                },
+                {
+                    "kln": "Kagibun Inendet missing.",
+                    "eng": "The he was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_icheket",
+            "kln": "Icheket",
+            "eng": "they, them",
+            "phon": "Icheket",
+            "pos": "pronoun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Icheket eng' yuto.",
+                    "eng": "There is they over there."
+                },
+                {
+                    "kln": "Kagibun Icheket missing.",
+                    "eng": "The they was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ineke",
+            "kln": "Ineke",
+            "eng": "self, himself; alone, only",
+            "phon": "Ineke",
+            "pos": "pronoun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ineke eng' yuto.",
+                    "eng": "There is self over there."
+                },
+                {
+                    "kln": "Kagibun Ineke missing.",
+                    "eng": "The self was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ingongo",
+            "kln": "Ingongo",
+            "eng": "if",
+            "phon": "Ingongo",
+            "pos": "conjunction",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ingongo eng' yuto.",
+                    "eng": "There is if over there."
+                },
+                {
+                    "kln": "Kagibun Ingongo missing.",
+                    "eng": "The if was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ingokiet",
+            "kln": "Ingokiet",
+            "eng": "Hen",
+            "phon": "Ingokiet",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Ingokaiik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_birds"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ingokiet eng' yuto.",
+                    "eng": "There is hen over there."
+                },
+                {
+                    "kln": "Kagibun Ingokiet missing.",
+                    "eng": "The hen was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ikeny",
+            "kln": "Ikeny",
+            "eng": "To hatch",
+            "phon": "Ikeny",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_birds"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ikeny eng' yuto.",
+                    "eng": "There is hatch over there."
+                },
+                {
+                    "kln": "Kagibun Ikeny missing.",
+                    "eng": "The hatch was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_inerech",
+            "kln": "Inerech",
+            "eng": "To vex; to anger someone",
+            "phon": "Inerech",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_emotions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Inerech eng' yuto.",
+                    "eng": "There is vex over there."
+                },
+                {
+                    "kln": "Kagibun Inerech missing.",
+                    "eng": "The vex was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_iyue",
+            "kln": "Iyue",
+            "eng": "To fear; to dread; to be afraid",
+            "phon": "Iyue",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_emotions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Iyue eng' yuto.",
+                    "eng": "There is fear over there."
+                },
+                {
+                    "kln": "Kagibun Iyue missing.",
+                    "eng": "The fear was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_iyuechi",
+            "kln": "Iyuechi",
+            "eng": "To frighten; to scare",
+            "phon": "Iyuechi",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_emotions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Iyuechi eng' yuto.",
+                    "eng": "There is frighten over there."
+                },
+                {
+                    "kln": "Kagibun Iyuechi missing.",
+                    "eng": "The frighten was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ikaske",
+            "kln": "Ikaske",
+            "eng": "To rejoice; to be glad",
+            "phon": "Ikaske",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_emotions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ikaske eng' yuto.",
+                    "eng": "There is rejoice over there."
+                },
+                {
+                    "kln": "Kagibun Ikaske missing.",
+                    "eng": "The rejoice was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ite",
+            "kln": "Ite",
+            "eng": "To cry out with pain",
+            "phon": "Ite",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_health"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ite eng' yuto.",
+                    "eng": "There is cry out with pain over there."
+                },
+                {
+                    "kln": "Kagibun Ite missing.",
+                    "eng": "The cry out with pain was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_inguinguny",
+            "kln": "Inguinguny",
+            "eng": "To sob",
+            "phon": "Inguinguny",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_emotions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Inguinguny eng' yuto.",
+                    "eng": "There is sob over there."
+                },
+                {
+                    "kln": "Kagibun Inguinguny missing.",
+                    "eng": "The sob was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_iumin",
+            "kln": "Iumin",
+            "eng": "Jealous person; envious person",
+            "phon": "Iumin",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Ioraik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_emotions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Iumin eng' yuto.",
+                    "eng": "There is jealous person over there."
+                },
+                {
+                    "kln": "Kagibun Iumin missing.",
+                    "eng": "The jealous person was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_iim",
+            "kln": "Iim",
+            "eng": "To worry; to be anxious",
+            "phon": "Iim",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_emotions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Iim eng' yuto.",
+                    "eng": "There is worry over there."
+                },
+                {
+                    "kln": "Kagibun Iim missing.",
+                    "eng": "The worry was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_isony",
+            "kln": "Isony",
+            "eng": "To make a scornful noise; to show contempt",
+            "phon": "Isony",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_emotions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Isony eng' yuto.",
+                    "eng": "There is make a scornful noise over there."
+                },
+                {
+                    "kln": "Kagibun Isony missing.",
+                    "eng": "The make a scornful noise was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ipwotchi",
+            "kln": "Ipwotchi",
+            "eng": "To remind",
+            "phon": "Ipwotchi",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_emotions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ipwotchi eng' yuto.",
+                    "eng": "There is remind over there."
+                },
+                {
+                    "kln": "Kagibun Ipwotchi missing.",
+                    "eng": "The remind was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_iroke",
+            "kln": "Iroke",
+            "eng": "To think deeply; to ponder; to reflect",
+            "phon": "Iroke",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_emotions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Iroke eng' yuto.",
+                    "eng": "There is think deeply over there."
+                },
+                {
+                    "kln": "Kagibun Iroke missing.",
+                    "eng": "The think deeply was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_imuchi",
+            "kln": "Imuchi",
+            "eng": "To try; to aim; to endeavour",
+            "phon": "Imuchi",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_emotions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Imuchi eng' yuto.",
+                    "eng": "There is try over there."
+                },
+                {
+                    "kln": "Kagibun Imuchi missing.",
+                    "eng": "The try was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_imelel",
+            "kln": "Imelel",
+            "eng": "To withhold; to refuse to give",
+            "phon": "Imelel",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_emotions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Imelel eng' yuto.",
+                    "eng": "There is withhold over there."
+                },
+                {
+                    "kln": "Kagibun Imelel missing.",
+                    "eng": "The withhold was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_inyolchi",
+            "kln": "Inyolchi",
+            "eng": "To please; to gratify",
+            "phon": "Inyolchi",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_emotions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Inyolchi eng' yuto.",
+                    "eng": "There is please over there."
+                },
+                {
+                    "kln": "Kagibun Inyolchi missing.",
+                    "eng": "The please was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_iruotite",
+            "kln": "Iruotite",
+            "eng": "To dream",
+            "phon": "Iruotite",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_emotions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Iruotite eng' yuto.",
+                    "eng": "There is dream over there."
+                },
+                {
+                    "kln": "Kagibun Iruotite missing.",
+                    "eng": "The dream was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ingoriet",
+            "kln": "Ingoriet",
+            "eng": "goat-skin garment; dressed skin worn as a body-cloak",
+            "phon": "Ingoriet",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_clothing"
+            ],
+            "cult_id": "cult_cattle",
+            "ex": [
+                {
+                    "kln": "Miite Ingoriet eng' yuto.",
+                    "eng": "There is goat-skin garment over there."
+                },
+                {
+                    "kln": "Kagibun Ingoriet missing.",
+                    "eng": "The goat-skin garment was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ingoriet_ap_ko",
+            "kln": "Ingoriet-Ap-Ko",
+            "eng": "dressed skin or cloth garment worn by young girls",
+            "phon": "Ingoriet-Ap-Ko",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_clothing"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ingoriet-Ap-Ko eng' yuto.",
+                    "eng": "There is dressed skin or cloth garment worn by young girls over there."
+                },
+                {
+                    "kln": "Kagibun Ingoriet-Ap-Ko missing.",
+                    "eng": "The dressed skin or cloth garment worn by young girls was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ingopotiot",
+            "kln": "Ingopotiot",
+            "eng": "a kind of bead",
+            "phon": "Ingopotiot",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Ingopotek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_clothing"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ingopotiot eng' yuto.",
+                    "eng": "There is kind of bead over there."
+                },
+                {
+                    "kln": "Kagibun Ingopotiot missing.",
+                    "eng": "The kind of bead was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ingupusiot",
+            "kln": "Ingupusiot",
+            "eng": "a kind of bead",
+            "phon": "Ingupusiot",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Ingupusinik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_clothing"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ingupusiot eng' yuto.",
+                    "eng": "There is kind of bead over there."
+                },
+                {
+                    "kln": "Kagibun Ingupusiot missing.",
+                    "eng": "The kind of bead was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ingipiliot",
+            "kln": "Ingipiliot",
+            "eng": "girls' anklet",
+            "phon": "Ingipiliot",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Ingipiliosiek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_clothing"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ingipiliot eng' yuto.",
+                    "eng": "There is girls' anklet over there."
+                },
+                {
+                    "kln": "Kagibun Ingipiliot missing.",
+                    "eng": "The girls' anklet was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_indinyoliet",
+            "kln": "Indinyoliet",
+            "eng": "armlet (women's)",
+            "phon": "Indinyoliet",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Indinyolaiik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_clothing"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Indinyoliet eng' yuto.",
+                    "eng": "There is armlet over there."
+                },
+                {
+                    "kln": "Kagibun Indinyoliet missing.",
+                    "eng": "The armlet was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_injololiot",
+            "kln": "Injololiot",
+            "eng": "long iron-wire ear-ring (men's)",
+            "phon": "Injololiot",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Injololenik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_clothing"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Injololiot eng' yuto.",
+                    "eng": "There is long iron-wire ear-ring over there."
+                },
+                {
+                    "kln": "Kagibun Injololiot missing.",
+                    "eng": "The long iron-wire ear-ring was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ingirirenet",
+            "kln": "Ingirirenet",
+            "eng": "strip of dressed ox-hide",
+            "phon": "Ingirirenet",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Ingirirenik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_clothing"
+            ],
+            "cult_id": "cult_cattle",
+            "ex": [
+                {
+                    "kln": "Miite Ingirirenet eng' yuto.",
+                    "eng": "There is strip of dressed ox-hide over there."
+                },
+                {
+                    "kln": "Kagibun Ingirirenet missing.",
+                    "eng": "The strip of dressed ox-hide was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_iunge",
+            "kln": "Iunge",
+            "eng": "to bathe (oneself)",
+            "phon": "Iunge",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_clothing"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Iunge eng' yuto.",
+                    "eng": "There is bathe over there."
+                },
+                {
+                    "kln": "Kagibun Iunge missing.",
+                    "eng": "The bathe was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_inyul",
+            "kln": "Inyul",
+            "eng": "to rub on (ointment); to smear on",
+            "phon": "Inyul",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_clothing"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Inyul eng' yuto.",
+                    "eng": "There is rub on over there."
+                },
+                {
+                    "kln": "Kagibun Inyul missing.",
+                    "eng": "The rub on was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ineramu",
+            "kln": "Ineramu",
+            "eng": "to shave",
+            "phon": "Ineramu",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_clothing"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ineramu eng' yuto.",
+                    "eng": "There is shave over there."
+                },
+                {
+                    "kln": "Kagibun Ineramu missing.",
+                    "eng": "The shave was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ilach",
+            "kln": "Ilach",
+            "eng": "to clothe; to dress (someone)",
+            "phon": "Ilach",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_clothing"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ilach eng' yuto.",
+                    "eng": "There is clothe over there."
+                },
+                {
+                    "kln": "Kagibun Ilach missing.",
+                    "eng": "The clothe was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_inguot",
+            "kln": "Inguot",
+            "eng": "Vegetable; edible herb (relish)",
+            "phon": "Inguot",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Inguek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_food"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Inguot eng' yuto.",
+                    "eng": "There is vegetable over there."
+                },
+                {
+                    "kln": "Kagibun Inguot missing.",
+                    "eng": "The vegetable was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ikutu",
+            "kln": "Ikutu",
+            "eng": "To boil",
+            "phon": "Ikutu",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_health"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ikutu eng' yuto.",
+                    "eng": "There is boil over there."
+                },
+                {
+                    "kln": "Kagibun Ikutu missing.",
+                    "eng": "The boil was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_imoi",
+            "kln": "Imoi",
+            "eng": "To knead (dough)",
+            "phon": "Imoi",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_food"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Imoi eng' yuto.",
+                    "eng": "There is knead over there."
+                },
+                {
+                    "kln": "Kagibun Imoi missing.",
+                    "eng": "The knead was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_iiny",
+            "kln": "Iiny",
+            "eng": "To squeeze",
+            "phon": "Iiny",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_food"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Iiny eng' yuto.",
+                    "eng": "There is squeeze over there."
+                },
+                {
+                    "kln": "Kagibun Iiny missing.",
+                    "eng": "The squeeze was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_imerur",
+            "kln": "Imerur",
+            "eng": "To scorch meat",
+            "phon": "Imerur",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_food"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Imerur eng' yuto.",
+                    "eng": "There is scorch meat over there."
+                },
+                {
+                    "kln": "Kagibun Imerur missing.",
+                    "eng": "The scorch meat was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_inam",
+            "kln": "Inam",
+            "eng": "To kindle (a fire)",
+            "phon": "Inam",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_food"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Inam eng' yuto.",
+                    "eng": "There is kindle over there."
+                },
+                {
+                    "kln": "Kagibun Inam missing.",
+                    "eng": "The kindle was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ipony",
+            "kln": "Ipony",
+            "eng": "To husk, to shell grain",
+            "phon": "Ipony",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_food"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ipony eng' yuto.",
+                    "eng": "There is husk over there."
+                },
+                {
+                    "kln": "Kagibun Ipony missing.",
+                    "eng": "The husk was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_isap",
+            "kln": "Isap",
+            "eng": "to cure, to heal",
+            "phon": "Isap",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_health"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Isap eng' yuto.",
+                    "eng": "There is cure over there."
+                },
+                {
+                    "kln": "Kagibun Isap missing.",
+                    "eng": "The cure was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_iutut",
+            "kln": "Iutut",
+            "eng": "to itch",
+            "phon": "Iutut",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_health"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Iutut eng' yuto.",
+                    "eng": "There is itch over there."
+                },
+                {
+                    "kln": "Kagibun Iutut missing.",
+                    "eng": "The itch was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ingosenik",
+            "kln": "Ingosenik",
+            "eng": "rash",
+            "phon": "Ingosenik",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_health"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ingosenik eng' yuto.",
+                    "eng": "There is rash over there."
+                },
+                {
+                    "kln": "Kagibun Ingosenik missing.",
+                    "eng": "The rash was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_iririot_ap_kutit",
+            "kln": "Iririot-ap-kutit",
+            "eng": "lip",
+            "phon": "Iririot-ap-kutit",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_health"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Iririot-ap-kutit eng' yuto.",
+                    "eng": "There is lip over there."
+                },
+                {
+                    "kln": "Kagibun Iririot-ap-kutit missing.",
+                    "eng": "The lip was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_isieny",
+            "kln": "Isieny",
+            "eng": "to pant",
+            "phon": "Isieny",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_health"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Isieny eng' yuto.",
+                    "eng": "There is pant over there."
+                },
+                {
+                    "kln": "Kagibun Isieny missing.",
+                    "eng": "The pant was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ipwan",
+            "kln": "Ipwan",
+            "eng": "to swell",
+            "phon": "Ipwan",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_health"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ipwan eng' yuto.",
+                    "eng": "There is swell over there."
+                },
+                {
+                    "kln": "Kagibun Ipwan missing.",
+                    "eng": "The swell was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_iyuek",
+            "kln": "Iyuek",
+            "eng": "madness, insanity",
+            "phon": "Iyuek",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_health"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Iyuek eng' yuto.",
+                    "eng": "There is madness over there."
+                },
+                {
+                    "kln": "Kagibun Iyuek missing.",
+                    "eng": "The madness was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_imamet",
+            "kln": "Imamet",
+            "eng": "Maternal uncle (mother's brother)",
+            "phon": "Imamet",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_insects",
+                "topic_family"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Imamet eng' yuto.",
+                    "eng": "There is maternal uncle over there."
+                },
+                {
+                    "kln": "Kagibun Imamet missing.",
+                    "eng": "The maternal uncle was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_iyoo",
+            "kln": "Iyoo",
+            "eng": "Mother-in-law (respectful address by daughter-in-law)",
+            "phon": "Iyoo",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_insects",
+                "topic_family"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Iyoo eng' yuto.",
+                    "eng": "There is mother-in-law over there."
+                },
+                {
+                    "kln": "Kagibun Iyoo missing.",
+                    "eng": "The mother-in-law was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_itun",
+            "kln": "Itun",
+            "eng": "To marry",
+            "phon": "Itun",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_family"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Itun eng' yuto.",
+                    "eng": "There is marry over there."
+                },
+                {
+                    "kln": "Kagibun Itun missing.",
+                    "eng": "The marry was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_iyuoget",
+            "kln": "Iyuoget",
+            "eng": "A woman who has borne a child",
+            "phon": "Iyuoget",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Iyuogik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_family"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Iyuoget eng' yuto.",
+                    "eng": "There is woman who has borne a child over there."
+                },
+                {
+                    "kln": "Kagibun Iyuoget missing.",
+                    "eng": "The woman who has borne a child was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ingekut",
+            "kln": "Ingekut",
+            "eng": "bank of a river",
+            "phon": "Ingekut",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Ingekutoi",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_water"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ingekut eng' yuto.",
+                    "eng": "There is bank of a river over there."
+                },
+                {
+                    "kln": "Kagibun Ingekut missing.",
+                    "eng": "The bank of a river was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ingoiny",
+            "kln": "Ingoiny",
+            "eng": "below, down, at the bottom",
+            "phon": "Ingoiny",
+            "pos": "adverb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_geography"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ingoiny eng' yuto.",
+                    "eng": "There is below over there."
+                },
+                {
+                    "kln": "Kagibun Ingoiny missing.",
+                    "eng": "The below was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ingoinyut",
+            "kln": "Ingoinyut",
+            "eng": "the bottom, lower part",
+            "phon": "Ingoinyut",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Ingoinyusiek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_geography"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ingoinyut eng' yuto.",
+                    "eng": "There is bottom over there."
+                },
+                {
+                    "kln": "Kagibun Ingoinyut missing.",
+                    "eng": "The bottom was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_inguny",
+            "kln": "Inguny",
+            "eng": "under, underneath, beneath",
+            "phon": "Inguny",
+            "pos": "preposition",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_geography"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Inguny eng' yuto.",
+                    "eng": "There is under over there."
+                },
+                {
+                    "kln": "Kagibun Inguny missing.",
+                    "eng": "The under was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_iwas",
+            "kln": "Iwas",
+            "eng": "place on which grass has been burnt",
+            "phon": "Iwas",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_insects"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Iwas eng' yuto.",
+                    "eng": "There is place on which grass has been burnt over there."
+                },
+                {
+                    "kln": "Kagibun Iwas missing.",
+                    "eng": "The place on which grass has been burnt was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_injor",
+            "kln": "Injor",
+            "eng": "part of house occupied by sheep and goats",
+            "phon": "Injor",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Injorus",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_geography"
+            ],
+            "cult_id": "cult_cattle",
+            "ex": [
+                {
+                    "kln": "Miite Injor eng' yuto.",
+                    "eng": "There is part of house occupied by sheep and goats over there."
+                },
+                {
+                    "kln": "Kagibun Injor missing.",
+                    "eng": "The part of house occupied by sheep and goats was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_indaret",
+            "kln": "Indaret",
+            "eng": "Python",
+            "phon": "Indaret",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Indarok",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_animals"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Indaret eng' yuto.",
+                    "eng": "There is python over there."
+                },
+                {
+                    "kln": "Kagibun Indaret missing.",
+                    "eng": "The python was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_iseriat",
+            "kln": "Iseriat",
+            "eng": "Louse",
+            "phon": "Iseriat",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Iserek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_insects"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Iseriat eng' yuto.",
+                    "eng": "There is louse over there."
+                },
+                {
+                    "kln": "Kagibun Iseriat missing.",
+                    "eng": "The louse was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_injiriot",
+            "kln": "Injiriot",
+            "eng": "Fish",
+            "phon": "Injiriot",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Injirenik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_insects"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Injiriot eng' yuto.",
+                    "eng": "There is fish over there."
+                },
+                {
+                    "kln": "Kagibun Injiriot missing.",
+                    "eng": "The fish was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_irumet",
+            "kln": "Irumet",
+            "eng": "handle (haft) of a spear or club",
+            "phon": "Irumet",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Irumaiik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_household"
+            ],
+            "cult_id": "cult_warrior",
+            "ex": [
+                {
+                    "kln": "Miite Irumet eng' yuto.",
+                    "eng": "There is handle over there."
+                },
+                {
+                    "kln": "Kagibun Irumet missing.",
+                    "eng": "The handle was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ikondit",
+            "kln": "Ikondit",
+            "eng": "greater-kudu horn used as a war-trumpet",
+            "phon": "Ikondit",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Ikondisiek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_conflict"
+            ],
+            "cult_id": "cult_warrior",
+            "ex": [
+                {
+                    "kln": "Miite Ikondit eng' yuto.",
+                    "eng": "There is greater-kudu horn used as a war-trumpet over there."
+                },
+                {
+                    "kln": "Kagibun Ikondit missing.",
+                    "eng": "The greater-kudu horn used as a war-trumpet was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_indurerut",
+            "kln": "Indurerut",
+            "eng": "a type of horn/wind instrument",
+            "phon": "Indurerut",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Indurerusiek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_weather"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Indurerut eng' yuto.",
+                    "eng": "There is type of horn over there."
+                },
+                {
+                    "kln": "Kagibun Indurerut missing.",
+                    "eng": "The type of horn was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ikonget",
+            "kln": "Ikonget",
+            "eng": "very small basket",
+            "phon": "Ikonget",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Ikongenik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_household"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ikonget eng' yuto.",
+                    "eng": "There is very small basket over there."
+                },
+                {
+                    "kln": "Kagibun Ikonget missing.",
+                    "eng": "The very small basket was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ilalany",
+            "kln": "Ilalany",
+            "eng": "heat, hotness",
+            "phon": "Ilalany",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_weather"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ilalany eng' yuto.",
+                    "eng": "There is heat over there."
+                },
+                {
+                    "kln": "Kagibun Ilalany missing.",
+                    "eng": "The heat was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_iletnemie",
+            "kln": "Iletnemie",
+            "eng": "the good thunder-god (lit. 'good thunder')",
+            "phon": "Iletnemie",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_religion",
+                "topic_weather"
+            ],
+            "cult_id": "cult_prayer",
+            "ex": [
+                {
+                    "kln": "Miite Iletnemie eng' yuto.",
+                    "eng": "There is good thunder-god over there."
+                },
+                {
+                    "kln": "Kagibun Iletnemie missing.",
+                    "eng": "The good thunder-god was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_iletneya",
+            "kln": "Iletneya",
+            "eng": "the bad/dangerous thunder-god (lit. 'bad thunder')",
+            "phon": "Iletneya",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_religion",
+                "topic_weather"
+            ],
+            "cult_id": "cult_prayer",
+            "ex": [
+                {
+                    "kln": "Miite Iletneya eng' yuto.",
+                    "eng": "There is bad over there."
+                },
+                {
+                    "kln": "Kagibun Iletneya missing.",
+                    "eng": "The bad was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_imenet",
+            "kln": "Imenet",
+            "eng": "evening",
+            "phon": "Imenet",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_weather"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Imenet eng' yuto.",
+                    "eng": "There is evening over there."
+                },
+                {
+                    "kln": "Kagibun Imenet missing.",
+                    "eng": "The evening was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_iwotet",
+            "kln": "Iwotet",
+            "eng": "the rainy/wet season (March-August)",
+            "phon": "Iwotet",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_weather"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Iwotet eng' yuto.",
+                    "eng": "There is rainy over there."
+                },
+                {
+                    "kln": "Kagibun Iwotet missing.",
+                    "eng": "The rainy was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ipinda",
+            "kln": "Ipinda",
+            "eng": "age-set period, generation (about 7-8 years)",
+            "phon": "Ipinda",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Ipinuagik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_weather"
+            ],
+            "cult_id": "cult_initiation",
+            "ex": [
+                {
+                    "kln": "Miite Ipinda eng' yuto.",
+                    "eng": "There is age-set period over there."
+                },
+                {
+                    "kln": "Kagibun Ipinda missing.",
+                    "eng": "The age-set period was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_iwatkut",
+            "kln": "Iwatkut",
+            "eng": "second lunar month, ~March (lit. 'rain in showers')",
+            "phon": "Iwatkut",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_weather"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Iwatkut eng' yuto.",
+                    "eng": "There is second lunar month over there."
+                },
+                {
+                    "kln": "Kagibun Iwatkut missing.",
+                    "eng": "The second lunar month was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_iech",
+            "kln": "Iech",
+            "eng": "to rise (of the sun)",
+            "phon": "Iech",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_astronomy"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Iech eng' yuto.",
+                    "eng": "There is rise over there."
+                },
+                {
+                    "kln": "Kagibun Iech missing.",
+                    "eng": "The rise was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ipu",
+            "kln": "Ipu",
+            "eng": "To fetch, to carry hither (bring)",
+            "phon": "Ipu",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_jobs"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ipu eng' yuto.",
+                    "eng": "There is fetch over there."
+                },
+                {
+                    "kln": "Kagibun Ipu missing.",
+                    "eng": "The fetch was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ipchi",
+            "kln": "Ipchi",
+            "eng": "To carry for (someone)",
+            "phon": "Ipchi",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_jobs"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ipchi eng' yuto.",
+                    "eng": "There is carry for over there."
+                },
+                {
+                    "kln": "Kagibun Ipchi missing.",
+                    "eng": "The carry for was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ituiye",
+            "kln": "Ituiye",
+            "eng": "To collect together, to gather",
+            "phon": "Ituiye",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_jobs"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ituiye eng' yuto.",
+                    "eng": "There is collect together over there."
+                },
+                {
+                    "kln": "Kagibun Ituiye missing.",
+                    "eng": "The collect together was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_isionu",
+            "kln": "Isionu",
+            "eng": "To collect together goats, preparatory to driving them home",
+            "phon": "Isionu",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_jobs"
+            ],
+            "cult_id": "cult_cattle",
+            "ex": [
+                {
+                    "kln": "Miite Isionu eng' yuto.",
+                    "eng": "There is collect together goats over there."
+                },
+                {
+                    "kln": "Kagibun Isionu missing.",
+                    "eng": "The collect together goats was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ilga",
+            "kln": "Ilga",
+            "eng": "To grind",
+            "phon": "Ilga",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_jobs"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ilga eng' yuto.",
+                    "eng": "There is grind over there."
+                },
+                {
+                    "kln": "Kagibun Ilga missing.",
+                    "eng": "The grind was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_inur",
+            "kln": "Inur",
+            "eng": "To wash by soaking, to soak",
+            "phon": "Inur",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_jobs"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Inur eng' yuto.",
+                    "eng": "There is wash by soaking over there."
+                },
+                {
+                    "kln": "Kagibun Inur missing.",
+                    "eng": "The wash by soaking was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_iochi",
+            "kln": "Iochi",
+            "eng": "To cook for (someone)",
+            "phon": "Iochi",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_jobs"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Iochi eng' yuto.",
+                    "eng": "There is cook for over there."
+                },
+                {
+                    "kln": "Kagibun Iochi missing.",
+                    "eng": "The cook for was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_itupan",
+            "kln": "Itupan",
+            "eng": "To cook without salt",
+            "phon": "Itupan",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_jobs"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Itupan eng' yuto.",
+                    "eng": "There is cook without salt over there."
+                },
+                {
+                    "kln": "Kagibun Itupan missing.",
+                    "eng": "The cook without salt was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_imungji",
+            "kln": "Imungji",
+            "eng": "To help, to assist",
+            "phon": "Imungji",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_jobs"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Imungji eng' yuto.",
+                    "eng": "There is help over there."
+                },
+                {
+                    "kln": "Kagibun Imungji missing.",
+                    "eng": "The help was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_iake",
+            "kln": "Iake",
+            "eng": "To herd cattle, to feed (livestock)",
+            "phon": "Iake",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_jobs"
+            ],
+            "cult_id": "cult_cattle",
+            "ex": [
+                {
+                    "kln": "Miite Iake eng' yuto.",
+                    "eng": "There is herd cattle over there."
+                },
+                {
+                    "kln": "Kagibun Iake missing.",
+                    "eng": "The herd cattle was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_inake",
+            "kln": "Inake",
+            "eng": "To water cattle",
+            "phon": "Inake",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_jobs"
+            ],
+            "cult_id": "cult_cattle",
+            "ex": [
+                {
+                    "kln": "Miite Inake eng' yuto.",
+                    "eng": "There is water cattle over there."
+                },
+                {
+                    "kln": "Kagibun Inake missing.",
+                    "eng": "The water cattle was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_injirio",
+            "kln": "Injirio",
+            "eng": "Fisherman",
+            "phon": "Injirio",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Injirenik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_jobs"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Injirio eng' yuto.",
+                    "eng": "There is fisherman over there."
+                },
+                {
+                    "kln": "Kagibun Injirio missing.",
+                    "eng": "The fisherman was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_iporchi",
+            "kln": "Iporchi",
+            "eng": "To guide, to show the way",
+            "phon": "Iporchi",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_jobs"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Iporchi eng' yuto.",
+                    "eng": "There is guide over there."
+                },
+                {
+                    "kln": "Kagibun Iporchi missing.",
+                    "eng": "The guide was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ikun",
+            "kln": "Ikun",
+            "eng": "To guard, to keep",
+            "phon": "Ikun",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_jobs"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ikun eng' yuto.",
+                    "eng": "There is guard over there."
+                },
+                {
+                    "kln": "Kagibun Ikun missing.",
+                    "eng": "The guard was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_iruog",
+            "kln": "Iruog",
+            "eng": "Advice, counsel",
+            "phon": "Iruog",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Iruogutik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_jobs"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Iruog eng' yuto.",
+                    "eng": "There is advice over there."
+                },
+                {
+                    "kln": "Kagibun Iruog missing.",
+                    "eng": "The advice was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_iruogchi",
+            "kln": "Iruogchi",
+            "eng": "To advise, to counsel",
+            "phon": "Iruogchi",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_jobs"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Iruogchi eng' yuto.",
+                    "eng": "There is advise over there."
+                },
+                {
+                    "kln": "Kagibun Iruogchi missing.",
+                    "eng": "The advise was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_itite",
+            "kln": "Itite",
+            "eng": "To arrive thither",
+            "phon": "Itite",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_jobs"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Itite eng' yuto.",
+                    "eng": "There is arrive thither over there."
+                },
+                {
+                    "kln": "Kagibun Itite missing.",
+                    "eng": "The arrive thither was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_iit",
+            "kln": "Iit",
+            "eng": "To make to arrive, to bring in",
+            "phon": "Iit",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_jobs"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Iit eng' yuto.",
+                    "eng": "There is make to arrive over there."
+                },
+                {
+                    "kln": "Kagibun Iit missing.",
+                    "eng": "The make to arrive was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_inguruch",
+            "kln": "Inguruch",
+            "eng": "To bend down",
+            "phon": "Inguruch",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_jobs"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Inguruch eng' yuto.",
+                    "eng": "There is bend down over there."
+                },
+                {
+                    "kln": "Kagibun Inguruch missing.",
+                    "eng": "The bend down was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ingirte",
+            "kln": "Ingirte",
+            "eng": "To climb and descend again, to go up and down",
+            "phon": "Ingirte",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_jobs"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ingirte eng' yuto.",
+                    "eng": "There is climb and descend again over there."
+                },
+                {
+                    "kln": "Kagibun Ingirte missing.",
+                    "eng": "The climb and descend again was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_itoch",
+            "kln": "Itoch",
+            "eng": "To go up higher, to climb higher",
+            "phon": "Itoch",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_jobs"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Itoch eng' yuto.",
+                    "eng": "There is go up higher over there."
+                },
+                {
+                    "kln": "Kagibun Itoch missing.",
+                    "eng": "The go up higher was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_iiget",
+            "kln": "Iiget",
+            "eng": "To come apart",
+            "phon": "Iiget",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_jobs"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Iiget eng' yuto.",
+                    "eng": "There is come apart over there."
+                },
+                {
+                    "kln": "Kagibun Iiget missing.",
+                    "eng": "The come apart was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_inaku",
+            "kln": "Inaku",
+            "eng": "To come near",
+            "phon": "Inaku",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_jobs"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Inaku eng' yuto.",
+                    "eng": "There is come near over there."
+                },
+                {
+                    "kln": "Kagibun Inaku missing.",
+                    "eng": "The come near was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ireu",
+            "kln": "Ireu",
+            "eng": "To come with someone",
+            "phon": "Ireu",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_jobs"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ireu eng' yuto.",
+                    "eng": "There is come with someone over there."
+                },
+                {
+                    "kln": "Kagibun Ireu missing.",
+                    "eng": "The come with someone was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ikeschike",
+            "kln": "Ikeschike",
+            "eng": "To enter without leaving a trace behind",
+            "phon": "Ikeschike",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_jobs"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ikeschike eng' yuto.",
+                    "eng": "There is enter without leaving a trace behind over there."
+                },
+                {
+                    "kln": "Kagibun Ikeschike missing.",
+                    "eng": "The enter without leaving a trace behind was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_iputite",
+            "kln": "Iputite",
+            "eng": "To fall down with something",
+            "phon": "Iputite",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_jobs"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Iputite eng' yuto.",
+                    "eng": "There is fall down with something over there."
+                },
+                {
+                    "kln": "Kagibun Iputite missing.",
+                    "eng": "The fall down with something was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_iputyi",
+            "kln": "Iputyi",
+            "eng": "To fall into or on to",
+            "phon": "Iputyi",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_jobs"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Iputyi eng' yuto.",
+                    "eng": "There is fall into or on to over there."
+                },
+                {
+                    "kln": "Kagibun Iputyi missing.",
+                    "eng": "The fall into or on to was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ilapat",
+            "kln": "Ilapat",
+            "eng": "To make to run away",
+            "phon": "Ilapat",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_jobs"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ilapat eng' yuto.",
+                    "eng": "There is make to run away over there."
+                },
+                {
+                    "kln": "Kagibun Ilapat missing.",
+                    "eng": "The make to run away was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ingwalate",
+            "kln": "Ingwalate",
+            "eng": "To go lame thither, to walk lame thither",
+            "phon": "Ingwalate",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_jobs"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ingwalate eng' yuto.",
+                    "eng": "There is go lame thither over there."
+                },
+                {
+                    "kln": "Kagibun Ingwalate missing.",
+                    "eng": "The go lame thither was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ingwalanu",
+            "kln": "Ingwalanu",
+            "eng": "To walk lame hither",
+            "phon": "Ingwalanu",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_jobs"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ingwalanu eng' yuto.",
+                    "eng": "There is walk lame hither over there."
+                },
+                {
+                    "kln": "Kagibun Ingwalanu missing.",
+                    "eng": "The walk lame hither was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ingwal",
+            "kln": "Ingwal",
+            "eng": "To be lame, to walk lame, to limp",
+            "phon": "Ingwal",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_jobs"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ingwal eng' yuto.",
+                    "eng": "There is be lame over there."
+                },
+                {
+                    "kln": "Kagibun Ingwal missing.",
+                    "eng": "The be lame was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_inakte",
+            "kln": "Inakte",
+            "eng": "To go near",
+            "phon": "Inakte",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_jobs"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Inakte eng' yuto.",
+                    "eng": "There is go near over there."
+                },
+                {
+                    "kln": "Kagibun Inakte missing.",
+                    "eng": "The go near was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_iarorchi",
+            "kln": "Iarorchi",
+            "eng": "To lead, to show",
+            "phon": "Iarorchi",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_jobs"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Iarorchi eng' yuto.",
+                    "eng": "There is lead over there."
+                },
+                {
+                    "kln": "Kagibun Iarorchi missing.",
+                    "eng": "The lead was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_itur",
+            "kln": "Itur",
+            "eng": "To lean against, to make to stand against",
+            "phon": "Itur",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_jobs"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Itur eng' yuto.",
+                    "eng": "There is lean against over there."
+                },
+                {
+                    "kln": "Kagibun Itur missing.",
+                    "eng": "The lean against was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_imrok",
+            "kln": "Imrok",
+            "eng": "To lie across",
+            "phon": "Imrok",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_jobs"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Imrok eng' yuto.",
+                    "eng": "There is lie across over there."
+                },
+                {
+                    "kln": "Kagibun Imrok missing.",
+                    "eng": "The lie across was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ichutke",
+            "kln": "Ichutke",
+            "eng": "To pass along, over",
+            "phon": "Ichutke",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_jobs"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ichutke eng' yuto.",
+                    "eng": "There is pass along over there."
+                },
+                {
+                    "kln": "Kagibun Ichutke missing.",
+                    "eng": "The pass along was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_irabar",
+            "kln": "Irabar",
+            "eng": "A plantation, a field",
+            "phon": "Irabar",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Imbarenik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_jobs"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Irabar eng' yuto.",
+                    "eng": "There is plantation over there."
+                },
+                {
+                    "kln": "Kagibun Irabar missing.",
+                    "eng": "The plantation was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_imbar",
+            "kln": "Imbar",
+            "eng": "A field, cultivated land",
+            "phon": "Imbar",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Imbarenik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_jobs"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Imbar eng' yuto.",
+                    "eng": "There is field over there."
+                },
+                {
+                    "kln": "Kagibun Imbar missing.",
+                    "eng": "The field was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_imuny",
+            "kln": "Imuny",
+            "eng": "To rest",
+            "phon": "Imuny",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_jobs"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Imuny eng' yuto.",
+                    "eng": "There is rest over there."
+                },
+                {
+                    "kln": "Kagibun Imuny missing.",
+                    "eng": "The rest was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_imunyji",
+            "kln": "Imunyji",
+            "eng": "To rest (something), to give rest to",
+            "phon": "Imunyji",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_jobs"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Imunyji eng' yuto.",
+                    "eng": "There is rest over there."
+                },
+                {
+                    "kln": "Kagibun Imunyji missing.",
+                    "eng": "The rest was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_iwech",
+            "kln": "Iwech",
+            "eng": "To return (something), to turn over",
+            "phon": "Iwech",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_jobs"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Iwech eng' yuto.",
+                    "eng": "There is return over there."
+                },
+                {
+                    "kln": "Kagibun Iwech missing.",
+                    "eng": "The return was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_itonon",
+            "kln": "Itonon",
+            "eng": "To make to stand, to set up",
+            "phon": "Itonon",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_jobs"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Itonon eng' yuto.",
+                    "eng": "There is make to stand over there."
+                },
+                {
+                    "kln": "Kagibun Itonon missing.",
+                    "eng": "The make to stand was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ichewit",
+            "kln": "Ichewit",
+            "eng": "To slip off",
+            "phon": "Ichewit",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_jobs"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ichewit eng' yuto.",
+                    "eng": "There is slip off over there."
+                },
+                {
+                    "kln": "Kagibun Ichewit missing.",
+                    "eng": "The slip off was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_inguruke",
+            "kln": "Inguruke",
+            "eng": "To stoop down, to bend down",
+            "phon": "Inguruke",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_jobs"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Inguruke eng' yuto.",
+                    "eng": "There is stoop down over there."
+                },
+                {
+                    "kln": "Kagibun Inguruke missing.",
+                    "eng": "The stoop down was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ingette",
+            "kln": "Ingette",
+            "eng": "To turn out (e.g. of a house)",
+            "phon": "Ingette",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_jobs"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ingette eng' yuto.",
+                    "eng": "There is turn out over there."
+                },
+                {
+                    "kln": "Kagibun Ingette missing.",
+                    "eng": "The turn out was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_iluch",
+            "kln": "Iluch",
+            "eng": "To turn inside out",
+            "phon": "Iluch",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_jobs"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Iluch eng' yuto.",
+                    "eng": "There is turn inside out over there."
+                },
+                {
+                    "kln": "Kagibun Iluch missing.",
+                    "eng": "The turn inside out was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_itoke",
+            "kln": "Itoke",
+            "eng": "To turn up",
+            "phon": "Itoke",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_jobs"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Itoke eng' yuto.",
+                    "eng": "There is turn up over there."
+                },
+                {
+                    "kln": "Kagibun Itoke missing.",
+                    "eng": "The turn up was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ikongo",
+            "kln": "Ikongo",
+            "eng": "A very small basket",
+            "phon": "Ikongo",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Ikongenik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_household"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ikongo eng' yuto.",
+                    "eng": "There is very small basket over there."
+                },
+                {
+                    "kln": "Kagibun Ikongo missing.",
+                    "eng": "The very small basket was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ilechi",
+            "kln": "Ilechi",
+            "eng": "To tell thus, to say to",
+            "phon": "Ilechi",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_jobs"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ilechi eng' yuto.",
+                    "eng": "There is tell thus over there."
+                },
+                {
+                    "kln": "Kagibun Ilechi missing.",
+                    "eng": "The tell thus was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_impolet",
+            "kln": "Impolet",
+            "eng": "Bushbuck (dark bushbuck)",
+            "phon": "Impolet",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Kipsigis, Nandi"
+            ],
+            "plural": "Impolek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_animals"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Impolet eng' yuto.",
+                    "eng": "There is bushbuck over there."
+                },
+                {
+                    "kln": "Kagibun Impolet missing.",
+                    "eng": "The bushbuck was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_iwoket",
+            "kln": "Iwoket",
+            "eng": "Female (of cattle); cow",
+            "phon": "Iwoket",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Kipsigis, Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_animals"
+            ],
+            "cult_id": "cult_cattle",
+            "ex": [
+                {
+                    "kln": "Miite Iwoket eng' yuto.",
+                    "eng": "There is female over there."
+                },
+                {
+                    "kln": "Kagibun Iwoket missing.",
+                    "eng": "The female was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_iringot",
+            "kln": "Iringot",
+            "eng": "cow paid as blood-compensation by a murderer",
+            "phon": "Iringot",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_animals"
+            ],
+            "cult_id": "cult_cattle",
+            "ex": [
+                {
+                    "kln": "Miite Iringot eng' yuto.",
+                    "eng": "There is cow paid as blood-compensation by a murderer over there."
+                },
+                {
+                    "kln": "Kagibun Iringot missing.",
+                    "eng": "The cow paid as blood-compensation by a murderer was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_iut",
+            "kln": "Iut",
+            "eng": "to low (of cows calling their calves)",
+            "phon": "Iut",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_animals"
+            ],
+            "cult_id": "cult_cattle",
+            "ex": [
+                {
+                    "kln": "Miite Iut eng' yuto.",
+                    "eng": "There is low over there."
+                },
+                {
+                    "kln": "Kagibun Iut missing.",
+                    "eng": "The low was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_isochot",
+            "kln": "Isochot",
+            "eng": "A nightshade (Solanum sp.)",
+            "phon": "Isochot",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Isochek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_plants"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Isochot eng' yuto.",
+                    "eng": "There is nightshade over there."
+                },
+                {
+                    "kln": "Kagibun Isochot missing.",
+                    "eng": "The nightshade was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_indakariot",
+            "kln": "Indakariot",
+            "eng": "Wild acanthus (Acanthus arboreus)",
+            "phon": "Indakariot",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Indakarek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_plants"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Indakariot eng' yuto.",
+                    "eng": "There is wild acanthus over there."
+                },
+                {
+                    "kln": "Kagibun Indakariot missing.",
+                    "eng": "The wild acanthus was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ililwet",
+            "kln": "Ililwet",
+            "eng": "African star-chestnut (Sterculia africana)",
+            "phon": "Ililwet",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Marakwet"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_astronomy"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ililwet eng' yuto.",
+                    "eng": "There is african star-chestnut over there."
+                },
+                {
+                    "kln": "Kagibun Ililwet missing.",
+                    "eng": "The african star-chestnut was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_iraut",
+            "kln": "Iraut",
+            "eng": "to sough, to make a rushing sound (of the wind); to blow (of wind)",
+            "phon": "Iraut",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_weather",
+                "topic_description"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Iraut eng' yuto.",
+                    "eng": "There is sough over there."
+                },
+                {
+                    "kln": "Kagibun Iraut missing.",
+                    "eng": "The sough was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ikonggony",
+            "kln": "Ikonggony",
+            "eng": "to knock, to tap",
+            "phon": "Ikonggony",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_description"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ikonggony eng' yuto.",
+                    "eng": "There is knock over there."
+                },
+                {
+                    "kln": "Kagibun Ikonggony missing.",
+                    "eng": "The knock was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_iket",
+            "kln": "Iket",
+            "eng": "to hiccough, to have hiccoughs",
+            "phon": "Iket",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_description"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Iket eng' yuto.",
+                    "eng": "There is hiccough over there."
+                },
+                {
+                    "kln": "Kagibun Iket missing.",
+                    "eng": "The hiccough was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ilat",
+            "kln": "Ilat",
+            "eng": "thunder",
+            "phon": "Ilat",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Ilotik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_weather"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ilat eng' yuto.",
+                    "eng": "There is thunder over there."
+                },
+                {
+                    "kln": "Kagibun Ilat missing.",
+                    "eng": "The thunder was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_iloch",
+            "kln": "Iloch",
+            "eng": "to burn up, to consume by fire",
+            "phon": "Iloch",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_description"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Iloch eng' yuto.",
+                    "eng": "There is burn up over there."
+                },
+                {
+                    "kln": "Kagibun Iloch missing.",
+                    "eng": "The burn up was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_iyetwek",
+            "kln": "Iyetwek",
+            "eng": "smokes, plumes of smoke",
+            "phon": "Iyetwek",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Iyetwek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_description"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Iyetwek eng' yuto.",
+                    "eng": "There is smokes over there."
+                },
+                {
+                    "kln": "Kagibun Iyetwek missing.",
+                    "eng": "The smokes was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ilalanyit",
+            "kln": "Ilalanyit",
+            "eng": "warmth, heat",
+            "phon": "Ilalanyit",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_conflict"
+            ],
+            "cult_id": "cult_warrior",
+            "ex": [
+                {
+                    "kln": "Miite Ilalanyit eng' yuto.",
+                    "eng": "There is warmth over there."
+                },
+                {
+                    "kln": "Kagibun Ilalanyit missing.",
+                    "eng": "The warmth was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_iur",
+            "kln": "Iur",
+            "eng": "to cool (persons), to make a person cool",
+            "phon": "Iur",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_description"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Iur eng' yuto.",
+                    "eng": "There is cool over there."
+                },
+                {
+                    "kln": "Kagibun Iur missing.",
+                    "eng": "The cool was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_itangus",
+            "kln": "Itangus",
+            "eng": "to soften, to make soft",
+            "phon": "Itangus",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_description"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Itangus eng' yuto.",
+                    "eng": "There is soften over there."
+                },
+                {
+                    "kln": "Kagibun Itangus missing.",
+                    "eng": "The soften was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_iweit",
+            "kln": "Iweit",
+            "eng": "to harden, to make hard",
+            "phon": "Iweit",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_description"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Iweit eng' yuto.",
+                    "eng": "There is harden over there."
+                },
+                {
+                    "kln": "Kagibun Iweit missing.",
+                    "eng": "The harden was greatly needed."
                 }
             ]
         }

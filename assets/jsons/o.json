@@ -1,7 +1,7 @@
 {
     "module_id": "core_dictionary_v1",
-    "version": 2.0,
-    "total_words": 109,
+    "version": 2.5,
+    "total_words": 155,
     "entries": [
         {
             "id": "dict_o",
@@ -46,7 +46,7 @@
             "phon": "O-ba",
             "pos": "verb",
             "lvl": 1,
-            "root_id": "dict_wo",
+            "root_id": null,
             "dialects": [
                 "Nandi",
                 "Kipsigis"
@@ -312,7 +312,7 @@
             "phon": "O-gei",
             "pos": "verb",
             "lvl": 1,
-            "root_id": "dict_ke",
+            "root_id": null,
             "dialects": [
                 "Nandi",
                 "Kipsigis"
@@ -951,7 +951,7 @@
             "phon": "O-nge",
             "pos": "verb",
             "lvl": 1,
-            "root_id": "dict_ng",
+            "root_id": null,
             "dialects": [
                 "Nandi",
                 "Kipsigis"
@@ -1071,8 +1071,10 @@
             ],
             "plural": null,
             "syn_ids": [
+                "dict_buryoongt",
+                "dict_ofis",
                 "dict_ogei",
-                "dict_ofis"
+                "dict_woon"
             ],
             "ant_ids": [],
             "topic_ids": [
@@ -1787,7 +1789,7 @@
             "phon": "O-bat",
             "pos": "verb",
             "lvl": 1,
-            "root_id": "dict_ba",
+            "root_id": null,
             "dialects": [
                 "Nandi",
                 "Kipsigis"
@@ -1898,7 +1900,7 @@
             "phon": "O-gur",
             "pos": "verb",
             "lvl": 1,
-            "root_id": "dict_kur",
+            "root_id": null,
             "dialects": [
                 "Nandi",
                 "Kipsigis"
@@ -2161,7 +2163,7 @@
             "phon": "O-kei",
             "pos": "verb",
             "lvl": 1,
-            "root_id": "dict_ke",
+            "root_id": null,
             "dialects": [
                 "Nandi",
                 "Kipsigis"
@@ -2761,7 +2763,7 @@
             "phon": "O-luch",
             "pos": "verb",
             "lvl": 1,
-            "root_id": "dict_unch",
+            "root_id": null,
             "dialects": [
                 "Nandi",
                 "Kipsigis"
@@ -3023,7 +3025,7 @@
             "phon": "O-mut",
             "pos": "verb",
             "lvl": 1,
-            "root_id": "dict_mut",
+            "root_id": null,
             "dialects": [
                 "Nandi",
                 "Kipsigis"
@@ -3775,41 +3777,6 @@
             ]
         },
         {
-            "id": "dict_osraartews",
-            "kln": "O\u014ds. Raarte. W\u014d\u014ds",
-            "eng": "A term meaning abort",
-            "phon": "O\u014ds. Raarte. W\u014d\u014ds",
-            "pos": "noun",
-            "lvl": 1,
-            "root_id": null,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_och",
-                "dict_onde"
-            ],
-            "ant_ids": [],
-            "topic_ids": [],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Machei O\u014ds nguno.",
-                    "eng": "He wants abort now."
-                },
-                {
-                    "kln": "Miite O\u014ds eng' yuto.",
-                    "eng": "There is abort over there."
-                },
-                {
-                    "kln": "Kagibun O\u014ds missing.",
-                    "eng": "The abort was greatly needed."
-                }
-            ]
-        },
-        {
             "id": "dict_ochey",
             "kln": "Ochey",
             "eng": "A term meaning amazing",
@@ -3824,7 +3791,7 @@
             "plural": null,
             "syn_ids": [
                 "dict_och",
-                "dict_osraartews"
+                "dict_os_1"
             ],
             "ant_ids": [],
             "topic_ids": [],
@@ -3880,41 +3847,6 @@
             ]
         },
         {
-            "id": "dict_otwaakintettaaretiintet",
-            "kln": "Otwaakintet. Taaretiintet",
-            "eng": "A term for assistant",
-            "phon": "Otwaakintet. Taaretiintet",
-            "pos": "noun",
-            "lvl": 1,
-            "root_id": null,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_ochey",
-                "dict_och"
-            ],
-            "ant_ids": [],
-            "topic_ids": [],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Kigeero Otwaakintet amut.",
-                    "eng": "We saw assistant yesterday."
-                },
-                {
-                    "kln": "Miite Otwaakintet eng' yuto.",
-                    "eng": "There is assistant over there."
-                },
-                {
-                    "kln": "Machei Otwaakintet nguno.",
-                    "eng": "He wants assistant now."
-                }
-            ]
-        },
-        {
             "id": "dict_oo",
             "kln": "Oo",
             "eng": "Big (also known as large)",
@@ -3961,7 +3893,7 @@
             "plural": null,
             "syn_ids": [
                 "dict_ochey",
-                "dict_otwaakintettaaretiintet"
+                "dict_otwaakintet"
             ],
             "ant_ids": [],
             "topic_ids": [],
@@ -4017,41 +3949,6 @@
             ]
         },
         {
-            "id": "dict_oonwoonburyoongt",
-            "kln": "Oon. Woon. Buryoong't\u0113",
-            "eng": "Refers to chase away",
-            "phon": "Oon. Woon. Buryoong't\u0113",
-            "pos": "noun",
-            "lvl": 1,
-            "root_id": null,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_ogei",
-                "dict_ong"
-            ],
-            "ant_ids": [],
-            "topic_ids": [],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Tos igoochech Oon.",
-                    "eng": "Please give us the chase away."
-                },
-                {
-                    "kln": "Miite Oon eng' yuto.",
-                    "eng": "There is chase away over there."
-                },
-                {
-                    "kln": "Machei Oon nguno.",
-                    "eng": "He wants chase away now."
-                }
-            ]
-        },
-        {
             "id": "dict_ooreet",
             "kln": "Ooreet",
             "eng": "Describes clan",
@@ -4080,6 +3977,1439 @@
                 {
                     "kln": "Machei Ooreet nguno.",
                     "eng": "He wants clan now."
+                }
+            ]
+        },
+        {
+            "id": "dict_os_1",
+            "kln": "Oōs",
+            "eng": "A term meaning abort",
+            "phon": "Oōs",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_raarte",
+                "dict_ws"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Machei Oōs nguno.",
+                    "eng": "He wants abort now."
+                },
+                {
+                    "kln": "Miite Oōs eng' yuto.",
+                    "eng": "There is abort over there."
+                },
+                {
+                    "kln": "Kagibun Oōs missing.",
+                    "eng": "The abort was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_otwaakintet",
+            "kln": "Otwaakintet",
+            "eng": "A term for assistant",
+            "phon": "Otwaakintet",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_taaretiintet"
+            ],
+            "ant_ids": [],
+            "topic_ids": [],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigeero Otwaakintet amut.",
+                    "eng": "We saw assistant yesterday."
+                },
+                {
+                    "kln": "Miite Otwaakintet eng' yuto.",
+                    "eng": "There is assistant over there."
+                },
+                {
+                    "kln": "Machei Otwaakintet nguno.",
+                    "eng": "He wants assistant now."
+                }
+            ]
+        },
+        {
+            "id": "dict_otepwet",
+            "kln": "Otepwet",
+            "eng": "Valley",
+            "phon": "Otepwet",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Otepwosiek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_geography"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Otepwet eng' yuto.",
+                    "eng": "There is valley over there."
+                },
+                {
+                    "kln": "Kagibun Otepwet missing.",
+                    "eng": "The valley was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_oriat",
+            "kln": "Oriat",
+            "eng": "Ash / ashes",
+            "phon": "Oriat",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Orek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_fire"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Oriat eng' yuto.",
+                    "eng": "There is ash over there."
+                },
+                {
+                    "kln": "Kagibun Oriat missing.",
+                    "eng": "The ash was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_orolwo",
+            "kln": "Orolwo",
+            "eng": "Marula tree",
+            "phon": "Orolwo",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Marakwet"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_plants"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Orolwo eng' yuto.",
+                    "eng": "There is marula tree over there."
+                },
+                {
+                    "kln": "Kagibun Orolwo missing.",
+                    "eng": "The marula tree was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_olaitoriot",
+            "kln": "Olaitoriot",
+            "eng": "Chief / war-leader",
+            "phon": "Olaitoriot",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_community"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Olaitoriot eng' yuto.",
+                    "eng": "There is chief over there."
+                },
+                {
+                    "kln": "Kagibun Olaitoriot missing.",
+                    "eng": "The chief was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_olindet",
+            "kln": "Olindet",
+            "eng": "Ancestral spirit",
+            "phon": "Olindet",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": "Oiik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_religion"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Olindet eng' yuto.",
+                    "eng": "There is ancestral spirit over there."
+                },
+                {
+                    "kln": "Kagibun Olindet missing.",
+                    "eng": "The ancestral spirit was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_oeng_2",
+            "kln": "Oeng",
+            "eng": "Two",
+            "phon": "Oeng",
+            "pos": "number",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_math"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Oeng eng' yuto.",
+                    "eng": "There is two over there."
+                },
+                {
+                    "kln": "Kagibun Oeng missing.",
+                    "eng": "The two was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_osit",
+            "kln": "Osit",
+            "eng": "Old cow",
+            "phon": "Osit",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Osuek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_animals"
+            ],
+            "cult_id": "cult_cattle",
+            "ex": [
+                {
+                    "kln": "Miite Osit eng' yuto.",
+                    "eng": "There is old cow over there."
+                },
+                {
+                    "kln": "Kagibun Osit missing.",
+                    "eng": "The old cow was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_oiin",
+            "kln": "Oiin",
+            "eng": "Ghost, ancestral spirit",
+            "phon": "Oiin",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Oiik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_death"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Oiin eng' yuto.",
+                    "eng": "There is ghost over there."
+                },
+                {
+                    "kln": "Kagibun Oiin missing.",
+                    "eng": "The ghost was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_oyik",
+            "kln": "Oyik",
+            "eng": "Spirits of the dead",
+            "phon": "Oyik",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_death"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Oyik eng' yuto.",
+                    "eng": "There is spirits of the dead over there."
+                },
+                {
+                    "kln": "Kagibun Oyik missing.",
+                    "eng": "The spirits of the dead was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_orkoiyo",
+            "kln": "Orkoiyo",
+            "eng": "Chief medicine-man, prophet, diviner",
+            "phon": "Orkoiyo",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Orkoiik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_folklore",
+                "topic_leadership"
+            ],
+            "cult_id": "cult_prophecy",
+            "ex": [
+                {
+                    "kln": "Miite Orkoiyo eng' yuto.",
+                    "eng": "There is chief medicine-man over there."
+                },
+                {
+                    "kln": "Kagibun Orkoiyo missing.",
+                    "eng": "The chief medicine-man was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_okwet",
+            "kln": "Okwet",
+            "eng": "To wrestle",
+            "phon": "Okwet",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_competition"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Okwet eng' yuto.",
+                    "eng": "There is wrestle over there."
+                },
+                {
+                    "kln": "Kagibun Okwet missing.",
+                    "eng": "The wrestle was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_olisiet",
+            "kln": "Olisiet",
+            "eng": "Trade, merchandise, commerce",
+            "phon": "Olisiet",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_commerce"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Olisiet eng' yuto.",
+                    "eng": "There is trade over there."
+                },
+                {
+                    "kln": "Kagibun Olisiet missing.",
+                    "eng": "The trade was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_otuaget",
+            "kln": "Otuaget",
+            "eng": "Slave, captive",
+            "phon": "Otuaget",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Otuagik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_conflict"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Otuaget eng' yuto.",
+                    "eng": "There is slave over there."
+                },
+                {
+                    "kln": "Kagibun Otuaget missing.",
+                    "eng": "The slave was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_otonwet",
+            "kln": "Otonwet",
+            "eng": "Broad-leaved croton (Croton megalocarpus)",
+            "phon": "Otonwet",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Marakwet"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_plants"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Otonwet eng' yuto.",
+                    "eng": "There is broad-leaved croton over there."
+                },
+                {
+                    "kln": "Kagibun Otonwet missing.",
+                    "eng": "The broad-leaved croton was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ochon",
+            "kln": "Ochon",
+            "eng": "Rubber vine, saba (Saba comorensis)",
+            "phon": "Ochon",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Marakwet"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_plants"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ochon eng' yuto.",
+                    "eng": "There is rubber vine over there."
+                },
+                {
+                    "kln": "Kagibun Ochon missing.",
+                    "eng": "The rubber vine was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_olekopochet",
+            "kln": "Olekopochet",
+            "eng": "beginning",
+            "phon": "Olekopochet",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Olekopochet eng' yuto.",
+                    "eng": "There is beginning over there."
+                },
+                {
+                    "kln": "Kagibun Olekopochet missing.",
+                    "eng": "The beginning was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_oe",
+            "kln": "Oe",
+            "eng": "(reply given by a woman when called)",
+            "phon": "Oe",
+            "pos": "interjection",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Oe eng' yuto.",
+                    "eng": "There is it over there."
+                },
+                {
+                    "kln": "Kagibun Oe missing.",
+                    "eng": "The it was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_olekinye",
+            "kln": "Olekinye",
+            "eng": "formerly, long ago, anciently",
+            "phon": "Olekinye",
+            "pos": "adverb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Olekinye eng' yuto.",
+                    "eng": "There is formerly over there."
+                },
+                {
+                    "kln": "Kagibun Olekinye missing.",
+                    "eng": "The formerly was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ompori",
+            "kln": "Ompori",
+            "eng": "below, down",
+            "phon": "Ompori",
+            "pos": "adverb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ompori eng' yuto.",
+                    "eng": "There is below over there."
+                },
+                {
+                    "kln": "Kagibun Ompori missing.",
+                    "eng": "The below was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_oriit",
+            "kln": "Oriit",
+            "eng": "inside, within",
+            "phon": "Oriit",
+            "pos": "adverb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Oriit eng' yuto.",
+                    "eng": "There is inside over there."
+                },
+                {
+                    "kln": "Kagibun Oriit missing.",
+                    "eng": "The inside was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_olto_tukul",
+            "kln": "Olto tukul",
+            "eng": "everywhere",
+            "phon": "Olto tukul",
+            "pos": "adverb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Olto tukul eng' yuto.",
+                    "eng": "There is everywhere over there."
+                },
+                {
+                    "kln": "Kagibun Olto tukul missing.",
+                    "eng": "The everywhere was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_oli_ake",
+            "kln": "Oli ake",
+            "eng": "somewhere, somewhere else",
+            "phon": "Oli ake",
+            "pos": "adverb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Oli ake eng' yuto.",
+                    "eng": "There is somewhere over there."
+                },
+                {
+                    "kln": "Kagibun Oli ake missing.",
+                    "eng": "The somewhere was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_orokchat",
+            "kln": "Orokchat",
+            "eng": "Eagle",
+            "phon": "Orokchat",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Orokik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_birds"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Orokchat eng' yuto.",
+                    "eng": "There is eagle over there."
+                },
+                {
+                    "kln": "Kagibun Orokchat missing.",
+                    "eng": "The eagle was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_olgitongit",
+            "kln": "Olgitongit",
+            "eng": "small box worn over the shoulder for carrying spare ostrich feathers",
+            "phon": "Olgitongit",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_clothing"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Olgitongit eng' yuto.",
+                    "eng": "There is small box worn over the shoulder for carrying spare ostrich feathers over there."
+                },
+                {
+                    "kln": "Kagibun Olgitongit missing.",
+                    "eng": "The small box worn over the shoulder for carrying spare ostrich feathers was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_osek",
+            "kln": "Osek",
+            "eng": "Charcoal from smouldering branches used to preserve/flavour milk",
+            "phon": "Osek",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_food"
+            ],
+            "cult_id": "cult_mursik",
+            "ex": [
+                {
+                    "kln": "Miite Osek eng' yuto.",
+                    "eng": "There is charcoal from smouldering branches used to preserve over there."
+                },
+                {
+                    "kln": "Kagibun Osek missing.",
+                    "eng": "The charcoal from smouldering branches used to preserve was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_oret_ap_patai",
+            "kln": "Oret-ap-patai",
+            "eng": "backbone, spine (of humans)",
+            "phon": "Oret-ap-patai",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_health"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Oret-ap-patai eng' yuto.",
+                    "eng": "There is backbone over there."
+                },
+                {
+                    "kln": "Kagibun Oret-ap-patai missing.",
+                    "eng": "The backbone was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_oindo",
+            "kln": "Oindo",
+            "eng": "old age",
+            "phon": "Oindo",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_health"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Oindo eng' yuto.",
+                    "eng": "There is old age over there."
+                },
+                {
+                    "kln": "Kagibun Oindo missing.",
+                    "eng": "The old age was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_osotiot",
+            "kln": "Osotiot",
+            "eng": "Married woman; first/senior wife",
+            "phon": "Osotiot",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": "Osotik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_family"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Osotiot eng' yuto.",
+                    "eng": "There is married woman over there."
+                },
+                {
+                    "kln": "Kagibun Osotiot missing.",
+                    "eng": "The married woman was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_oiliot",
+            "kln": "Oiliot",
+            "eng": "A woman who rarely bears children",
+            "phon": "Oiliot",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Oilik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_family"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Oiliot eng' yuto.",
+                    "eng": "There is woman who rarely bears children over there."
+                },
+                {
+                    "kln": "Kagibun Oiliot missing.",
+                    "eng": "The woman who rarely bears children was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ornyon",
+            "kln": "Ornyon",
+            "eng": "A distantly related clan-member",
+            "phon": "Ornyon",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_family"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ornyon eng' yuto.",
+                    "eng": "There is distantly related clan-member over there."
+                },
+                {
+                    "kln": "Kagibun Ornyon missing.",
+                    "eng": "The distantly related clan-member was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_otepwa",
+            "kln": "Otepwa",
+            "eng": "valley",
+            "phon": "Otepwa",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Otepwos",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_geography"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Otepwa eng' yuto.",
+                    "eng": "There is valley over there."
+                },
+                {
+                    "kln": "Kagibun Otepwa missing.",
+                    "eng": "The valley was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ongata",
+            "kln": "Ongata",
+            "eng": "plain",
+            "phon": "Ongata",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_geography"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ongata eng' yuto.",
+                    "eng": "There is plain over there."
+                },
+                {
+                    "kln": "Kagibun Ongata missing.",
+                    "eng": "The plain was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ol",
+            "kln": "Ol",
+            "eng": "place",
+            "phon": "Ol",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Oltos",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_geography"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ol eng' yuto.",
+                    "eng": "There is place over there."
+                },
+                {
+                    "kln": "Kagibun Ol missing.",
+                    "eng": "The place was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ola_tukul",
+            "kln": "Ola-tukul",
+            "eng": "wherever, everywhere",
+            "phon": "Ola-tukul",
+            "pos": "adverb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_geography"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ola-tukul eng' yuto.",
+                    "eng": "There is wherever over there."
+                },
+                {
+                    "kln": "Kagibun Ola-tukul missing.",
+                    "eng": "The wherever was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ormarichet",
+            "kln": "Ormarichet",
+            "eng": "halo round the sun or moon",
+            "phon": "Ormarichet",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_astronomy"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ormarichet eng' yuto.",
+                    "eng": "There is halo round the sun or moon over there."
+                },
+                {
+                    "kln": "Kagibun Ormarichet missing.",
+                    "eng": "The halo round the sun or moon was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_oldo",
+            "kln": "Oldo",
+            "eng": "season",
+            "phon": "Oldo",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Oltosiek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_weather"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Oldo eng' yuto.",
+                    "eng": "There is season over there."
+                },
+                {
+                    "kln": "Kagibun Oldo missing.",
+                    "eng": "The season was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ot",
+            "kln": "Ot",
+            "eng": "To work for",
+            "phon": "Ot",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_jobs"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Ot eng' yuto.",
+                    "eng": "There is work for over there."
+                },
+                {
+                    "kln": "Kagibun Ot missing.",
+                    "eng": "The work for was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_otuag",
+            "kln": "Otuag",
+            "eng": "Slave, servant, porter",
+            "phon": "Otuag",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Otuagik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_jobs"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Otuag eng' yuto.",
+                    "eng": "There is slave over there."
+                },
+                {
+                    "kln": "Kagibun Otuag missing.",
+                    "eng": "The slave was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_olaitorio",
+            "kln": "Olaitorio",
+            "eng": "Chief, captain",
+            "phon": "Olaitorio",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Olaitorinik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_jobs"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Olaitorio eng' yuto.",
+                    "eng": "There is chief over there."
+                },
+                {
+                    "kln": "Kagibun Olaitorio missing.",
+                    "eng": "The chief was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_olisio",
+            "kln": "Olisio",
+            "eng": "Trade, merchandise",
+            "phon": "Olisio",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_jobs"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Olisio eng' yuto.",
+                    "eng": "There is trade over there."
+                },
+                {
+                    "kln": "Kagibun Olisio missing.",
+                    "eng": "The trade was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_oiiye",
+            "kln": "Oiiye",
+            "eng": "To cross (a river), to ferry over",
+            "phon": "Oiiye",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_water"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Oiiye eng' yuto.",
+                    "eng": "There is cross over there."
+                },
+                {
+                    "kln": "Kagibun Oiiye missing.",
+                    "eng": "The cross was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_onyoruke",
+            "kln": "Onyoruke",
+            "eng": "To meet (together, of two parties)",
+            "phon": "Onyoruke",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_jobs"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Onyoruke eng' yuto.",
+                    "eng": "There is meet over there."
+                },
+                {
+                    "kln": "Kagibun Onyoruke missing.",
+                    "eng": "The meet was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_olbas",
+            "kln": "Olbas",
+            "eng": "tall ox",
+            "phon": "Olbas",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_animals"
+            ],
+            "cult_id": "cult_cattle",
+            "ex": [
+                {
+                    "kln": "Miite Olbas eng' yuto.",
+                    "eng": "There is tall ox over there."
+                },
+                {
+                    "kln": "Kagibun Olbas missing.",
+                    "eng": "The tall ox was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_oroiyot",
+            "kln": "Oroiyot",
+            "eng": "A goosefoot (Chenopodium sp.)",
+            "phon": "Oroiyot",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Oroiek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Oroiyot eng' yuto.",
+                    "eng": "There is goosefoot over there."
+                },
+                {
+                    "kln": "Kagibun Oroiyot missing.",
+                    "eng": "The goosefoot was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_orolwet",
+            "kln": "Orolwet",
+            "eng": "Marula tree (Sclerocarya birrea)",
+            "phon": "Orolwet",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Marakwet"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_plants"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Orolwet eng' yuto.",
+                    "eng": "There is marula tree over there."
+                },
+                {
+                    "kln": "Kagibun Orolwet missing.",
+                    "eng": "The marula tree was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_oria",
+            "kln": "Oria",
+            "eng": "ash, ashes",
+            "phon": "Oria",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Orek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_description"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Oria eng' yuto.",
+                    "eng": "There is ash over there."
+                },
+                {
+                    "kln": "Kagibun Oria missing.",
+                    "eng": "The ash was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_omo",
+            "kln": "Omo",
+            "eng": "dark brown (colour)",
+            "phon": "Omo",
+            "pos": "adjective",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Omoneu",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_description"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite Omo eng' yuto.",
+                    "eng": "There is dark brown over there."
+                },
+                {
+                    "kln": "Kagibun Omo missing.",
+                    "eng": "The dark brown was greatly needed."
                 }
             ]
         }
