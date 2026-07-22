@@ -1,7 +1,7 @@
 {
     "module_id": "core_dictionary_v1",
-    "version": 3.6,
-    "total_words": 2245,
+    "version": 3.7,
+    "total_words": 2296,
     "entries": [
         {
             "id": "dict_kaa",
@@ -65770,6 +65770,1306 @@
                 {
                     "kln": "Kipkobwini ab ng'om lokta simnit.",
                     "eng": "Dry season grazing reserve for cattle."
+                }
+            ]
+        },
+        {
+            "id": "dict_kiprunak",
+            "kln": "Kiprunak",
+            "eng": "warrior death, death in battle",
+            "phon": "kip-ru-nak",
+            "pos": "noun",
+            "lvl": 3,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_death",
+                "topic_conflict"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kiprunak ab olmasiek",
+                    "eng": "warrior death"
+                }
+            ]
+        },
+        {
+            "id": "dict_kipkisiyun",
+            "kln": "Kipkisiyun",
+            "eng": "widow's mourning attire",
+            "phon": "kip-ki-si-yun",
+            "pos": "noun",
+            "lvl": 3,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_death",
+                "topic_clothing"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kipkisiyun ab kipkondiit",
+                    "eng": "widow's mourning garment"
+                }
+            ]
+        },
+        {
+            "id": "dict_kipkoyein",
+            "kln": "Kipkoyein",
+            "eng": "to keen, to wail in mourning",
+            "phon": "kip-ko-yin",
+            "pos": "verb",
+            "lvl": 2,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_death",
+                "topic_actions"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kipkoyein kimaitet",
+                    "eng": "to keen for the deceased"
+                }
+            ]
+        },
+        {
+            "id": "dict_kipkoyapken",
+            "kln": "Kipkoyapken",
+            "eng": "keening cry, funeral wail sound",
+            "phon": "kip-ko-yap-ken",
+            "pos": "noun",
+            "lvl": 3,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_death"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kipkoyapken ising ab simsek",
+                    "eng": "keening sound at the funeral ceremony"
+                }
+            ]
+        },
+        {
+            "id": "dict_kipbendet",
+            "kln": "Kipbendet",
+            "eng": "burial ground, sacred burial place",
+            "phon": "kip-ben-det",
+            "pos": "noun",
+            "lvl": 2,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_death",
+                "topic_geography"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kipbendet ab gaa",
+                    "eng": "burial ground of the homestead"
+                }
+            ]
+        },
+        {
+            "id": "dict_kimuyat",
+            "kln": "Kimuyat",
+            "eng": "ancestral spirit, spirit of deceased elder",
+            "phon": "ki-mu-yat",
+            "pos": "noun",
+            "lvl": 2,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_death",
+                "topic_religion"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kimuyat ab poyot",
+                    "eng": "ancestral spirit of the father"
+                }
+            ]
+        },
+        {
+            "id": "dict_kipkoruptek",
+            "kln": "Kipkoruptek",
+            "eng": "purification ceremony, cleansing ritual after death",
+            "phon": "kip-ko-rup-tek",
+            "pos": "noun",
+            "lvl": 3,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_death",
+                "topic_ritual"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kipkoruptek ab kimaitet",
+                    "eng": "purification ritual after the deceased"
+                }
+            ]
+        },
+        {
+            "id": "dict_kipsekunet",
+            "kln": "Kipsekunet",
+            "eng": "post-mourning blessing, blessing to return to normal life",
+            "phon": "kip-se-ku-net",
+            "pos": "noun",
+            "lvl": 3,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_death",
+                "topic_ritual"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kipsekunet ag boiyot",
+                    "eng": "blessing by elders after mourning"
+                }
+            ]
+        },
+        {
+            "id": "dict_kongtogech",
+            "kln": "Kongtogech",
+            "eng": "eyebrow",
+            "phon": "kong-to-gech",
+            "pos": "noun",
+            "lvl": 1,
+            "dialects": [
+                "Nandi",
+                "Kipsigis",
+                "Keiyo"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_body"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kongtogech ab kong",
+                    "eng": "eyebrow above the eye"
+                }
+            ]
+        },
+        {
+            "id": "dict_konglemek",
+            "kln": "Konglemek",
+            "eng": "eyelash",
+            "phon": "kong-le-mek",
+            "pos": "noun",
+            "lvl": 1,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_body"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Konglemek oosiet",
+                    "eng": "eyelashes"
+                }
+            ]
+        },
+        {
+            "id": "dict_kongtogwonik",
+            "kln": "Kongtogwonik",
+            "eng": "eyelid",
+            "phon": "kong-tog-wo-nik",
+            "pos": "noun",
+            "lvl": 2,
+            "dialects": [
+                "Nandi",
+                "Keiyo"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_body"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kongtogwonik ab kong",
+                    "eng": "covering of the eye"
+                }
+            ]
+        },
+        {
+            "id": "dict_kutitak",
+            "kln": "Kutitak",
+            "eng": "philtrum (groove between nose and mouth)",
+            "phon": "ku-ti-tak",
+            "pos": "noun",
+            "lvl": 3,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_body"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kutitak ab kutit",
+                    "eng": "groove of the mouth"
+                }
+            ]
+        },
+        {
+            "id": "dict_koroktak",
+            "kln": "Koroktak",
+            "eng": "calf muscle (lower leg muscle)",
+            "phon": "ko-rok-tak",
+            "pos": "noun",
+            "lvl": 2,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_body"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Koroktak ab keldo",
+                    "eng": "muscle of the shin"
+                }
+            ]
+        },
+        {
+            "id": "dict_kimnyek",
+            "kln": "Kimnyek",
+            "eng": "knuckle (joint of finger)",
+            "phon": "kim-nye-k",
+            "pos": "noun",
+            "lvl": 2,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_body"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kimnyek ab kinyik",
+                    "eng": "knuckle of the finger"
+                }
+            ]
+        },
+        {
+            "id": "dict_kipkericheket",
+            "kln": "Kipkericheket",
+            "eng": "herbal poultice, herbal healing mixture",
+            "phon": "kip-ke-ri-che-ket",
+            "pos": "noun",
+            "lvl": 2,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_health",
+                "topic_plants"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kipkericheket ag ek",
+                    "eng": "medicinal herbs in paste form"
+                }
+            ]
+        },
+        {
+            "id": "dict_kipchewunyet",
+            "kln": "Kipchewunyet",
+            "eng": "blood-letting, cupping therapy",
+            "phon": "kip-che-wu-nyet",
+            "pos": "noun",
+            "lvl": 3,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_health"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kipchewunyet ab kerichek",
+                    "eng": "blood-letting as medicine"
+                }
+            ]
+        },
+        {
+            "id": "dict_kipretisyek",
+            "kln": "Kipretisyek",
+            "eng": "wound care, treating a wound",
+            "phon": "kip-re-ti-syek",
+            "pos": "verb",
+            "lvl": 3,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_health",
+                "topic_actions"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kipretisyek kimaitet",
+                    "eng": "to treat or dress the wound"
+                }
+            ]
+        },
+        {
+            "id": "dict_kipchemistun",
+            "kln": "Kipchemistun",
+            "eng": "childbirth complication, difficult birth",
+            "phon": "kip-che-mis-tun",
+            "pos": "noun",
+            "lvl": 3,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_health",
+                "topic_family"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kipchemistun ab maek",
+                    "eng": "difficult childbirth"
+                }
+            ]
+        },
+        {
+            "id": "dict_kipkemerin",
+            "kln": "Kipkemerin",
+            "eng": "bone fracture, broken bone",
+            "phon": "kip-ke-me-rin",
+            "pos": "noun",
+            "lvl": 2,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_health",
+                "topic_body"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kipkemerin ab kowet",
+                    "eng": "fracture of the bone"
+                }
+            ]
+        },
+        {
+            "id": "dict_kipkemerinik",
+            "kln": "Kipkemerinik",
+            "eng": "bone-setting, treatment of fractures",
+            "phon": "kip-ke-me-ri-nik",
+            "pos": "verb",
+            "lvl": 3,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_health",
+                "topic_actions"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kipkemerinik ab kerichek",
+                    "eng": "to set a broken bone in traditional medicine"
+                }
+            ]
+        },
+        {
+            "id": "dict_kerot",
+            "kln": "Kerot",
+            "eng": "Rough, scratchy (like bark)",
+            "phon": "Ke-rot",
+            "pos": "adjective",
+            "lvl": 2,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_description"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kerot ab barkunet.",
+                    "eng": "Rough like tree bark."
+                }
+            ]
+        },
+        {
+            "id": "dict_kimotwet",
+            "kln": "Kimotwet",
+            "eng": "Smooth, sleek (like polished skin)",
+            "phon": "Ki-mot-wet",
+            "pos": "adjective",
+            "lvl": 2,
+            "dialects": [
+                "Kipsigis",
+                "Nandi"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_description",
+                "topic_body"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kimotwet ab leraan.",
+                    "eng": "Smooth like a child's skin."
+                }
+            ]
+        },
+        {
+            "id": "dict_kipurutet",
+            "kln": "Kipurutet",
+            "eng": "Grainy, coarse (texture)",
+            "phon": "Ki-pu-ru-tet",
+            "pos": "adjective",
+            "lvl": 2,
+            "dialects": [
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_description",
+                "topic_geography"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kipurutet ab chumet.",
+                    "eng": "Grainy like sand."
+                }
+            ]
+        },
+        {
+            "id": "dict_kipbuisyeet",
+            "kln": "Kipbuisyeet",
+            "eng": "Cracked, split",
+            "phon": "Kip-bui-syeet",
+            "pos": "adjective",
+            "lvl": 2,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_description"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kipbuisyeet ab taam.",
+                    "eng": "Cracked like dry earth."
+                }
+            ]
+        },
+        {
+            "id": "dict_kipteswet",
+            "kln": "Kipteswet",
+            "eng": "Swollen",
+            "phon": "Kip-tes-wet",
+            "pos": "adjective",
+            "lvl": 2,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_description",
+                "topic_health"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kipteswet ab kwei.",
+                    "eng": "Swollen like a bee sting."
+                }
+            ]
+        },
+        {
+            "id": "dict_kipmuseet",
+            "kln": "Kipmuseet",
+            "eng": "Withered, dried up",
+            "phon": "Kip-mu-seet",
+            "pos": "adjective",
+            "lvl": 2,
+            "dialects": [
+                "Kipsigis",
+                "Nandi"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_description",
+                "topic_plants"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kipmuseet ab muuch.",
+                    "eng": "Withered like a dying plant."
+                }
+            ]
+        },
+        {
+            "id": "dict_kipbulwet",
+            "kln": "Kipbulwet",
+            "eng": "Rotten, decayed",
+            "phon": "Kip-bul-wet",
+            "pos": "adjective",
+            "lvl": 2,
+            "dialects": [
+                "Nandi",
+                "Keiyo"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_description",
+                "topic_food"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kipbulwet ab tapek.",
+                    "eng": "Rotten like decaying fruit."
+                }
+            ]
+        },
+        {
+            "id": "dict_kipobosiet",
+            "kln": "Kipobosiet",
+            "eng": "Lukewarm, tepid",
+            "phon": "Ki-po-bo-siet",
+            "pos": "adjective",
+            "lvl": 2,
+            "dialects": [
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_description",
+                "topic_weather"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kipobosiet ab aleet.",
+                    "eng": "Lukewarm like bathwater."
+                }
+            ]
+        },
+        {
+            "id": "dict_kipkyoutet",
+            "kln": "Kipkyoutet",
+            "eng": "Scalding hot, burning",
+            "phon": "Kip-kyou-tet",
+            "pos": "adjective",
+            "lvl": 2,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_description",
+                "topic_weather"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kipkyoutet ab mut.",
+                    "eng": "Scalding hot like fire."
+                }
+            ]
+        },
+        {
+            "id": "dict_kipshemwet",
+            "kln": "Kipshemwet",
+            "eng": "Reliable, trustworthy",
+            "phon": "Kip-shem-wet",
+            "pos": "adjective",
+            "lvl": 2,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_description",
+                "topic_emotions"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kipshemwet ab muet.",
+                    "eng": "A trustworthy person."
+                }
+            ]
+        },
+        {
+            "id": "dict_kipkilibwet",
+            "kln": "Kipkilibwet",
+            "eng": "Cunning, crafty, clever in a sly way",
+            "phon": "Kip-ki-lib-wet",
+            "pos": "adjective",
+            "lvl": 2,
+            "dialects": [
+                "Kipsigis",
+                "Nandi"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_description",
+                "topic_emotions"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kipkilibwet ab muet.",
+                    "eng": "A cunning person."
+                }
+            ]
+        },
+        {
+            "id": "dict_kipsoiyoet",
+            "kln": "Kipsoiyoet",
+            "eng": "Patient, long-suffering",
+            "phon": "Kip-soi-yo-et",
+            "pos": "adjective",
+            "lvl": 2,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_description",
+                "topic_emotions"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kipsoiyoet kenik ma imaan.",
+                    "eng": "Patient through difficult times."
+                }
+            ]
+        },
+        {
+            "id": "dict_kipkoset",
+            "kln": "Kipkoset",
+            "eng": "Just, righteous",
+            "phon": "Kip-ko-set",
+            "pos": "adjective",
+            "lvl": 2,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_description",
+                "topic_law"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kipkoset ab muet.",
+                    "eng": "A just person."
+                }
+            ]
+        },
+        {
+            "id": "dict_kipkomeiwet",
+            "kln": "Kipkomeiwet",
+            "eng": "Innocent, guiltless",
+            "phon": "Kip-ko-mei-wet",
+            "pos": "adjective",
+            "lvl": 2,
+            "dialects": [
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_description",
+                "topic_law"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kipkomeiwet ab leraan.",
+                    "eng": "An innocent child."
+                }
+            ]
+        },
+        {
+            "id": "dict_kipkobyet",
+            "kln": "Kipkobyet",
+            "eng": "Ripe (fruits), ready to harvest",
+            "phon": "Kip-kob-yet",
+            "pos": "adjective",
+            "lvl": 1,
+            "dialects": [
+                "General",
+                "Nandi"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_agriculture",
+                "topic_food"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kipkobyet ab tapek.",
+                    "eng": "Ripe fruit."
+                }
+            ]
+        },
+        {
+            "id": "dict_kiproiyeet",
+            "kln": "Kiproiyeet",
+            "eng": "Overripe, spoiled",
+            "phon": "Kip-roi-yeet",
+            "pos": "adjective",
+            "lvl": 2,
+            "dialects": [
+                "Kipsigis",
+                "Nandi"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_agriculture",
+                "topic_food"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kiproiyeet ab tapek.",
+                    "eng": "Overripe and spoiled fruit."
+                }
+            ]
+        },
+        {
+            "id": "dict_kipnyunyuet",
+            "kln": "Kipnyunyuet",
+            "eng": "Unripe, green (not ready)",
+            "phon": "Kip-nyu-nyu-et",
+            "pos": "adjective",
+            "lvl": 1,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_agriculture",
+                "topic_food"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kipnyunyuet ab tapek.",
+                    "eng": "Unripe green fruit."
+                }
+            ]
+        },
+        {
+            "id": "dict_kyutet",
+            "kln": "Kyutet",
+            "eng": "To tie a cow's legs during milking",
+            "phon": "Kyu-tet",
+            "pos": "verb",
+            "lvl": 2,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_animals",
+                "topic_actions",
+                "topic_household"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Akyutet Ng'om kanet.",
+                    "eng": "I tied the cow's legs."
+                }
+            ]
+        },
+        {
+            "id": "dict_kipchek",
+            "kln": "Kipchek",
+            "eng": "To treat a sick animal with herbs (traditional veterinary)",
+            "phon": "Kip-chek",
+            "pos": "verb",
+            "lvl": 2,
+            "dialects": [
+                "Kipsigis",
+                "Nandi"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_animals",
+                "topic_health",
+                "topic_plants"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Akipchek soko.",
+                    "eng": "I treated the animal with herbs."
+                }
+            ]
+        },
+        {
+            "id": "dict_korotinyet",
+            "kln": "Korotinyet",
+            "eng": "To pay bride price (specific ceremonial term)",
+            "phon": "Ko-ro-tin-yet",
+            "pos": "verb",
+            "lvl": 2,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_kinship",
+                "topic_culture",
+                "topic_ritual"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Akorotinyet kir ab chiakek.",
+                    "eng": "I paid bride price for my wife."
+                }
+            ]
+        },
+        {
+            "id": "dict_kipkamek",
+            "kln": "Kipkamek",
+            "eng": "To propose marriage, to ask for a woman's hand",
+            "phon": "Kip-ka-mek",
+            "pos": "verb",
+            "lvl": 2,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_kinship",
+                "topic_family",
+                "topic_ritual"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Akipkamek chiakek.",
+                    "eng": "I proposed to a woman."
+                }
+            ]
+        },
+        {
+            "id": "dict_kipkochek",
+            "kln": "Kipkochek",
+            "eng": "To swear an oath, to make a solemn vow",
+            "phon": "Kip-ko-chek",
+            "pos": "verb",
+            "lvl": 2,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_ritual",
+                "topic_law"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Akipkochek simeet.",
+                    "eng": "I swore an oath."
+                }
+            ]
+        },
+        {
+            "id": "dict_kipiitiet",
+            "kln": "Kipiitiet",
+            "eng": "To limp, to walk with difficulty",
+            "phon": "Ki-pi-i-tiet",
+            "pos": "verb",
+            "lvl": 2,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_movement",
+                "topic_body"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Akipiitiet kobo.",
+                    "eng": "I limped on my foot."
+                }
+            ]
+        },
+        {
+            "id": "dict_kipkegesek",
+            "kln": "Kipkegesek",
+            "eng": "To crawl, to move on hands and knees",
+            "phon": "Kip-ke-ge-sek",
+            "pos": "verb",
+            "lvl": 2,
+            "dialects": [
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_movement"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Akipkegesek leraan.",
+                    "eng": "The child crawled."
+                }
+            ]
+        },
+        {
+            "id": "dict_kipkonyek",
+            "kln": "Kipkonyek",
+            "eng": "To leap over, to jump across",
+            "phon": "Kip-ko-nyek",
+            "pos": "verb",
+            "lvl": 2,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_movement",
+                "topic_actions"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Akipkonyek raam.",
+                    "eng": "I leaped over the river."
+                }
+            ]
+        },
+        {
+            "id": "dict_kipseesyet",
+            "kln": "Kipseesyet",
+            "eng": "To wade through water, to walk through shallow water",
+            "phon": "Kip-sees-yet",
+            "pos": "verb",
+            "lvl": 2,
+            "dialects": [
+                "Kipsigis",
+                "Nandi"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_movement",
+                "topic_water"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Akipseesyet raam.",
+                    "eng": "I waded through the river."
+                }
+            ]
+        },
+        {
+            "id": "dict_kipkongotet",
+            "kln": "Kipkongotet",
+            "eng": "To drift, to float passively",
+            "phon": "Kip-kong-o-tet",
+            "pos": "verb",
+            "lvl": 3,
+            "dialects": [
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_movement",
+                "topic_water"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Akipkongotet raam.",
+                    "eng": "I drifted on the river."
+                }
+            ]
+        },
+        {
+            "id": "dict_kipkisiswet",
+            "kln": "Kipkisiswet",
+            "eng": "To whisper, to speak softly in secret",
+            "phon": "Kip-ki-sis-wet",
+            "pos": "verb",
+            "lvl": 2,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions",
+                "topic_emotions"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Akipkisiswet muet.",
+                    "eng": "I whispered to someone."
+                }
+            ]
+        },
+        {
+            "id": "dict_kipkoigutet",
+            "kln": "Kipkoigutet",
+            "eng": "To shout, to yell loudly",
+            "phon": "Kip-koi-gu-tet",
+            "pos": "verb",
+            "lvl": 1,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Akipkoigutet mut.",
+                    "eng": "I shouted loudly."
+                }
+            ]
+        },
+        {
+            "id": "dict_kiptutet",
+            "kln": "Kiptutet",
+            "eng": "To call out to someone far away, to summon",
+            "phon": "Kip-tu-tet",
+            "pos": "verb",
+            "lvl": 1,
+            "dialects": [
+                "Kipsigis",
+                "Nandi"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions",
+                "topic_movement"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Akiptutet muet kutun.",
+                    "eng": "I called out to the person over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_kipsegesyut",
+            "kln": "Kipsegesyut",
+            "eng": "To gossip, to spread rumors or hearsay",
+            "phon": "Kip-se-ge-syut",
+            "pos": "verb",
+            "lvl": 2,
+            "dialects": [
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions",
+                "topic_emotions"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Akipsegesyut siil.",
+                    "eng": "I gossiped about things."
                 }
             ]
         }

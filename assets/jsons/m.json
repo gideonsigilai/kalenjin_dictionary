@@ -1,7 +1,7 @@
 {
     "module_id": "core_dictionary_v1",
-    "version": 3.7,
-    "total_words": 673,
+    "version": 3.8,
+    "total_words": 674,
     "entries": [
         {
             "id": "dict_ma",
@@ -21710,6 +21710,31 @@
                 {
                     "kln": "Morurutik ab murenik.",
                     "eng": "The graduation ceremony of initiates."
+                }
+            ]
+        },
+        {
+            "id": "dict_metitok",
+            "kln": "Metitok",
+            "eng": "temple (side of head)",
+            "phon": "me-ti-tok",
+            "pos": "noun",
+            "lvl": 2,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_body"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Metitok ab kwe",
+                    "eng": "temple area of the head"
                 }
             ]
         }

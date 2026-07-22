@@ -1,7 +1,7 @@
 {
     "module_id": "core_dictionary_v1",
-    "version": 1.8,
-    "total_words": 5,
+    "version": 1.9,
+    "total_words": 10,
     "entries": [
         {
             "id": "dict_video",
@@ -191,6 +191,136 @@
                 {
                     "kln": "Miite Voti eng' yuto.",
                     "eng": "There is vote over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_vale",
+            "kln": "Vale",
+            "eng": "to weave; to plait; to braid",
+            "phon": "Va-le",
+            "pos": "verb",
+            "lvl": 2,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions",
+                "topic_household"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Vale siil",
+                    "eng": "Weave a basket"
+                }
+            ]
+        },
+        {
+            "id": "dict_vanet",
+            "kln": "Vanet",
+            "eng": "young warrior; youth; brave one",
+            "phon": "Va-net",
+            "pos": "noun",
+            "lvl": 2,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_kinship",
+                "topic_culture"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Vanet ab kolisoow",
+                    "eng": "The young warrior"
+                }
+            ]
+        },
+        {
+            "id": "dict_veget",
+            "kln": "Veget",
+            "eng": "to weed; to pull out; to remove",
+            "phon": "Ve-get",
+            "pos": "verb",
+            "lvl": 2,
+            "dialects": [
+                "Tugen",
+                "Keiyo"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_agriculture",
+                "topic_actions"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Veget komaiyo",
+                    "eng": "Weed the field"
+                }
+            ]
+        },
+        {
+            "id": "dict_voet",
+            "kln": "Voet",
+            "eng": "enemy; adversary; foe",
+            "phon": "Vo-et",
+            "pos": "noun",
+            "lvl": 2,
+            "dialects": [
+                "Nandi",
+                "General"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_conflict",
+                "topic_description"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Voet ab",
+                    "eng": "The enemy"
+                }
+            ]
+        },
+        {
+            "id": "dict_vetet",
+            "kln": "Vetet",
+            "eng": "to splinter; to crack; to fracture",
+            "phon": "Ve-tet",
+            "pos": "verb",
+            "lvl": 2,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions",
+                "topic_description"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Vetet siik",
+                    "eng": "The stick splinters"
                 }
             ]
         }

@@ -1,7 +1,7 @@
 {
     "module_id": "core_dictionary_v1",
-    "version": 3.7,
-    "total_words": 661,
+    "version": 3.8,
+    "total_words": 664,
     "entries": [
         {
             "id": "dict_sa",
@@ -20393,6 +20393,82 @@
                 {
                     "kln": "Seremet ne pek.",
                     "eng": "The gourd holds water."
+                }
+            ]
+        },
+        {
+            "id": "dict_serutsiney",
+            "kln": "Serutsiney",
+            "eng": "nostril",
+            "phon": "se-rut-si-ney",
+            "pos": "noun",
+            "lvl": 2,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_body"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Serutsiney ab serut",
+                    "eng": "opening of the nose"
+                }
+            ]
+        },
+        {
+            "id": "dict_syeosiek",
+            "kln": "Syeosiek",
+            "eng": "fingernails (plural)",
+            "phon": "sye-o-si-ek",
+            "pos": "noun",
+            "lvl": 1,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_body"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Syeosiek ab kinyik",
+                    "eng": "nails of the fingers"
+                }
+            ]
+        },
+        {
+            "id": "dict_sugek",
+            "kln": "Sugek",
+            "eng": "To separate a calf from its mother (weaning)",
+            "phon": "Su-gek",
+            "pos": "verb",
+            "lvl": 2,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_animals",
+                "topic_actions"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Asugek leraan ab Ng'om.",
+                    "eng": "I separated the calf from the cow."
                 }
             ]
         }

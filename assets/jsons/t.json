@@ -1,7 +1,7 @@
 {
     "module_id": "core_dictionary_v1",
-    "version": 3.6,
-    "total_words": 652,
+    "version": 3.7,
+    "total_words": 653,
     "entries": [
         {
             "id": "dict_ta",
@@ -21151,6 +21151,33 @@
                 {
                     "kln": "Toronyek kirengit",
                     "eng": "A sharp stick"
+                }
+            ]
+        },
+        {
+            "id": "dict_tarutet",
+            "kln": "Tarutet",
+            "eng": "To count cattle (enumeration, census)",
+            "phon": "Ta-ru-tet",
+            "pos": "verb",
+            "lvl": 2,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_animals",
+                "topic_actions",
+                "topic_numbers"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Atarutet ilak ingik.",
+                    "eng": "I counted the cattle."
                 }
             ]
         }

@@ -1,7 +1,7 @@
 {
     "module_id": "core_dictionary_v1",
-    "version": 2.6,
-    "total_words": 28,
+    "version": 2.7,
+    "total_words": 38,
     "entries": [
         {
             "id": "dict_galon",
@@ -933,6 +933,267 @@
                 {
                     "kln": "Gedit ab mogombe.",
                     "eng": "The handle of a hoe."
+                }
+            ]
+        },
+        {
+            "id": "dict_goet",
+            "kln": "Goet",
+            "eng": "small child; youngster",
+            "phon": "Go-et",
+            "pos": "noun",
+            "lvl": 1,
+            "dialects": [
+                "Nandi",
+                "General"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_family",
+                "topic_description"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Goet ab anyuon",
+                    "eng": "The child of a woman"
+                }
+            ]
+        },
+        {
+            "id": "dict_goit",
+            "kln": "Goit",
+            "eng": "to pour; to flow",
+            "phon": "Go-it",
+            "pos": "verb",
+            "lvl": 2,
+            "dialects": [
+                "Kipsigis",
+                "Nandi"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions",
+                "topic_water"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Goit boisyek",
+                    "eng": "Water pours or flows"
+                }
+            ]
+        },
+        {
+            "id": "dict_gelemet",
+            "kln": "Gelemet",
+            "eng": "to grind; grinding stone",
+            "phon": "Ge-le-met",
+            "pos": "noun",
+            "lvl": 2,
+            "dialects": [
+                "Tugen",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_tools",
+                "topic_food"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Gelemet ab ndo",
+                    "eng": "The grinding stone"
+                }
+            ]
+        },
+        {
+            "id": "dict_ginaet",
+            "kln": "Ginaet",
+            "eng": "girl; maiden",
+            "phon": "Gi-na-et",
+            "pos": "noun",
+            "lvl": 1,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_family",
+                "topic_kinship"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Ginaet ab sitet",
+                    "eng": "The girl dances"
+                }
+            ]
+        },
+        {
+            "id": "dict_golgoliet",
+            "kln": "Golgoliet",
+            "eng": "a type of shrub; vegetation",
+            "phon": "Gol-go-li-et",
+            "pos": "noun",
+            "lvl": 3,
+            "dialects": [
+                "Tugen",
+                "General"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_plants",
+                "topic_geography"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Golgoliet ak rūn",
+                    "eng": "The shrub or plant"
+                }
+            ]
+        },
+        {
+            "id": "dict_gunet",
+            "kln": "Gunet",
+            "eng": "stick; wooden rod; weapon",
+            "phon": "Gu-net",
+            "pos": "noun",
+            "lvl": 1,
+            "dialects": [
+                "Nandi",
+                "Kipsigis",
+                "General"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_tools",
+                "topic_objects"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Gunet ab kolisoow",
+                    "eng": "A warrior's stick or staff"
+                }
+            ]
+        },
+        {
+            "id": "dict_gonget",
+            "kln": "Gonget",
+            "eng": "to break; to shatter; to snap",
+            "phon": "Gon-get",
+            "pos": "verb",
+            "lvl": 2,
+            "dialects": [
+                "Tugen",
+                "Keiyo"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions",
+                "topic_movement"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Gonget siik ab",
+                    "eng": "The stick breaks"
+                }
+            ]
+        },
+        {
+            "id": "dict_gereget",
+            "kln": "Gereget",
+            "eng": "to rumble; to make a deep sound",
+            "phon": "Ge-re-get",
+            "pos": "verb",
+            "lvl": 2,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_sound",
+                "topic_weather"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Gereget ar ab",
+                    "eng": "Thunder rumbles"
+                }
+            ]
+        },
+        {
+            "id": "dict_gob",
+            "kln": "Gob",
+            "eng": "to throw; to cast; to propel",
+            "phon": "Gob",
+            "pos": "verb",
+            "lvl": 1,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions",
+                "topic_movement"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Gob siik",
+                    "eng": "Throw a stick"
+                }
+            ]
+        },
+        {
+            "id": "dict_gochin",
+            "kln": "Gochin",
+            "eng": "to distribute; to share; to give out",
+            "phon": "Go-chin",
+            "pos": "verb",
+            "lvl": 2,
+            "dialects": [
+                "Kipsigis",
+                "Nandi"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions",
+                "topic_community"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Gochin ekab",
+                    "eng": "Distribute food"
                 }
             ]
         }

@@ -1,7 +1,7 @@
 {
     "module_id": "core_dictionary_v1",
-    "version": 2.1,
-    "total_words": 20,
+    "version": 2.2,
+    "total_words": 30,
     "entries": [
         {
             "id": "dict_habari",
@@ -753,6 +753,265 @@
                 {
                     "kln": "Kagibun Hang'ang'eet missing.",
                     "eng": "The hornbill was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_hunet",
+            "kln": "Hunet",
+            "eng": "to kill; death; killer",
+            "phon": "Hu-net",
+            "pos": "verb",
+            "lvl": 2,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_death",
+                "topic_actions"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Hunet kiyai",
+                    "eng": "Kill the enemy"
+                }
+            ]
+        },
+        {
+            "id": "dict_heret",
+            "kln": "Heret",
+            "eng": "to make; to do; to create",
+            "phon": "He-ret",
+            "pos": "verb",
+            "lvl": 1,
+            "dialects": [
+                "Nandi",
+                "General"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Heret chiit",
+                    "eng": "Make clothing or garments"
+                }
+            ]
+        },
+        {
+            "id": "dict_hoyet",
+            "kln": "Hoyet",
+            "eng": "to carry on back; to bear",
+            "phon": "Ho-yet",
+            "pos": "verb",
+            "lvl": 2,
+            "dialects": [
+                "Kipsigis",
+                "Tugen"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_movement",
+                "topic_actions"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Hoyet meet",
+                    "eng": "Carry a child"
+                }
+            ]
+        },
+        {
+            "id": "dict_hibet",
+            "kln": "Hibet",
+            "eng": "to deceive; deception; trickery",
+            "phon": "Hi-bet",
+            "pos": "verb",
+            "lvl": 2,
+            "dialects": [
+                "Kipsigis",
+                "Nandi"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions",
+                "topic_conflict"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Hibet pee",
+                    "eng": "Deceive someone"
+                }
+            ]
+        },
+        {
+            "id": "dict_holiet",
+            "kln": "Holiet",
+            "eng": "to climb; to ascend; to go up",
+            "phon": "Ho-li-et",
+            "pos": "verb",
+            "lvl": 1,
+            "dialects": [
+                "Tugen",
+                "Keiyo"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_movement",
+                "topic_actions"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Holiet koiyie",
+                    "eng": "Climb the mountain"
+                }
+            ]
+        },
+        {
+            "id": "dict_humiet",
+            "kln": "Humiet",
+            "eng": "to blow; to breathe; to fan",
+            "phon": "Hu-mi-et",
+            "pos": "verb",
+            "lvl": 2,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions",
+                "topic_weather"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Humiet hawa",
+                    "eng": "Blow wind"
+                }
+            ]
+        },
+        {
+            "id": "dict_hebet",
+            "kln": "Hebet",
+            "eng": "to mix; to blend; to combine",
+            "phon": "He-bet",
+            "pos": "verb",
+            "lvl": 2,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions",
+                "topic_food"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Hebet ekab",
+                    "eng": "Mix food"
+                }
+            ]
+        },
+        {
+            "id": "dict_hilet",
+            "kln": "Hilet",
+            "eng": "to ripen; ripeness; maturity",
+            "phon": "Hi-let",
+            "pos": "verb",
+            "lvl": 2,
+            "dialects": [
+                "Keiyo",
+                "Tugen"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_agriculture",
+                "topic_plants"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Hilet komaiyo",
+                    "eng": "The crop ripens"
+                }
+            ]
+        },
+        {
+            "id": "dict_haret",
+            "kln": "Haret",
+            "eng": "to scratch; to scrape; to claw",
+            "phon": "Ha-ret",
+            "pos": "verb",
+            "lvl": 2,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions",
+                "topic_body"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Haret tisae",
+                    "eng": "Scratch skin"
+                }
+            ]
+        },
+        {
+            "id": "dict_homet",
+            "kln": "Homet",
+            "eng": "to sit; to settle; to stay",
+            "phon": "Ho-met",
+            "pos": "verb",
+            "lvl": 1,
+            "dialects": [
+                "Sabaot",
+                "Pokot"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions",
+                "topic_movement"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Homet ab",
+                    "eng": "Sit down"
                 }
             ]
         }
