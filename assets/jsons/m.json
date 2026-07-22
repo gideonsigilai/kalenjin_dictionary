@@ -1,12 +1,12 @@
 {
     "module_id": "core_dictionary_v1",
-    "version": 2.6,
-    "total_words": 597,
+    "version": 3.4,
+    "total_words": 670,
     "entries": [
         {
             "id": "dict_ma",
             "kln": "Ma",
-            "eng": "Refers to fire / not (negation)",
+            "eng": "Fire / not (negation)",
             "phon": "Ma",
             "pos": "noun",
             "lvl": 1,
@@ -46,7 +46,7 @@
         {
             "id": "dict_maa",
             "kln": "Maa",
-            "eng": "Refers to stomach / belly",
+            "eng": "Stomach / belly",
             "phon": "Maa",
             "pos": "noun",
             "lvl": 1,
@@ -83,7 +83,7 @@
         {
             "id": "dict_mabwa",
             "kln": "Mabwa",
-            "eng": "Refers to do not come",
+            "eng": "Do not come",
             "phon": "Ma-bwa",
             "pos": "verb",
             "lvl": 1,
@@ -123,7 +123,7 @@
         {
             "id": "dict_mach",
             "kln": "Mach",
-            "eng": "The act of want / need",
+            "eng": "Want / need",
             "phon": "Mach",
             "pos": "verb",
             "lvl": 1,
@@ -163,7 +163,7 @@
         {
             "id": "dict_macham",
             "kln": "Macham",
-            "eng": "Refers to do not agree / disagree",
+            "eng": "Do not agree / disagree",
             "phon": "Ma-cham",
             "pos": "verb",
             "lvl": 1,
@@ -203,7 +203,7 @@
         {
             "id": "dict_mache",
             "kln": "Mache",
-            "eng": "Refers to i want / he wants",
+            "eng": "I want / he wants",
             "phon": "Ma-che",
             "pos": "verb",
             "lvl": 1,
@@ -240,7 +240,7 @@
         {
             "id": "dict_macholi",
             "kln": "Macholi",
-            "eng": "Refers to orange (fruit)",
+            "eng": "Orange (fruit)",
             "phon": "Ma-cho-li",
             "pos": "noun",
             "lvl": 1,
@@ -278,7 +278,7 @@
         {
             "id": "dict_magas",
             "kln": "Magas",
-            "eng": "Refers to do not listen / deaf",
+            "eng": "Do not listen / deaf",
             "phon": "Ma-gas",
             "pos": "verb",
             "lvl": 1,
@@ -318,7 +318,7 @@
         {
             "id": "dict_magat",
             "kln": "Magat",
-            "eng": "Refers to hide (animal skin)",
+            "eng": "Hide (animal skin)",
             "phon": "Ma-gat",
             "pos": "noun",
             "lvl": 1,
@@ -356,7 +356,7 @@
         {
             "id": "dict_magatiat",
             "kln": "Magatiat",
-            "eng": "A term meaning bread",
+            "eng": "Bread",
             "phon": "Ma-ga-ti-at",
             "pos": "noun",
             "lvl": 1,
@@ -392,7 +392,7 @@
         {
             "id": "dict_mago",
             "kln": "Mago",
-            "eng": "Refers to do not give",
+            "eng": "Do not give",
             "phon": "Ma-go",
             "pos": "verb",
             "lvl": 1,
@@ -431,7 +431,7 @@
         {
             "id": "dict_mai",
             "kln": "Mai",
-            "eng": "The act of fish",
+            "eng": "Fish",
             "phon": "Mai",
             "pos": "verb",
             "lvl": 1,
@@ -468,7 +468,7 @@
         {
             "id": "dict_maim",
             "kln": "Maim",
-            "eng": "Refers to do not eat (imperative)",
+            "eng": "Do not eat (imperative)",
             "phon": "Ma-im",
             "pos": "verb",
             "lvl": 1,
@@ -507,7 +507,7 @@
         {
             "id": "dict_maiyo",
             "kln": "Maiyo",
-            "eng": "Refers to beer / traditional liquor",
+            "eng": "Beer / traditional liquor",
             "phon": "Mai-yo",
             "pos": "noun",
             "lvl": 2,
@@ -545,7 +545,7 @@
         {
             "id": "dict_makaa",
             "kln": "Makaa",
-            "eng": "A term meaning charcoal",
+            "eng": "Charcoal",
             "phon": "Ma-kaa",
             "pos": "noun",
             "lvl": 1,
@@ -582,7 +582,7 @@
         {
             "id": "dict_makas",
             "kln": "Makas",
-            "eng": "Refers to do not listen (imperative)",
+            "eng": "Do not listen (imperative)",
             "phon": "Ma-kas",
             "pos": "verb",
             "lvl": 1,
@@ -621,7 +621,7 @@
         {
             "id": "dict_makat",
             "kln": "Makat",
-            "eng": "A term meaning belt",
+            "eng": "Belt",
             "phon": "Ma-kat",
             "pos": "noun",
             "lvl": 1,
@@ -658,7 +658,7 @@
         {
             "id": "dict_makate",
             "kln": "Makate",
-            "eng": "Refers to bread (loan)",
+            "eng": "Bread (loan)",
             "phon": "Ma-ka-te",
             "pos": "noun",
             "lvl": 1,
@@ -695,7 +695,7 @@
         {
             "id": "dict_make",
             "kln": "Make",
-            "eng": "Refers to mark / spot",
+            "eng": "Mark / spot",
             "phon": "Ma-ke",
             "pos": "noun",
             "lvl": 1,
@@ -732,7 +732,7 @@
         {
             "id": "dict_makimb",
             "kln": "Makimb",
-            "eng": "Refers to do not run",
+            "eng": "Do not run",
             "phon": "Ma-kimb",
             "pos": "verb",
             "lvl": 1,
@@ -771,7 +771,7 @@
         {
             "id": "dict_makit",
             "kln": "Makit",
-            "eng": "Refers to market (loan)",
+            "eng": "Market (loan)",
             "phon": "Ma-kit",
             "pos": "noun",
             "lvl": 1,
@@ -809,7 +809,7 @@
         {
             "id": "dict_mal",
             "kln": "Mal",
-            "eng": "The act of plaster (mud)",
+            "eng": "Plaster (mud)",
             "phon": "Mal",
             "pos": "verb",
             "lvl": 1,
@@ -846,7 +846,7 @@
         {
             "id": "dict_mali",
             "kln": "Mali",
-            "eng": "Refers to property / wealth (loan)",
+            "eng": "Property / wealth (loan)",
             "phon": "Ma-li",
             "pos": "noun",
             "lvl": 1,
@@ -885,7 +885,7 @@
         {
             "id": "dict_malit",
             "kln": "Malit",
-            "eng": "Refers to fee / payment (traditional)",
+            "eng": "Fee / payment (traditional)",
             "phon": "Ma-lit",
             "pos": "noun",
             "lvl": 2,
@@ -923,7 +923,7 @@
         {
             "id": "dict_mami",
             "kln": "Mami",
-            "eng": "Refers to uncle (maternal)",
+            "eng": "Uncle (maternal)",
             "phon": "Ma-mi",
             "pos": "noun",
             "lvl": 1,
@@ -960,7 +960,7 @@
         {
             "id": "dict_mand",
             "kln": "Mand",
-            "eng": "The act of maintain / keep",
+            "eng": "Maintain / keep",
             "phon": "Man-d",
             "pos": "verb",
             "lvl": 1,
@@ -997,7 +997,7 @@
         {
             "id": "dict_manda",
             "kln": "Manda",
-            "eng": "The act of go (variant)",
+            "eng": "Go (variant)",
             "phon": "Man-da",
             "pos": "verb",
             "lvl": 1,
@@ -1034,7 +1034,7 @@
         {
             "id": "dict_mangu",
             "kln": "Mang'u",
-            "eng": "The act of know (deeply)",
+            "eng": "Know (deeply)",
             "phon": "Ma-ngu",
             "pos": "verb",
             "lvl": 2,
@@ -1071,7 +1071,7 @@
         {
             "id": "dict_map",
             "kln": "Map",
-            "eng": "Refers to map (loan)",
+            "eng": "Map (loan)",
             "phon": "Map",
             "pos": "noun",
             "lvl": 1,
@@ -1108,7 +1108,7 @@
         {
             "id": "dict_mas",
             "kln": "Mas",
-            "eng": "The act of beat / hit (variant)",
+            "eng": "Beat / hit (variant)",
             "phon": "Mas",
             "pos": "verb",
             "lvl": 1,
@@ -1146,7 +1146,7 @@
         {
             "id": "dict_masai",
             "kln": "Masai",
-            "eng": "Refers to maasai (tribe)",
+            "eng": "Maasai (tribe)",
             "phon": "Ma-sai",
             "pos": "noun",
             "lvl": 1,
@@ -1184,7 +1184,7 @@
         {
             "id": "dict_masit",
             "kln": "Masit",
-            "eng": "Refers to machine (loan)",
+            "eng": "Machine (loan)",
             "phon": "Ma-sit",
             "pos": "noun",
             "lvl": 1,
@@ -1221,7 +1221,7 @@
         {
             "id": "dict_mata",
             "kln": "Mata",
-            "eng": "Refers to do not say",
+            "eng": "Do not say",
             "phon": "Ma-ta",
             "pos": "verb",
             "lvl": 1,
@@ -1260,7 +1260,7 @@
         {
             "id": "dict_mati",
             "kln": "Mati",
-            "eng": "Refers to do not (prohibition)",
+            "eng": "Do not (prohibition)",
             "phon": "Ma-ti",
             "pos": "verb",
             "lvl": 1,
@@ -1297,7 +1297,7 @@
         {
             "id": "dict_matiny",
             "kln": "Matiny",
-            "eng": "Refers to do not touch",
+            "eng": "Do not touch",
             "phon": "Ma-tiny",
             "pos": "verb",
             "lvl": 1,
@@ -1336,7 +1336,7 @@
         {
             "id": "dict_mau",
             "kln": "Mau",
-            "eng": "Refers to flowers (loan)",
+            "eng": "Flowers (loan)",
             "phon": "Ma-u",
             "pos": "noun",
             "lvl": 1,
@@ -1373,7 +1373,7 @@
         {
             "id": "dict_mba",
             "kln": "Mba",
-            "eng": "Refers to let us go",
+            "eng": "Let us go",
             "phon": "Mba",
             "pos": "verb",
             "lvl": 1,
@@ -1410,7 +1410,7 @@
         {
             "id": "dict_mbe",
             "kln": "Mbe",
-            "eng": "Refers to go (plural imperative)",
+            "eng": "Go (plural imperative)",
             "phon": "Mbe",
             "pos": "verb",
             "lvl": 1,
@@ -1447,7 +1447,7 @@
         {
             "id": "dict_mbil",
             "kln": "Mbil",
-            "eng": "Refers to morning star / venus",
+            "eng": "Morning star / venus",
             "phon": "M-bil",
             "pos": "noun",
             "lvl": 1,
@@ -1485,7 +1485,7 @@
         {
             "id": "dict_me",
             "kln": "Me",
-            "eng": "The act of die",
+            "eng": "Die",
             "phon": "Meh",
             "pos": "verb",
             "lvl": 1,
@@ -1524,7 +1524,7 @@
         {
             "id": "dict_melel",
             "kln": "Melel",
-            "eng": "A term meaning thirst",
+            "eng": "Thirst",
             "phon": "Me-lel",
             "pos": "noun",
             "lvl": 1,
@@ -1562,7 +1562,7 @@
         {
             "id": "dict_mengit",
             "kln": "Meng'it",
-            "eng": "Refers to ram (male sheep)",
+            "eng": "Ram (male sheep)",
             "phon": "Meng-it",
             "pos": "noun",
             "lvl": 2,
@@ -1600,7 +1600,7 @@
         {
             "id": "dict_meny",
             "kln": "Meny",
-            "eng": "The act of dwell / stay",
+            "eng": "Dwell / stay",
             "phon": "Meny",
             "pos": "verb",
             "lvl": 1,
@@ -1638,7 +1638,7 @@
         {
             "id": "dict_mer",
             "kln": "Mer",
-            "eng": "Refers to drunk / intoxicated",
+            "eng": "Drunk / intoxicated",
             "phon": "Mer",
             "pos": "verb",
             "lvl": 2,
@@ -1675,7 +1675,7 @@
         {
             "id": "dict_mesa",
             "kln": "Mesa",
-            "eng": "Refers to table (loan)",
+            "eng": "Table (loan)",
             "phon": "Me-sa",
             "pos": "noun",
             "lvl": 1,
@@ -1712,7 +1712,7 @@
         {
             "id": "dict_met",
             "kln": "Met",
-            "eng": "The act of leave / abandon",
+            "eng": "Leave / abandon",
             "phon": "Met",
             "pos": "verb",
             "lvl": 1,
@@ -1749,7 +1749,7 @@
         {
             "id": "dict_metit",
             "kln": "Metit",
-            "eng": "A term meaning head",
+            "eng": "Head",
             "phon": "Me-tit",
             "pos": "noun",
             "lvl": 1,
@@ -1786,7 +1786,7 @@
         {
             "id": "dict_mi",
             "kln": "Mi",
-            "eng": "Refers to is / are / to be present",
+            "eng": "Is / are / to be present",
             "phon": "Mee",
             "pos": "verb",
             "lvl": 1,
@@ -1825,7 +1825,7 @@
         {
             "id": "dict_mie",
             "kln": "Mie",
-            "eng": "Refers to good / nice",
+            "eng": "Good / nice",
             "phon": "Mi-eh",
             "pos": "adjective",
             "lvl": 1,
@@ -1864,7 +1864,7 @@
         {
             "id": "dict_miit",
             "kln": "Miit",
-            "eng": "The act of arrive (variant)",
+            "eng": "Arrive (variant)",
             "phon": "Miit",
             "pos": "verb",
             "lvl": 1,
@@ -1901,7 +1901,7 @@
         {
             "id": "dict_minda",
             "kln": "Minda",
-            "eng": "Refers to farm / field",
+            "eng": "Farm / field",
             "phon": "Min-da",
             "pos": "noun",
             "lvl": 1,
@@ -1939,7 +1939,7 @@
         {
             "id": "dict_mingin",
             "kln": "Mingin",
-            "eng": "Refers to small / little",
+            "eng": "Small / little",
             "phon": "Mi-ngin",
             "pos": "adjective",
             "lvl": 1,
@@ -1978,7 +1978,7 @@
         {
             "id": "dict_mising",
             "kln": "Mising",
-            "eng": "Refers to very much / a lot",
+            "eng": "Very much / a lot",
             "phon": "Mi-sing",
             "pos": "adverb",
             "lvl": 1,
@@ -2016,7 +2016,7 @@
         {
             "id": "dict_mistoa",
             "kln": "Mistoa",
-            "eng": "A term meaning herdsman",
+            "eng": "Herdsman",
             "phon": "Mis-to-a",
             "pos": "noun",
             "lvl": 2,
@@ -2054,7 +2054,7 @@
         {
             "id": "dict_miti",
             "kln": "Miti",
-            "eng": "Refers to there is / it is there",
+            "eng": "There is / it is there",
             "phon": "Mi-ti",
             "pos": "verb",
             "lvl": 1,
@@ -2093,7 +2093,7 @@
         {
             "id": "dict_mogombet",
             "kln": "Mogombet",
-            "eng": "Refers to hoe",
+            "eng": "Hoe",
             "phon": "Mo-gom-bet",
             "pos": "noun",
             "lvl": 1,
@@ -2131,7 +2131,7 @@
         {
             "id": "dict_moinget",
             "kln": "Moinget",
-            "eng": "Describes beehive",
+            "eng": "Beehive",
             "phon": "Mo-in-get",
             "pos": "noun",
             "lvl": 2,
@@ -2166,7 +2166,7 @@
         {
             "id": "dict_moita",
             "kln": "Moita",
-            "eng": "A term meaning calf",
+            "eng": "Calf",
             "phon": "Moi-ta",
             "pos": "noun",
             "lvl": 1,
@@ -2206,7 +2206,7 @@
         {
             "id": "dict_mok",
             "kln": "Mok",
-            "eng": "The act of throw",
+            "eng": "Throw",
             "phon": "Mok",
             "pos": "verb",
             "lvl": 1,
@@ -2243,7 +2243,7 @@
         {
             "id": "dict_mokombet",
             "kln": "Mokombet",
-            "eng": "Denotes hoe (variant)",
+            "eng": "Hoe (variant)",
             "phon": "Mo-kom-bet",
             "pos": "noun",
             "lvl": 1,
@@ -2280,7 +2280,7 @@
         {
             "id": "dict_molo",
             "kln": "Molo",
-            "eng": "Refers to sheep (variant)",
+            "eng": "Sheep (variant)",
             "phon": "Mo-lo",
             "pos": "noun",
             "lvl": 1,
@@ -2317,7 +2317,7 @@
         {
             "id": "dict_mong_o",
             "kln": "Mong'o",
-            "eng": "A term meaning pumpkin",
+            "eng": "Pumpkin",
             "phon": "Mong-o",
             "pos": "noun",
             "lvl": 2,
@@ -2354,7 +2354,7 @@
         {
             "id": "dict_moning",
             "kln": "Moning",
-            "eng": "Refers to morning (loan)",
+            "eng": "Morning (loan)",
             "phon": "Mo-ning",
             "pos": "noun",
             "lvl": 1,
@@ -2393,7 +2393,7 @@
         {
             "id": "dict_moo",
             "kln": "Moo",
-            "eng": "Refers to calves (plural)",
+            "eng": "Calves (plural)",
             "phon": "Moo",
             "pos": "noun",
             "lvl": 1,
@@ -2430,7 +2430,7 @@
         {
             "id": "dict_mor",
             "kln": "Mor",
-            "eng": "The act of insult",
+            "eng": "Insult",
             "phon": "Mor",
             "pos": "verb",
             "lvl": 1,
@@ -2469,7 +2469,7 @@
         {
             "id": "dict_morit",
             "kln": "Morit",
-            "eng": "A term meaning root",
+            "eng": "Root",
             "phon": "Mo-rit",
             "pos": "noun",
             "lvl": 2,
@@ -2506,7 +2506,7 @@
         {
             "id": "dict_morn",
             "kln": "Morn",
-            "eng": "The act of paint / anoint",
+            "eng": "Paint / anoint",
             "phon": "Morn",
             "pos": "verb",
             "lvl": 1,
@@ -2544,7 +2544,7 @@
         {
             "id": "dict_mos",
             "kln": "Mos",
-            "eng": "Refers to slowly / gently",
+            "eng": "Slowly / gently",
             "phon": "Mos",
             "pos": "adverb",
             "lvl": 1,
@@ -2583,7 +2583,7 @@
         {
             "id": "dict_moset",
             "kln": "Moset",
-            "eng": "Describes monkey",
+            "eng": "Monkey",
             "phon": "Mo-set",
             "pos": "noun",
             "lvl": 2,
@@ -2617,7 +2617,7 @@
         {
             "id": "dict_mosoget",
             "kln": "Mosoget",
-            "eng": "Refers to tobacco",
+            "eng": "Tobacco",
             "phon": "Mo-so-get",
             "pos": "noun",
             "lvl": 1,
@@ -2655,7 +2655,7 @@
         {
             "id": "dict_mot",
             "kln": "Mot",
-            "eng": "The act of cut (hair/grass)",
+            "eng": "Cut (hair/grass)",
             "phon": "Mot",
             "pos": "verb",
             "lvl": 1,
@@ -2692,7 +2692,7 @@
         {
             "id": "dict_motiriot",
             "kln": "Motiriot",
-            "eng": "Refers to teacher / initiator / mentor",
+            "eng": "Teacher / initiator / mentor",
             "phon": "Mo-ti-ri-ot",
             "pos": "noun",
             "lvl": 2,
@@ -2730,7 +2730,7 @@
         {
             "id": "dict_moto",
             "kln": "Moto",
-            "eng": "Refers to car (loan)",
+            "eng": "Car (loan)",
             "phon": "Mo-to",
             "pos": "noun",
             "lvl": 1,
@@ -2767,7 +2767,7 @@
         {
             "id": "dict_mu",
             "kln": "Mu",
-            "eng": "The act of frighten",
+            "eng": "Frighten",
             "phon": "Mu",
             "pos": "verb",
             "lvl": 1,
@@ -2804,7 +2804,7 @@
         {
             "id": "dict_much",
             "kln": "Much",
-            "eng": "The act of be able",
+            "eng": "Be able",
             "phon": "Much",
             "pos": "verb",
             "lvl": 1,
@@ -2841,7 +2841,7 @@
         {
             "id": "dict_muguleldo",
             "kln": "Muguleldo",
-            "eng": "A term meaning heart",
+            "eng": "Heart",
             "phon": "Mu-gu-lel-do",
             "pos": "noun",
             "lvl": 1,
@@ -2879,7 +2879,7 @@
         {
             "id": "dict_muk",
             "kln": "Muk",
-            "eng": "Refers to can / able",
+            "eng": "Can / able",
             "phon": "Muk",
             "pos": "verb",
             "lvl": 1,
@@ -2916,7 +2916,7 @@
         {
             "id": "dict_mukul",
             "kln": "Mukul",
-            "eng": "Refers to full (solid)",
+            "eng": "Full (solid)",
             "phon": "Mu-kul",
             "pos": "adjective",
             "lvl": 2,
@@ -2953,7 +2953,7 @@
         {
             "id": "dict_mul",
             "kln": "Mul",
-            "eng": "The act of crawl",
+            "eng": "Crawl",
             "phon": "Mul",
             "pos": "verb",
             "lvl": 1,
@@ -2990,7 +2990,7 @@
         {
             "id": "dict_mun",
             "kln": "Mun",
-            "eng": "The act of rest",
+            "eng": "Rest",
             "phon": "Mun",
             "pos": "verb",
             "lvl": 1,
@@ -3030,7 +3030,7 @@
         {
             "id": "dict_murenet",
             "kln": "Murenet",
-            "eng": "Refers to man / warrior",
+            "eng": "Man / warrior",
             "phon": "Mu-re-net",
             "pos": "noun",
             "lvl": 1,
@@ -3070,7 +3070,7 @@
         {
             "id": "dict_mursik",
             "kln": "Mursik",
-            "eng": "Denotes fermented milk",
+            "eng": "Fermented milk",
             "phon": "Mur-sik",
             "pos": "noun",
             "lvl": 1,
@@ -3107,7 +3107,7 @@
         {
             "id": "dict_mut_cut",
             "kln": "Mut",
-            "eng": "The act of cut / slice",
+            "eng": "Cut / slice",
             "phon": "Mut",
             "pos": "verb",
             "lvl": 2,
@@ -3145,7 +3145,7 @@
         {
             "id": "dict_mutai",
             "kln": "Mutai",
-            "eng": "A term meaning tomorrow",
+            "eng": "Tomorrow",
             "phon": "Mu-tai",
             "pos": "noun",
             "lvl": 1,
@@ -3184,7 +3184,7 @@
         {
             "id": "dict_mwa",
             "kln": "Mwa",
-            "eng": "The act of say / speak",
+            "eng": "Say / speak",
             "phon": "Mwa",
             "pos": "verb",
             "lvl": 1,
@@ -3223,7 +3223,7 @@
         {
             "id": "dict_mwai",
             "kln": "Mwai",
-            "eng": "Refers to oil / fat",
+            "eng": "Oil / fat",
             "phon": "Mwai",
             "pos": "noun",
             "lvl": 1,
@@ -3261,7 +3261,7 @@
         {
             "id": "dict_mwalimu",
             "kln": "Mwalimu",
-            "eng": "Refers to teacher (loan - swa)",
+            "eng": "Teacher (loan - swa)",
             "phon": "Mwa-li-mu",
             "pos": "noun",
             "lvl": 1,
@@ -3300,7 +3300,7 @@
         {
             "id": "dict_mwat",
             "kln": "Mwat",
-            "eng": "The act of wash (body)",
+            "eng": "Wash (body)",
             "phon": "Mwat",
             "pos": "verb",
             "lvl": 2,
@@ -3338,7 +3338,7 @@
         {
             "id": "dict_mwe",
             "kln": "Mwe",
-            "eng": "The act of run / flee",
+            "eng": "Run / flee",
             "phon": "Mwe",
             "pos": "verb",
             "lvl": 1,
@@ -3412,7 +3412,7 @@
         {
             "id": "dict_mwendet",
             "kln": "Mwendet",
-            "eng": "Describes journey / trip",
+            "eng": "Journey / trip",
             "phon": "Mwen-det",
             "pos": "noun",
             "lvl": 2,
@@ -3448,7 +3448,7 @@
         {
             "id": "dict_mweny",
             "kln": "Mweny",
-            "eng": "The act of hide oneself",
+            "eng": "Hide oneself",
             "phon": "Mweny",
             "pos": "verb",
             "lvl": 1,
@@ -3485,7 +3485,7 @@
         {
             "id": "dict_mwet",
             "kln": "Mwet",
-            "eng": "The act of wash (objects)",
+            "eng": "Wash (objects)",
             "phon": "Mwet",
             "pos": "verb",
             "lvl": 1,
@@ -3523,7 +3523,7 @@
         {
             "id": "dict_myat",
             "kln": "Myat",
-            "eng": "Refers to death / corpse",
+            "eng": "Death / corpse",
             "phon": "Myat",
             "pos": "noun",
             "lvl": 2,
@@ -3562,7 +3562,7 @@
         {
             "id": "dict_myee",
             "kln": "Myee",
-            "eng": "Refers to good / well",
+            "eng": "Good / well",
             "phon": "Mye-e",
             "pos": "adjective",
             "lvl": 1,
@@ -3601,7 +3601,7 @@
         {
             "id": "dict_mae",
             "kln": "Mae",
-            "eng": "Refers to stomachs (plural)",
+            "eng": "Stomachs (plural)",
             "phon": "Ma-e",
             "pos": "noun",
             "lvl": 1,
@@ -3638,7 +3638,7 @@
         {
             "id": "dict_magon",
             "kln": "Magon",
-            "eng": "Refers to do not give (variant)",
+            "eng": "Do not give (variant)",
             "phon": "Ma-gon",
             "pos": "verb",
             "lvl": 1,
@@ -3677,7 +3677,7 @@
         {
             "id": "dict_mak",
             "kln": "Mak",
-            "eng": "Refers to do not (short)",
+            "eng": "Do not (short)",
             "phon": "Mak",
             "pos": "verb",
             "lvl": 1,
@@ -3714,7 +3714,7 @@
         {
             "id": "dict_makis",
             "kln": "Makis",
-            "eng": "Refers to do not greet",
+            "eng": "Do not greet",
             "phon": "Ma-kis",
             "pos": "verb",
             "lvl": 1,
@@ -3753,7 +3753,7 @@
         {
             "id": "dict_male",
             "kln": "Male",
-            "eng": "Refers to do not say / deny",
+            "eng": "Do not say / deny",
             "phon": "Ma-le",
             "pos": "verb",
             "lvl": 1,
@@ -3792,7 +3792,7 @@
         {
             "id": "dict_mam",
             "kln": "Mam",
-            "eng": "Refers to do not eat",
+            "eng": "Do not eat",
             "phon": "Mam",
             "pos": "verb",
             "lvl": 1,
@@ -3831,7 +3831,7 @@
         {
             "id": "dict_mame",
             "kln": "Mame",
-            "eng": "Refers to paternal aunt",
+            "eng": "Paternal aunt",
             "phon": "Ma-me",
             "pos": "noun",
             "lvl": 1,
@@ -3868,7 +3868,7 @@
         {
             "id": "dict_meto",
             "kln": "Meto",
-            "eng": "A term meaning abandonned",
+            "eng": "Abandonned",
             "phon": "Meto",
             "pos": "noun",
             "lvl": 1,
@@ -3903,7 +3903,7 @@
         {
             "id": "dict_muuch",
             "kln": "Muuch",
-            "eng": "Refers to able to",
+            "eng": "Able to",
             "phon": "Muuch",
             "pos": "noun",
             "lvl": 1,
@@ -3938,7 +3938,7 @@
         {
             "id": "dict_munuut",
             "kln": "Munuut",
-            "eng": "Refers to abominable behaviour",
+            "eng": "Abominable behaviour",
             "phon": "Munuut",
             "pos": "noun",
             "lvl": 1,
@@ -3973,7 +3973,7 @@
         {
             "id": "dict_manit",
             "kln": "Manit",
-            "eng": "A term meaning accuracy",
+            "eng": "Accuracy",
             "phon": "Manit",
             "pos": "noun",
             "lvl": 1,
@@ -4008,7 +4008,7 @@
         {
             "id": "dict_man",
             "kln": "Man",
-            "eng": "A term meaning accurately",
+            "eng": "Accurately",
             "phon": "Man",
             "pos": "noun",
             "lvl": 1,
@@ -4043,7 +4043,7 @@
         {
             "id": "dict_muumnyaantet",
             "kln": "Muumny'aantet",
-            "eng": "Describes action of oath",
+            "eng": "Action of oath",
             "phon": "Muumny'aantet",
             "pos": "noun",
             "lvl": 1,
@@ -4075,7 +4075,7 @@
         {
             "id": "dict_muul",
             "kln": "Muul",
-            "eng": "Refers to add another name",
+            "eng": "Add another name",
             "phon": "Muul",
             "pos": "noun",
             "lvl": 1,
@@ -4110,7 +4110,7 @@
         {
             "id": "dict_muruunkuunik",
             "kln": "Muruunkuunik",
-            "eng": "Describes adders",
+            "eng": "Adders",
             "phon": "Muruunkuunik",
             "pos": "noun",
             "lvl": 1,
@@ -4142,7 +4142,7 @@
         {
             "id": "dict_mbarnotyaat",
             "kln": "Mbarnotyaat",
-            "eng": "Refers to adolescent stage",
+            "eng": "Adolescent stage",
             "phon": "Mbarnotyaat",
             "pos": "noun",
             "lvl": 1,
@@ -4177,7 +4177,7 @@
         {
             "id": "dict_maar",
             "kln": "Maar",
-            "eng": "A term meaning advertsise",
+            "eng": "Advertsise",
             "phon": "Maar",
             "pos": "noun",
             "lvl": 1,
@@ -4212,7 +4212,7 @@
         {
             "id": "dict_mnyanwek",
             "kln": "Mny'anwek",
-            "eng": "Refers to afflictions",
+            "eng": "Afflictions",
             "phon": "Mny'anwek",
             "pos": "noun",
             "lvl": 1,
@@ -4247,7 +4247,7 @@
         {
             "id": "dict_myanta",
             "kln": "Myanta",
-            "eng": "A term meaning ailment",
+            "eng": "Ailment",
             "phon": "Myanta",
             "pos": "noun",
             "lvl": 1,
@@ -4317,7 +4317,7 @@
         {
             "id": "dict_muunyeek",
             "kln": "Muuny'eek",
-            "eng": "Describes alkaline solution",
+            "eng": "Alkaline solution",
             "phon": "Muuny'eek",
             "pos": "noun",
             "lvl": 1,
@@ -4349,7 +4349,7 @@
         {
             "id": "dict_mukyee",
             "kln": "Mukyee",
-            "eng": "Refers to almost brown colour",
+            "eng": "Almost brown colour",
             "phon": "Mukyee",
             "pos": "noun",
             "lvl": 1,
@@ -4384,7 +4384,7 @@
         {
             "id": "dict_maanktee",
             "kln": "Maanktee",
-            "eng": "Refers to accompany out",
+            "eng": "Accompany out",
             "phon": "Maanktee",
             "pos": "noun",
             "lvl": 1,
@@ -4419,7 +4419,7 @@
         {
             "id": "dict_meruur",
             "kln": "Meruur",
-            "eng": "Refers to about to be ripe",
+            "eng": "About to be ripe",
             "phon": "Meruur",
             "pos": "noun",
             "lvl": 1,
@@ -4454,7 +4454,7 @@
         {
             "id": "dict_mkren",
             "kln": "Mōkōren",
-            "eng": "Refers to amass fortune",
+            "eng": "Amass fortune",
             "phon": "Mōkōren",
             "pos": "noun",
             "lvl": 1,
@@ -4489,7 +4489,7 @@
         {
             "id": "dict_meeymeeychineet",
             "kln": "Meeymeeychineet",
-            "eng": "Refers to ambiguity",
+            "eng": "Ambiguity",
             "phon": "Meeymeeychineet",
             "pos": "noun",
             "lvl": 1,
@@ -4524,7 +4524,7 @@
         {
             "id": "dict_mil",
             "kln": "Mil",
-            "eng": "A term meaning amuse",
+            "eng": "Amuse",
             "phon": "Mil",
             "pos": "noun",
             "lvl": 1,
@@ -4559,7 +4559,7 @@
         {
             "id": "dict_maawootyaa",
             "kln": "Maawootyaa",
-            "eng": "Refers to an envoy",
+            "eng": "Envoy",
             "phon": "Maawootyaa",
             "pos": "noun",
             "lvl": 1,
@@ -4594,7 +4594,7 @@
         {
             "id": "dict_mukuunket",
             "kln": "Mukuunket",
-            "eng": "Refers to animal foot print",
+            "eng": "Animal foot print",
             "phon": "Mukuunket",
             "pos": "noun",
             "lvl": 1,
@@ -4629,7 +4629,7 @@
         {
             "id": "dict_mngkisyoontt",
             "kln": "Mng'ōōkisyoontēt",
-            "eng": "Refers to an immoral sinful person",
+            "eng": "Immoral sinful person",
             "phon": "Mng'ōōkisyoontēt",
             "pos": "noun",
             "lvl": 1,
@@ -4664,7 +4664,7 @@
         {
             "id": "dict_myootik",
             "kln": "Myootik",
-            "eng": "Describes another name for kalenjin",
+            "eng": "Another name for kalenjin",
             "phon": "Myootik",
             "pos": "noun",
             "lvl": 1,
@@ -4699,7 +4699,7 @@
         {
             "id": "dict_myoot",
             "kln": "Myoot",
-            "eng": "Refers to another name for kalenjin",
+            "eng": "Another name for kalenjin",
             "phon": "Myoot",
             "pos": "noun",
             "lvl": 1,
@@ -4734,7 +4734,7 @@
         {
             "id": "dict_minuutyoot",
             "kln": "Minuutyoot",
-            "eng": "Refers to a plant",
+            "eng": "Plant",
             "phon": "Minuutyoot",
             "pos": "noun",
             "lvl": 1,
@@ -4769,7 +4769,7 @@
         {
             "id": "dict_mwaroobuyoot",
             "kln": "Mwaroobuyoot",
-            "eng": "A term meaning arab",
+            "eng": "Arab",
             "phon": "Mwaroobuyoot",
             "pos": "noun",
             "lvl": 1,
@@ -4839,7 +4839,7 @@
         {
             "id": "dict_mootyet",
             "kln": "Mootyet",
-            "eng": "Refers to arrow case",
+            "eng": "Arrow case",
             "phon": "Mootyet",
             "pos": "noun",
             "lvl": 1,
@@ -4874,7 +4874,7 @@
         {
             "id": "dict_mokornoteet",
             "kln": "Mokornoteet",
-            "eng": "Refers to assets",
+            "eng": "Assets",
             "phon": "Mokornoteet",
             "pos": "noun",
             "lvl": 1,
@@ -4944,7 +4944,7 @@
         {
             "id": "dict_maaryaanet",
             "kln": "Maaryaanet",
-            "eng": "Refers to a whistle",
+            "eng": "Whistle",
             "phon": "Maaryaanet",
             "pos": "noun",
             "lvl": 1,
@@ -4979,7 +4979,7 @@
         {
             "id": "dict_maasyaat",
             "kln": "Maasyaat",
-            "eng": "A term meaning awn",
+            "eng": "Awn",
             "phon": "Maasyaat",
             "pos": "noun",
             "lvl": 1,
@@ -5014,7 +5014,7 @@
         {
             "id": "dict_maaseek",
             "kln": "Maaseek",
-            "eng": "Refers to awns",
+            "eng": "Awns",
             "phon": "Maaseek",
             "pos": "noun",
             "lvl": 1,
@@ -5081,7 +5081,7 @@
         {
             "id": "dict_musaambwaaniin",
             "kln": "Musaambwaaniin",
-            "eng": "Refers to bad spirit",
+            "eng": "Bad spirit",
             "phon": "Musaambwaaniin",
             "pos": "noun",
             "lvl": 1,
@@ -5116,7 +5116,7 @@
         {
             "id": "dict_musaambwaan",
             "kln": "Musaambwaan",
-            "eng": "Refers to bad spirits",
+            "eng": "Bad spirits",
             "phon": "Musaambwaan",
             "pos": "noun",
             "lvl": 1,
@@ -5220,7 +5220,7 @@
         {
             "id": "dict_mateebeet",
             "kln": "Mateebeet",
-            "eng": "Denotes bazaar",
+            "eng": "Bazaar",
             "phon": "Mateebeet",
             "pos": "noun",
             "lvl": 1,
@@ -5252,7 +5252,7 @@
         {
             "id": "dict_muy",
             "kln": "Muy",
-            "eng": "Refers to be afraid",
+            "eng": "Be afraid",
             "phon": "Muy",
             "pos": "noun",
             "lvl": 1,
@@ -5287,7 +5287,7 @@
         {
             "id": "dict_manach",
             "kln": "Manach",
-            "eng": "Refers to become pregnant",
+            "eng": "Become pregnant",
             "phon": "Manach",
             "pos": "noun",
             "lvl": 1,
@@ -5322,7 +5322,7 @@
         {
             "id": "dict_miste",
             "kln": "Miste",
-            "eng": "Refers to become unconscious",
+            "eng": "Become unconscious",
             "phon": "Miste",
             "pos": "noun",
             "lvl": 1,
@@ -5357,7 +5357,7 @@
         {
             "id": "dict_mkrnn",
             "kln": "Mōkōrnōn",
-            "eng": "Refers to become wealthy",
+            "eng": "Become wealthy",
             "phon": "Mōkōrnōn",
             "pos": "noun",
             "lvl": 1,
@@ -5392,7 +5392,7 @@
         {
             "id": "dict_mutoriinik",
             "kln": "Mutoriinik",
-            "eng": "Denotes beddings",
+            "eng": "Beddings",
             "phon": "Mutoriinik",
             "pos": "noun",
             "lvl": 1,
@@ -5424,7 +5424,7 @@
         {
             "id": "dict_moonte",
             "kln": "Moonte",
-            "eng": "Refers to be dissatisfied with something",
+            "eng": "Be dissatisfied with something",
             "phon": "Moonte",
             "pos": "noun",
             "lvl": 1,
@@ -5459,7 +5459,7 @@
         {
             "id": "dict_mbeelel",
             "kln": "Mbeelel",
-            "eng": "Refers to be distinctive",
+            "eng": "Be distinctive",
             "phon": "Mbeelel",
             "pos": "noun",
             "lvl": 1,
@@ -5494,7 +5494,7 @@
         {
             "id": "dict_mwnkt",
             "kln": "Mwēēnkēēt",
-            "eng": "A term meaning bee-hive",
+            "eng": "Bee-hive",
             "phon": "Mwēēnkēēt",
             "pos": "noun",
             "lvl": 1,
@@ -5529,7 +5529,7 @@
         {
             "id": "dict_maankyi",
             "kln": "Maankyi",
-            "eng": "Refers to be envious of",
+            "eng": "Be envious of",
             "phon": "Maankyi",
             "pos": "noun",
             "lvl": 1,
@@ -5599,7 +5599,7 @@
         {
             "id": "dict_maneenke",
             "kln": "Maneenke",
-            "eng": "Refers to beer made from sieving the second time",
+            "eng": "Beer made from sieving the second time",
             "phon": "Maneenke",
             "pos": "noun",
             "lvl": 1,
@@ -5634,7 +5634,7 @@
         {
             "id": "dict_moyiinken",
             "kln": "Moyiinken",
-            "eng": "Refers to be expressionless",
+            "eng": "Be expressionless",
             "phon": "Moyiinken",
             "pos": "noun",
             "lvl": 1,
@@ -5669,7 +5669,7 @@
         {
             "id": "dict_maymooy",
             "kln": "Maymooy",
-            "eng": "Refers to be first inventor",
+            "eng": "Be first inventor",
             "phon": "Maymooy",
             "pos": "noun",
             "lvl": 1,
@@ -5704,7 +5704,7 @@
         {
             "id": "dict_myan",
             "kln": "Myan",
-            "eng": "Refers to be ill",
+            "eng": "Be ill",
             "phon": "Myan",
             "pos": "noun",
             "lvl": 1,
@@ -5739,7 +5739,7 @@
         {
             "id": "dict_mii",
             "kln": "Mii",
-            "eng": "Refers to be in a place",
+            "eng": "Be in a place",
             "phon": "Mii",
             "pos": "noun",
             "lvl": 1,
@@ -5774,7 +5774,7 @@
         {
             "id": "dict_munyaay",
             "kln": "Muny'aay",
-            "eng": "Refers to bells tied on the ankles",
+            "eng": "Bells tied on the ankles",
             "phon": "Muny'aay",
             "pos": "noun",
             "lvl": 1,
@@ -5844,7 +5844,7 @@
         {
             "id": "dict_mamankeey",
             "kln": "Mamankeey",
-            "eng": "Refers to be shy",
+            "eng": "Be shy",
             "phon": "Mamankeey",
             "pos": "noun",
             "lvl": 1,
@@ -5879,7 +5879,7 @@
         {
             "id": "dict_mekeenken",
             "kln": "Mekeenken",
-            "eng": "Refers to be stiff neck",
+            "eng": "Be stiff neck",
             "phon": "Mekeenken",
             "pos": "noun",
             "lvl": 1,
@@ -5914,7 +5914,7 @@
         {
             "id": "dict_moonken",
             "kln": "Moonken",
-            "eng": "A term meaning bewilder",
+            "eng": "Bewilder",
             "phon": "Moonken",
             "pos": "noun",
             "lvl": 1,
@@ -5949,7 +5949,7 @@
         {
             "id": "dict_mooriiren",
             "kln": "Mooriiren",
-            "eng": "Refers to be wrinkled",
+            "eng": "Be wrinkled",
             "phon": "Mooriiren",
             "pos": "noun",
             "lvl": 1,
@@ -5984,7 +5984,7 @@
         {
             "id": "dict_mekenyeet",
             "kln": "Mekenyeet",
-            "eng": "Refers to big or large thing",
+            "eng": "Big or large thing",
             "phon": "Mekenyeet",
             "pos": "noun",
             "lvl": 1,
@@ -6019,7 +6019,7 @@
         {
             "id": "dict_mokotkot",
             "kln": "Mokotkot",
-            "eng": "Refers to big plastic bag",
+            "eng": "Big plastic bag",
             "phon": "Mokotkot",
             "pos": "noun",
             "lvl": 1,
@@ -6054,7 +6054,7 @@
         {
             "id": "dict_masiirooriinik",
             "kln": "Masiirooriinik",
-            "eng": "Describes big rats",
+            "eng": "Big rats",
             "phon": "Masiirooriinik",
             "pos": "noun",
             "lvl": 1,
@@ -6086,7 +6086,7 @@
         {
             "id": "dict_mukabaruuk",
             "kln": "Mukabaruuk",
-            "eng": "A term meaning bins",
+            "eng": "Bins",
             "phon": "Mukabaruuk",
             "pos": "noun",
             "lvl": 1,
@@ -6121,7 +6121,7 @@
         {
             "id": "dict_mukabaryaat",
             "kln": "Mukabaryaat",
-            "eng": "Refers to bin waste",
+            "eng": "Bin waste",
             "phon": "Mukabaryaat",
             "pos": "noun",
             "lvl": 1,
@@ -6156,7 +6156,7 @@
         {
             "id": "dict_meereeweenik",
             "kln": "Meereeweenik",
-            "eng": "Describes birds that roosts in very tall trees",
+            "eng": "Birds that roosts in very tall trees",
             "phon": "Meereeweenik",
             "pos": "noun",
             "lvl": 1,
@@ -6190,7 +6190,7 @@
         {
             "id": "dict_meereeweet",
             "kln": "Meereeweet",
-            "eng": "Refers to bird that roosts on tall trees",
+            "eng": "Bird that roosts on tall trees",
             "phon": "Meereeweet",
             "pos": "noun",
             "lvl": 1,
@@ -6225,7 +6225,7 @@
         {
             "id": "dict_mityaat",
             "kln": "Mityaat",
-            "eng": "Refers to bitter herb often used as a vegetable",
+            "eng": "Bitter herb often used as a vegetable",
             "phon": "Mityaat",
             "pos": "noun",
             "lvl": 1,
@@ -6260,7 +6260,7 @@
         {
             "id": "dict_miso",
             "kln": "Miso",
-            "eng": "Refers to black cow",
+            "eng": "Black cow",
             "phon": "Miso",
             "pos": "noun",
             "lvl": 1,
@@ -6295,7 +6295,7 @@
         {
             "id": "dict_muuny",
             "kln": "Muuny'",
-            "eng": "Refers to blacken, dirty or stain",
+            "eng": "Blacken, dirty or stain",
             "phon": "Muuny'",
             "pos": "noun",
             "lvl": 1,
@@ -6330,7 +6330,7 @@
         {
             "id": "dict_moriisyeet",
             "kln": "Moriisyeet",
-            "eng": "Describes blasphemy",
+            "eng": "Blasphemy",
             "phon": "Moriisyeet",
             "pos": "noun",
             "lvl": 1,
@@ -6362,7 +6362,7 @@
         {
             "id": "dict_mismiis",
             "kln": "Mismiis",
-            "eng": "Refers to blink the eyes",
+            "eng": "Blink the eyes",
             "phon": "Mismiis",
             "pos": "noun",
             "lvl": 1,
@@ -6397,7 +6397,7 @@
         {
             "id": "dict_murok",
             "kln": "Murok",
-            "eng": "Refers to block an entrance by standing in front of it",
+            "eng": "Block an entrance by standing in front of it",
             "phon": "Murok",
             "pos": "noun",
             "lvl": 1,
@@ -6432,7 +6432,7 @@
         {
             "id": "dict_miir",
             "kln": "Miir",
-            "eng": "Refers to block sun rays from reaching someone",
+            "eng": "Block sun rays from reaching someone",
             "phon": "Miir",
             "pos": "noun",
             "lvl": 1,
@@ -6467,7 +6467,7 @@
         {
             "id": "dict_muumk",
             "kln": "Muumēēk",
-            "eng": "Refers to blood serum",
+            "eng": "Blood serum",
             "phon": "Muumēēk",
             "pos": "noun",
             "lvl": 1,
@@ -6502,7 +6502,7 @@
         {
             "id": "dict_meenkeneet",
             "kln": "Meenkeneet",
-            "eng": "Refers to blunt machete",
+            "eng": "Blunt machete",
             "phon": "Meenkeneet",
             "pos": "noun",
             "lvl": 1,
@@ -6537,7 +6537,7 @@
         {
             "id": "dict_meenkenook",
             "kln": "Meenkenook",
-            "eng": "Refers to blunt machetes",
+            "eng": "Blunt machetes",
             "phon": "Meenkenook",
             "pos": "noun",
             "lvl": 1,
@@ -6572,7 +6572,7 @@
         {
             "id": "dict_meeniit",
             "kln": "Meeniit",
-            "eng": "Refers to boat ship",
+            "eng": "Boat ship",
             "phon": "Meeniit",
             "pos": "noun",
             "lvl": 1,
@@ -6607,7 +6607,7 @@
         {
             "id": "dict_muuswk",
             "kln": "Muuswēk",
-            "eng": "A term meaning bodies",
+            "eng": "Bodies",
             "phon": "Muuswēk",
             "pos": "noun",
             "lvl": 1,
@@ -6642,7 +6642,7 @@
         {
             "id": "dict_manaakyi",
             "kln": "Manaakyi",
-            "eng": "Refers to borrow or lend an animal to someone",
+            "eng": "Borrow or lend an animal to someone",
             "phon": "Manaakyi",
             "pos": "noun",
             "lvl": 1,
@@ -6677,7 +6677,7 @@
         {
             "id": "dict_mooreneet",
             "kln": "Mooreneet",
-            "eng": "Describes branch of",
+            "eng": "Branch of",
             "phon": "Mooreneet",
             "pos": "noun",
             "lvl": 1,
@@ -6712,7 +6712,7 @@
         {
             "id": "dict_mecheeyweek",
             "kln": "Mecheeyweek",
-            "eng": "Refers to branding metals",
+            "eng": "Branding metals",
             "phon": "Mecheeyweek",
             "pos": "noun",
             "lvl": 1,
@@ -6747,7 +6747,7 @@
         {
             "id": "dict_mureroosyek",
             "kln": "Mureroosyek",
-            "eng": "Describes brides",
+            "eng": "Brides",
             "phon": "Mureroosyek",
             "pos": "noun",
             "lvl": 1,
@@ -6779,7 +6779,7 @@
         {
             "id": "dict_maany",
             "kln": "Maany'",
-            "eng": "Refers to bring or call for bad omen on someone due to envy",
+            "eng": "Bring or call for bad omen on someone due to envy",
             "phon": "Maany'",
             "pos": "noun",
             "lvl": 1,
@@ -6814,7 +6814,7 @@
         {
             "id": "dict_miireywaa",
             "kln": "Miireywaa",
-            "eng": "Refers to buddle of grass tied at the top of the thatched house",
+            "eng": "Buddle of grass tied at the top of the thatched house",
             "phon": "Miireywaa",
             "pos": "noun",
             "lvl": 1,
@@ -6849,7 +6849,7 @@
         {
             "id": "dict_meenkyaat",
             "kln": "Meenkyaat",
-            "eng": "Refers to buddle of tobacco in a banana fibre",
+            "eng": "Buddle of tobacco in a banana fibre",
             "phon": "Meenkyaat",
             "pos": "noun",
             "lvl": 1,
@@ -6884,7 +6884,7 @@
         {
             "id": "dict_meenkyaan",
             "kln": "Meenkyaan",
-            "eng": "Refers to bunddle of tobacco in banana fibres",
+            "eng": "Bunddle of tobacco in banana fibres",
             "phon": "Meenkyaan",
             "pos": "noun",
             "lvl": 1,
@@ -6919,7 +6919,7 @@
         {
             "id": "dict_meenkyaantet",
             "kln": "Meenkyaantet",
-            "eng": "Refers to bunddle of tobacco in banana fibres or leaves",
+            "eng": "Bunddle of tobacco in banana fibres or leaves",
             "phon": "Meenkyaantet",
             "pos": "noun",
             "lvl": 1,
@@ -6954,7 +6954,7 @@
         {
             "id": "dict_meenkeenik",
             "kln": "Meenkeenik",
-            "eng": "Refers to bunddles",
+            "eng": "Bunddles",
             "phon": "Meenkeenik",
             "pos": "noun",
             "lvl": 1,
@@ -6989,7 +6989,7 @@
         {
             "id": "dict_melmeel",
             "kln": "Melmeel",
-            "eng": "Refers to burn something with flame especially to remove fur or hair",
+            "eng": "Burn something with flame especially to remove fur or hair",
             "phon": "Melmeel",
             "pos": "noun",
             "lvl": 1,
@@ -7024,7 +7024,7 @@
         {
             "id": "dict_mel",
             "kln": "Mel",
-            "eng": "Refers to burn something with flame to clear the hair, fur, feather sor leaves off",
+            "eng": "Burn something with flame to clear the hair, fur, feather sor leaves off",
             "phon": "Mel",
             "pos": "noun",
             "lvl": 1,
@@ -7059,7 +7059,7 @@
         {
             "id": "dict_mirtiit",
             "kln": "Mirtiit",
-            "eng": "Refers to burn until it gets red",
+            "eng": "Burn until it gets red",
             "phon": "Mirtiit",
             "pos": "noun",
             "lvl": 1,
@@ -7094,7 +7094,7 @@
         {
             "id": "dict_marabeenyoot",
             "kln": "Marabeeny'oot",
-            "eng": "Refers to bush climber",
+            "eng": "Bush climber",
             "phon": "Marabeeny'oot",
             "pos": "noun",
             "lvl": 1,
@@ -7129,7 +7129,7 @@
         {
             "id": "dict_mungaareet",
             "kln": "Mung'aareet",
-            "eng": "Describes business transaction",
+            "eng": "Business transaction",
             "phon": "Mung'aareet",
             "pos": "noun",
             "lvl": 1,
@@ -7161,7 +7161,7 @@
         {
             "id": "dict_mooyta",
             "kln": "Mooyta",
-            "eng": "A term meaning calf",
+            "eng": "Calf",
             "phon": "Mooyta",
             "pos": "noun",
             "lvl": 1,
@@ -7196,7 +7196,7 @@
         {
             "id": "dict_mooy",
             "kln": "Mooy",
-            "eng": "Refers to calf of a cow",
+            "eng": "Calf of a cow",
             "phon": "Mooy",
             "pos": "noun",
             "lvl": 1,
@@ -7231,7 +7231,7 @@
         {
             "id": "dict_ms",
             "kln": "Māās",
-            "eng": "Refers to call by unexpectedly",
+            "eng": "Call by unexpectedly",
             "phon": "Māās",
             "pos": "noun",
             "lvl": 1,
@@ -7301,7 +7301,7 @@
         {
             "id": "dict_maas",
             "kln": "Maas",
-            "eng": "Refers to cane lightly",
+            "eng": "Cane lightly",
             "phon": "Maas",
             "pos": "noun",
             "lvl": 1,
@@ -7371,7 +7371,7 @@
         {
             "id": "dict_mweet",
             "kln": "Mweet",
-            "eng": "Describes carer",
+            "eng": "Carer",
             "phon": "Mweet",
             "pos": "noun",
             "lvl": 1,
@@ -7403,7 +7403,7 @@
         {
             "id": "dict_muny",
             "kln": "Muny'",
-            "eng": "Refers to change face",
+            "eng": "Change face",
             "phon": "Muny'",
             "pos": "noun",
             "lvl": 1,
@@ -7438,7 +7438,7 @@
         {
             "id": "dict_mkk",
             "kln": "Mōōkēēk",
-            "eng": "Refers to cassava roots",
+            "eng": "Cassava roots",
             "phon": "Mōōkēēk",
             "pos": "noun",
             "lvl": 1,
@@ -7473,7 +7473,7 @@
         {
             "id": "dict_mookyaat",
             "kln": "Mookyaat",
-            "eng": "Refers to cassava tree",
+            "eng": "Cassava tree",
             "phon": "Mookyaat",
             "pos": "noun",
             "lvl": 1,
@@ -7543,7 +7543,7 @@
         {
             "id": "dict_mannyaanteet",
             "kln": "Manny'aanteet",
-            "eng": "Refers to castor oil seed",
+            "eng": "Castor oil seed",
             "phon": "Manny'aanteet",
             "pos": "noun",
             "lvl": 1,
@@ -7578,7 +7578,7 @@
         {
             "id": "dict_mannyaat",
             "kln": "Mannyaat",
-            "eng": "Refers to castor-oil seed",
+            "eng": "Castor-oil seed",
             "phon": "Mannyaat",
             "pos": "noun",
             "lvl": 1,
@@ -7613,7 +7613,7 @@
         {
             "id": "dict_masayyaat",
             "kln": "Masayyaat",
-            "eng": "Refers to caterpillar with prickly hair that cause rash",
+            "eng": "Caterpillar with prickly hair that cause rash",
             "phon": "Masayyaat",
             "pos": "noun",
             "lvl": 1,
@@ -7648,7 +7648,7 @@
         {
             "id": "dict_maaste",
             "kln": "Maaste",
-            "eng": "Refers to cause another people to go mad or sick",
+            "eng": "Cause another people to go mad or sick",
             "phon": "Maaste",
             "pos": "noun",
             "lvl": 1,
@@ -7683,7 +7683,7 @@
         {
             "id": "dict_muuy",
             "kln": "Muuy",
-            "eng": "Refers to cause fear",
+            "eng": "Cause fear",
             "phon": "Muuy",
             "pos": "noun",
             "lvl": 1,
@@ -7718,7 +7718,7 @@
         {
             "id": "dict_mnyaan",
             "kln": "Mny'aan",
-            "eng": "Refers to cause to be sick",
+            "eng": "Cause to be sick",
             "phon": "Mny'aan",
             "pos": "noun",
             "lvl": 1,
@@ -7753,7 +7753,7 @@
         {
             "id": "dict_miiste",
             "kln": "Miiste",
-            "eng": "Refers to cause to faint or recover from it",
+            "eng": "Cause to faint or recover from it",
             "phon": "Miiste",
             "pos": "noun",
             "lvl": 1,
@@ -7788,7 +7788,7 @@
         {
             "id": "dict_muutmuutu",
             "kln": "Muutmuutu",
-            "eng": "Refers to cause to go round several times",
+            "eng": "Cause to go round several times",
             "phon": "Muutmuutu",
             "pos": "noun",
             "lvl": 1,
@@ -7823,7 +7823,7 @@
         {
             "id": "dict_miiny",
             "kln": "Miiny'",
-            "eng": "Refers to cause to live or stay",
+            "eng": "Cause to live or stay",
             "phon": "Miiny'",
             "pos": "noun",
             "lvl": 1,
@@ -7858,7 +7858,7 @@
         {
             "id": "dict_miileet",
             "kln": "Miileet",
-            "eng": "Denotes causing laughter",
+            "eng": "Causing laughter",
             "phon": "Miileet",
             "pos": "noun",
             "lvl": 1,
@@ -7890,7 +7890,7 @@
         {
             "id": "dict_maange",
             "kln": "Maang'e",
-            "eng": "Refers to chase out with",
+            "eng": "Chase out with",
             "phon": "Maang'e",
             "pos": "noun",
             "lvl": 1,
@@ -7925,7 +7925,7 @@
         {
             "id": "dict_marar",
             "kln": "Marar",
-            "eng": "Refers to check on",
+            "eng": "Check on",
             "phon": "Marar",
             "pos": "noun",
             "lvl": 1,
@@ -7960,7 +7960,7 @@
         {
             "id": "dict_mataanta",
             "kln": "Mataanta",
-            "eng": "Refers to cheek bone",
+            "eng": "Cheek bone",
             "phon": "Mataanta",
             "pos": "noun",
             "lvl": 1,
@@ -7995,7 +7995,7 @@
         {
             "id": "dict_meenke",
             "kln": "Meenke",
-            "eng": "Refers to children play thing",
+            "eng": "Children play thing",
             "phon": "Meenke",
             "pos": "noun",
             "lvl": 1,
@@ -8030,7 +8030,7 @@
         {
             "id": "dict_meeni",
             "kln": "Meeni",
-            "eng": "A term meaning chip",
+            "eng": "Chip",
             "phon": "Meeni",
             "pos": "noun",
             "lvl": 1,
@@ -8065,7 +8065,7 @@
         {
             "id": "dict_muraataneet",
             "kln": "Muraataneet",
-            "eng": "Describes circumcision",
+            "eng": "Circumcision",
             "phon": "Muraataneet",
             "pos": "noun",
             "lvl": 1,
@@ -8097,7 +8097,7 @@
         {
             "id": "dict_motiryoot",
             "kln": "Motiryoot",
-            "eng": "Refers to circumcision expert",
+            "eng": "Circumcision expert",
             "phon": "Motiryoot",
             "pos": "noun",
             "lvl": 1,
@@ -8167,7 +8167,7 @@
         {
             "id": "dict_mbor",
             "kln": "Mbor",
-            "eng": "Refers to claim something which belonged to a dead person without being stopped by anybody",
+            "eng": "Claim something which belonged to a dead person without being stopped by anybody",
             "phon": "Mbor",
             "pos": "noun",
             "lvl": 1,
@@ -8202,7 +8202,7 @@
         {
             "id": "dict_muumut",
             "kln": "Muumut",
-            "eng": "A term meaning clamp",
+            "eng": "Clamp",
             "phon": "Muumut",
             "pos": "noun",
             "lvl": 1,
@@ -8237,7 +8237,7 @@
         {
             "id": "dict_mesmesaan",
             "kln": "Mesmesaan",
-            "eng": "A term meaning clatter",
+            "eng": "Clatter",
             "phon": "Mesmesaan",
             "pos": "noun",
             "lvl": 1,
@@ -8272,7 +8272,7 @@
         {
             "id": "dict_masaaniintet",
             "kln": "Masaaniintet",
-            "eng": "Denotes clayey area dweller",
+            "eng": "Clayey area dweller",
             "phon": "Masaaniintet",
             "pos": "noun",
             "lvl": 1,
@@ -8304,7 +8304,7 @@
         {
             "id": "dict_miis",
             "kln": "Miis",
-            "eng": "Refers to clear away",
+            "eng": "Clear away",
             "phon": "Miis",
             "pos": "noun",
             "lvl": 1,
@@ -8339,7 +8339,7 @@
         {
             "id": "dict_muss",
             "kln": "Musēs",
-            "eng": "Refers to clear skies after rains",
+            "eng": "Clear skies after rains",
             "phon": "Musēs",
             "pos": "noun",
             "lvl": 1,
@@ -8374,7 +8374,7 @@
         {
             "id": "dict_marereenik",
             "kln": "Marereenik",
-            "eng": "Denotes clothing made from banana fibres",
+            "eng": "Clothing made from banana fibres",
             "phon": "Marereenik",
             "pos": "noun",
             "lvl": 1,
@@ -8444,7 +8444,7 @@
         {
             "id": "dict_muuyw",
             "kln": "Muuywā",
-            "eng": "A term meaning coatings",
+            "eng": "Coatings",
             "phon": "Muuywā",
             "pos": "noun",
             "lvl": 1,
@@ -8479,7 +8479,7 @@
         {
             "id": "dict_mng",
             "kln": "Mōng'",
-            "eng": "Refers to (colours) very bright",
+            "eng": "(colours) very bright",
             "phon": "Mōng'",
             "pos": "noun",
             "lvl": 1,
@@ -8514,7 +8514,7 @@
         {
             "id": "dict_musu",
             "kln": "Musu",
-            "eng": "Refers to come early",
+            "eng": "Come early",
             "phon": "Musu",
             "pos": "noun",
             "lvl": 1,
@@ -8549,7 +8549,7 @@
         {
             "id": "dict_mus",
             "kln": "Mus",
-            "eng": "Refers to come early in the morning",
+            "eng": "Come early in the morning",
             "phon": "Mus",
             "pos": "noun",
             "lvl": 1,
@@ -8584,7 +8584,7 @@
         {
             "id": "dict_muungu",
             "kln": "Muung'u",
-            "eng": "Refers to come without expecting",
+            "eng": "Come without expecting",
             "phon": "Muung'u",
             "pos": "noun",
             "lvl": 1,
@@ -8619,7 +8619,7 @@
         {
             "id": "dict_masakis",
             "kln": "Masakis",
-            "eng": "Denotes bad luck",
+            "eng": "Bad luck",
             "phon": "Masakis",
             "pos": "noun",
             "lvl": 1,
@@ -8654,7 +8654,7 @@
         {
             "id": "dict_masakisyeet",
             "kln": "Masakisyeet",
-            "eng": "Denotes bad luck",
+            "eng": "Bad luck",
             "phon": "Masakisyeet",
             "pos": "noun",
             "lvl": 1,
@@ -8689,7 +8689,7 @@
         {
             "id": "dict_mayyo",
             "kln": "Mayyo",
-            "eng": "A term meaning alcoholic",
+            "eng": "Alcoholic",
             "phon": "Mayyo",
             "pos": "noun",
             "lvl": 1,
@@ -8724,7 +8724,7 @@
         {
             "id": "dict_met_1",
             "kln": "Metā",
-            "eng": "A term meaning abandon",
+            "eng": "Abandon",
             "phon": "Metā",
             "pos": "noun",
             "lvl": 1,
@@ -8761,7 +8761,7 @@
         {
             "id": "dict_mete",
             "kln": "Mete",
-            "eng": "A term meaning abandon",
+            "eng": "Abandon",
             "phon": "Mete",
             "pos": "noun",
             "lvl": 1,
@@ -8798,7 +8798,7 @@
         {
             "id": "dict_mwrrto",
             "kln": "Mwēērēērto",
-            "eng": "A term meaning anthrax",
+            "eng": "Anthrax",
             "phon": "Mwēērēērto",
             "pos": "noun",
             "lvl": 1,
@@ -8834,7 +8834,7 @@
         {
             "id": "dict_miirik",
             "kln": "Miirik",
-            "eng": "Describes beams",
+            "eng": "Beams",
             "phon": "Miirik",
             "pos": "noun",
             "lvl": 1,
@@ -8868,7 +8868,7 @@
         {
             "id": "dict_muusyoontet",
             "kln": "Muusyoontet",
-            "eng": "Refers to body",
+            "eng": "Body",
             "phon": "Muusyoontet",
             "pos": "noun",
             "lvl": 1,
@@ -8905,7 +8905,7 @@
         {
             "id": "dict_mboocheet",
             "kln": "Mboocheet",
-            "eng": "Describes colon",
+            "eng": "Colon",
             "phon": "Mboocheet",
             "pos": "noun",
             "lvl": 1,
@@ -8940,7 +8940,7 @@
         {
             "id": "dict_me_1",
             "kln": "Me",
-            "eng": "A term meaning abundant",
+            "eng": "Abundant",
             "phon": "Me",
             "pos": "noun",
             "lvl": 1,
@@ -8975,7 +8975,7 @@
         {
             "id": "dict_mor_1",
             "kln": "Mor",
-            "eng": "A term meaning abuse",
+            "eng": "Abuse",
             "phon": "Mor",
             "pos": "noun",
             "lvl": 1,
@@ -9013,7 +9013,7 @@
         {
             "id": "dict_maanyoroot",
             "kln": "Maany'oroot",
-            "eng": "A term meaning baby",
+            "eng": "Baby",
             "phon": "Maany'oroot",
             "pos": "noun",
             "lvl": 1,
@@ -9049,7 +9049,7 @@
         {
             "id": "dict_mes",
             "kln": "Mes",
-            "eng": "Refers to be a lot",
+            "eng": "Be a lot",
             "phon": "Mes",
             "pos": "noun",
             "lvl": 1,
@@ -9083,7 +9083,7 @@
         {
             "id": "dict_muuyto",
             "kln": "Muuyto",
-            "eng": "A term meaning case",
+            "eng": "Case",
             "phon": "Muuyto",
             "pos": "noun",
             "lvl": 1,
@@ -9119,7 +9119,7 @@
         {
             "id": "dict_muuyw_1",
             "kln": "Muuywā",
-            "eng": "A term meaning case",
+            "eng": "Case",
             "phon": "Muuywā",
             "pos": "noun",
             "lvl": 1,
@@ -9155,7 +9155,7 @@
         {
             "id": "dict_miil",
             "kln": "Miil",
-            "eng": "Refers to cause laughter",
+            "eng": "Cause laughter",
             "phon": "Miil",
             "pos": "noun",
             "lvl": 1,
@@ -9189,7 +9189,7 @@
         {
             "id": "dict_mang",
             "kln": "Mang'",
-            "eng": "Refers to come out",
+            "eng": "Come out",
             "phon": "Mang'",
             "pos": "noun",
             "lvl": 1,
@@ -9224,7 +9224,7 @@
         {
             "id": "dict_mbur",
             "kln": "Mbur",
-            "eng": "Refers to become big",
+            "eng": "Become big",
             "phon": "Mbur",
             "pos": "noun",
             "lvl": 1,
@@ -9258,7 +9258,7 @@
         {
             "id": "dict_myanta_1",
             "kln": "Myanta",
-            "eng": "A term meaning affliction",
+            "eng": "Affliction",
             "phon": "Myanta",
             "pos": "noun",
             "lvl": 1,
@@ -9292,7 +9292,7 @@
         {
             "id": "dict_mayaayyaa",
             "kln": "Mayaayyaa",
-            "eng": "Refers to an egg",
+            "eng": "Egg",
             "phon": "Mayaayyaa",
             "pos": "noun",
             "lvl": 1,
@@ -9326,7 +9326,7 @@
         {
             "id": "dict_maayaatinwa",
             "kln": "Maayaatinwa",
-            "eng": "A term meaning bellies",
+            "eng": "Bellies",
             "phon": "Maayaatinwa",
             "pos": "noun",
             "lvl": 1,
@@ -9360,7 +9360,7 @@
         {
             "id": "dict_muroot",
             "kln": "Muroot",
-            "eng": "A term meaning bent",
+            "eng": "Bent",
             "phon": "Muroot",
             "pos": "noun",
             "lvl": 1,
@@ -9397,7 +9397,7 @@
         {
             "id": "dict_murootiin",
             "kln": "Murootiin",
-            "eng": "A term meaning bent",
+            "eng": "Bent",
             "phon": "Murootiin",
             "pos": "noun",
             "lvl": 1,
@@ -9434,7 +9434,7 @@
         {
             "id": "dict_mbir",
             "kln": "Mbir",
-            "eng": "Refers to be proud",
+            "eng": "Be proud",
             "phon": "Mbir",
             "pos": "noun",
             "lvl": 1,
@@ -9470,7 +9470,7 @@
         {
             "id": "dict_meerkeey",
             "kln": "Meerkeey",
-            "eng": "Refers to be proud",
+            "eng": "Be proud",
             "phon": "Meerkeey",
             "pos": "noun",
             "lvl": 1,
@@ -9506,7 +9506,7 @@
         {
             "id": "dict_mwruut",
             "kln": "Mwēēruut",
-            "eng": "A term meaning briar",
+            "eng": "Briar",
             "phon": "Mwēēruut",
             "pos": "noun",
             "lvl": 1,
@@ -9543,7 +9543,7 @@
         {
             "id": "dict_murereet",
             "kln": "Murereet",
-            "eng": "Refers to bride",
+            "eng": "Bride",
             "phon": "Murereet",
             "pos": "noun",
             "lvl": 1,
@@ -9578,7 +9578,7 @@
         {
             "id": "dict_mureryaantet",
             "kln": "Mureryaantet",
-            "eng": "Refers to bride",
+            "eng": "Bride",
             "phon": "Mureryaantet",
             "pos": "noun",
             "lvl": 1,
@@ -9647,7 +9647,7 @@
         {
             "id": "dict_mool",
             "kln": "Mool",
-            "eng": "A term meaning castrate",
+            "eng": "Castrate",
             "phon": "Mool",
             "pos": "noun",
             "lvl": 1,
@@ -9682,7 +9682,7 @@
         {
             "id": "dict_meneet",
             "kln": "Meneet",
-            "eng": "Describes clay",
+            "eng": "Clay",
             "phon": "Meneet",
             "pos": "noun",
             "lvl": 1,
@@ -9718,7 +9718,7 @@
         {
             "id": "dict_menoon",
             "kln": "Menoon",
-            "eng": "Describes clay",
+            "eng": "Clay",
             "phon": "Menoon",
             "pos": "noun",
             "lvl": 1,
@@ -9754,7 +9754,7 @@
         {
             "id": "dict_menoonik",
             "kln": "Menoonik",
-            "eng": "Describes clay",
+            "eng": "Clay",
             "phon": "Menoonik",
             "pos": "noun",
             "lvl": 1,
@@ -9790,7 +9790,7 @@
         {
             "id": "dict_miising",
             "kln": "Miising'",
-            "eng": "Refers to a lot",
+            "eng": "Lot",
             "phon": "Miising'",
             "pos": "noun",
             "lvl": 1,
@@ -9825,7 +9825,7 @@
         {
             "id": "dict_misin",
             "kln": "Misin",
-            "eng": "Refers to a lot",
+            "eng": "Lot",
             "phon": "Misin",
             "pos": "noun",
             "lvl": 1,
@@ -9860,7 +9860,7 @@
         {
             "id": "dict_mayweek",
             "kln": "Mayweek",
-            "eng": "A term meaning alcohol",
+            "eng": "Alcohol",
             "phon": "Mayweek",
             "pos": "noun",
             "lvl": 1,
@@ -9894,7 +9894,7 @@
         {
             "id": "dict_mayyaat",
             "kln": "Mayyaat",
-            "eng": "A term meaning alcohol",
+            "eng": "Alcohol",
             "phon": "Mayyaat",
             "pos": "noun",
             "lvl": 1,
@@ -9928,7 +9928,7 @@
         {
             "id": "dict_muutweet",
             "kln": "Muutweet",
-            "eng": "Refers to algae",
+            "eng": "Algae",
             "phon": "Muutweet",
             "pos": "noun",
             "lvl": 1,
@@ -9964,7 +9964,7 @@
         {
             "id": "dict_muutwa",
             "kln": "Muutwa",
-            "eng": "Refers to algae",
+            "eng": "Algae",
             "phon": "Muutwa",
             "pos": "noun",
             "lvl": 1,
@@ -10000,7 +10000,7 @@
         {
             "id": "dict_muruunkuu",
             "kln": "Muruunkuu",
-            "eng": "A term meaning adder",
+            "eng": "Adder",
             "phon": "Muruunkuu",
             "pos": "noun",
             "lvl": 1,
@@ -10036,7 +10036,7 @@
         {
             "id": "dict_muruunkuusya",
             "kln": "Muruunkuusya",
-            "eng": "A term meaning adder",
+            "eng": "Adder",
             "phon": "Muruunkuusya",
             "pos": "noun",
             "lvl": 1,
@@ -10072,7 +10072,7 @@
         {
             "id": "dict_muruunkuusyek",
             "kln": "Muruunkuusyek",
-            "eng": "A term meaning adder",
+            "eng": "Adder",
             "phon": "Muruunkuusyek",
             "pos": "noun",
             "lvl": 1,
@@ -10108,7 +10108,7 @@
         {
             "id": "dict_muruunkuut",
             "kln": "Muruunkuut",
-            "eng": "A term meaning adder",
+            "eng": "Adder",
             "phon": "Muruunkuut",
             "pos": "noun",
             "lvl": 1,
@@ -10144,7 +10144,7 @@
         {
             "id": "dict_muyyawaa",
             "kln": "Muyyawaa",
-            "eng": "Refers to ankle bell worn by men",
+            "eng": "Ankle bell worn by men",
             "phon": "Muyyawaa",
             "pos": "noun",
             "lvl": 1,
@@ -10178,7 +10178,7 @@
         {
             "id": "dict_muyyawaat",
             "kln": "Muyyawaat",
-            "eng": "Refers to ankle bell worn by men",
+            "eng": "Ankle bell worn by men",
             "phon": "Muyyawaat",
             "pos": "noun",
             "lvl": 1,
@@ -10246,7 +10246,7 @@
         {
             "id": "dict_mooseet",
             "kln": "Mooseet",
-            "eng": "Describes baboon",
+            "eng": "Baboon",
             "phon": "Mooseet",
             "pos": "noun",
             "lvl": 1,
@@ -10281,7 +10281,7 @@
         {
             "id": "dict_mooso",
             "kln": "Mooso",
-            "eng": "Describes baboon",
+            "eng": "Baboon",
             "phon": "Mooso",
             "pos": "noun",
             "lvl": 1,
@@ -10316,7 +10316,7 @@
         {
             "id": "dict_msyoonteet",
             "kln": "Mōōsyoonteet",
-            "eng": "Describes baboon",
+            "eng": "Baboon",
             "phon": "Mōōsyoonteet",
             "pos": "noun",
             "lvl": 1,
@@ -10351,7 +10351,7 @@
         {
             "id": "dict_mabwaay",
             "kln": "Mabwaay",
-            "eng": "Refers to back of house",
+            "eng": "Back of house",
             "phon": "Mabwaay",
             "pos": "noun",
             "lvl": 1,
@@ -10385,7 +10385,7 @@
         {
             "id": "dict_mabwaayta",
             "kln": "Mabwaayta",
-            "eng": "Refers to back of house",
+            "eng": "Back of house",
             "phon": "Mabwaayta",
             "pos": "noun",
             "lvl": 1,
@@ -10419,7 +10419,7 @@
         {
             "id": "dict_mokom",
             "kln": "Mokom",
-            "eng": "Denotes banana",
+            "eng": "Banana",
             "phon": "Mokom",
             "pos": "noun",
             "lvl": 1,
@@ -10454,7 +10454,7 @@
         {
             "id": "dict_mokomyaat",
             "kln": "Mokomyaat",
-            "eng": "Denotes banana",
+            "eng": "Banana",
             "phon": "Mokomyaat",
             "pos": "noun",
             "lvl": 1,
@@ -10523,7 +10523,7 @@
         {
             "id": "dict_makiraryaa",
             "kln": "Makiraryaa",
-            "eng": "A term meaning bangles",
+            "eng": "Bangles",
             "phon": "Makiraryaa",
             "pos": "noun",
             "lvl": 1,
@@ -10558,7 +10558,7 @@
         {
             "id": "dict_mokotyeet",
             "kln": "Mokotyeet",
-            "eng": "A term meaning bark",
+            "eng": "Bark",
             "phon": "Mokotyeet",
             "pos": "noun",
             "lvl": 1,
@@ -10592,7 +10592,7 @@
         {
             "id": "dict_makaannyaanteet",
             "kln": "Makaanny'aanteet",
-            "eng": "A term meaning beans",
+            "eng": "Beans",
             "phon": "Makaanny'aanteet",
             "pos": "noun",
             "lvl": 1,
@@ -10627,7 +10627,7 @@
         {
             "id": "dict_makaanteek",
             "kln": "Makaanteek",
-            "eng": "A term meaning beans",
+            "eng": "Beans",
             "phon": "Makaanteek",
             "pos": "noun",
             "lvl": 1,
@@ -10662,7 +10662,7 @@
         {
             "id": "dict_mukaantk",
             "kln": "Mukaantēēk",
-            "eng": "A term meaning beans",
+            "eng": "Beans",
             "phon": "Mukaantēēk",
             "pos": "noun",
             "lvl": 1,
@@ -10697,7 +10697,7 @@
         {
             "id": "dict_mirmiriit",
             "kln": "Mirmiriit",
-            "eng": "Refers to become dark",
+            "eng": "Become dark",
             "phon": "Mirmiriit",
             "pos": "noun",
             "lvl": 1,
@@ -10731,7 +10731,7 @@
         {
             "id": "dict_miingak",
             "kln": "Miing'ak",
-            "eng": "Refers to be deaf",
+            "eng": "Be deaf",
             "phon": "Miing'ak",
             "pos": "noun",
             "lvl": 1,
@@ -10765,7 +10765,7 @@
         {
             "id": "dict_miiny_1",
             "kln": "Miiny'",
-            "eng": "Refers to be deaf",
+            "eng": "Be deaf",
             "phon": "Miiny'",
             "pos": "noun",
             "lvl": 1,
@@ -10799,7 +10799,7 @@
         {
             "id": "dict_mayiinket",
             "kln": "Mayiinket",
-            "eng": "A term meaning behive",
+            "eng": "Behive",
             "phon": "Mayiinket",
             "pos": "noun",
             "lvl": 1,
@@ -10833,7 +10833,7 @@
         {
             "id": "dict_mayiing",
             "kln": "Mayiing'",
-            "eng": "A term meaning behive",
+            "eng": "Behive",
             "phon": "Mayiing'",
             "pos": "noun",
             "lvl": 1,
@@ -10972,7 +10972,7 @@
         {
             "id": "dict_mooroongan",
             "kln": "Mooroong'an",
-            "eng": "Refers to be greedy",
+            "eng": "Be greedy",
             "phon": "Mooroong'an",
             "pos": "noun",
             "lvl": 1,
@@ -11006,7 +11006,7 @@
         {
             "id": "dict_muy_1",
             "kln": "Muy",
-            "eng": "Refers to be in pain",
+            "eng": "Be in pain",
             "phon": "Muy",
             "pos": "noun",
             "lvl": 1,
@@ -11040,7 +11040,7 @@
         {
             "id": "dict_maa_1",
             "kln": "Maa",
-            "eng": "A term meaning belly",
+            "eng": "Belly",
             "phon": "Maa",
             "pos": "noun",
             "lvl": 1,
@@ -11075,7 +11075,7 @@
         {
             "id": "dict_myt",
             "kln": "Māāyēēt",
-            "eng": "A term meaning belly",
+            "eng": "Belly",
             "phon": "Māāyēēt",
             "pos": "noun",
             "lvl": 1,
@@ -11110,7 +11110,7 @@
         {
             "id": "dict_mooyt",
             "kln": "Mooyēēt",
-            "eng": "A term meaning belly",
+            "eng": "Belly",
             "phon": "Mooyēēt",
             "pos": "noun",
             "lvl": 1,
@@ -11145,7 +11145,7 @@
         {
             "id": "dict_mnyan",
             "kln": "Mny'an",
-            "eng": "Refers to be sick",
+            "eng": "Be sick",
             "phon": "Mny'an",
             "pos": "noun",
             "lvl": 1,
@@ -11180,7 +11180,7 @@
         {
             "id": "dict_myan_1",
             "kln": "Myan",
-            "eng": "Refers to be sick",
+            "eng": "Be sick",
             "phon": "Myan",
             "pos": "noun",
             "lvl": 1,
@@ -11215,7 +11215,7 @@
         {
             "id": "dict_mekeenken_1",
             "kln": "Mekeenken",
-            "eng": "Refers to be stubborn",
+            "eng": "Be stubborn",
             "phon": "Mekeenken",
             "pos": "noun",
             "lvl": 1,
@@ -11249,7 +11249,7 @@
         {
             "id": "dict_mkren_1",
             "kln": "Mōkōren",
-            "eng": "Refers to be wealthy",
+            "eng": "Be wealthy",
             "phon": "Mōkōren",
             "pos": "noun",
             "lvl": 1,
@@ -11283,7 +11283,7 @@
         {
             "id": "dict_meme",
             "kln": "Meme",
-            "eng": "A term meaning blabber",
+            "eng": "Blabber",
             "phon": "Meme",
             "pos": "noun",
             "lvl": 1,
@@ -11317,7 +11317,7 @@
         {
             "id": "dict_meeleetan",
             "kln": "Meeleetan",
-            "eng": "A term meaning blabber",
+            "eng": "Blabber",
             "phon": "Meeleetan",
             "pos": "noun",
             "lvl": 1,
@@ -11351,7 +11351,7 @@
         {
             "id": "dict_mutuus",
             "kln": "Mutuus",
-            "eng": "A term meaning blunt",
+            "eng": "Blunt",
             "phon": "Mutuus",
             "pos": "noun",
             "lvl": 1,
@@ -11386,7 +11386,7 @@
         {
             "id": "dict_mutuusch",
             "kln": "Mutuusēch",
-            "eng": "A term meaning blunt",
+            "eng": "Blunt",
             "phon": "Mutuusēch",
             "pos": "noun",
             "lvl": 1,
@@ -11421,7 +11421,7 @@
         {
             "id": "dict_muny_1",
             "kln": "Muny'",
-            "eng": "A term meaning blush",
+            "eng": "Blush",
             "phon": "Muny'",
             "pos": "noun",
             "lvl": 1,
@@ -11455,7 +11455,7 @@
         {
             "id": "dict_meerkeey_1",
             "kln": "Meerkeey",
-            "eng": "A term meaning boast",
+            "eng": "Boast",
             "phon": "Meerkeey",
             "pos": "noun",
             "lvl": 1,
@@ -11490,7 +11490,7 @@
         {
             "id": "dict_mayiinket_1",
             "kln": "Mayiinket",
-            "eng": "Describes boat",
+            "eng": "Boat",
             "phon": "Mayiinket",
             "pos": "noun",
             "lvl": 1,
@@ -11526,7 +11526,7 @@
         {
             "id": "dict_mayiing_1",
             "kln": "Mayiing'",
-            "eng": "Describes boat",
+            "eng": "Boat",
             "phon": "Mayiing'",
             "pos": "noun",
             "lvl": 1,
@@ -11562,7 +11562,7 @@
         {
             "id": "dict_meeni_1",
             "kln": "Meeni",
-            "eng": "Describes boat",
+            "eng": "Boat",
             "phon": "Meeni",
             "pos": "noun",
             "lvl": 1,
@@ -11598,7 +11598,7 @@
         {
             "id": "dict_muyiinket",
             "kln": "Muyiinket",
-            "eng": "Describes boat",
+            "eng": "Boat",
             "phon": "Muyiinket",
             "pos": "noun",
             "lvl": 1,
@@ -11634,7 +11634,7 @@
         {
             "id": "dict_mayiinkaanik_1",
             "kln": "Mayiinkaanik",
-            "eng": "Denotes boats",
+            "eng": "Boats",
             "phon": "Mayiinkaanik",
             "pos": "noun",
             "lvl": 1,
@@ -11669,7 +11669,7 @@
         {
             "id": "dict_muyiinkoonik",
             "kln": "Muyiinkoonik",
-            "eng": "Denotes boats",
+            "eng": "Boats",
             "phon": "Muyiinkoonik",
             "pos": "noun",
             "lvl": 1,
@@ -11704,7 +11704,7 @@
         {
             "id": "dict_mwnkoonik",
             "kln": "Mwēēnkoonik",
-            "eng": "Denotes boats",
+            "eng": "Boats",
             "phon": "Mwēēnkoonik",
             "pos": "noun",
             "lvl": 1,
@@ -11739,7 +11739,7 @@
         {
             "id": "dict_murchu",
             "kln": "Murēchu",
-            "eng": "Denotes boys",
+            "eng": "Boys",
             "phon": "Murēchu",
             "pos": "noun",
             "lvl": 1,
@@ -11774,7 +11774,7 @@
         {
             "id": "dict_moreneet",
             "kln": "Moreneet",
-            "eng": "Describes branch",
+            "eng": "Branch",
             "phon": "Moreneet",
             "pos": "noun",
             "lvl": 1,
@@ -11810,7 +11810,7 @@
         {
             "id": "dict_mecheeyta",
             "kln": "Mecheeyta",
-            "eng": "Refers to branding metal",
+            "eng": "Branding metal",
             "phon": "Mecheeyta",
             "pos": "noun",
             "lvl": 1,
@@ -11844,7 +11844,7 @@
         {
             "id": "dict_mecheeywa",
             "kln": "Mecheeywa",
-            "eng": "Refers to branding metal",
+            "eng": "Branding metal",
             "phon": "Mecheeywa",
             "pos": "noun",
             "lvl": 1,
@@ -11878,7 +11878,7 @@
         {
             "id": "dict_mur",
             "kln": "Mur",
-            "eng": "A term meaning brownish",
+            "eng": "Brownish",
             "phon": "Mur",
             "pos": "noun",
             "lvl": 1,
@@ -11915,7 +11915,7 @@
         {
             "id": "dict_mukyee_1",
             "kln": "Mukyee",
-            "eng": "A term meaning brownish",
+            "eng": "Brownish",
             "phon": "Mukyee",
             "pos": "noun",
             "lvl": 1,
@@ -11952,7 +11952,7 @@
         {
             "id": "dict_mukyeeneen",
             "kln": "Mukyeeneen",
-            "eng": "A term meaning brownish",
+            "eng": "Brownish",
             "phon": "Mukyeeneen",
             "pos": "noun",
             "lvl": 1,
@@ -11989,7 +11989,7 @@
         {
             "id": "dict_monkoryaa",
             "kln": "Monkoryaa",
-            "eng": "A term meaning brown-red",
+            "eng": "Brown-red",
             "phon": "Monkoryaa",
             "pos": "noun",
             "lvl": 1,
@@ -12023,7 +12023,7 @@
         {
             "id": "dict_melekwa",
             "kln": "Melekwa",
-            "eng": "Refers to burdens",
+            "eng": "Burdens",
             "phon": "Melekwa",
             "pos": "noun",
             "lvl": 1,
@@ -12059,7 +12059,7 @@
         {
             "id": "dict_melekwek",
             "kln": "Melekwek",
-            "eng": "Refers to burdens",
+            "eng": "Burdens",
             "phon": "Melekwek",
             "pos": "noun",
             "lvl": 1,
@@ -12095,7 +12095,7 @@
         {
             "id": "dict_miloonik",
             "kln": "Miloon(-ik)",
-            "eng": "Refers to burdens",
+            "eng": "Burdens",
             "phon": "Miloon(-ik)",
             "pos": "noun",
             "lvl": 1,
@@ -12131,7 +12131,7 @@
         {
             "id": "dict_miloosyek",
             "kln": "Miloosyek",
-            "eng": "Refers to burdens",
+            "eng": "Burdens",
             "phon": "Miloosyek",
             "pos": "noun",
             "lvl": 1,
@@ -12167,7 +12167,7 @@
         {
             "id": "dict_muy_2",
             "kln": "Muy",
-            "eng": "A term meaning bury",
+            "eng": "Bury",
             "phon": "Muy",
             "pos": "noun",
             "lvl": 1,
@@ -12201,7 +12201,7 @@
         {
             "id": "dict_mungaara",
             "kln": "Mung'aara",
-            "eng": "A term meaning business",
+            "eng": "Business",
             "phon": "Mung'aara",
             "pos": "noun",
             "lvl": 1,
@@ -12237,7 +12237,7 @@
         {
             "id": "dict_mukaareet",
             "kln": "Mukaareet",
-            "eng": "A term meaning business",
+            "eng": "Business",
             "phon": "Mukaareet",
             "pos": "noun",
             "lvl": 1,
@@ -12273,7 +12273,7 @@
         {
             "id": "dict_mukaara",
             "kln": "Mukaara",
-            "eng": "A term meaning business",
+            "eng": "Business",
             "phon": "Mukaara",
             "pos": "noun",
             "lvl": 1,
@@ -12414,7 +12414,7 @@
         {
             "id": "dict_markak",
             "kln": "Markak",
-            "eng": "A term meaning bustle",
+            "eng": "Bustle",
             "phon": "Markak",
             "pos": "noun",
             "lvl": 1,
@@ -12448,7 +12448,7 @@
         {
             "id": "dict_markat",
             "kln": "Markat",
-            "eng": "A term meaning bustle",
+            "eng": "Bustle",
             "phon": "Markat",
             "pos": "noun",
             "lvl": 1,
@@ -12482,7 +12482,7 @@
         {
             "id": "dict_makawa",
             "kln": "Makawa",
-            "eng": "Refers to cafe",
+            "eng": "Cafe",
             "phon": "Makawa",
             "pos": "noun",
             "lvl": 1,
@@ -12516,7 +12516,7 @@
         {
             "id": "dict_makaweet",
             "kln": "Makaweet",
-            "eng": "Refers to cafe",
+            "eng": "Cafe",
             "phon": "Makaweet",
             "pos": "noun",
             "lvl": 1,
@@ -12618,7 +12618,7 @@
         {
             "id": "dict_miiweek",
             "kln": "Miiweek",
-            "eng": "A term meaning cane",
+            "eng": "Cane",
             "phon": "Miiweek",
             "pos": "noun",
             "lvl": 1,
@@ -12655,7 +12655,7 @@
         {
             "id": "dict_mas_1",
             "kln": "Mas",
-            "eng": "A term meaning cane",
+            "eng": "Cane",
             "phon": "Mas",
             "pos": "noun",
             "lvl": 1,
@@ -12692,7 +12692,7 @@
         {
             "id": "dict_mayiinkaan",
             "kln": "Mayiinkaan",
-            "eng": "A term meaning cannoe",
+            "eng": "Cannoe",
             "phon": "Mayiinkaan",
             "pos": "noun",
             "lvl": 1,
@@ -12726,7 +12726,7 @@
         {
             "id": "dict_mayiing_2",
             "kln": "Mayiing'",
-            "eng": "A term meaning cannoe",
+            "eng": "Cannoe",
             "phon": "Mayiing'",
             "pos": "noun",
             "lvl": 1,
@@ -12936,7 +12936,7 @@
         {
             "id": "dict_meteteek",
             "kln": "Meteteek",
-            "eng": "Describes chaff",
+            "eng": "Chaff",
             "phon": "Meteteek",
             "pos": "noun",
             "lvl": 1,
@@ -12972,7 +12972,7 @@
         {
             "id": "dict_mititeek",
             "kln": "Mititeek",
-            "eng": "Describes chaff",
+            "eng": "Chaff",
             "phon": "Mititeek",
             "pos": "noun",
             "lvl": 1,
@@ -13008,7 +13008,7 @@
         {
             "id": "dict_mamityaat",
             "kln": "Mamityaat",
-            "eng": "Describes chaff",
+            "eng": "Chaff",
             "phon": "Mamityaat",
             "pos": "noun",
             "lvl": 1,
@@ -13044,7 +13044,7 @@
         {
             "id": "dict_moororyoonteet",
             "kln": "Moororyoonteet",
-            "eng": "Describes chaff",
+            "eng": "Chaff",
             "phon": "Moororyoonteet",
             "pos": "noun",
             "lvl": 1,
@@ -13080,7 +13080,7 @@
         {
             "id": "dict_mamiteek",
             "kln": "Mamiteek",
-            "eng": "A term meaning chaffs",
+            "eng": "Chaffs",
             "phon": "Mamiteek",
             "pos": "noun",
             "lvl": 1,
@@ -13114,7 +13114,7 @@
         {
             "id": "dict_mamity",
             "kln": "Mamity",
-            "eng": "A term meaning chaffs",
+            "eng": "Chaffs",
             "phon": "Mamity",
             "pos": "noun",
             "lvl": 1,
@@ -13148,7 +13148,7 @@
         {
             "id": "dict_mooko",
             "kln": "Mooko",
-            "eng": "A term meaning cassava",
+            "eng": "Cassava",
             "phon": "Mooko",
             "pos": "noun",
             "lvl": 1,
@@ -13182,7 +13182,7 @@
         {
             "id": "dict_mookook",
             "kln": "Mookook",
-            "eng": "A term meaning cassava",
+            "eng": "Cassava",
             "phon": "Mookook",
             "pos": "noun",
             "lvl": 1,
@@ -13216,7 +13216,7 @@
         {
             "id": "dict_manoonik",
             "kln": "Manoonik",
-            "eng": "Refers to caster tree",
+            "eng": "Caster tree",
             "phon": "Manoonik",
             "pos": "noun",
             "lvl": 1,
@@ -13250,7 +13250,7 @@
         {
             "id": "dict_mnwt",
             "kln": "Mānwēēt",
-            "eng": "Refers to caster tree",
+            "eng": "Caster tree",
             "phon": "Mānwēēt",
             "pos": "noun",
             "lvl": 1,
@@ -13284,7 +13284,7 @@
         {
             "id": "dict_miskintiit",
             "kln": "Miskintiit",
-            "eng": "A term meaning caterpillar",
+            "eng": "Caterpillar",
             "phon": "Miskintiit",
             "pos": "noun",
             "lvl": 1,
@@ -13318,7 +13318,7 @@
         {
             "id": "dict_miskintiinik",
             "kln": "Miskintiinik",
-            "eng": "A term meaning caterpillars",
+            "eng": "Caterpillars",
             "phon": "Miskintiinik",
             "pos": "noun",
             "lvl": 1,
@@ -13352,7 +13352,7 @@
         {
             "id": "dict_muraatan",
             "kln": "Muraatan",
-            "eng": "A term meaning circumcise",
+            "eng": "Circumcise",
             "phon": "Muraatan",
             "pos": "noun",
             "lvl": 1,
@@ -13388,7 +13388,7 @@
         {
             "id": "dict_mur_1",
             "kln": "Mur",
-            "eng": "A term meaning circumcise",
+            "eng": "Circumcise",
             "phon": "Mur",
             "pos": "noun",
             "lvl": 1,
@@ -13424,7 +13424,7 @@
         {
             "id": "dict_murootniisyt",
             "kln": "Murootāniisyēēt",
-            "eng": "Denotes circumcision",
+            "eng": "Circumcision",
             "phon": "Murootāniisyēēt",
             "pos": "noun",
             "lvl": 1,
@@ -13459,7 +13459,7 @@
         {
             "id": "dict_meencheet",
             "kln": "Meencheet",
-            "eng": "Refers to circumcision hut",
+            "eng": "Circumcision hut",
             "phon": "Meencheet",
             "pos": "noun",
             "lvl": 1,
@@ -13493,7 +13493,7 @@
         {
             "id": "dict_meencho",
             "kln": "Meencho",
-            "eng": "Refers to circumcision hut",
+            "eng": "Circumcision hut",
             "phon": "Meencho",
             "pos": "noun",
             "lvl": 1,
@@ -13632,7 +13632,7 @@
         {
             "id": "dict_muuy_1",
             "kln": "Muuy",
-            "eng": "A term meaning coat",
+            "eng": "Coat",
             "phon": "Muuy",
             "pos": "noun",
             "lvl": 1,
@@ -13666,7 +13666,7 @@
         {
             "id": "dict_muuyto_1",
             "kln": "Muuyto",
-            "eng": "A term meaning coat",
+            "eng": "Coat",
             "phon": "Muuyto",
             "pos": "noun",
             "lvl": 1,
@@ -13700,7 +13700,7 @@
         {
             "id": "dict_mungaareet_1",
             "kln": "Mung'aareet",
-            "eng": "A term meaning commerce",
+            "eng": "Commerce",
             "phon": "Mung'aareet",
             "pos": "noun",
             "lvl": 1,
@@ -13735,7 +13735,7 @@
         {
             "id": "dict_mungaaroosyek_1",
             "kln": "Mung'aaroosyek",
-            "eng": "A term meaning commerce",
+            "eng": "Commerce",
             "phon": "Mung'aaroosyek",
             "pos": "noun",
             "lvl": 1,
@@ -13770,7 +13770,7 @@
         {
             "id": "dict_mungaarooy",
             "kln": "Mung'aarooy",
-            "eng": "A term meaning commerce",
+            "eng": "Commerce",
             "phon": "Mung'aarooy",
             "pos": "noun",
             "lvl": 1,
@@ -13805,7 +13805,7 @@
         {
             "id": "dict_mirmiir",
             "kln": "Mirmiir",
-            "eng": "A term meaning annoy",
+            "eng": "Annoy",
             "phon": "Mirmiir",
             "pos": "noun",
             "lvl": 1,
@@ -13841,7 +13841,7 @@
         {
             "id": "dict_melek",
             "kln": "Melek",
-            "eng": "Refers to burden",
+            "eng": "Burden",
             "phon": "Melek",
             "pos": "noun",
             "lvl": 1,
@@ -13878,7 +13878,7 @@
         {
             "id": "dict_melekta",
             "kln": "Melekta",
-            "eng": "Refers to burden",
+            "eng": "Burden",
             "phon": "Melekta",
             "pos": "noun",
             "lvl": 1,
@@ -13915,7 +13915,7 @@
         {
             "id": "dict_mileet",
             "kln": "Mileet",
-            "eng": "Refers to burden",
+            "eng": "Burden",
             "phon": "Mileet",
             "pos": "noun",
             "lvl": 1,
@@ -13952,7 +13952,7 @@
         {
             "id": "dict_meruumbe",
             "kln": "Meruumbe",
-            "eng": "A term meaning cloudy",
+            "eng": "Cloudy",
             "phon": "Meruumbe",
             "pos": "noun",
             "lvl": 1,
@@ -13987,7 +13987,7 @@
         {
             "id": "dict_maarkataatan",
             "kln": "Maarkataatan",
-            "eng": "A term meaning broadcast",
+            "eng": "Broadcast",
             "phon": "Maarkataatan",
             "pos": "noun",
             "lvl": 1,
@@ -16364,7 +16364,6 @@
             "pos": "noun",
             "lvl": 2,
             "root_id": null,
-            "is_loan": true,
             "dialects": [
                 "Nandi"
             ],
@@ -19924,6 +19923,1722 @@
                 {
                     "kln": "Kagibun Munyo missing.",
                     "eng": "The salt was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_murenindet",
+            "kln": "Murenindet",
+            "eng": "Man; married man",
+            "phon": "Mu-re-nin-det",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Kipsigis"
+            ],
+            "plural": "Murenik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_family"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_murenik",
+            "kln": "Murenik",
+            "eng": "Men; warriors",
+            "phon": "Mu-re-nik",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_family",
+                "topic_culture"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_merichot",
+            "kln": "Merichot",
+            "eng": "Leopard",
+            "phon": "Me-ri-chot",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Kipsigis",
+                "Nandi"
+            ],
+            "plural": "Merichok",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_animals"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_modit",
+            "kln": "Modit",
+            "eng": "Mouse",
+            "phon": "Mo-dit",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Modik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_animals"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_moget",
+            "kln": "Moget",
+            "eng": "large ox; full-grown bull",
+            "phon": "Mo-get",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": "Mogek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_animals"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_maragwek",
+            "kln": "Maragwek",
+            "eng": "beans",
+            "phon": "Ma-ra-gwek",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_plants",
+                "topic_food"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kikimin maragwek.",
+                    "eng": "We planted beans."
+                }
+            ]
+        },
+        {
+            "id": "dict_min",
+            "kln": "Min",
+            "eng": "to plant, to cultivate",
+            "phon": "Min",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_plants",
+                "topic_farming"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Amin bandek.",
+                    "eng": "I plant maize."
+                }
+            ]
+        },
+        {
+            "id": "dict_minset",
+            "kln": "Minset",
+            "eng": "planting, the act of sowing",
+            "phon": "Min-set",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_farming",
+                "topic_agriculture"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_mogoryot",
+            "kln": "Mogoryot",
+            "eng": "Ox (castrated bull)",
+            "phon": "Mo-gor-yot",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_animals",
+                "topic_farm"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_machi",
+            "kln": "Machi",
+            "eng": "March",
+            "phon": "Ma-chi",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_time",
+                "topic_calendar"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_mei",
+            "kln": "Mei",
+            "eng": "May",
+            "phon": "Me-i",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_time",
+                "topic_calendar"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_muut",
+            "kln": "Muut",
+            "eng": "Five",
+            "phon": "Muut",
+            "pos": "numeral",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_numbers",
+                "topic_math"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_muttaman",
+            "kln": "Mut taman",
+            "eng": "Fifty",
+            "phon": "Mut ta-man",
+            "pos": "numeral",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_numbers",
+                "topic_math"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_miliyon",
+            "kln": "Miliyon",
+            "eng": "Million",
+            "phon": "Mi-li-yon",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_numbers",
+                "topic_math"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_michang",
+            "kln": "Michang",
+            "eng": "Few / not many",
+            "phon": "Mi-chang",
+            "pos": "adjective",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_numbers",
+                "topic_quantity"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_mita",
+            "kln": "Mita",
+            "eng": "Metre",
+            "phon": "Mi-ta",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_numbers",
+                "topic_measurement"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_mengech",
+            "kln": "Mengech",
+            "eng": "small (plural of mingin)",
+            "phon": "Me-ngech",
+            "pos": "adjective",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_general"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Lakok che mengech.",
+                    "eng": "Small children."
+                }
+            ]
+        },
+        {
+            "id": "dict_mining",
+            "kln": "Mining",
+            "eng": "small; little (variant of mingin)",
+            "phon": "Mi-ning",
+            "pos": "adjective",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Kipsigis",
+                "Nandi"
+            ],
+            "plural": "mengech",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_general"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_miising_1",
+            "kln": "Miising",
+            "eng": "Very good; excellent",
+            "phon": "Mi-i-sing",
+            "pos": "adjective",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_descriptors"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_mangen",
+            "kln": "Mang'en",
+            "eng": "I do not know",
+            "phon": "Ma-ng'en",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_mind"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Mang'en.",
+                    "eng": "I don't know."
+                }
+            ]
+        },
+        {
+            "id": "dict_mwae",
+            "kln": "Mwae",
+            "eng": "say it; tell it",
+            "phon": "Mwa-e",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_culture"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Mwae ni.",
+                    "eng": "Say this."
+                }
+            ]
+        },
+        {
+            "id": "dict_mwaan",
+            "kln": "Mwaan",
+            "eng": "tell me",
+            "phon": "Mwa-an",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_culture"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_mwaech",
+            "kln": "Mwaech",
+            "eng": "tell us",
+            "phon": "Mwa-ech",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_culture"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_miat",
+            "kln": "Miat",
+            "eng": "sickness, illness, disease",
+            "phon": "Mi-at",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_health"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_mionwek",
+            "kln": "Mionwek",
+            "eng": "diseases, ailments",
+            "phon": "Mi-on-wek",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_health"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_menye",
+            "kln": "Menye",
+            "eng": "he/she lives, is alive, dwells",
+            "phon": "Me-nye",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_body",
+                "topic_health"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_mionei",
+            "kln": "Mionei",
+            "eng": "to be sick, to fall ill",
+            "phon": "Mi-o-nei",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_health"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Mionei laakwet.",
+                    "eng": "The child is sick."
+                }
+            ]
+        },
+        {
+            "id": "dict_malaria",
+            "kln": "Malaria",
+            "eng": "malaria",
+            "phon": "Ma-la-ri-a",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_health"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_maina",
+            "kln": "Maina",
+            "eng": "Age-set name",
+            "phon": "Mai-na",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_culture"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_muma",
+            "kln": "Muma",
+            "eng": "Oath; solemn swearing",
+            "phon": "Mu-ma",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_law",
+                "topic_culture"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigigonor muma.",
+                    "eng": "He took an oath."
+                }
+            ]
+        },
+        {
+            "id": "dict_muunyot",
+            "kln": "Muunyot",
+            "eng": "Crocodile",
+            "phon": "Muu-nyot",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Muunyonik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_animals"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_malaikait",
+            "kln": "Malaikait",
+            "eng": "angel",
+            "phon": "Ma-lai-ka-it",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "General"
+            ],
+            "plural": "Malaikaisiek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_religion"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_menjet",
+            "kln": "Menjet",
+            "eng": "Newly circumcised initiate; young man just initiated",
+            "phon": "Men-jet",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Menjo",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_culture",
+                "topic_family"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_motiryot",
+            "kln": "Motiryot",
+            "eng": "Sponsor/guardian who mentors an initiate",
+            "phon": "Mo-tir-yot",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Kipsigis",
+                "Nandi"
+            ],
+            "plural": "Motiriik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_culture",
+                "topic_family"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_mutindet",
+            "kln": "Mutindet",
+            "eng": "Initiate; one undergoing initiation",
+            "phon": "Mu-tin-det",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Mutindo",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_culture",
+                "topic_family"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_motirenik",
+            "kln": "Motirenik",
+            "eng": "Initiation mentors/instructors (plural)",
+            "phon": "Mo-ti-re-nik",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_culture"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_murenget",
+            "kln": "Murenget",
+            "eng": "Warrior; young man of the warrior age-grade",
+            "phon": "Mu-ren-get",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Murenik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_culture"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_maiywek",
+            "kln": "Maiywek",
+            "eng": "Locally brewed beer (from millet/eleusine) served at ceremonies",
+            "phon": "Mai-ywek",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_food",
+                "topic_culture",
+                "topic_family"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_murendet",
+            "kln": "Murendet",
+            "eng": "Warrior, young man",
+            "phon": "Mu-ren-det",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Murenik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_culture"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_manyattet",
+            "kln": "Manyattet",
+            "eng": "Warriors' encampment",
+            "phon": "Ma-nya-ttet",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_culture"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_matinye",
+            "kln": "Matinye",
+            "eng": "he/it does not have; there is not",
+            "phon": "Ma-ti-nye",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_momi",
+            "kln": "Momi",
+            "eng": "there is none / it is absent",
+            "phon": "Mo-mi",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_muinet",
+            "kln": "Muinet",
+            "eng": "beehive (traditional log hive)",
+            "phon": "Mu-i-net",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "General"
+            ],
+            "plural": "Muinik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_food",
+                "topic_culture"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Muinet ab kumiat.",
+                    "eng": "A hive for honey."
+                }
+            ]
+        },
+        {
+            "id": "dict_muinik",
+            "kln": "Muinik",
+            "eng": "beehives",
+            "phon": "Mu-i-nik",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_food",
+                "topic_culture"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_mala",
+            "kln": "Mala",
+            "eng": "not, no (emphatic negation)",
+            "phon": "ma-la",
+            "pos": "particle",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Mala tugul.",
+                    "eng": "No, I did not come."
+                }
+            ]
+        },
+        {
+            "id": "dict_mong",
+            "kln": "Mong'",
+            "eng": "still, yet (continuative aspect particle)",
+            "phon": "mong'",
+            "pos": "particle",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Mong' tugul.",
+                    "eng": "He is still coming."
+                }
+            ]
+        },
+        {
+            "id": "dict_munit",
+            "kln": "Munit",
+            "eng": "Goodbye (you go well)",
+            "phon": "Mu-nit",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_greetings"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Munit ko mabung'!",
+                    "eng": "Goodbye tomorrow!"
+                }
+            ]
+        },
+        {
+            "id": "dict_motunyo",
+            "kln": "Motunyo",
+            "eng": "Respectful greeting to elder",
+            "phon": "Mo-tun-yo",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_greetings"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Motunyo, korot ab itinye.",
+                    "eng": "Respected elder, I greet you."
+                }
+            ]
+        },
+        {
+            "id": "dict_mwaitainet",
+            "kln": "Mwaitainet",
+            "eng": "prepared animal fat for anointing; rendering of beef or goat fat",
+            "phon": "mwai-ta-i-net",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_body"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Mwaitainet ak inyul",
+                    "eng": "to anoint with fat"
+                }
+            ]
+        },
+        {
+            "id": "dict_magati",
+            "kln": "Magati",
+            "eng": "treated leather; prepared hide used for garments after tanning",
+            "phon": "ma-ga-ti",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": "Magatitiek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_clothing",
+                "topic_body"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Magati ak kiiyetiek",
+                    "eng": "prepared hides for the cloak"
+                }
+            ]
+        },
+        {
+            "id": "dict_mwaitainyul",
+            "kln": "Mwaitainyul",
+            "eng": "to anoint with fat; ritual application of grease to body",
+            "phon": "mwai-ta-in-yul",
+            "pos": "verb",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_body"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Mwaitainyul ak porto",
+                    "eng": "to anoint the body"
+                }
+            ]
+        },
+        {
+            "id": "dict_murwanet",
+            "kln": "Murwanet",
+            "eng": "bride; married woman",
+            "phon": "Mur-wa-net",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis",
+                "Tugen"
+            ],
+            "plural": "Murwanetik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_wedding"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Murwanet ab kara eng'.",
+                    "eng": "The bride entered the home."
+                }
+            ]
+        },
+        {
+            "id": "dict_murenetratet",
+            "kln": "Murenet Ratet",
+            "eng": "men's wedding celebration; warrior dancing",
+            "phon": "Mur-e-net Ra-tet",
+            "pos": "phrase",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_wedding",
+                "topic_dance"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Murenet Ratet ab lakwet.",
+                    "eng": "The warriors dance at the wedding."
+                }
+            ]
+        },
+        {
+            "id": "dict_misiit",
+            "kln": "Misiit",
+            "eng": "Many; a great number",
+            "phon": "Mi-siit",
+            "pos": "adjective",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_quantity"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Misiit kipisiryat",
+                    "eng": "Many youths"
+                }
+            ]
+        },
+        {
+            "id": "dict_mbet",
+            "kln": "Mbet",
+            "eng": "None; nothing",
+            "phon": "Mbet",
+            "pos": "pronoun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_quantity"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Mbet konyo",
+                    "eng": "None came"
+                }
+            ]
+        },
+        {
+            "id": "dict_marin",
+            "kln": "Marin",
+            "eng": "to tie for (someone); applicative",
+            "phon": "Marin",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_machin",
+            "kln": "Machin",
+            "eng": "to want for (someone); benefactive want",
+            "phon": "Machin",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_emotions"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_munyn",
+            "kln": "Munyūn",
+            "eng": "hot water used for initial calabash cleaning",
+            "phon": "Mun-yūn",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_water",
+                "topic_cleaning",
+                "topic_cooking"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Munyūn ē sikuun ēbisik.",
+                    "eng": "Hot water cleans the calabash."
+                }
+            ]
+        },
+        {
+            "id": "dict_mogwei",
+            "kln": "Mogwei",
+            "eng": "umbilical cord",
+            "phon": "mo-gwei",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Chemogwei",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_body"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Mogwei tergit koywet.",
+                    "eng": "The cord was cut cleanly."
+                }
+            ]
+        },
+        {
+            "id": "dict_motony",
+            "kln": "Motony",
+            "eng": "waterhole dug from dry streambed",
+            "phon": "Mo-to-ny",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Motoriet",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_water"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Ilchim am motony",
+                    "eng": "The cattle drank from the waterhole"
+                }
+            ]
+        },
+        {
+            "id": "dict_matab",
+            "kln": "Matab",
+            "eng": "year of hunger (named famine year)",
+            "phon": "ma-tab",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": "Matab",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_food",
+                "topic_time"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_mootwet",
+            "kln": "Mootwet",
+            "eng": "to nest or build a nest",
+            "phon": "Moot-wet",
+            "pos": "verb",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_birds"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kipkechech mootwet eng' tung.",
+                    "eng": "The francolin nests in the bush."
+                }
+            ]
+        },
+        {
+            "id": "dict_mogoy",
+            "kln": "Mogoy",
+            "eng": "to feed or forage",
+            "phon": "Mo-goy",
+            "pos": "verb",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_birds"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kipchumbai mogoy eng' chorwa.",
+                    "eng": "The sunbird feeds at flowers."
+                }
+            ]
+        },
+        {
+            "id": "dict_moryet",
+            "kln": "Moryet",
+            "eng": "to fly swiftly or dive",
+            "phon": "Mo-ryet",
+            "pos": "verb",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_birds"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kipsiit moryet eng' soret.",
+                    "eng": "The eagle dives sharply."
+                }
+            ]
+        },
+        {
+            "id": "dict_mogyot",
+            "kln": "Mogyot",
+            "eng": "to follow or accompany",
+            "phon": "Mo-gyot",
+            "pos": "verb",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_birds"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kipkoilat mogyot sopwet.",
+                    "eng": "The egret follows livestock."
+                }
+            ]
+        },
+        {
+            "id": "dict_mweiyot",
+            "kln": "Mweiyot",
+            "eng": "To roar or bellow (predator calling)",
+            "phon": "Mwei-yot",
+            "pos": "verb",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_animals",
+                "topic_communication"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_muutin",
+            "kln": "Muutin",
+            "eng": "To open; to open a furrow or water gate",
+            "phon": "Muu-tin",
+            "pos": "verb",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "Marakwet",
+                "Keiyo"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_agriculture",
+                "topic_water"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Muutin akit arap kimeta.",
+                    "eng": "Open the furrow for the season."
+                }
+            ]
+        },
+        {
+            "id": "dict_moramet",
+            "kln": "Moramet",
+            "eng": "Disease / sickness in animals",
+            "phon": "Mo-ra-met",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Morameti",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_herding",
+                "topic_animals",
+                "topic_health"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Moramet ne kipkaptim tugai.",
+                    "eng": "Disease weakens cattle."
+                }
+            ]
+        },
+        {
+            "id": "dict_majendo",
+            "kln": "Majendo",
+            "eng": "fire, hearth, cooking fire",
+            "phon": "Ma-jen-do",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Majendonik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_fuel",
+                "topic_fire",
+                "topic_cooking"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Majendo en eng' ago.",
+                    "eng": "The fire is very good."
+                }
+            ]
+        },
+        {
+            "id": "dict_muratina",
+            "kln": "Muratina",
+            "eng": "fermented honey drink",
+            "phon": "Mu-ra-ti-na",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis",
+                "Keiyo"
+            ],
+            "plural": "Muratinab",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_drinks",
+                "topic_food"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_muok",
+            "kln": "Muok",
+            "eng": "drought",
+            "phon": "Mu-ok",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis",
+                "Tugen"
+            ],
+            "plural": "Muotin",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_water"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Muok eng' akooyet.",
+                    "eng": "Drought is coming."
+                }
+            ]
+        },
+        {
+            "id": "dict_morot",
+            "kln": "Morot",
+            "eng": "Bitter salt; acrid salt variety",
+            "phon": "Mo-rot",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "Kipsigis",
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_minerals",
+                "topic_taste"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Morot eng' sakwa.",
+                    "eng": "Bitter salt in the valley."
+                }
+            ]
+        },
+        {
+            "id": "dict_morotia",
+            "kln": "Morotia",
+            "eng": "Salty; having strong salt taste",
+            "phon": "Mo-ro-ti-a",
+            "pos": "adjective",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_taste"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Morotia nyama.",
+                    "eng": "Very salty meat."
                 }
             ]
         }

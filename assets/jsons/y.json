@@ -1,12 +1,12 @@
 {
     "module_id": "core_dictionary_v1",
-    "version": 2.3,
-    "total_words": 181,
+    "version": 2.9,
+    "total_words": 184,
     "entries": [
         {
             "id": "dict_ya",
             "kln": "Ya",
-            "eng": "Refers to bad / evil",
+            "eng": "Bad; evil",
             "phon": "Ya",
             "pos": "adjective",
             "lvl": 1,
@@ -46,7 +46,7 @@
         {
             "id": "dict_yachi",
             "kln": "Yachi",
-            "eng": "The act of yield / give way",
+            "eng": "To yield; to give way",
             "phon": "Ya-chi",
             "pos": "verb",
             "lvl": 2,
@@ -80,7 +80,7 @@
         {
             "id": "dict_yach",
             "kln": "Yach",
-            "eng": "The act of liberate / free",
+            "eng": "To liberate; to free",
             "phon": "Yach",
             "pos": "verb",
             "lvl": 2,
@@ -118,7 +118,7 @@
         {
             "id": "dict_yai",
             "kln": "Yai",
-            "eng": "The act of do / to make / to create",
+            "eng": "To do; to make; to create",
             "phon": "Yai",
             "pos": "verb",
             "lvl": 1,
@@ -155,7 +155,7 @@
         {
             "id": "dict_yaitiet",
             "kln": "Yaitiet",
-            "eng": "Denotes action / deed",
+            "eng": "Action; deed",
             "phon": "Yai-tiet",
             "pos": "noun",
             "lvl": 2,
@@ -189,7 +189,7 @@
         {
             "id": "dict_yak",
             "kln": "Yak",
-            "eng": "The act of herd / graze",
+            "eng": "To herd; to graze",
             "phon": "Yak",
             "pos": "verb",
             "lvl": 2,
@@ -226,7 +226,7 @@
         {
             "id": "dict_yal",
             "kln": "Yal",
-            "eng": "The act of roll",
+            "eng": "To roll",
             "phon": "Yal",
             "pos": "verb",
             "lvl": 2,
@@ -263,7 +263,7 @@
         {
             "id": "dict_yam",
             "kln": "Yam",
-            "eng": "A term meaning dry",
+            "eng": "Dry",
             "phon": "Yam",
             "pos": "adjective",
             "lvl": 2,
@@ -298,46 +298,9 @@
             ]
         },
         {
-            "id": "dict_yama",
-            "kln": "Yama",
-            "eng": "Refers to meat (loan - swa)",
-            "phon": "Ya-ma",
-            "pos": "noun",
-            "lvl": 2,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_ya"
-            ],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_food"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Miite Yama eng' yuto.",
-                    "eng": "There is meat (loan - swa) over there."
-                },
-                {
-                    "kln": "Tos igoochech Yama.",
-                    "eng": "Please give us the meat (loan - swa)."
-                },
-                {
-                    "kln": "Kigeero Yama amut.",
-                    "eng": "We saw meat (loan - swa) yesterday."
-                }
-            ]
-        },
-        {
             "id": "dict_yamb",
             "kln": "Yamb",
-            "eng": "The act of open (mouth)",
+            "eng": "To open (mouth)",
             "phon": "Yamb",
             "pos": "verb",
             "lvl": 2,
@@ -375,7 +338,7 @@
         {
             "id": "dict_yamonei",
             "kln": "Yamonei",
-            "eng": "Refers to how are you? (greeting)",
+            "eng": "How are you? (greeting)",
             "phon": "Ya-mo-nei",
             "pos": "greeting",
             "lvl": 1,
@@ -412,7 +375,7 @@
         {
             "id": "dict_yan",
             "kln": "Yan",
-            "eng": "The act of accept / agree",
+            "eng": "To accept; to agree",
             "phon": "Yan",
             "pos": "verb",
             "lvl": 1,
@@ -451,7 +414,7 @@
         {
             "id": "dict_yat",
             "kln": "Yat",
-            "eng": "The act of open",
+            "eng": "To open",
             "phon": "Yat",
             "pos": "verb",
             "lvl": 1,
@@ -491,7 +454,7 @@
         {
             "id": "dict_yatet",
             "kln": "Yatet",
-            "eng": "A term for opening / ceremony",
+            "eng": "Opening; ceremony",
             "phon": "Ya-tet",
             "pos": "noun",
             "lvl": 2,
@@ -528,7 +491,7 @@
         {
             "id": "dict_ye",
             "kln": "Ye",
-            "eng": "Refers to here / when",
+            "eng": "Here; when",
             "phon": "Ye",
             "pos": "adverb",
             "lvl": 1,
@@ -568,7 +531,7 @@
         {
             "id": "dict_yeb",
             "kln": "Yeb",
-            "eng": "The act of dig / delve",
+            "eng": "To dig; to delve",
             "phon": "Yeb",
             "pos": "verb",
             "lvl": 2,
@@ -606,7 +569,7 @@
         {
             "id": "dict_yei",
             "kln": "Yei",
-            "eng": "The act of drink (kipsigis)",
+            "eng": "To drink (Kipsigis)",
             "phon": "Yei",
             "pos": "verb",
             "lvl": 2,
@@ -644,7 +607,7 @@
         {
             "id": "dict_yek",
             "kln": "Yek",
-            "eng": "The act of carry (water)",
+            "eng": "To carry (water)",
             "phon": "Yek",
             "pos": "verb",
             "lvl": 2,
@@ -681,7 +644,7 @@
         {
             "id": "dict_yem",
             "kln": "Yem",
-            "eng": "The act of be fitting / suit / adequate",
+            "eng": "To fit; to suit; to be adequate",
             "phon": "Yem",
             "pos": "verb",
             "lvl": 2,
@@ -718,7 +681,7 @@
         {
             "id": "dict_yen",
             "kln": "Yen",
-            "eng": "The act of remove",
+            "eng": "To remove",
             "phon": "Yen",
             "pos": "verb",
             "lvl": 2,
@@ -755,7 +718,7 @@
         {
             "id": "dict_yep",
             "kln": "Yep",
-            "eng": "The act of cut / hew",
+            "eng": "To cut; to hew",
             "phon": "Yep",
             "pos": "verb",
             "lvl": 1,
@@ -793,7 +756,7 @@
         {
             "id": "dict_yes",
             "kln": "Yes",
-            "eng": "The act of wash",
+            "eng": "To wash",
             "phon": "Yes",
             "pos": "verb",
             "lvl": 1,
@@ -831,7 +794,7 @@
         {
             "id": "dict_yet",
             "kln": "Yet",
-            "eng": "The act of milk (variant)",
+            "eng": "To milk (variant)",
             "phon": "Yet",
             "pos": "verb",
             "lvl": 2,
@@ -868,7 +831,7 @@
         {
             "id": "dict_yeyo",
             "kln": "Yeyo",
-            "eng": "Refers to mother (affectionate)",
+            "eng": "Mother (affectionate)",
             "phon": "Ye-yo",
             "pos": "noun",
             "lvl": 1,
@@ -905,7 +868,7 @@
         {
             "id": "dict_yi",
             "kln": "Yi",
-            "eng": "The act of bear (fruit)",
+            "eng": "To bear (fruit)",
             "phon": "Yi",
             "pos": "verb",
             "lvl": 2,
@@ -942,7 +905,7 @@
         {
             "id": "dict_yiem",
             "kln": "Yiem",
-            "eng": "The act of suffice / be enough",
+            "eng": "To suffice; to be enough",
             "phon": "Yiem",
             "pos": "verb",
             "lvl": 2,
@@ -979,7 +942,7 @@
         {
             "id": "dict_yiit",
             "kln": "Yiit",
-            "eng": "The act of count (variant)",
+            "eng": "To count (variant)",
             "phon": "Yiit",
             "pos": "verb",
             "lvl": 1,
@@ -1016,7 +979,7 @@
         {
             "id": "dict_yiitit",
             "kln": "Yiitit",
-            "eng": "A term meaning ear",
+            "eng": "Ear",
             "phon": "Yii-tit",
             "pos": "noun",
             "lvl": 1,
@@ -1053,7 +1016,7 @@
         {
             "id": "dict_yik",
             "kln": "Yik",
-            "eng": "The act of bury",
+            "eng": "To bury",
             "phon": "Yik",
             "pos": "verb",
             "lvl": 2,
@@ -1091,7 +1054,7 @@
         {
             "id": "dict_yil",
             "kln": "Yil",
-            "eng": "The act of anoint",
+            "eng": "To anoint",
             "phon": "Yil",
             "pos": "verb",
             "lvl": 2,
@@ -1129,7 +1092,7 @@
         {
             "id": "dict_yim",
             "kln": "Yim",
-            "eng": "The act of twist",
+            "eng": "To twist",
             "phon": "Yim",
             "pos": "verb",
             "lvl": 2,
@@ -1166,7 +1129,7 @@
         {
             "id": "dict_yin",
             "kln": "Yin",
-            "eng": "The act of give (variant)",
+            "eng": "To give (variant)",
             "phon": "Yin",
             "pos": "verb",
             "lvl": 1,
@@ -1203,7 +1166,7 @@
         {
             "id": "dict_yit",
             "kln": "Yit",
-            "eng": "The act of arrive / reach",
+            "eng": "To arrive; to reach",
             "phon": "Yit",
             "pos": "verb",
             "lvl": 1,
@@ -1240,7 +1203,7 @@
         {
             "id": "dict_yita",
             "kln": "Yita",
-            "eng": "The act of sharpen",
+            "eng": "To sharpen",
             "phon": "Yi-ta",
             "pos": "verb",
             "lvl": 2,
@@ -1278,7 +1241,7 @@
         {
             "id": "dict_yok",
             "kln": "Yok",
-            "eng": "The act of send",
+            "eng": "To send",
             "phon": "Yok",
             "pos": "verb",
             "lvl": 2,
@@ -1316,7 +1279,7 @@
         {
             "id": "dict_yokto",
             "kln": "Yokto",
-            "eng": "The act of release / let go",
+            "eng": "To release; to let go",
             "phon": "Yok-to",
             "pos": "verb",
             "lvl": 2,
@@ -1353,7 +1316,7 @@
         {
             "id": "dict_yom",
             "kln": "Yom",
-            "eng": "The act of overtake",
+            "eng": "To overtake",
             "phon": "Yom",
             "pos": "verb",
             "lvl": 2,
@@ -1390,9 +1353,9 @@
         {
             "id": "dict_yon",
             "kln": "Yon",
-            "eng": "The act of know / when (time)",
+            "eng": "To know; when (time)",
             "phon": "Yon",
-            "pos": "adverb",
+            "pos": "verb",
             "lvl": 1,
             "root_id": null,
             "dialects": [
@@ -1428,7 +1391,7 @@
         {
             "id": "dict_yong",
             "kln": "Yong",
-            "eng": "The act of slaughter",
+            "eng": "To slaughter",
             "phon": "Yong",
             "pos": "verb",
             "lvl": 2,
@@ -1466,7 +1429,7 @@
         {
             "id": "dict_yook",
             "kln": "Yook",
-            "eng": "The act of bake",
+            "eng": "To bake",
             "phon": "Yook",
             "pos": "verb",
             "lvl": 2,
@@ -1504,7 +1467,7 @@
         {
             "id": "dict_yoot",
             "kln": "Yoot",
-            "eng": "The act of spy",
+            "eng": "To spy",
             "phon": "Yoot",
             "pos": "verb",
             "lvl": 2,
@@ -1542,7 +1505,7 @@
         {
             "id": "dict_yootik",
             "kln": "Yootik",
-            "eng": "Refers to spies / scouts",
+            "eng": "Spies; scouts",
             "phon": "Yoo-tik",
             "pos": "noun",
             "lvl": 2,
@@ -1580,7 +1543,7 @@
         {
             "id": "dict_yop",
             "kln": "Yop",
-            "eng": "The act of scoop (water/soil)",
+            "eng": "To scoop (water/soil)",
             "phon": "Yop",
             "pos": "verb",
             "lvl": 2,
@@ -1617,7 +1580,7 @@
         {
             "id": "dict_yot",
             "kln": "Yot",
-            "eng": "The act of cease / stop (rain)",
+            "eng": "To cease; to stop (rain)",
             "phon": "Yot",
             "pos": "verb",
             "lvl": 2,
@@ -1656,7 +1619,7 @@
         {
             "id": "dict_yu",
             "kln": "Yu",
-            "eng": "A term meaning here",
+            "eng": "Here",
             "phon": "Yu",
             "pos": "adverb",
             "lvl": 1,
@@ -1695,7 +1658,7 @@
         {
             "id": "dict_yuk",
             "kln": "Yuk",
-            "eng": "The act of collapse / cave in",
+            "eng": "To collapse; to cave in",
             "phon": "Yuk",
             "pos": "verb",
             "lvl": 2,
@@ -1733,7 +1696,7 @@
         {
             "id": "dict_yum",
             "kln": "Yum",
-            "eng": "The act of gather / collect",
+            "eng": "To gather; to collect",
             "phon": "Yum",
             "pos": "verb",
             "lvl": 2,
@@ -1772,7 +1735,7 @@
         {
             "id": "dict_yun",
             "kln": "Yun",
-            "eng": "Refers to there (far)",
+            "eng": "There (far)",
             "phon": "Yun",
             "pos": "adverb",
             "lvl": 1,
@@ -1811,7 +1774,7 @@
         {
             "id": "dict_yup",
             "kln": "Yup",
-            "eng": "The act of agree / believe",
+            "eng": "To agree; to believe",
             "phon": "Yup",
             "pos": "verb",
             "lvl": 2,
@@ -1848,7 +1811,7 @@
         {
             "id": "dict_yur",
             "kln": "Yur",
-            "eng": "The act of burn / roast",
+            "eng": "To burn; to roast",
             "phon": "Yur",
             "pos": "verb",
             "lvl": 2,
@@ -1886,7 +1849,7 @@
         {
             "id": "dict_yut",
             "kln": "Yut",
-            "eng": "The act of pull / uproot",
+            "eng": "To pull; to uproot",
             "phon": "Yut",
             "pos": "verb",
             "lvl": 2,
@@ -1926,7 +1889,7 @@
         {
             "id": "dict_ywaut",
             "kln": "Ywaut",
-            "eng": "A term meaning axe",
+            "eng": "Axe",
             "phon": "Ywa-ut",
             "pos": "noun",
             "lvl": 2,
@@ -1963,7 +1926,7 @@
         {
             "id": "dict_ywe",
             "kln": "Ywe",
-            "eng": "The act of breathe",
+            "eng": "To breathe",
             "phon": "Ywe",
             "pos": "verb",
             "lvl": 1,
@@ -2001,7 +1964,7 @@
         {
             "id": "dict_ywei",
             "kln": "Ywei",
-            "eng": "The act of fear",
+            "eng": "To fear",
             "phon": "Ywei",
             "pos": "verb",
             "lvl": 1,
@@ -2040,7 +2003,7 @@
         {
             "id": "dict_ywok",
             "kln": "Ywok",
-            "eng": "The act of run (variant)",
+            "eng": "To run (variant)",
             "phon": "Ywok",
             "pos": "verb",
             "lvl": 2,
@@ -2077,7 +2040,7 @@
         {
             "id": "dict_ywom",
             "kln": "Ywom",
-            "eng": "The act of graze",
+            "eng": "To graze",
             "phon": "Ywom",
             "pos": "verb",
             "lvl": 2,
@@ -2114,7 +2077,7 @@
         {
             "id": "dict_ywot",
             "kln": "Ywot",
-            "eng": "The act of stride",
+            "eng": "To stride",
             "phon": "Ywot",
             "pos": "verb",
             "lvl": 2,
@@ -2151,7 +2114,7 @@
         {
             "id": "dict_yab",
             "kln": "Yab",
-            "eng": "The act of open (variant)",
+            "eng": "To open (variant)",
             "phon": "Yab",
             "pos": "verb",
             "lvl": 2,
@@ -2190,7 +2153,7 @@
         {
             "id": "dict_yad",
             "kln": "Yad",
-            "eng": "The act of open / uncover",
+            "eng": "To open; to uncover",
             "phon": "Yad",
             "pos": "verb",
             "lvl": 2,
@@ -2229,7 +2192,7 @@
         {
             "id": "dict_yag",
             "kln": "Yag",
-            "eng": "The act of herd (variant)",
+            "eng": "To herd (variant)",
             "phon": "Yag",
             "pos": "verb",
             "lvl": 2,
@@ -2266,7 +2229,7 @@
         {
             "id": "dict_yap",
             "kln": "Yap",
-            "eng": "The act of search / look for",
+            "eng": "To search; to look for",
             "phon": "Yap",
             "pos": "verb",
             "lvl": 2,
@@ -2303,7 +2266,7 @@
         {
             "id": "dict_yar",
             "kln": "Yar",
-            "eng": "The act of scatter / spread",
+            "eng": "To scatter; to spread",
             "phon": "Yar",
             "pos": "verb",
             "lvl": 2,
@@ -2342,7 +2305,7 @@
         {
             "id": "dict_yas",
             "kln": "Yas",
-            "eng": "The act of stop / desist",
+            "eng": "To stop; to desist",
             "phon": "Yas",
             "pos": "verb",
             "lvl": 2,
@@ -2379,7 +2342,7 @@
         {
             "id": "dict_yau",
             "kln": "Yau",
-            "eng": "The act of take / pick",
+            "eng": "To take; to pick",
             "phon": "Yau",
             "pos": "verb",
             "lvl": 2,
@@ -2416,7 +2379,7 @@
         {
             "id": "dict_yaw",
             "kln": "Yaw",
-            "eng": "The act of hide",
+            "eng": "To hide",
             "phon": "Yaw",
             "pos": "verb",
             "lvl": 2,
@@ -2453,7 +2416,7 @@
         {
             "id": "dict_yay",
             "kln": "Yay",
-            "eng": "The act of make / create",
+            "eng": "To make; to create",
             "phon": "Yay",
             "pos": "verb",
             "lvl": 2,
@@ -2490,7 +2453,7 @@
         {
             "id": "dict_yel",
             "kln": "Yel",
-            "eng": "The act of roll (variant)",
+            "eng": "To roll (variant)",
             "phon": "Yel",
             "pos": "verb",
             "lvl": 2,
@@ -2527,7 +2490,7 @@
         {
             "id": "dict_yer",
             "kln": "Yer",
-            "eng": "The act of throw (variant)",
+            "eng": "To throw (variant)",
             "phon": "Yer",
             "pos": "verb",
             "lvl": 2,
@@ -2564,7 +2527,7 @@
         {
             "id": "dict_yib",
             "kln": "Yib",
-            "eng": "The act of carry",
+            "eng": "To carry",
             "phon": "Yib",
             "pos": "verb",
             "lvl": 2,
@@ -2601,7 +2564,7 @@
         {
             "id": "dict_yid",
             "kln": "Yid",
-            "eng": "The act of jump",
+            "eng": "To jump",
             "phon": "Yid",
             "pos": "verb",
             "lvl": 2,
@@ -2638,7 +2601,7 @@
         {
             "id": "dict_yip",
             "kln": "Yip",
-            "eng": "The act of follow",
+            "eng": "To follow",
             "phon": "Yip",
             "pos": "verb",
             "lvl": 2,
@@ -2675,7 +2638,7 @@
         {
             "id": "dict_yir",
             "kln": "Yir",
-            "eng": "The act of do (variant)",
+            "eng": "To do (variant)",
             "phon": "Yir",
             "pos": "verb",
             "lvl": 2,
@@ -2712,7 +2675,7 @@
         {
             "id": "dict_yis",
             "kln": "Yis",
-            "eng": "The act of climb",
+            "eng": "To climb",
             "phon": "Yis",
             "pos": "verb",
             "lvl": 2,
@@ -2749,7 +2712,7 @@
         {
             "id": "dict_yo",
             "kln": "Yo",
-            "eng": "The act of cook (variant)",
+            "eng": "To cook (variant)",
             "phon": "Yo",
             "pos": "verb",
             "lvl": 1,
@@ -2786,7 +2749,7 @@
         {
             "id": "dict_yob",
             "kln": "Yob",
-            "eng": "The act of boil (variant)",
+            "eng": "To boil (variant)",
             "phon": "Yob",
             "pos": "verb",
             "lvl": 2,
@@ -2823,7 +2786,7 @@
         {
             "id": "dict_yog",
             "kln": "Yog",
-            "eng": "The act of wash (variant)",
+            "eng": "To wash (variant)",
             "phon": "Yog",
             "pos": "verb",
             "lvl": 2,
@@ -2860,7 +2823,7 @@
         {
             "id": "dict_yol",
             "kln": "Yol",
-            "eng": "The act of call",
+            "eng": "To call",
             "phon": "Yol",
             "pos": "verb",
             "lvl": 1,
@@ -2897,9 +2860,9 @@
         {
             "id": "dict_yn",
             "kln": "Yēn",
-            "eng": "A term meaning accept",
+            "eng": "Accept",
             "phon": "Yēn",
-            "pos": "noun",
+            "pos": "verb",
             "lvl": 1,
             "root_id": null,
             "dialects": [
@@ -2932,9 +2895,9 @@
         {
             "id": "dict_yaangta",
             "kln": "Yaang'ta",
-            "eng": "A term meaning acknowledge",
+            "eng": "To acknowledge",
             "phon": "Yaang'ta",
-            "pos": "noun",
+            "pos": "verb",
             "lvl": 1,
             "root_id": null,
             "dialects": [
@@ -2967,9 +2930,9 @@
         {
             "id": "dict_yabaay",
             "kln": "Yabaay",
-            "eng": "Refers to add to",
+            "eng": "To add to",
             "phon": "Yabaay",
-            "pos": "noun",
+            "pos": "verb",
             "lvl": 1,
             "root_id": null,
             "dialects": [
@@ -3002,7 +2965,7 @@
         {
             "id": "dict_yootiintt",
             "kln": "Yootiintēt",
-            "eng": "A frequenter (also known as persistent comer)",
+            "eng": "A frequent visitor; persistent comer",
             "phon": "Yootiintēt",
             "pos": "noun",
             "lvl": 1,
@@ -3034,9 +2997,9 @@
         {
             "id": "dict_yku",
             "kln": "Yēku",
-            "eng": "Alter to (also known as metamorphose into)",
+            "eng": "To alter; to metamorphose into",
             "phon": "Yēku",
-            "pos": "noun",
+            "pos": "verb",
             "lvl": 1,
             "root_id": null,
             "dialects": [
@@ -3838,7 +3801,7 @@
         {
             "id": "dict_ymootik",
             "kln": "Yōōmootik",
-            "eng": "Describes breezes",
+            "eng": "Breezes",
             "phon": "Yōōmootik",
             "pos": "noun",
             "lvl": 1,
@@ -3870,9 +3833,9 @@
         {
             "id": "dict_ytyt",
             "kln": "Yētyēēt",
-            "eng": "Refers to bridge over",
+            "eng": "To bridge over",
             "phon": "Yētyēēt",
-            "pos": "noun",
+            "pos": "verb",
             "lvl": 1,
             "root_id": null,
             "dialects": [
@@ -4604,9 +4567,9 @@
         {
             "id": "dict_yum_1",
             "kln": "Yum",
-            "eng": "A term meaning accumulate",
+            "eng": "To accumulate",
             "phon": "Yum",
-            "pos": "noun",
+            "pos": "verb",
             "lvl": 1,
             "root_id": null,
             "dialects": [
@@ -4992,7 +4955,7 @@
         {
             "id": "dict_ymootik_1",
             "kln": "Yōōmootik",
-            "eng": "Refers to air",
+            "eng": "Air",
             "phon": "Yōōmootik",
             "pos": "noun",
             "lvl": 1,
@@ -5696,9 +5659,9 @@
         {
             "id": "dict_yooych",
             "kln": "Yooyēēch",
-            "eng": "A term meaning coach",
+            "eng": "To coach; to train",
             "phon": "Yooyēēch",
-            "pos": "noun",
+            "pos": "verb",
             "lvl": 1,
             "root_id": null,
             "dialects": [
@@ -6175,9 +6138,9 @@
         {
             "id": "dict_yoob",
             "kln": "Yoob",
-            "eng": "Refers to come from",
+            "eng": "To come from",
             "phon": "Yoob",
-            "pos": "noun",
+            "pos": "verb",
             "lvl": 1,
             "root_id": null,
             "dialects": [
@@ -6296,7 +6259,7 @@
         {
             "id": "dict_yua",
             "kln": "Yua",
-            "eng": "to string (beads); to thread (beads)",
+            "eng": "To string (beads); to thread (beads)",
             "phon": "Yua",
             "pos": "verb",
             "lvl": 1,
@@ -6464,6 +6427,100 @@
                 {
                     "kln": "Kagibun Yech missing.",
                     "eng": "The move along in a sitting posture was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_yaachin",
+            "kln": "Yaachin",
+            "eng": "Bad; wicked (attributive)",
+            "phon": "Ya-a-chin",
+            "pos": "adjective",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_descriptors"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_yatitaet",
+            "kln": "Yatitaet",
+            "eng": "Circumcision that qualifies a man for marriage",
+            "phon": "Ya-ti-ta-et",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_culture",
+                "topic_family"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_yuto",
+            "kln": "Yuto",
+            "eng": "there; over there; that place",
+            "phon": "Yu-to",
+            "pos": "adverb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_direction"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Miite yuto.",
+                    "eng": "It is over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_yembot",
+            "kln": "Yembot",
+            "eng": "communal grazing area; shared pastoral land",
+            "phon": "Yem-bot",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Kipsigis"
+            ],
+            "plural": "Yembunik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_land"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kurta am yembot",
+                    "eng": "The herds graze on communal land"
                 }
             ]
         }

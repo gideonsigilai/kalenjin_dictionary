@@ -1,52 +1,12 @@
 {
     "module_id": "core_dictionary_v1",
-    "version": 1.4,
-    "total_words": 22,
+    "version": 1.9,
+    "total_words": 20,
     "entries": [
-        {
-            "id": "dict_dada",
-            "kln": "Dada",
-            "eng": "Refers to sister (loan - swa)",
-            "phon": "Da-da",
-            "pos": "noun",
-            "lvl": 1,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": "Dadanik",
-            "syn_ids": [
-                "dict_dirishait",
-                "dict_dakika"
-            ],
-            "ant_ids": [
-                "dict_werit"
-            ],
-            "topic_ids": [
-                "topic_family"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Miite Dada eng' yuto.",
-                    "eng": "There is sister (loan - swa) over there."
-                },
-                {
-                    "kln": "Machei Dada nguno.",
-                    "eng": "He wants sister (loan - swa) now."
-                },
-                {
-                    "kln": "Tos igoochech Dada.",
-                    "eng": "Please give us the sister (loan - swa)."
-                }
-            ]
-        },
         {
             "id": "dict_dagit",
             "kln": "Dagit",
-            "eng": "Refers to ticket (loan - eng)",
+            "eng": "Ticket",
             "phon": "Da-git",
             "pos": "noun",
             "lvl": 2,
@@ -85,7 +45,7 @@
         {
             "id": "dict_daktari",
             "kln": "Daktari",
-            "eng": "Refers to doctor (loan - swa)",
+            "eng": "Doctor",
             "phon": "Dak-ta-ri",
             "pos": "noun",
             "lvl": 1,
@@ -124,7 +84,7 @@
         {
             "id": "dict_dakika",
             "kln": "Dakika",
-            "eng": "Refers to minute (loan - swa)",
+            "eng": "Minute",
             "phon": "Da-ki-ka",
             "pos": "noun",
             "lvl": 1,
@@ -160,47 +120,9 @@
             ]
         },
         {
-            "id": "dict_damu",
-            "kln": "Damu",
-            "eng": "Refers to blood (loan - swa)",
-            "phon": "Da-mu",
-            "pos": "noun",
-            "lvl": 1,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_dada",
-                "dict_dirishait"
-            ],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_body"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Kagibun Damu missing.",
-                    "eng": "The blood (loan - swa) was greatly needed."
-                },
-                {
-                    "kln": "Kigeero Damu amut.",
-                    "eng": "We saw blood (loan - swa) yesterday."
-                },
-                {
-                    "kln": "Machei Damu nguno.",
-                    "eng": "He wants blood (loan - swa) now."
-                }
-            ]
-        },
-        {
             "id": "dict_darasiet",
             "kln": "Darasiet",
-            "eng": "Describes classroom (loan - swa)",
+            "eng": "Classroom",
             "phon": "Da-ra-si-et",
             "pos": "noun",
             "lvl": 1,
@@ -238,7 +160,7 @@
         {
             "id": "dict_daret",
             "kln": "Daret",
-            "eng": "Refers to bridge (loan - swa)",
+            "eng": "Bridge",
             "phon": "Da-ret",
             "pos": "noun",
             "lvl": 2,
@@ -277,7 +199,7 @@
         {
             "id": "dict_dawa",
             "kln": "Dawa",
-            "eng": "Refers to medicine (loan - swa)",
+            "eng": "Medicine",
             "phon": "Da-wa",
             "pos": "noun",
             "lvl": 1,
@@ -315,7 +237,7 @@
         {
             "id": "dict_dawati",
             "kln": "Dawati",
-            "eng": "Refers to desk (loan - swa)",
+            "eng": "Desk",
             "phon": "Da-wa-ti",
             "pos": "noun",
             "lvl": 1,
@@ -354,7 +276,7 @@
         {
             "id": "dict_debe",
             "kln": "Debe",
-            "eng": "Refers to tin / can (loan - swa)",
+            "eng": "Tin/can",
             "phon": "De-be",
             "pos": "noun",
             "lvl": 1,
@@ -392,7 +314,7 @@
         {
             "id": "dict_densi",
             "kln": "Densi",
-            "eng": "Refers to dance (loan - eng)",
+            "eng": "Dance",
             "phon": "Den-si",
             "pos": "noun",
             "lvl": 1,
@@ -430,7 +352,7 @@
         {
             "id": "dict_dereva",
             "kln": "Dereva",
-            "eng": "Refers to driver (loan - swa)",
+            "eng": "Driver",
             "phon": "De-re-va",
             "pos": "noun",
             "lvl": 1,
@@ -469,7 +391,7 @@
         {
             "id": "dict_desi",
             "kln": "Desi",
-            "eng": "Refers to diesel (loan - eng)",
+            "eng": "Diesel",
             "phon": "De-si",
             "pos": "noun",
             "lvl": 2,
@@ -507,7 +429,7 @@
         {
             "id": "dict_dhahabu",
             "kln": "Dhahabu",
-            "eng": "Refers to gold (loan - swa)",
+            "eng": "Gold",
             "phon": "Dha-ha-bu",
             "pos": "noun",
             "lvl": 2,
@@ -544,47 +466,9 @@
             ]
         },
         {
-            "id": "dict_dings",
-            "kln": "Dings",
-            "eng": "Refers to money (slang)",
-            "phon": "Dings",
-            "pos": "noun",
-            "lvl": 3,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_dada",
-                "dict_dakika"
-            ],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_commerce"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Tos igoochech Dings.",
-                    "eng": "Please give us the money (slang)."
-                },
-                {
-                    "kln": "Machei Dings nguno.",
-                    "eng": "He wants money (slang) now."
-                },
-                {
-                    "kln": "Kigeero Dings amut.",
-                    "eng": "We saw money (slang) yesterday."
-                }
-            ]
-        },
-        {
             "id": "dict_dini",
             "kln": "Dini",
-            "eng": "Refers to religion (loan - swa)",
+            "eng": "Religion",
             "phon": "Di-ni",
             "pos": "noun",
             "lvl": 1,
@@ -622,7 +506,7 @@
         {
             "id": "dict_dirishait",
             "kln": "Dirishait",
-            "eng": "Refers to window (loan - swa)",
+            "eng": "Window",
             "phon": "Di-ri-sha-it",
             "pos": "noun",
             "lvl": 1,
@@ -662,7 +546,7 @@
         {
             "id": "dict_disi",
             "kln": "Disi",
-            "eng": "Refers to district commissioner",
+            "eng": "District commissioner",
             "phon": "Di-si",
             "pos": "noun",
             "lvl": 2,
@@ -698,47 +582,9 @@
             ]
         },
         {
-            "id": "dict_doh",
-            "kln": "Doh",
-            "eng": "Refers to money (slang)",
-            "phon": "Doh",
-            "pos": "noun",
-            "lvl": 3,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_dada",
-                "dict_dirishait"
-            ],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_commerce"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Kigeero Doh amut.",
-                    "eng": "We saw money (slang) yesterday."
-                },
-                {
-                    "kln": "Tos igoochech Doh.",
-                    "eng": "Please give us the money (slang)."
-                },
-                {
-                    "kln": "Kagibun Doh missing.",
-                    "eng": "The money (slang) was greatly needed."
-                }
-            ]
-        },
-        {
             "id": "dict_dola",
             "kln": "Dola",
-            "eng": "Refers to dollar (loan - eng)",
+            "eng": "Dollar",
             "phon": "Do-la",
             "pos": "noun",
             "lvl": 1,
@@ -776,7 +622,7 @@
         {
             "id": "dict_duka",
             "kln": "Duka",
-            "eng": "Refers to shop (loan - swa)",
+            "eng": "Shop",
             "phon": "Du-ka",
             "pos": "noun",
             "lvl": 1,
@@ -815,7 +661,7 @@
         {
             "id": "dict_dunia",
             "kln": "Dunia",
-            "eng": "Refers to world (loan - swa)",
+            "eng": "World",
             "phon": "Du-ni-a",
             "pos": "noun",
             "lvl": 1,
@@ -850,6 +696,49 @@
                     "eng": "He wants world (loan - swa) now."
                 }
             ]
+        },
+        {
+            "id": "dict_desemba",
+            "kln": "Desemba",
+            "eng": "December",
+            "phon": "De-sem-ba",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_time",
+                "topic_calendar"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_deni",
+            "kln": "Deni",
+            "eng": "debt",
+            "phon": "De-ni",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_commerce"
+            ],
+            "cult_id": null,
+            "ex": []
         }
     ]
 }

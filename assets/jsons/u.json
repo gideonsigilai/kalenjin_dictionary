@@ -1,7 +1,7 @@
 {
     "module_id": "core_dictionary_v1",
-    "version": 1.6,
-    "total_words": 56,
+    "version": 2.1,
+    "total_words": 58,
     "entries": [
         {
             "id": "dict_u",
@@ -540,7 +540,7 @@
         {
             "id": "dict_uy",
             "kln": "Uy",
-            "eng": "Refers to an area",
+            "eng": "Area",
             "phon": "Uy",
             "pos": "noun",
             "lvl": 1,
@@ -572,9 +572,9 @@
         {
             "id": "dict_uut",
             "kln": "Uut",
-            "eng": "Refers to animals moo, wail, bleat",
+            "eng": "To make animal sounds; to moo, wail or bleat",
             "phon": "Uut",
-            "pos": "noun",
+            "pos": "verb",
             "lvl": 1,
             "root_id": null,
             "dialects": [
@@ -606,7 +606,7 @@
         {
             "id": "dict_uurwa",
             "kln": "Uurwa",
-            "eng": "Refers to a shade",
+            "eng": "Shade",
             "phon": "Uurwa",
             "pos": "noun",
             "lvl": 1,
@@ -641,7 +641,7 @@
         {
             "id": "dict_ulung",
             "kln": "Ulung'",
-            "eng": "Refers to be at loss",
+            "eng": "Be at a loss",
             "phon": "Ulung'",
             "pos": "noun",
             "lvl": 1,
@@ -676,9 +676,9 @@
         {
             "id": "dict_ub",
             "kln": "Ub",
-            "eng": "Refers to be shy, timid, wary or distrustful",
+            "eng": "Be shy, timid, wary, or distrustful",
             "phon": "Ub",
-            "pos": "noun",
+            "pos": "adjective",
             "lvl": 1,
             "root_id": null,
             "dialects": [
@@ -711,7 +711,7 @@
         {
             "id": "dict_useet",
             "kln": "Useet",
-            "eng": "A term for blowing wind",
+            "eng": "Blowing wind",
             "phon": "Useet",
             "pos": "noun",
             "lvl": 1,
@@ -743,7 +743,7 @@
         {
             "id": "dict_unak",
             "kln": "Unak",
-            "eng": "Refers to cause excessive bleedin",
+            "eng": "Excessive bleeding; haemorrhage",
             "phon": "Unak",
             "pos": "noun",
             "lvl": 1,
@@ -778,9 +778,9 @@
         {
             "id": "dict_uun",
             "kln": "Uun",
-            "eng": "Refers to clean something with water",
+            "eng": "Clean something with water",
             "phon": "Uun",
-            "pos": "noun",
+            "pos": "verb",
             "lvl": 1,
             "root_id": null,
             "dialects": [
@@ -813,9 +813,9 @@
         {
             "id": "dict_um",
             "kln": "Um",
-            "eng": "A term meaning accumulate",
+            "eng": "Accumulate",
             "phon": "Um",
-            "pos": "noun",
+            "pos": "verb",
             "lvl": 1,
             "root_id": null,
             "dialects": [
@@ -849,9 +849,9 @@
         {
             "id": "dict_un_1",
             "kln": "Un",
-            "eng": "A term meaning bleed",
+            "eng": "Bleed",
             "phon": "Un",
-            "pos": "noun",
+            "pos": "verb",
             "lvl": 1,
             "root_id": null,
             "dialects": [
@@ -884,9 +884,9 @@
         {
             "id": "dict_uut_1",
             "kln": "Uut",
-            "eng": "A term meaning burn",
+            "eng": "Burn",
             "phon": "Uut",
-            "pos": "noun",
+            "pos": "verb",
             "lvl": 1,
             "root_id": null,
             "dialects": [
@@ -920,9 +920,9 @@
         {
             "id": "dict_us_1",
             "kln": "Us",
-            "eng": "A term meaning abuse",
+            "eng": "Abuse",
             "phon": "Us",
-            "pos": "noun",
+            "pos": "verb",
             "lvl": 1,
             "root_id": null,
             "dialects": [
@@ -958,9 +958,9 @@
         {
             "id": "dict_uu",
             "kln": "Uu",
-            "eng": "A term meaning alike",
+            "eng": "Alike",
             "phon": "Uu",
-            "pos": "noun",
+            "pos": "adjective",
             "lvl": 1,
             "root_id": null,
             "dialects": [
@@ -992,9 +992,9 @@
         {
             "id": "dict_utaat",
             "kln": "Utaat",
-            "eng": "A term meaning clever",
+            "eng": "Clever",
             "phon": "Utaat",
-            "pos": "noun",
+            "pos": "adjective",
             "lvl": 1,
             "root_id": null,
             "dialects": [
@@ -1028,9 +1028,9 @@
         {
             "id": "dict_um_1",
             "kln": "Um",
-            "eng": "A term meaning collect",
+            "eng": "Collect",
             "phon": "Um",
-            "pos": "noun",
+            "pos": "verb",
             "lvl": 1,
             "root_id": null,
             "dialects": [
@@ -1063,9 +1063,9 @@
         {
             "id": "dict_ur_1",
             "kln": "Ur",
-            "eng": "Refers to bustle about",
+            "eng": "Bustle about",
             "phon": "Ur",
-            "pos": "noun",
+            "pos": "verb",
             "lvl": 1,
             "root_id": null,
             "dialects": [
@@ -1673,6 +1673,54 @@
                 {
                     "kln": "Kagibun Urot missing.",
                     "eng": "The cool was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_utindo",
+            "kln": "Utindo",
+            "eng": "Wisdom; cleverness; sound judgement",
+            "phon": "U-tin-do",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_law"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_ungweet",
+            "kln": "Ung'weet",
+            "eng": "not (negation particle)",
+            "phon": "ung'-weet",
+            "pos": "particle",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Ung'weet tugul.",
+                    "eng": "I did not come."
                 }
             ]
         }

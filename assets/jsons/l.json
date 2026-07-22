@@ -1,12 +1,12 @@
 {
     "module_id": "core_dictionary_v1",
-    "version": 2.6,
-    "total_words": 259,
+    "version": 3.2,
+    "total_words": 274,
     "entries": [
         {
             "id": "dict_labat",
             "kln": "Labat",
-            "eng": "The act of run",
+            "eng": "To run",
             "phon": "La-bat",
             "pos": "verb",
             "lvl": 1,
@@ -80,7 +80,7 @@
         {
             "id": "dict_lach",
             "kln": "Lach",
-            "eng": "The act of wear / put on clothes",
+            "eng": "To wear / put on clothes",
             "phon": "Lach",
             "pos": "verb",
             "lvl": 1,
@@ -120,7 +120,7 @@
         {
             "id": "dict_lagat",
             "kln": "Lagat",
-            "eng": "Refers to evening / night",
+            "eng": "evening / night",
             "phon": "La-gat",
             "pos": "noun",
             "lvl": 1,
@@ -159,7 +159,7 @@
         {
             "id": "dict_lagok",
             "kln": "Lagok",
-            "eng": "A term meaning children",
+            "eng": "children",
             "phon": "La-gok",
             "pos": "noun",
             "lvl": 1,
@@ -197,7 +197,7 @@
         {
             "id": "dict_lai",
             "kln": "Lai",
-            "eng": "The act of burn (intransitive)",
+            "eng": "To burn (intransitive)",
             "phon": "Lai",
             "pos": "verb",
             "lvl": 2,
@@ -234,7 +234,7 @@
         {
             "id": "dict_laitoriat",
             "kln": "Laitoriat",
-            "eng": "Refers to ruler / lord / leader",
+            "eng": "ruler / lord / leader",
             "phon": "Lai-to-ri-at",
             "pos": "noun",
             "lvl": 2,
@@ -272,7 +272,7 @@
         {
             "id": "dict_lakat",
             "kln": "Lakat",
-            "eng": "A term meaning thorn",
+            "eng": "thorn",
             "phon": "La-kat",
             "pos": "noun",
             "lvl": 2,
@@ -348,7 +348,7 @@
         {
             "id": "dict_lal",
             "kln": "Lal",
-            "eng": "The act of light (fire) / to burn (transitive)",
+            "eng": "To light (fire) / to burn (transitive)",
             "phon": "Lal",
             "pos": "verb",
             "lvl": 1,
@@ -388,7 +388,7 @@
         {
             "id": "dict_lalang",
             "kln": "Lalang",
-            "eng": "Refers to warm / hot",
+            "eng": "warm / hot",
             "phon": "La-lang",
             "pos": "adjective",
             "lvl": 1,
@@ -428,7 +428,7 @@
         {
             "id": "dict_lalit",
             "kln": "Lalit",
-            "eng": "A term meaning cough",
+            "eng": "cough",
             "phon": "La-lit",
             "pos": "noun",
             "lvl": 2,
@@ -465,7 +465,7 @@
         {
             "id": "dict_lalu",
             "kln": "Lalu",
-            "eng": "The act of cough",
+            "eng": "To cough",
             "phon": "La-lu",
             "pos": "verb",
             "lvl": 2,
@@ -502,7 +502,7 @@
         {
             "id": "dict_lalwa",
             "kln": "Lalwa",
-            "eng": "Refers to river (large) / stream",
+            "eng": "river (large) / stream",
             "phon": "Lal-wa",
             "pos": "noun",
             "lvl": 2,
@@ -540,7 +540,7 @@
         {
             "id": "dict_lam",
             "kln": "Lam",
-            "eng": "The act of pray / ask",
+            "eng": "To pray / ask",
             "phon": "Lam",
             "pos": "verb",
             "lvl": 2,
@@ -578,7 +578,7 @@
         {
             "id": "dict_lamba",
             "kln": "Lamba",
-            "eng": "A term meaning lick",
+            "eng": "lick",
             "phon": "Lam-ba",
             "pos": "verb",
             "lvl": 2,
@@ -615,7 +615,7 @@
         {
             "id": "dict_lang",
             "kln": "Lang",
-            "eng": "The act of cross (river/road)",
+            "eng": "To cross (river/road)",
             "phon": "Lang",
             "pos": "verb",
             "lvl": 2,
@@ -652,7 +652,7 @@
         {
             "id": "dict_langat",
             "kln": "Lang'at",
-            "eng": "A term meaning evening",
+            "eng": "evening",
             "phon": "Lang-at",
             "pos": "noun",
             "lvl": 1,
@@ -691,7 +691,7 @@
         {
             "id": "dict_lany",
             "kln": "Lany",
-            "eng": "The act of climb",
+            "eng": "To climb",
             "phon": "Lany",
             "pos": "verb",
             "lvl": 1,
@@ -731,7 +731,7 @@
         {
             "id": "dict_lap",
             "kln": "Lap",
-            "eng": "The act of wash (body/hands)",
+            "eng": "To wash (body/hands)",
             "phon": "Lap",
             "pos": "verb",
             "lvl": 2,
@@ -771,7 +771,7 @@
         {
             "id": "dict_lapkei",
             "kln": "Lapkei",
-            "eng": "The act of wash oneself / bathe",
+            "eng": "To wash oneself / bathe",
             "phon": "Lap-kei",
             "pos": "verb",
             "lvl": 1,
@@ -808,7 +808,7 @@
         {
             "id": "dict_lat",
             "kln": "Lat",
-            "eng": "A term meaning castrate",
+            "eng": "castrate",
             "phon": "Lat",
             "pos": "verb",
             "lvl": 3,
@@ -848,7 +848,7 @@
         {
             "id": "dict_le",
             "kln": "Le",
-            "eng": "The act of say / to tell",
+            "eng": "To say / to tell",
             "phon": "Le",
             "pos": "verb",
             "lvl": 1,
@@ -885,7 +885,7 @@
         {
             "id": "dict_leb_2",
             "kln": "Leb",
-            "eng": "A term meaning tongue",
+            "eng": "tongue",
             "phon": "Leb",
             "pos": "noun",
             "lvl": 1,
@@ -922,7 +922,7 @@
         {
             "id": "dict_lebe",
             "kln": "Lebe",
-            "eng": "The act of milk",
+            "eng": "To milk",
             "phon": "Le-be",
             "pos": "verb",
             "lvl": 2,
@@ -960,7 +960,7 @@
         {
             "id": "dict_lebet",
             "kln": "Lebet",
-            "eng": "Describes udder",
+            "eng": "udder",
             "phon": "Le-bet",
             "pos": "noun",
             "lvl": 1,
@@ -995,7 +995,7 @@
         {
             "id": "dict_leel",
             "kln": "Leel",
-            "eng": "Refers to white (plural)",
+            "eng": "white (plural)",
             "phon": "Le-el",
             "pos": "adjective",
             "lvl": 2,
@@ -1034,7 +1034,7 @@
         {
             "id": "dict_legem",
             "kln": "Legem",
-            "eng": "A term meaning cheek",
+            "eng": "cheek",
             "phon": "Le-gem",
             "pos": "noun",
             "lvl": 2,
@@ -1071,7 +1071,7 @@
         {
             "id": "dict_lel",
             "kln": "Lel",
-            "eng": "Refers to white / new (singular)",
+            "eng": "white / new (singular)",
             "phon": "Lel",
             "pos": "adjective",
             "lvl": 1,
@@ -1111,7 +1111,7 @@
         {
             "id": "dict_lelut",
             "kln": "Lelut",
-            "eng": "Refers to mistake / sin / error",
+            "eng": "mistake / sin / error",
             "phon": "Le-lut",
             "pos": "noun",
             "lvl": 2,
@@ -1149,7 +1149,7 @@
         {
             "id": "dict_lem_2",
             "kln": "Lem",
-            "eng": "The act of refuse",
+            "eng": "To refuse",
             "phon": "Lem",
             "pos": "verb",
             "lvl": 1,
@@ -1188,7 +1188,7 @@
         {
             "id": "dict_lemb",
             "kln": "Lemb",
-            "eng": "The act of lick",
+            "eng": "To lick",
             "phon": "Lem-b",
             "pos": "verb",
             "lvl": 1,
@@ -1225,7 +1225,7 @@
         {
             "id": "dict_lembech",
             "kln": "Lembech",
-            "eng": "Refers to lie / falsehood",
+            "eng": "lie / falsehood",
             "phon": "Lem-bech",
             "pos": "noun",
             "lvl": 2,
@@ -1265,7 +1265,7 @@
         {
             "id": "dict_lenda",
             "kln": "Lenda",
-            "eng": "Refers to soft / tender",
+            "eng": "soft / tender",
             "phon": "Len-da",
             "pos": "adjective",
             "lvl": 2,
@@ -1305,7 +1305,7 @@
         {
             "id": "dict_lengung",
             "kln": "Leng'ung'",
-            "eng": "Refers to yours (possessive)",
+            "eng": "yours (possessive)",
             "phon": "Leng-ung",
             "pos": "pronoun",
             "lvl": 1,
@@ -1344,7 +1344,7 @@
         {
             "id": "dict_lenyu",
             "kln": "Lenyu",
-            "eng": "Refers to mine (possessive)",
+            "eng": "mine (possessive)",
             "phon": "Len-yu",
             "pos": "pronoun",
             "lvl": 1,
@@ -1383,7 +1383,7 @@
         {
             "id": "dict_let",
             "kln": "Let",
-            "eng": "Denotes behind / back / future",
+            "eng": "behind / back / future",
             "phon": "Let",
             "pos": "adverb",
             "lvl": 2,
@@ -1420,7 +1420,7 @@
         {
             "id": "dict_liin",
             "kln": "Liin",
-            "eng": "The act of wait for (someone)",
+            "eng": "To wait for (someone)",
             "phon": "Liin",
             "pos": "verb",
             "lvl": 2,
@@ -1457,7 +1457,7 @@
         {
             "id": "dict_liit",
             "kln": "Liit",
-            "eng": "A term meaning sharpen",
+            "eng": "sharpen",
             "phon": "Liit",
             "pos": "verb",
             "lvl": 1,
@@ -1494,7 +1494,7 @@
         {
             "id": "dict_lil",
             "kln": "Lil",
-            "eng": "A term meaning never",
+            "eng": "never",
             "phon": "Lil",
             "pos": "adverb",
             "lvl": 2,
@@ -1531,7 +1531,7 @@
         {
             "id": "dict_lim",
             "kln": "Lim",
-            "eng": "The act of visit (herding context)",
+            "eng": "To visit (herding context)",
             "phon": "Lim",
             "pos": "verb",
             "lvl": 2,
@@ -1569,7 +1569,7 @@
         {
             "id": "dict_lio",
             "kln": "Lio",
-            "eng": "Refers to traditional beer",
+            "eng": "traditional beer",
             "phon": "Li-o",
             "pos": "noun",
             "lvl": 2,
@@ -1607,7 +1607,7 @@
         {
             "id": "dict_lit",
             "kln": "Lit",
-            "eng": "The act of sharpen",
+            "eng": "To sharpen",
             "phon": "Lit",
             "pos": "verb",
             "lvl": 2,
@@ -1645,7 +1645,7 @@
         {
             "id": "dict_lo",
             "kln": "Lo",
-            "eng": "The act of outrun / defeat",
+            "eng": "To outrun / defeat",
             "phon": "Lo",
             "pos": "verb",
             "lvl": 2,
@@ -1683,7 +1683,7 @@
         {
             "id": "dict_lochet",
             "kln": "Lochet",
-            "eng": "Describes strap / belt",
+            "eng": "strap / belt",
             "phon": "Lo-chet",
             "pos": "noun",
             "lvl": 2,
@@ -1757,7 +1757,7 @@
         {
             "id": "dict_logoi",
             "kln": "Logoi",
-            "eng": "Refers to news / information",
+            "eng": "news / information",
             "phon": "Lo-goi",
             "pos": "noun",
             "lvl": 1,
@@ -1794,7 +1794,7 @@
         {
             "id": "dict_logoiya",
             "kln": "Logoiya",
-            "eng": "Refers to fruit (specific)",
+            "eng": "fruit (specific)",
             "phon": "Lo-goi-ya",
             "pos": "noun",
             "lvl": 1,
@@ -1832,7 +1832,7 @@
         {
             "id": "dict_lok_1",
             "kln": "Lok",
-            "eng": "The act of tie / bind",
+            "eng": "To tie / bind",
             "phon": "Lok",
             "pos": "verb",
             "lvl": 1,
@@ -1909,7 +1909,7 @@
         {
             "id": "dict_loo",
             "kln": "Loo",
-            "eng": "Refers to far / distant",
+            "eng": "far / distant",
             "phon": "Loo",
             "pos": "adjective",
             "lvl": 1,
@@ -1949,7 +1949,7 @@
         {
             "id": "dict_lool",
             "kln": "Lool",
-            "eng": "The act of roll",
+            "eng": "To roll",
             "phon": "Lo-ol",
             "pos": "verb",
             "lvl": 2,
@@ -1986,7 +1986,7 @@
         {
             "id": "dict_loong",
             "kln": "Loong'",
-            "eng": "Refers to shield (variant)",
+            "eng": "shield (variant)",
             "phon": "Loong",
             "pos": "noun",
             "lvl": 1,
@@ -2023,7 +2023,7 @@
         {
             "id": "dict_lop_2",
             "kln": "Lop",
-            "eng": "A term meaning soil",
+            "eng": "soil",
             "phon": "Lop",
             "pos": "noun",
             "lvl": 1,
@@ -2060,7 +2060,7 @@
         {
             "id": "dict_lose",
             "kln": "Lose",
-            "eng": "Refers to dirt / soil",
+            "eng": "dirt / soil",
             "phon": "Lo-se",
             "pos": "noun",
             "lvl": 2,
@@ -2097,7 +2097,7 @@
         {
             "id": "dict_losol",
             "kln": "Losol",
-            "eng": "The act of speak / talk",
+            "eng": "To speak / talk",
             "phon": "Lo-sol",
             "pos": "verb",
             "lvl": 2,
@@ -2136,7 +2136,7 @@
         {
             "id": "dict_lu",
             "kln": "Lu",
-            "eng": "The act of drink",
+            "eng": "To drink",
             "phon": "Lu",
             "pos": "verb",
             "lvl": 1,
@@ -2174,7 +2174,7 @@
         {
             "id": "dict_luch",
             "kln": "Luch",
-            "eng": "The act of strike / wear (clothes)",
+            "eng": "To strike / wear (clothes)",
             "phon": "Luch",
             "pos": "verb",
             "lvl": 2,
@@ -2212,7 +2212,7 @@
         {
             "id": "dict_lugel",
             "kln": "Lugel",
-            "eng": "Refers to cheek bone",
+            "eng": "cheek bone",
             "phon": "Lu-gel",
             "pos": "noun",
             "lvl": 1,
@@ -2289,7 +2289,7 @@
         {
             "id": "dict_luk",
             "kln": "Luk",
-            "eng": "The act of fold",
+            "eng": "To fold",
             "phon": "Luk",
             "pos": "verb",
             "lvl": 2,
@@ -2326,7 +2326,7 @@
         {
             "id": "dict_lukui",
             "kln": "Lukui",
-            "eng": "The act of fall (items)",
+            "eng": "To fall (items)",
             "phon": "Lu-kui",
             "pos": "verb",
             "lvl": 1,
@@ -2363,7 +2363,7 @@
         {
             "id": "dict_lul",
             "kln": "Lul",
-            "eng": "The act of fall / to be new",
+            "eng": "To fall / to be new",
             "phon": "Lul",
             "pos": "verb",
             "lvl": 1,
@@ -2401,7 +2401,7 @@
         {
             "id": "dict_lum",
             "kln": "Lum",
-            "eng": "The act of bite (insect)",
+            "eng": "To bite (insect)",
             "phon": "Lum",
             "pos": "verb",
             "lvl": 1,
@@ -2439,7 +2439,7 @@
         {
             "id": "dict_lun",
             "kln": "Lun",
-            "eng": "The act of fold / bend",
+            "eng": "To fold / bend",
             "phon": "Lun",
             "pos": "verb",
             "lvl": 2,
@@ -2476,7 +2476,7 @@
         {
             "id": "dict_lung",
             "kln": "Lung",
-            "eng": "The act of stoop / bend down",
+            "eng": "To stoop / bend down",
             "phon": "Lung",
             "pos": "verb",
             "lvl": 1,
@@ -2515,7 +2515,7 @@
         {
             "id": "dict_lup",
             "kln": "Lup",
-            "eng": "The act of curse",
+            "eng": "To curse",
             "phon": "Lup",
             "pos": "verb",
             "lvl": 1,
@@ -2555,7 +2555,7 @@
         {
             "id": "dict_lus",
             "kln": "Lus",
-            "eng": "Refers to wind (passing)",
+            "eng": "wind (passing)",
             "phon": "Lus",
             "pos": "noun",
             "lvl": 1,
@@ -2592,7 +2592,7 @@
         {
             "id": "dict_lut",
             "kln": "Lut",
-            "eng": "The act of dip / immerse",
+            "eng": "To dip / immerse",
             "phon": "Lut",
             "pos": "verb",
             "lvl": 2,
@@ -2630,7 +2630,7 @@
         {
             "id": "dict_luu",
             "kln": "Luu",
-            "eng": "The act of drink (milk/water)",
+            "eng": "To drink (milk/water)",
             "phon": "Luu",
             "pos": "verb",
             "lvl": 1,
@@ -2668,7 +2668,7 @@
         {
             "id": "dict_lyong",
             "kln": "Lyong'",
-            "eng": "Refers to wet / moist",
+            "eng": "wet / moist",
             "phon": "Lyong",
             "pos": "adjective",
             "lvl": 2,
@@ -2708,7 +2708,7 @@
         {
             "id": "dict_lab",
             "kln": "Lab",
-            "eng": "The act of strip (leaves)",
+            "eng": "To strip (leaves)",
             "phon": "Lab",
             "pos": "verb",
             "lvl": 1,
@@ -2745,7 +2745,7 @@
         {
             "id": "dict_lak",
             "kln": "Lak",
-            "eng": "The act of loosen / untie",
+            "eng": "To loosen / untie",
             "phon": "Lak",
             "pos": "verb",
             "lvl": 1,
@@ -2784,11 +2784,12 @@
         {
             "id": "dict_lama",
             "kln": "Lama",
-            "eng": "A term meaning lamp",
+            "eng": "lamp",
             "phon": "La-ma",
             "pos": "noun",
             "lvl": 1,
             "root_id": null,
+            "is_loan": true,
             "dialects": [
                 "Nandi",
                 "Kipsigis"
@@ -2821,7 +2822,7 @@
         {
             "id": "dict_lay",
             "kln": "Lay",
-            "eng": "The act of curse",
+            "eng": "To curse",
             "phon": "Lay",
             "pos": "verb",
             "lvl": 1,
@@ -2860,7 +2861,7 @@
         {
             "id": "dict_lek",
             "kln": "Lek",
-            "eng": "The act of cheat",
+            "eng": "To cheat",
             "phon": "Lek",
             "pos": "verb",
             "lvl": 1,
@@ -2897,7 +2898,7 @@
         {
             "id": "dict_leng",
             "kln": "Leng",
-            "eng": "Refers to very / much",
+            "eng": "very / much",
             "phon": "Leng",
             "pos": "adverb",
             "lvl": 1,
@@ -2936,7 +2937,7 @@
         {
             "id": "dict_lep",
             "kln": "Lep",
-            "eng": "The act of pick / pluck",
+            "eng": "To pick / pluck",
             "phon": "Lep",
             "pos": "verb",
             "lvl": 1,
@@ -2973,7 +2974,7 @@
         {
             "id": "dict_li",
             "kln": "Li",
-            "eng": "The act of sharpen",
+            "eng": "To sharpen",
             "phon": "Li",
             "pos": "verb",
             "lvl": 1,
@@ -3010,7 +3011,7 @@
         {
             "id": "dict_lib",
             "kln": "Lib",
-            "eng": "The act of follow",
+            "eng": "To follow",
             "phon": "Lib",
             "pos": "verb",
             "lvl": 1,
@@ -3047,7 +3048,7 @@
         {
             "id": "dict_lin",
             "kln": "Lin",
-            "eng": "The act of wait",
+            "eng": "To wait",
             "phon": "Lin",
             "pos": "verb",
             "lvl": 1,
@@ -3084,7 +3085,7 @@
         {
             "id": "dict_lis",
             "kln": "Lis",
-            "eng": "The act of finish",
+            "eng": "To finish",
             "phon": "Lis",
             "pos": "verb",
             "lvl": 1,
@@ -3123,7 +3124,7 @@
         {
             "id": "dict_log",
             "kln": "Log",
-            "eng": "A term meaning fruit",
+            "eng": "fruit",
             "phon": "Log",
             "pos": "noun",
             "lvl": 1,
@@ -3161,7 +3162,7 @@
         {
             "id": "dict_lol",
             "kln": "Lol",
-            "eng": "The act of say",
+            "eng": "To say",
             "phon": "Lol",
             "pos": "verb",
             "lvl": 1,
@@ -3198,7 +3199,7 @@
         {
             "id": "dict_lon",
             "kln": "Lon",
-            "eng": "The act of exchange",
+            "eng": "To exchange",
             "phon": "Lon",
             "pos": "verb",
             "lvl": 1,
@@ -3235,7 +3236,7 @@
         {
             "id": "dict_los",
             "kln": "Los",
-            "eng": "A term meaning dirt",
+            "eng": "dirt",
             "phon": "Los",
             "pos": "noun",
             "lvl": 1,
@@ -3274,7 +3275,7 @@
         {
             "id": "dict_lokobeet",
             "kln": "Lokobeet",
-            "eng": "Refers to adam's apple",
+            "eng": "adam's apple",
             "phon": "Lokobeet",
             "pos": "noun",
             "lvl": 1,
@@ -3309,7 +3310,7 @@
         {
             "id": "dict_lakan",
             "kln": "Lakan",
-            "eng": "Refers to add another on top",
+            "eng": "add another on top",
             "phon": "Lakan",
             "pos": "noun",
             "lvl": 1,
@@ -3344,7 +3345,7 @@
         {
             "id": "dict_luulenik",
             "kln": "Luulenik",
-            "eng": "Describes adopted people",
+            "eng": "adopted people",
             "phon": "Luulenik",
             "pos": "noun",
             "lvl": 1,
@@ -3408,7 +3409,7 @@
         {
             "id": "dict_lelesan",
             "kln": "Lelesan",
-            "eng": "Refers to adorn the body or something",
+            "eng": "adorn the body or something",
             "phon": "Lelesan",
             "pos": "noun",
             "lvl": 1,
@@ -3443,7 +3444,7 @@
         {
             "id": "dict_llng",
             "kln": "Lālāng'",
-            "eng": "A term meaning affectionate",
+            "eng": "affectionate",
             "phon": "Lālāng'",
             "pos": "noun",
             "lvl": 1,
@@ -3478,7 +3479,7 @@
         {
             "id": "dict_lot",
             "kln": "Lot",
-            "eng": "A term meaning alert",
+            "eng": "alert",
             "phon": "Lot",
             "pos": "noun",
             "lvl": 1,
@@ -3513,7 +3514,7 @@
         {
             "id": "dict_liich",
             "kln": "Liich",
-            "eng": "Refers to always come",
+            "eng": "always come",
             "phon": "Liich",
             "pos": "noun",
             "lvl": 1,
@@ -3548,7 +3549,7 @@
         {
             "id": "dict_laal",
             "kln": "Laal",
-            "eng": "Refers to a cough",
+            "eng": "a cough",
             "phon": "Laal",
             "pos": "noun",
             "lvl": 1,
@@ -3583,7 +3584,7 @@
         {
             "id": "dict_leelista",
             "kln": "Leelista",
-            "eng": "Refers to an error",
+            "eng": "an error",
             "phon": "Leelista",
             "pos": "noun",
             "lvl": 1,
@@ -3618,7 +3619,7 @@
         {
             "id": "dict_lakateet",
             "kln": "Lakateet",
-            "eng": "Refers to a shrub",
+            "eng": "a shrub",
             "phon": "Lakateet",
             "pos": "noun",
             "lvl": 1,
@@ -3687,7 +3688,7 @@
         {
             "id": "dict_lyl",
             "kln": "Lyēl",
-            "eng": "A term meaning avoid",
+            "eng": "avoid",
             "phon": "Lyēl",
             "pos": "noun",
             "lvl": 1,
@@ -3722,7 +3723,7 @@
         {
             "id": "dict_lilaan",
             "kln": "Lilaan",
-            "eng": "Refers to be afraid",
+            "eng": "be afraid",
             "phon": "Lilaan",
             "pos": "noun",
             "lvl": 1,
@@ -3757,7 +3758,7 @@
         {
             "id": "dict_leeween",
             "kln": "Leeween",
-            "eng": "Refers to beat around the bush",
+            "eng": "beat around the bush",
             "phon": "Leeween",
             "pos": "noun",
             "lvl": 1,
@@ -3792,7 +3793,7 @@
         {
             "id": "dict_labchi",
             "kln": "Labchi",
-            "eng": "Refers to be cleansed",
+            "eng": "be cleansed",
             "phon": "Labchi",
             "pos": "noun",
             "lvl": 1,
@@ -3827,7 +3828,7 @@
         {
             "id": "dict_luuk",
             "kln": "Luuk",
-            "eng": "Refers to become angry",
+            "eng": "become angry",
             "phon": "Luuk",
             "pos": "noun",
             "lvl": 1,
@@ -3862,7 +3863,7 @@
         {
             "id": "dict_looyiit",
             "kln": "Looyiit",
-            "eng": "Refers to become far",
+            "eng": "become far",
             "phon": "Looyiit",
             "pos": "noun",
             "lvl": 1,
@@ -3897,7 +3898,7 @@
         {
             "id": "dict_lebleb",
             "kln": "Lebleb",
-            "eng": "Refers to become less strong",
+            "eng": "become less strong",
             "phon": "Lebleb",
             "pos": "noun",
             "lvl": 1,
@@ -3932,7 +3933,7 @@
         {
             "id": "dict_laamnte",
             "kln": "Laamnte",
-            "eng": "Refers to be fertilised",
+            "eng": "be fertilised",
             "phon": "Laamnte",
             "pos": "noun",
             "lvl": 1,
@@ -3967,7 +3968,7 @@
         {
             "id": "dict_lyy",
             "kln": "Lēyyē",
-            "eng": "A term meaning behold",
+            "eng": "behold",
             "phon": "Lēyyē",
             "pos": "noun",
             "lvl": 1,
@@ -4002,7 +4003,7 @@
         {
             "id": "dict_lekesees",
             "kln": "Lekesees",
-            "eng": "Refers to be huge, weak and flabby",
+            "eng": "be huge, weak and flabby",
             "phon": "Lekesees",
             "pos": "noun",
             "lvl": 1,
@@ -4037,7 +4038,7 @@
         {
             "id": "dict_leekitee",
             "kln": "Leekitee",
-            "eng": "Refers to be near to",
+            "eng": "be near to",
             "phon": "Leekitee",
             "pos": "noun",
             "lvl": 1,
@@ -4072,7 +4073,7 @@
         {
             "id": "dict_laatinweek",
             "kln": "Laatinweek",
-            "eng": "Describes bits",
+            "eng": "bits",
             "phon": "Laatinweek",
             "pos": "noun",
             "lvl": 1,
@@ -4104,7 +4105,7 @@
         {
             "id": "dict_lalaay",
             "kln": "Lalaay",
-            "eng": "Refers to bleed profusely",
+            "eng": "bleed profusely",
             "phon": "Lalaay",
             "pos": "noun",
             "lvl": 1,
@@ -4139,7 +4140,7 @@
         {
             "id": "dict_laakik",
             "kln": "Laakik",
-            "eng": "Describes blubbers",
+            "eng": "blubbers",
             "phon": "Laakik",
             "pos": "noun",
             "lvl": 1,
@@ -4171,7 +4172,7 @@
         {
             "id": "dict_leekwaantiit",
             "kln": "Leekwaantiit",
-            "eng": "A term meaning boyish",
+            "eng": "boyish",
             "phon": "Leekwaantiit",
             "pos": "noun",
             "lvl": 1,
@@ -4241,7 +4242,7 @@
         {
             "id": "dict_lyaach",
             "kln": "Lyaach",
-            "eng": "Refers to brandish knife or sword",
+            "eng": "brandish knife or sword",
             "phon": "Lyaach",
             "pos": "noun",
             "lvl": 1,
@@ -4276,7 +4277,7 @@
         {
             "id": "dict_leekweet",
             "kln": "Leekweet",
-            "eng": "Denotes brat",
+            "eng": "brat",
             "phon": "Leekweet",
             "pos": "noun",
             "lvl": 1,
@@ -4308,7 +4309,7 @@
         {
             "id": "dict_laang",
             "kln": "Laang'",
-            "eng": "Refers to bring across a river",
+            "eng": "bring across a river",
             "phon": "Laang'",
             "pos": "noun",
             "lvl": 1,
@@ -4343,7 +4344,7 @@
         {
             "id": "dict_leeliit",
             "kln": "Leeliit",
-            "eng": "Refers to bring up to date",
+            "eng": "bring up to date",
             "phon": "Leeliit",
             "pos": "noun",
             "lvl": 1,
@@ -4413,7 +4414,7 @@
         {
             "id": "dict_laach",
             "kln": "Laach",
-            "eng": "Refers to burn something",
+            "eng": "burn something",
             "phon": "Laach",
             "pos": "noun",
             "lvl": 1,
@@ -4448,7 +4449,7 @@
         {
             "id": "dict_les",
             "kln": "Les",
-            "eng": "Refers to calm down",
+            "eng": "calm down",
             "phon": "Les",
             "pos": "noun",
             "lvl": 1,
@@ -4483,7 +4484,7 @@
         {
             "id": "dict_laay",
             "kln": "Laay",
-            "eng": "Refers to carry on the back heavy things",
+            "eng": "carry on the back heavy things",
             "phon": "Laay",
             "pos": "noun",
             "lvl": 1,
@@ -4518,7 +4519,7 @@
         {
             "id": "dict_la",
             "kln": "La",
-            "eng": "Refers to carry something on back",
+            "eng": "carry something on back",
             "phon": "La",
             "pos": "noun",
             "lvl": 1,
@@ -4553,7 +4554,7 @@
         {
             "id": "dict_luluut",
             "kln": "Luluut",
-            "eng": "Refers to cast off",
+            "eng": "cast off",
             "phon": "Luluut",
             "pos": "noun",
             "lvl": 1,
@@ -4588,7 +4589,7 @@
         {
             "id": "dict_liimeet",
             "kln": "Liimeet",
-            "eng": "Refers to cattle grazing ground",
+            "eng": "cattle grazing ground",
             "phon": "Liimeet",
             "pos": "noun",
             "lvl": 1,
@@ -4623,7 +4624,7 @@
         {
             "id": "dict_leke",
             "kln": "Leke",
-            "eng": "Refers to cause itching or rash",
+            "eng": "cause itching or rash",
             "phon": "Leke",
             "pos": "noun",
             "lvl": 1,
@@ -4658,7 +4659,7 @@
         {
             "id": "dict_ltu",
             "kln": "Lātu",
-            "eng": "Refers to cheat on someone",
+            "eng": "cheat on someone",
             "phon": "Lātu",
             "pos": "noun",
             "lvl": 1,
@@ -4693,7 +4694,7 @@
         {
             "id": "dict_leeb",
             "kln": "Leeb",
-            "eng": "Refers to cheat shrewdly",
+            "eng": "cheat shrewdly",
             "phon": "Leeb",
             "pos": "noun",
             "lvl": 1,
@@ -4763,7 +4764,7 @@
         {
             "id": "dict_laakwaantiit",
             "kln": "Laakwaantiit",
-            "eng": "A term meaning childishness",
+            "eng": "childishness",
             "phon": "Laakwaantiit",
             "pos": "noun",
             "lvl": 1,
@@ -4868,7 +4869,7 @@
         {
             "id": "dict_labchaat",
             "kln": "Labchaat",
-            "eng": "A term meaning clayey",
+            "eng": "clayey",
             "phon": "Labchaat",
             "pos": "noun",
             "lvl": 1,
@@ -4903,7 +4904,7 @@
         {
             "id": "dict_labeywoonteet",
             "kln": "Labeywoonteet",
-            "eng": "Describes cleansing event",
+            "eng": "cleansing event",
             "phon": "Labeywoonteet",
             "pos": "noun",
             "lvl": 1,
@@ -4935,7 +4936,7 @@
         {
             "id": "dict_labeyweek",
             "kln": "Labeyweek",
-            "eng": "Denotes cleansing items",
+            "eng": "cleansing items",
             "phon": "Labeyweek",
             "pos": "noun",
             "lvl": 1,
@@ -4967,7 +4968,7 @@
         {
             "id": "dict_laangtoowuutyet",
             "kln": "Laang'toowuutyet",
-            "eng": "Refers to climbing place",
+            "eng": "climbing place",
             "phon": "Laang'toowuutyet",
             "pos": "noun",
             "lvl": 1,
@@ -5002,7 +5003,7 @@
         {
             "id": "dict_laangee",
             "kln": "Laang'ee",
-            "eng": "Refers to climb with",
+            "eng": "climb with",
             "phon": "Laang'ee",
             "pos": "noun",
             "lvl": 1,
@@ -5072,7 +5073,7 @@
         {
             "id": "dict_lekecheechan",
             "kln": "Lekecheechan",
-            "eng": "Refers to colour in stripped",
+            "eng": "colour in stripped",
             "phon": "Lekecheechan",
             "pos": "noun",
             "lvl": 1,
@@ -5107,7 +5108,7 @@
         {
             "id": "dict_lng",
             "kln": "Lāāng'",
-            "eng": "Refers to come across water",
+            "eng": "come across water",
             "phon": "Lāāng'",
             "pos": "noun",
             "lvl": 1,
@@ -5142,7 +5143,7 @@
         {
             "id": "dict_lakta",
             "kln": "Lakta",
-            "eng": "A term meaning abandon",
+            "eng": "abandon",
             "phon": "Lakta",
             "pos": "noun",
             "lvl": 1,
@@ -5179,7 +5180,7 @@
         {
             "id": "dict_lbul",
             "kln": "Lōbul",
-            "eng": "A term meaning ambush",
+            "eng": "ambush",
             "phon": "Lōbul",
             "pos": "noun",
             "lvl": 1,
@@ -5214,7 +5215,7 @@
         {
             "id": "dict_lach_1",
             "kln": "Lach",
-            "eng": "A term meaning burn",
+            "eng": "burn",
             "phon": "Lach",
             "pos": "noun",
             "lvl": 1,
@@ -5250,7 +5251,7 @@
         {
             "id": "dict_lal_1",
             "kln": "Lal",
-            "eng": "A term meaning burn",
+            "eng": "burn",
             "phon": "Lal",
             "pos": "noun",
             "lvl": 1,
@@ -5286,7 +5287,7 @@
         {
             "id": "dict_lembechaan",
             "kln": "Lembechaan",
-            "eng": "A term meaning cheat",
+            "eng": "cheat",
             "phon": "Lembechaan",
             "pos": "noun",
             "lvl": 1,
@@ -5321,7 +5322,7 @@
         {
             "id": "dict_llng_1",
             "kln": "Lālāng'",
-            "eng": "A term meaning cheerful",
+            "eng": "cheerful",
             "phon": "Lālāng'",
             "pos": "noun",
             "lvl": 1,
@@ -5355,7 +5356,7 @@
         {
             "id": "dict_leelmooyoontiit",
             "kln": "Leelmooyoontiit",
-            "eng": "A term meaning acceptance",
+            "eng": "acceptance",
             "phon": "Leelmooyoontiit",
             "pos": "noun",
             "lvl": 1,
@@ -5389,7 +5390,7 @@
         {
             "id": "dict_laakwa",
             "kln": "Laakwa",
-            "eng": "A term meaning baby",
+            "eng": "baby",
             "phon": "Laakwa",
             "pos": "noun",
             "lvl": 1,
@@ -5499,7 +5500,7 @@
         {
             "id": "dict_lekemoosyek",
             "kln": "Lekemoosyek",
-            "eng": "Refers to bluffs",
+            "eng": "bluffs",
             "phon": "Lekemoosyek",
             "pos": "noun",
             "lvl": 1,
@@ -5533,7 +5534,7 @@
         {
             "id": "dict_labchaa",
             "kln": "Labchaa",
-            "eng": "A term meaning bog",
+            "eng": "bog",
             "phon": "Labchaa",
             "pos": "noun",
             "lvl": 1,
@@ -5570,7 +5571,7 @@
         {
             "id": "dict_labkeey",
             "kln": "Labkeey",
-            "eng": "A term meaning bright",
+            "eng": "bright",
             "phon": "Labkeey",
             "pos": "noun",
             "lvl": 1,
@@ -5606,7 +5607,7 @@
         {
             "id": "dict_lyy_1",
             "kln": "Lēyyē",
-            "eng": "A term meaning alas",
+            "eng": "alas",
             "phon": "Lēyyē",
             "pos": "noun",
             "lvl": 1,
@@ -5640,7 +5641,7 @@
         {
             "id": "dict_labkeeyeet",
             "kln": "Labkeeyeet",
-            "eng": "Denotes blessings",
+            "eng": "blessings",
             "phon": "Labkeeyeet",
             "pos": "noun",
             "lvl": 1,
@@ -5674,7 +5675,7 @@
         {
             "id": "dict_leelteet",
             "kln": "Leelteet",
-            "eng": "Refers to central",
+            "eng": "central",
             "phon": "Leelteet",
             "pos": "noun",
             "lvl": 1,
@@ -5709,7 +5710,7 @@
         {
             "id": "dict_lobotiin",
             "kln": "Lobotiin",
-            "eng": "Refers to an athlete",
+            "eng": "an athlete",
             "phon": "Lobotiin",
             "pos": "noun",
             "lvl": 1,
@@ -5743,7 +5744,7 @@
         {
             "id": "dict_lobotiik",
             "kln": "Lobotiik",
-            "eng": "Denotes athletes",
+            "eng": "athletes",
             "phon": "Lobotiik",
             "pos": "noun",
             "lvl": 1,
@@ -5777,7 +5778,7 @@
         {
             "id": "dict_laal_1",
             "kln": "Laal",
-            "eng": "Describes bag",
+            "eng": "bag",
             "phon": "Laal",
             "pos": "noun",
             "lvl": 1,
@@ -5812,7 +5813,7 @@
         {
             "id": "dict_laaleet",
             "kln": "Laaleet",
-            "eng": "Describes bag",
+            "eng": "bag",
             "phon": "Laaleet",
             "pos": "noun",
             "lvl": 1,
@@ -5847,7 +5848,7 @@
         {
             "id": "dict_lltinwa",
             "kln": "Lāālāātinwa",
-            "eng": "A term meaning bags",
+            "eng": "bags",
             "phon": "Lāālāātinwa",
             "pos": "noun",
             "lvl": 1,
@@ -5881,7 +5882,7 @@
         {
             "id": "dict_lltinwk",
             "kln": "Lāālāātinwēēk",
-            "eng": "A term meaning bags",
+            "eng": "bags",
             "phon": "Lāālāātinwēēk",
             "pos": "noun",
             "lvl": 1,
@@ -5915,7 +5916,7 @@
         {
             "id": "dict_liny_1",
             "kln": "Liny'",
-            "eng": "Refers to beat thoroughly",
+            "eng": "beat thoroughly",
             "phon": "Liny'",
             "pos": "noun",
             "lvl": 1,
@@ -5949,7 +5950,7 @@
         {
             "id": "dict_let_1",
             "kln": "Let",
-            "eng": "A term meaning behind",
+            "eng": "behind",
             "phon": "Let",
             "pos": "noun",
             "lvl": 1,
@@ -5983,7 +5984,7 @@
         {
             "id": "dict_letuut",
             "kln": "Letuut",
-            "eng": "A term meaning behind",
+            "eng": "behind",
             "phon": "Letuut",
             "pos": "noun",
             "lvl": 1,
@@ -6017,7 +6018,7 @@
         {
             "id": "dict_liilta",
             "kln": "Liilta",
-            "eng": "Describes bony",
+            "eng": "bony",
             "phon": "Liilta",
             "pos": "noun",
             "lvl": 1,
@@ -6051,7 +6052,7 @@
         {
             "id": "dict_liilteet",
             "kln": "Liilteet",
-            "eng": "Describes bony",
+            "eng": "bony",
             "phon": "Liilteet",
             "pos": "noun",
             "lvl": 1,
@@ -6085,7 +6086,7 @@
         {
             "id": "dict_labkeeyeet_1",
             "kln": "Labkeeyeet",
-            "eng": "Denotes brightness",
+            "eng": "brightness",
             "phon": "Labkeeyeet",
             "pos": "noun",
             "lvl": 1,
@@ -6119,7 +6120,7 @@
         {
             "id": "dict_lebkeeyyeet",
             "kln": "Lebkeeyyeet",
-            "eng": "Denotes brightness",
+            "eng": "brightness",
             "phon": "Lebkeeyyeet",
             "pos": "noun",
             "lvl": 1,
@@ -6153,7 +6154,7 @@
         {
             "id": "dict_lebeelinta",
             "kln": "Lebeelinta",
-            "eng": "A term meaning broadness",
+            "eng": "broadness",
             "phon": "Lebeelinta",
             "pos": "noun",
             "lvl": 1,
@@ -6188,7 +6189,7 @@
         {
             "id": "dict_lakte",
             "kln": "Lakte",
-            "eng": "Refers to brush off",
+            "eng": "brush off",
             "phon": "Lakte",
             "pos": "noun",
             "lvl": 1,
@@ -6222,7 +6223,7 @@
         {
             "id": "dict_lelekta",
             "kln": "Lelekta",
-            "eng": "Refers to brush off",
+            "eng": "brush off",
             "phon": "Lelekta",
             "pos": "noun",
             "lvl": 1,
@@ -6256,7 +6257,7 @@
         {
             "id": "dict_lateet",
             "kln": "Lateet",
-            "eng": "A term meaning castration",
+            "eng": "castration",
             "phon": "Lateet",
             "pos": "noun",
             "lvl": 1,
@@ -6291,7 +6292,7 @@
         {
             "id": "dict_lato",
             "kln": "Lato",
-            "eng": "A term meaning castration",
+            "eng": "castration",
             "phon": "Lato",
             "pos": "noun",
             "lvl": 1,
@@ -6326,7 +6327,7 @@
         {
             "id": "dict_laakwa_1",
             "kln": "Laakwa",
-            "eng": "Describes child",
+            "eng": "child",
             "phon": "Laakwa",
             "pos": "noun",
             "lvl": 1,
@@ -6362,7 +6363,7 @@
         {
             "id": "dict_laakweet",
             "kln": "Laakweet",
-            "eng": "Describes child",
+            "eng": "child",
             "phon": "Laakweet",
             "pos": "noun",
             "lvl": 1,
@@ -6398,7 +6399,7 @@
         {
             "id": "dict_leekweet_1",
             "kln": "Leekweet",
-            "eng": "Describes child",
+            "eng": "child",
             "phon": "Leekweet",
             "pos": "noun",
             "lvl": 1,
@@ -6434,7 +6435,7 @@
         {
             "id": "dict_laakwaantiit_1",
             "kln": "Laakwaantiit",
-            "eng": "A term meaning childhood",
+            "eng": "childhood",
             "phon": "Laakwaantiit",
             "pos": "noun",
             "lvl": 1,
@@ -6468,7 +6469,7 @@
         {
             "id": "dict_laakook",
             "kln": "Laakook",
-            "eng": "A term meaning children",
+            "eng": "children",
             "phon": "Laakook",
             "pos": "noun",
             "lvl": 1,
@@ -6504,7 +6505,7 @@
         {
             "id": "dict_laak",
             "kln": "Laak",
-            "eng": "A term meaning children",
+            "eng": "children",
             "phon": "Laak",
             "pos": "noun",
             "lvl": 1,
@@ -6540,7 +6541,7 @@
         {
             "id": "dict_laakooy",
             "kln": "Laakooy",
-            "eng": "A term meaning children",
+            "eng": "children",
             "phon": "Laakooy",
             "pos": "noun",
             "lvl": 1,
@@ -6576,7 +6577,7 @@
         {
             "id": "dict_lay_1",
             "kln": "Lay",
-            "eng": "A term meaning chisel",
+            "eng": "chisel",
             "phon": "Lay",
             "pos": "noun",
             "lvl": 1,
@@ -6611,7 +6612,7 @@
         {
             "id": "dict_layta",
             "kln": "Layta",
-            "eng": "A term meaning chisel",
+            "eng": "chisel",
             "phon": "Layta",
             "pos": "noun",
             "lvl": 1,
@@ -6646,7 +6647,7 @@
         {
             "id": "dict_laywa",
             "kln": "Laywa",
-            "eng": "A term meaning chisel",
+            "eng": "chisel",
             "phon": "Laywa",
             "pos": "noun",
             "lvl": 1,
@@ -6681,7 +6682,7 @@
         {
             "id": "dict_letyey",
             "kln": "Letyey",
-            "eng": "A term meaning choose",
+            "eng": "choose",
             "phon": "Letyey",
             "pos": "noun",
             "lvl": 1,
@@ -6717,7 +6718,7 @@
         {
             "id": "dict_leewen",
             "kln": "Leewen",
-            "eng": "A term meaning choose",
+            "eng": "choose",
             "phon": "Leewen",
             "pos": "noun",
             "lvl": 1,
@@ -6753,7 +6754,7 @@
         {
             "id": "dict_lkwl",
             "kln": "Lēkwēl",
-            "eng": "A term meaning choose",
+            "eng": "choose",
             "phon": "Lēkwēl",
             "pos": "noun",
             "lvl": 1,
@@ -6789,7 +6790,7 @@
         {
             "id": "dict_labchaa_1",
             "kln": "Labchaa",
-            "eng": "Describes clay",
+            "eng": "clay",
             "phon": "Labchaa",
             "pos": "noun",
             "lvl": 1,
@@ -6825,7 +6826,7 @@
         {
             "id": "dict_laany",
             "kln": "Laany'",
-            "eng": "Refers to climb inti or up",
+            "eng": "climb inti or up",
             "phon": "Laany'",
             "pos": "noun",
             "lvl": 1,
@@ -6859,7 +6860,7 @@
         {
             "id": "dict_lum_1",
             "kln": "Lum",
-            "eng": "A term meaning clobber",
+            "eng": "clobber",
             "phon": "Lum",
             "pos": "noun",
             "lvl": 1,
@@ -6893,7 +6894,7 @@
         {
             "id": "dict_lweln",
             "kln": "Lwelōn",
-            "eng": "Refers to coagulated blood",
+            "eng": "coagulated blood",
             "phon": "Lwelōn",
             "pos": "noun",
             "lvl": 1,
@@ -6929,7 +6930,7 @@
         {
             "id": "dict_lwelnik",
             "kln": "Lwelōnik",
-            "eng": "Refers to coagulated blood",
+            "eng": "coagulated blood",
             "phon": "Lwelōnik",
             "pos": "noun",
             "lvl": 1,
@@ -6965,7 +6966,7 @@
         {
             "id": "dict_let_2",
             "kln": "Let",
-            "eng": "Refers to come last",
+            "eng": "come last",
             "phon": "Let",
             "pos": "noun",
             "lvl": 1,
@@ -6999,7 +7000,7 @@
         {
             "id": "dict_lub",
             "kln": "Lub",
-            "eng": "Refers to cause pain",
+            "eng": "cause pain",
             "phon": "Lub",
             "pos": "noun",
             "lvl": 1,
@@ -7033,7 +7034,7 @@
         {
             "id": "dict_lebeelin",
             "kln": "Lebeelin",
-            "eng": "A term meaning broad",
+            "eng": "broad",
             "phon": "Lebeelin",
             "pos": "noun",
             "lvl": 1,
@@ -7069,7 +7070,7 @@
         {
             "id": "dict_luuk_1",
             "kln": "Luuk",
-            "eng": "A term meaning cloudy",
+            "eng": "cloudy",
             "phon": "Luuk",
             "pos": "noun",
             "lvl": 1,
@@ -8926,6 +8927,335 @@
                     "eng": "The shine was greatly needed."
                 }
             ]
+        },
+        {
+            "id": "dict_logoek",
+            "kln": "Logoek",
+            "eng": "fruits",
+            "phon": "Lo-goek",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_plants",
+                "topic_food"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_lotaman",
+            "kln": "Lo taman",
+            "eng": "Sixty",
+            "phon": "Lo ta-man",
+            "pos": "numeral",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_numbers",
+                "topic_math"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_labate",
+            "kln": "Labate",
+            "eng": "to run / he runs",
+            "phon": "La-ba-te",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_movement"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_laibon",
+            "kln": "Laibon",
+            "eng": "Prophet; diviner and ritual leader",
+            "phon": "Lai-bon",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_culture",
+                "topic_law"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_longeet",
+            "kln": "Longeet",
+            "eng": "Shield",
+            "phon": "Lo-ngeet",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Longwek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_war",
+                "topic_tools"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_lelwet",
+            "kln": "Lelwet",
+            "eng": "Waterbuck; antelope",
+            "phon": "Lel-wet",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Lelwek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_animals"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_labet",
+            "kln": "Labet",
+            "eng": "Prayer; supplication",
+            "phon": "La-bet",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": "Labotinwek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_culture"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_lakwaita",
+            "kln": "Lakwaita",
+            "eng": "childhood; the state of being a child",
+            "phon": "Lak-wai-ta",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_family"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_laget",
+            "kln": "Laget",
+            "eng": "Dream",
+            "phon": "La-get",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Lakwek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_culture"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_logon",
+            "kln": "Logon",
+            "eng": "that (complementizer, subordinating)",
+            "phon": "lo-gon",
+            "pos": "conjunction",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_lelgin",
+            "kln": "Lelgin",
+            "eng": "Ridge (elevated landform between valleys, plowable)",
+            "phon": "Lel-gin",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Lelginiot",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_geography"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Lelgin en koiita",
+                    "eng": "A stony ridge"
+                }
+            ]
+        },
+        {
+            "id": "dict_longin",
+            "kln": "Longiūn",
+            "eng": "to kill; to make die",
+            "phon": "Longiūn",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_lotin",
+            "kln": "Lotin",
+            "eng": "to cook for (someone); applicative",
+            "phon": "Lotin",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions",
+                "topic_food"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_laigwanak",
+            "kln": "Laigwanak",
+            "eng": "Spokesman of council",
+            "phon": "Lai-gwa-nak",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi"
+            ],
+            "plural": "Laigwanik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_culture",
+                "topic_law"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Laigwanak amun rok.",
+                    "eng": "The spokesman speaks."
+                }
+            ]
+        },
+        {
+            "id": "dict_lokwet",
+            "kln": "Lokwet",
+            "eng": "Running race; contest in speed",
+            "phon": "Lo-kwet",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Lokwetab",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_sports",
+                "topic_competition"
+            ],
+            "cult_id": null,
+            "ex": []
         }
     ]
 }

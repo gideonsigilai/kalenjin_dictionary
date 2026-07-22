@@ -1,7 +1,7 @@
 {
     "module_id": "core_dictionary_v1",
-    "version": 1.8,
-    "total_words": 557,
+    "version": 2.5,
+    "total_words": 634,
     "entries": [
         {
             "id": "dict_chaktaet",
@@ -1002,7 +1002,7 @@
         {
             "id": "dict_churuur",
             "kln": "Churuur",
-            "eng": "Refers to abandon someone",
+            "eng": "Abandon someone",
             "phon": "Churuur",
             "pos": "noun",
             "lvl": 1,
@@ -1036,7 +1036,7 @@
         {
             "id": "dict_cheebkor",
             "kln": "Cheebkor",
-            "eng": "Refers to a blind person",
+            "eng": "A blind person",
             "phon": "Cheebkor",
             "pos": "noun",
             "lvl": 1,
@@ -1071,7 +1071,7 @@
         {
             "id": "dict_cheebookyaat",
             "kln": "Cheebookyaat",
-            "eng": "Refers to abook woman or girl",
+            "eng": "Abook woman or girl",
             "phon": "Cheebookyaat",
             "pos": "noun",
             "lvl": 1,
@@ -1106,7 +1106,7 @@
         {
             "id": "dict_chb",
             "kln": "Chōb",
-            "eng": "A term meaning absolve",
+            "eng": "Absolve",
             "phon": "Chōb",
             "pos": "noun",
             "lvl": 1,
@@ -1138,7 +1138,7 @@
         {
             "id": "dict_chubootiin",
             "kln": "Chubootiin",
-            "eng": "A term meaning accursed",
+            "eng": "Accursed",
             "phon": "Chubootiin",
             "pos": "noun",
             "lvl": 1,
@@ -1172,7 +1172,7 @@
         {
             "id": "dict_cheer",
             "kln": "Cheer",
-            "eng": "Refers to add bravery",
+            "eng": "Add bravery",
             "phon": "Cheer",
             "pos": "noun",
             "lvl": 1,
@@ -1207,7 +1207,7 @@
         {
             "id": "dict_cheebtiimak",
             "kln": "Cheebtiimak",
-            "eng": "Refers to a deaf",
+            "eng": "A deaf",
             "phon": "Cheebtiimak",
             "pos": "noun",
             "lvl": 1,
@@ -1242,7 +1242,7 @@
         {
             "id": "dict_chaachiinek",
             "kln": "Chaachiinek",
-            "eng": "Describes adjudicators",
+            "eng": "Adjudicators",
             "phon": "Chaachiinek",
             "pos": "noun",
             "lvl": 1,
@@ -1274,7 +1274,7 @@
         {
             "id": "dict_chamanik",
             "kln": "Chamanik",
-            "eng": "Denotes admirers",
+            "eng": "Admirers",
             "phon": "Chamanik",
             "pos": "noun",
             "lvl": 1,
@@ -1306,7 +1306,7 @@
         {
             "id": "dict_chamchi",
             "kln": "Chamchi",
-            "eng": "A term meaning admit",
+            "eng": "Admit",
             "phon": "Chamchi",
             "pos": "noun",
             "lvl": 1,
@@ -1341,7 +1341,7 @@
         {
             "id": "dict_chiich",
             "kln": "Chiich",
-            "eng": "Refers to advise someone not to reveal a secret",
+            "eng": "Advise someone not to reveal a secret",
             "phon": "Chiich",
             "pos": "noun",
             "lvl": 1,
@@ -1376,7 +1376,7 @@
         {
             "id": "dict_cheebkeseesya",
             "kln": "Cheebkeseesya",
-            "eng": "Refers to a female prostitute",
+            "eng": "A female prostitute",
             "phon": "Cheebkeseesya",
             "pos": "noun",
             "lvl": 1,
@@ -1411,7 +1411,7 @@
         {
             "id": "dict_chaamya",
             "kln": "Chaamya",
-            "eng": "Refers to affection for",
+            "eng": "Affection for",
             "phon": "Chaamya",
             "pos": "noun",
             "lvl": 1,
@@ -1446,7 +1446,7 @@
         {
             "id": "dict_chaamyoosya",
             "kln": "Chaamyoosya",
-            "eng": "A term meaning affections",
+            "eng": "Affections",
             "phon": "Chaamyoosya",
             "pos": "noun",
             "lvl": 1,
@@ -1481,7 +1481,7 @@
         {
             "id": "dict_choorwaantiit",
             "kln": "Choorwaantiit",
-            "eng": "A term meaning affinity",
+            "eng": "Affinity",
             "phon": "Choorwaantiit",
             "pos": "noun",
             "lvl": 1,
@@ -1516,7 +1516,7 @@
         {
             "id": "dict_cheebkosobiintet",
             "kln": "Cheebkosobiintet",
-            "eng": "Refers to a gusii woman",
+            "eng": "A gusii woman",
             "phon": "Cheebkosobiintet",
             "pos": "noun",
             "lvl": 1,
@@ -1551,7 +1551,7 @@
         {
             "id": "dict_cheebkeyyowaat",
             "kln": "Cheebkeyyowaat",
-            "eng": "Refers to a keiyo woman",
+            "eng": "A keiyo woman",
             "phon": "Cheebkeyyowaat",
             "pos": "noun",
             "lvl": 1,
@@ -1586,7 +1586,7 @@
         {
             "id": "dict_cheebsikiisyaat",
             "kln": "Cheebsikiisyaat",
-            "eng": "Refers to a kipsigis lady or woman",
+            "eng": "A kipsigis lady or woman",
             "phon": "Cheebsikiisyaat",
             "pos": "noun",
             "lvl": 1,
@@ -1621,7 +1621,7 @@
         {
             "id": "dict_cheebkoonyt",
             "kln": "Cheebkoony'āāt",
-            "eng": "Refers to a koony' woman",
+            "eng": "A koony' woman",
             "phon": "Cheebkoony'āāt",
             "pos": "noun",
             "lvl": 1,
@@ -1656,7 +1656,7 @@
         {
             "id": "dict_chaangech",
             "kln": "Chaang'ech",
-            "eng": "Refers to a lot of",
+            "eng": "A lot of",
             "phon": "Chaang'ech",
             "pos": "noun",
             "lvl": 1,
@@ -1691,7 +1691,7 @@
         {
             "id": "dict_cheemaasayyaat",
             "kln": "Cheemaasayyaat",
-            "eng": "Refers to a maasai woman or girl",
+            "eng": "A maasai woman or girl",
             "phon": "Cheemaasayyaat",
             "pos": "noun",
             "lvl": 1,
@@ -1726,7 +1726,7 @@
         {
             "id": "dict_choob",
             "kln": "Choob",
-            "eng": "Refers to aimless talk",
+            "eng": "Aimless talk",
             "phon": "Choob",
             "pos": "noun",
             "lvl": 1,
@@ -1761,7 +1761,7 @@
         {
             "id": "dict_cheeblalkoong",
             "kln": "Cheeblalkoong'",
-            "eng": "Refers to aggressive woman",
+            "eng": "Aggressive woman",
             "phon": "Cheeblalkoong'",
             "pos": "noun",
             "lvl": 1,
@@ -1796,7 +1796,7 @@
         {
             "id": "dict_chbiitt",
             "kln": "Chēēbiitēēt",
-            "eng": "A term meaning acacia",
+            "eng": "Acacia",
             "phon": "Chēēbiitēēt",
             "pos": "noun",
             "lvl": 1,
@@ -1831,7 +1831,7 @@
         {
             "id": "dict_cheemeerkweetyaa",
             "kln": "Cheemeerkweetyaa",
-            "eng": "Refers to a marakwet woman",
+            "eng": "A marakwet woman",
             "phon": "Cheemeerkweetyaa",
             "pos": "noun",
             "lvl": 1,
@@ -1865,7 +1865,7 @@
         {
             "id": "dict_chaanginta",
             "kln": "Chaang'inta",
-            "eng": "A term meaning amount",
+            "eng": "Amount",
             "phon": "Chaang'inta",
             "pos": "noun",
             "lvl": 1,
@@ -1900,7 +1900,7 @@
         {
             "id": "dict_chikileet",
             "kln": "Chikileet",
-            "eng": "Refers to analysis",
+            "eng": "Analysis",
             "phon": "Chikileet",
             "pos": "noun",
             "lvl": 1,
@@ -1935,7 +1935,7 @@
         {
             "id": "dict_cheebnaantiyaat",
             "kln": "Cheebnaantiyaat",
-            "eng": "Refers to a nandi woman",
+            "eng": "A nandi woman",
             "phon": "Cheebnaantiyaat",
             "pos": "noun",
             "lvl": 1,
@@ -1970,7 +1970,7 @@
         {
             "id": "dict_cheebtalbisyaat",
             "kln": "Cheebtalbisyaat",
-            "eng": "Refers to an elegant well bred woman",
+            "eng": "An elegant well bred woman",
             "phon": "Cheebtalbisyaat",
             "pos": "noun",
             "lvl": 1,
@@ -2005,7 +2005,7 @@
         {
             "id": "dict_cheebtalbisyaa",
             "kln": "Cheebtalbisyaa",
-            "eng": "Refers to an elegant woman",
+            "eng": "An elegant woman",
             "phon": "Cheebtalbisyaa",
             "pos": "noun",
             "lvl": 1,
@@ -2040,7 +2040,7 @@
         {
             "id": "dict_cheerakaneet",
             "kln": "Cheerakaneet",
-            "eng": "Refers to an emaciated cow",
+            "eng": "An emaciated cow",
             "phon": "Cheerakaneet",
             "pos": "noun",
             "lvl": 1,
@@ -2075,7 +2075,7 @@
         {
             "id": "dict_chaakaneet",
             "kln": "Chaakaneet",
-            "eng": "Refers to an initiation",
+            "eng": "An initiation",
             "phon": "Chaakaneet",
             "pos": "noun",
             "lvl": 1,
@@ -2110,7 +2110,7 @@
         {
             "id": "dict_cheenkyi",
             "kln": "Cheenkyi",
-            "eng": "Refers to annoy someone",
+            "eng": "Annoy someone",
             "phon": "Cheenkyi",
             "pos": "noun",
             "lvl": 1,
@@ -2145,7 +2145,7 @@
         {
             "id": "dict_cheebuusyet",
             "kln": "Cheebuusyet",
-            "eng": "Refers to an orphan",
+            "eng": "An orphan",
             "phon": "Cheebuusyet",
             "pos": "noun",
             "lvl": 1,
@@ -2180,7 +2180,7 @@
         {
             "id": "dict_cheemukaaniintet",
             "kln": "Cheemukaaniintet",
-            "eng": "Refers to a pokot woman",
+            "eng": "A pokot woman",
             "phon": "Cheemukaaniintet",
             "pos": "noun",
             "lvl": 1,
@@ -2215,7 +2215,7 @@
         {
             "id": "dict_chirirnatt",
             "kln": "Chirirnatēēt",
-            "eng": "A term meaning applause",
+            "eng": "Applause",
             "phon": "Chirirnatēēt",
             "pos": "noun",
             "lvl": 1,
@@ -2250,7 +2250,7 @@
         {
             "id": "dict_cheebirir",
             "kln": "Cheebirir",
-            "eng": "Refers to area with red soil",
+            "eng": "Area with red soil",
             "phon": "Cheebirir",
             "pos": "noun",
             "lvl": 1,
@@ -2285,7 +2285,7 @@
         {
             "id": "dict_chubiisyo",
             "kln": "Chubiisyo",
-            "eng": "Refers to art of cursing",
+            "eng": "Art of cursing",
             "phon": "Chubiisyo",
             "pos": "noun",
             "lvl": 1,
@@ -2320,7 +2320,7 @@
         {
             "id": "dict_cheebngalaalbatay",
             "kln": "Cheebng'alaal batay",
-            "eng": "Refers to a slanderous woman",
+            "eng": "A slanderous woman",
             "phon": "Cheebng'alaal batay",
             "pos": "noun",
             "lvl": 1,
@@ -2355,7 +2355,7 @@
         {
             "id": "dict_cheebkebeneet",
             "kln": "Cheebkebeneet",
-            "eng": "Refers to a snake that lives in caves",
+            "eng": "A snake that lives in caves",
             "phon": "Cheebkebeneet",
             "pos": "noun",
             "lvl": 1,
@@ -2457,7 +2457,7 @@
         {
             "id": "dict_cheebtukenyaat",
             "kln": "Cheebtukenyaat",
-            "eng": "Refers to a tugen woman",
+            "eng": "A tugen woman",
             "phon": "Cheebtukenyaat",
             "pos": "noun",
             "lvl": 1,
@@ -2492,7 +2492,7 @@
         {
             "id": "dict_cheebturkaniintet",
             "kln": "Cheebturkaniintet",
-            "eng": "Refers to a turkana woman",
+            "eng": "A turkana woman",
             "phon": "Cheebturkaniintet",
             "pos": "noun",
             "lvl": 1,
@@ -2562,7 +2562,7 @@
         {
             "id": "dict_cheebkuutyaat",
             "kln": "Cheebkuutyaat",
-            "eng": "Refers to a woman soloist",
+            "eng": "A woman soloist",
             "phon": "Cheebkuutyaat",
             "pos": "noun",
             "lvl": 1,
@@ -2597,7 +2597,7 @@
         {
             "id": "dict_choonchooyn",
             "kln": "Choonchooyēn",
-            "eng": "Refers to a woman who goes round from man to man",
+            "eng": "A woman who goes round from man to man",
             "phon": "Choonchooyēn",
             "pos": "noun",
             "lvl": 1,
@@ -2632,7 +2632,7 @@
         {
             "id": "dict_chbntyoo",
             "kln": "Chēēbntōōyoo",
-            "eng": "Refers to a woman who lures her men by herbs",
+            "eng": "A woman who lures her men by herbs",
             "phon": "Chēēbntōōyoo",
             "pos": "noun",
             "lvl": 1,
@@ -2667,7 +2667,7 @@
         {
             "id": "dict_cheebtembeesit",
             "kln": "Cheebtembeesit",
-            "eng": "Refers to a woman who walks like a camel",
+            "eng": "A woman who walks like a camel",
             "phon": "Cheebtembeesit",
             "pos": "noun",
             "lvl": 1,
@@ -2702,7 +2702,7 @@
         {
             "id": "dict_cheemiikuutyet",
             "kln": "Cheemiikuutyet",
-            "eng": "Refers to a woman with a voice",
+            "eng": "A woman with a voice",
             "phon": "Cheemiikuutyet",
             "pos": "noun",
             "lvl": 1,
@@ -2737,7 +2737,7 @@
         {
             "id": "dict_cheeblaakwa",
             "kln": "Cheeblaakwa",
-            "eng": "Refers to baby minder",
+            "eng": "Baby minder",
             "phon": "Cheeblaakwa",
             "pos": "noun",
             "lvl": 1,
@@ -2772,7 +2772,7 @@
         {
             "id": "dict_cheeblaakook",
             "kln": "Cheeblaakook",
-            "eng": "A term meaning babyminders",
+            "eng": "Babyminders",
             "phon": "Cheeblaakook",
             "pos": "noun",
             "lvl": 1,
@@ -2807,7 +2807,7 @@
         {
             "id": "dict_chwr",
             "kln": "Chwēēr",
-            "eng": "Refers to bad taste",
+            "eng": "Bad taste",
             "phon": "Chwēēr",
             "pos": "noun",
             "lvl": 1,
@@ -2842,7 +2842,7 @@
         {
             "id": "dict_cheekiroonkoro",
             "kln": "Cheekiroonkoro",
-            "eng": "Refers to balancing things on the head without supporting",
+            "eng": "Balancing things on the head without supporting",
             "phon": "Cheekiroonkoro",
             "pos": "noun",
             "lvl": 1,
@@ -2877,7 +2877,7 @@
         {
             "id": "dict_chur",
             "kln": "Chur",
-            "eng": "A term meaning bald",
+            "eng": "Bald",
             "phon": "Chur",
             "pos": "noun",
             "lvl": 1,
@@ -2981,7 +2981,7 @@
         {
             "id": "dict_cheebkeekya",
             "kln": "Cheebkeekya",
-            "eng": "A term meaning barbarian",
+            "eng": "Barbarian",
             "phon": "Cheebkeekya",
             "pos": "noun",
             "lvl": 1,
@@ -3016,7 +3016,7 @@
         {
             "id": "dict_cheemelit",
             "kln": "Cheemelit",
-            "eng": "Refers to barren land",
+            "eng": "Barren land",
             "phon": "Cheemelit",
             "pos": "noun",
             "lvl": 1,
@@ -3051,7 +3051,7 @@
         {
             "id": "dict_cheemunyeenyaat",
             "kln": "Cheemuny'eeny'aat",
-            "eng": "Refers to bead put on the upper lobe",
+            "eng": "Bead put on the upper lobe",
             "phon": "Cheemuny'eeny'aat",
             "pos": "noun",
             "lvl": 1,
@@ -3086,7 +3086,7 @@
         {
             "id": "dict_cheebkeekyaat",
             "kln": "Cheebkeekyaat",
-            "eng": "A term meaning beast",
+            "eng": "Beast",
             "phon": "Cheebkeekyaat",
             "pos": "noun",
             "lvl": 1,
@@ -3121,7 +3121,7 @@
         {
             "id": "dict_churwaan",
             "kln": "Churwaan",
-            "eng": "Refers to beat with a cane",
+            "eng": "Beat with a cane",
             "phon": "Churwaan",
             "pos": "noun",
             "lvl": 1,
@@ -3156,7 +3156,7 @@
         {
             "id": "dict_choririi",
             "kln": "Choririi",
-            "eng": "Refers to become subdued",
+            "eng": "Become subdued",
             "phon": "Choririi",
             "pos": "noun",
             "lvl": 1,
@@ -3191,7 +3191,7 @@
         {
             "id": "dict_chiis",
             "kln": "Chiis",
-            "eng": "Refers to be difficult",
+            "eng": "Be difficult",
             "phon": "Chiis",
             "pos": "noun",
             "lvl": 1,
@@ -3226,7 +3226,7 @@
         {
             "id": "dict_chamky",
             "kln": "Chamkēēy",
-            "eng": "Refers to be fine",
+            "eng": "Be fine",
             "phon": "Chamkēēy",
             "pos": "noun",
             "lvl": 1,
@@ -3261,7 +3261,7 @@
         {
             "id": "dict_chaalwaaken",
             "kln": "Chaalwaaken",
-            "eng": "Refers to behave badly",
+            "eng": "Behave badly",
             "phon": "Chaalwaaken",
             "pos": "noun",
             "lvl": 1,
@@ -3296,7 +3296,7 @@
         {
             "id": "dict_chon",
             "kln": "Chon",
-            "eng": "Refers to be in difficulty",
+            "eng": "Be in difficulty",
             "phon": "Chon",
             "pos": "noun",
             "lvl": 1,
@@ -3331,7 +3331,7 @@
         {
             "id": "dict_chwsaat",
             "kln": "Chwēēsaat",
-            "eng": "A term meaning belittled",
+            "eng": "Belittled",
             "phon": "Chwēēsaat",
             "pos": "noun",
             "lvl": 1,
@@ -3366,7 +3366,7 @@
         {
             "id": "dict_chunkut",
             "kln": "Chunkut",
-            "eng": "Refers to be paralized of legs",
+            "eng": "Be paralized of legs",
             "phon": "Chunkut",
             "pos": "noun",
             "lvl": 1,
@@ -3401,7 +3401,7 @@
         {
             "id": "dict_chbkisyoong",
             "kln": "Chēēbkisyoong'",
-            "eng": "A term meaning bequest",
+            "eng": "Bequest",
             "phon": "Chēēbkisyoong'",
             "pos": "noun",
             "lvl": 1,
@@ -3436,7 +3436,7 @@
         {
             "id": "dict_choonkis",
             "kln": "Choonkis",
-            "eng": "Refers to be sarcastic",
+            "eng": "Be sarcastic",
             "phon": "Choonkis",
             "pos": "noun",
             "lvl": 1,
@@ -3471,7 +3471,7 @@
         {
             "id": "dict_chit",
             "kln": "Chit",
-            "eng": "Refers to be serious",
+            "eng": "Be serious",
             "phon": "Chit",
             "pos": "noun",
             "lvl": 1,
@@ -3506,7 +3506,7 @@
         {
             "id": "dict_chuutkeey",
             "kln": "Chuutkeey",
-            "eng": "Refers to be slow",
+            "eng": "Be slow",
             "phon": "Chuutkeey",
             "pos": "noun",
             "lvl": 1,
@@ -3541,7 +3541,7 @@
         {
             "id": "dict_chaamta",
             "kln": "Chaamta",
-            "eng": "A term meaning betrayal",
+            "eng": "Betrayal",
             "phon": "Chaamta",
             "pos": "noun",
             "lvl": 1,
@@ -3576,7 +3576,7 @@
         {
             "id": "dict_chuululuu",
             "kln": "Chuululuu",
-            "eng": "Refers to be upright,vertical or erect",
+            "eng": "Be upright,vertical or erect",
             "phon": "Chuululuu",
             "pos": "noun",
             "lvl": 1,
@@ -3611,7 +3611,7 @@
         {
             "id": "dict_cheebseerkeechayiik",
             "kln": "Cheebseerkeechayiik",
-            "eng": "Denotes big wounds",
+            "eng": "Big wounds",
             "phon": "Cheebseerkeechayiik",
             "pos": "noun",
             "lvl": 1,
@@ -3643,7 +3643,7 @@
         {
             "id": "dict_cheelokomayiik",
             "kln": "Cheelokomayiik",
-            "eng": "Denotes birds akins to the plovers and cranes",
+            "eng": "Birds akins to the plovers and cranes",
             "phon": "Cheelokomayiik",
             "pos": "noun",
             "lvl": 1,
@@ -3678,7 +3678,7 @@
         {
             "id": "dict_cheelokomay",
             "kln": "Cheelokomay",
-            "eng": "Refers to birds akin to plovers and cranes",
+            "eng": "Birds akin to plovers and cranes",
             "phon": "Cheelokomay",
             "pos": "noun",
             "lvl": 1,
@@ -3748,7 +3748,7 @@
         {
             "id": "dict_cheemekuut",
             "kln": "Cheemekuut",
-            "eng": "Refers to bitter mouthed woman",
+            "eng": "Bitter mouthed woman",
             "phon": "Cheemekuut",
             "pos": "noun",
             "lvl": 1,
@@ -3818,7 +3818,7 @@
         {
             "id": "dict_cheebkesyo",
             "kln": "Cheebkesyo",
-            "eng": "Refers to black bird which appears during harvest season",
+            "eng": "Black bird which appears during harvest season",
             "phon": "Cheebkesyo",
             "pos": "noun",
             "lvl": 1,
@@ -3853,7 +3853,7 @@
         {
             "id": "dict_chbkoowt",
             "kln": "Chēēbkoowēēt",
-            "eng": "Refers to black chested harrier eagle",
+            "eng": "Black chested harrier eagle",
             "phon": "Chēēbkoowēēt",
             "pos": "noun",
             "lvl": 1,
@@ -3888,7 +3888,7 @@
         {
             "id": "dict_cheebkebey",
             "kln": "Cheebkebey",
-            "eng": "Refers to black cow with some white stripes",
+            "eng": "Black cow with some white stripes",
             "phon": "Cheebkebey",
             "pos": "noun",
             "lvl": 1,
@@ -3958,7 +3958,7 @@
         {
             "id": "dict_chech",
             "kln": "Chech",
-            "eng": "Refers to block the air passage",
+            "eng": "Block the air passage",
             "phon": "Chech",
             "pos": "noun",
             "lvl": 1,
@@ -3993,7 +3993,7 @@
         {
             "id": "dict_chambalweet",
             "kln": "Chambalweet",
-            "eng": "Refers to blunt cutting knife",
+            "eng": "Blunt cutting knife",
             "phon": "Chambalweet",
             "pos": "noun",
             "lvl": 1,
@@ -4028,7 +4028,7 @@
         {
             "id": "dict_chambalwa",
             "kln": "Chambalwa",
-            "eng": "Refers to blunt knife",
+            "eng": "Blunt knife",
             "phon": "Chambalwa",
             "pos": "noun",
             "lvl": 1,
@@ -4063,7 +4063,7 @@
         {
             "id": "dict_cheebookiintet",
             "kln": "Cheebookiintet",
-            "eng": "Denotes bok woman",
+            "eng": "Bok woman",
             "phon": "Cheebookiintet",
             "pos": "noun",
             "lvl": 1,
@@ -4095,7 +4095,7 @@
         {
             "id": "dict_cheeboraniin",
             "kln": "Cheeboraniin",
-            "eng": "Refers to borana woman or girl",
+            "eng": "Borana woman or girl",
             "phon": "Cheeboraniin",
             "pos": "noun",
             "lvl": 1,
@@ -4130,7 +4130,7 @@
         {
             "id": "dict_cheeboraniinik",
             "kln": "Cheeboraniinik",
-            "eng": "Refers to borana women or girls",
+            "eng": "Borana women or girls",
             "phon": "Cheeboraniinik",
             "pos": "noun",
             "lvl": 1,
@@ -4165,7 +4165,7 @@
         {
             "id": "dict_chaasik",
             "kln": "Chaasik",
-            "eng": "Denotes boredom",
+            "eng": "Boredom",
             "phon": "Chaasik",
             "pos": "noun",
             "lvl": 1,
@@ -4197,7 +4197,7 @@
         {
             "id": "dict_chururan",
             "kln": "Chururan",
-            "eng": "Refers to bowel waste",
+            "eng": "Bowel waste",
             "phon": "Chururan",
             "pos": "noun",
             "lvl": 1,
@@ -4232,7 +4232,7 @@
         {
             "id": "dict_cheebuusya",
             "kln": "Cheebuusya",
-            "eng": "Refers to boys and girls, an orphan",
+            "eng": "Boys and girls, an orphan",
             "phon": "Cheebuusya",
             "pos": "noun",
             "lvl": 1,
@@ -4267,7 +4267,7 @@
         {
             "id": "dict_chobosta",
             "kln": "Chobosta",
-            "eng": "A term meaning bracelet",
+            "eng": "Bracelet",
             "phon": "Chobosta",
             "pos": "noun",
             "lvl": 1,
@@ -4302,7 +4302,7 @@
         {
             "id": "dict_chobosweek",
             "kln": "Chobosweek",
-            "eng": "Refers to bracelets",
+            "eng": "Bracelets",
             "phon": "Chobosweek",
             "pos": "noun",
             "lvl": 1,
@@ -4337,7 +4337,7 @@
         {
             "id": "dict_chebotyoonkooch",
             "kln": "Chebotyoonkooch",
-            "eng": "A term meaning brain-teaser",
+            "eng": "Brain-teaser",
             "phon": "Chebotyoonkooch",
             "pos": "noun",
             "lvl": 1,
@@ -4372,7 +4372,7 @@
         {
             "id": "dict_chuus",
             "kln": "Chuus",
-            "eng": "Refers to brave rain, dense forest or darkness",
+            "eng": "Brave rain, dense forest or darkness",
             "phon": "Chuus",
             "pos": "noun",
             "lvl": 1,
@@ -4407,7 +4407,7 @@
         {
             "id": "dict_churweet",
             "kln": "Churweet",
-            "eng": "Describes breakfast",
+            "eng": "Breakfast",
             "phon": "Churweet",
             "pos": "noun",
             "lvl": 1,
@@ -4474,7 +4474,7 @@
         {
             "id": "dict_char",
             "kln": "Char",
-            "eng": "Refers to breasts of young girls come out",
+            "eng": "Breasts of young girls come out",
             "phon": "Char",
             "pos": "noun",
             "lvl": 1,
@@ -4509,7 +4509,7 @@
         {
             "id": "dict_chooban",
             "kln": "Chooban",
-            "eng": "A term meaning brew",
+            "eng": "Brew",
             "phon": "Chooban",
             "pos": "noun",
             "lvl": 1,
@@ -4544,7 +4544,7 @@
         {
             "id": "dict_chuuy",
             "kln": "Chuuy",
-            "eng": "Refers to bring out",
+            "eng": "Bring out",
             "phon": "Chuuy",
             "pos": "noun",
             "lvl": 1,
@@ -4579,7 +4579,7 @@
         {
             "id": "dict_chnt",
             "kln": "Chōōntē",
-            "eng": "Refers to bring something or someone",
+            "eng": "Bring something or someone",
             "phon": "Chōōntē",
             "pos": "noun",
             "lvl": 1,
@@ -4614,7 +4614,7 @@
         {
             "id": "dict_chiirchiirineet",
             "kln": "Chiirchiirineet",
-            "eng": "Denotes briskness",
+            "eng": "Briskness",
             "phon": "Chiirchiirineet",
             "pos": "noun",
             "lvl": 1,
@@ -4646,7 +4646,7 @@
         {
             "id": "dict_choboswa",
             "kln": "Choboswa",
-            "eng": "Refers to bronze or gold bracelets",
+            "eng": "Bronze or gold bracelets",
             "phon": "Choboswa",
             "pos": "noun",
             "lvl": 1,
@@ -4681,7 +4681,7 @@
         {
             "id": "dict_chiir",
             "kln": "Chiir",
-            "eng": "A term meaning bulge",
+            "eng": "Bulge",
             "phon": "Chiir",
             "pos": "noun",
             "lvl": 1,
@@ -4716,7 +4716,7 @@
         {
             "id": "dict_chiil",
             "kln": "Chiil",
-            "eng": "Refers to bulge the eyes",
+            "eng": "Bulge the eyes",
             "phon": "Chiil",
             "pos": "noun",
             "lvl": 1,
@@ -4751,7 +4751,7 @@
         {
             "id": "dict_chikyi",
             "kln": "Chikyi",
-            "eng": "A term meaning bulldoze",
+            "eng": "Bulldoze",
             "phon": "Chikyi",
             "pos": "noun",
             "lvl": 1,
@@ -4786,7 +4786,7 @@
         {
             "id": "dict_cheeruunkuut",
             "kln": "Cheeruunkuut",
-            "eng": "A term meaning bulrush",
+            "eng": "Bulrush",
             "phon": "Cheeruunkuut",
             "pos": "noun",
             "lvl": 1,
@@ -4821,7 +4821,7 @@
         {
             "id": "dict_chbks",
             "kln": "Chēēbkēs",
-            "eng": "Refers to bush baby",
+            "eng": "Bush baby",
             "phon": "Chēēbkēs",
             "pos": "noun",
             "lvl": 1,
@@ -4856,7 +4856,7 @@
         {
             "id": "dict_chbksiin",
             "kln": "Chēēbkēsiin",
-            "eng": "Refers to bush cat",
+            "eng": "Bush cat",
             "phon": "Chēēbkēsiin",
             "pos": "noun",
             "lvl": 1,
@@ -4891,7 +4891,7 @@
         {
             "id": "dict_cheemungaariisyek",
             "kln": "Cheemung'aariisyek",
-            "eng": "Refers to business people",
+            "eng": "Business people",
             "phon": "Cheemung'aariisyek",
             "pos": "noun",
             "lvl": 1,
@@ -4926,7 +4926,7 @@
         {
             "id": "dict_cheeraarayyaat",
             "kln": "Cheeraarayyaat",
-            "eng": "A term meaning button",
+            "eng": "Button",
             "phon": "Cheeraarayyaat",
             "pos": "noun",
             "lvl": 1,
@@ -4996,7 +4996,7 @@
         {
             "id": "dict_cheebnyasorook",
             "kln": "Cheebny'asorook",
-            "eng": "Refers to canabis or bhang",
+            "eng": "Canabis or bhang",
             "phon": "Cheebny'asorook",
             "pos": "noun",
             "lvl": 1,
@@ -5031,7 +5031,7 @@
         {
             "id": "dict_chus",
             "kln": "Chus",
-            "eng": "Refers to cane a child",
+            "eng": "Cane a child",
             "phon": "Chus",
             "pos": "noun",
             "lvl": 1,
@@ -5066,7 +5066,7 @@
         {
             "id": "dict_chwen",
             "kln": "Chwen",
-            "eng": "Refers to cane once",
+            "eng": "Cane once",
             "phon": "Chwen",
             "pos": "noun",
             "lvl": 1,
@@ -5101,7 +5101,7 @@
         {
             "id": "dict_cheebnoongeenik",
             "kln": "Cheebnoong'eenik",
-            "eng": "Denotes captives",
+            "eng": "Captives",
             "phon": "Cheebnoong'eenik",
             "pos": "noun",
             "lvl": 1,
@@ -5133,7 +5133,7 @@
         {
             "id": "dict_cheebkinyaaryaa",
             "kln": "Cheebkiny'aaryaa",
-            "eng": "Refers to careless woman",
+            "eng": "Careless woman",
             "phon": "Cheebkiny'aaryaa",
             "pos": "noun",
             "lvl": 1,
@@ -5168,7 +5168,7 @@
         {
             "id": "dict_cheebkeereen",
             "kln": "Cheebkeereen",
-            "eng": "Refers to celtis africana",
+            "eng": "Celtis africana",
             "phon": "Cheebkeereen",
             "pos": "noun",
             "lvl": 1,
@@ -5203,7 +5203,7 @@
         {
             "id": "dict_cheermuryeet",
             "kln": "Cheermuryeet",
-            "eng": "Describes ceremonial hat made from colobus monkey skin",
+            "eng": "Ceremonial hat made from colobus monkey skin",
             "phon": "Cheermuryeet",
             "pos": "noun",
             "lvl": 1,
@@ -5238,7 +5238,7 @@
         {
             "id": "dict_chmurysyk",
             "kln": "Chēēmuryōōsyēk",
-            "eng": "Refers to ceremonial hats made from colobus monkey skins",
+            "eng": "Ceremonial hats made from colobus monkey skins",
             "phon": "Chēēmuryōōsyēk",
             "pos": "noun",
             "lvl": 1,
@@ -5273,7 +5273,7 @@
         {
             "id": "dict_cheebchabaayet",
             "kln": "Cheebchabaayet",
-            "eng": "Describes casearia battiscombei, a tall tree with buttressed bas",
+            "eng": "Casearia battiscombei, a tall tree with buttressed bas",
             "phon": "Cheebchabaayet",
             "pos": "noun",
             "lvl": 1,
@@ -5308,7 +5308,7 @@
         {
             "id": "dict_ch",
             "kln": "Chē",
-            "eng": "Refers to catch red-handed",
+            "eng": "Catch red-handed",
             "phon": "Chē",
             "pos": "noun",
             "lvl": 1,
@@ -5343,7 +5343,7 @@
         {
             "id": "dict_chiwn",
             "kln": "Chiwēn",
-            "eng": "Refers to cause a disturbance",
+            "eng": "Cause a disturbance",
             "phon": "Chiwēn",
             "pos": "noun",
             "lvl": 1,
@@ -5378,7 +5378,7 @@
         {
             "id": "dict_choomnyo",
             "kln": "Choomny'o",
-            "eng": "Refers to cause to make love",
+            "eng": "Cause to make love",
             "phon": "Choomny'o",
             "pos": "noun",
             "lvl": 1,
@@ -5413,7 +5413,7 @@
         {
             "id": "dict_chikiiste",
             "kln": "Chikiiste",
-            "eng": "Refers to cause to vanish",
+            "eng": "Cause to vanish",
             "phon": "Chikiiste",
             "pos": "noun",
             "lvl": 1,
@@ -5448,7 +5448,7 @@
         {
             "id": "dict_cheemiitiing",
             "kln": "Cheemiitiing'",
-            "eng": "Refers to cheep or goat with small ears",
+            "eng": "Cheep or goat with small ears",
             "phon": "Cheemiitiing'",
             "pos": "noun",
             "lvl": 1,
@@ -5483,7 +5483,7 @@
         {
             "id": "dict_cheebsaakiit",
             "kln": "Cheebsaakiit",
-            "eng": "Refers to child born after the mother was treated with conceiving herbs",
+            "eng": "Child born after the mother was treated with conceiving herbs",
             "phon": "Cheebsaakiit",
             "pos": "noun",
             "lvl": 1,
@@ -5518,7 +5518,7 @@
         {
             "id": "dict_chsks",
             "kln": "Chēēsōkōs",
-            "eng": "Refers to child that passes urine in sleep",
+            "eng": "Child that passes urine in sleep",
             "phon": "Chēēsōkōs",
             "pos": "noun",
             "lvl": 1,
@@ -5553,7 +5553,7 @@
         {
             "id": "dict_cheesambu",
             "kln": "Cheesambu",
-            "eng": "Refers to child with protruding hair on head",
+            "eng": "Child with protruding hair on head",
             "phon": "Cheesambu",
             "pos": "noun",
             "lvl": 1,
@@ -5588,7 +5588,7 @@
         {
             "id": "dict_cheelaleyit",
             "kln": "Cheelaleyit",
-            "eng": "Refers to cholera, dysentry",
+            "eng": "Cholera, dysentry",
             "phon": "Cheelaleyit",
             "pos": "noun",
             "lvl": 1,
@@ -5623,7 +5623,7 @@
         {
             "id": "dict_cheemesees",
             "kln": "Cheemesees",
-            "eng": "Refers to chronic complainer",
+            "eng": "Chronic complainer",
             "phon": "Cheemesees",
             "pos": "noun",
             "lvl": 1,
@@ -5658,7 +5658,7 @@
         {
             "id": "dict_chwamta",
             "kln": "Chwamta",
-            "eng": "A term meaning chuck",
+            "eng": "Chuck",
             "phon": "Chwamta",
             "pos": "noun",
             "lvl": 1,
@@ -5693,7 +5693,7 @@
         {
             "id": "dict_clamour",
             "kln": "Clamour",
-            "eng": "A term meaning kaka",
+            "eng": "Kaka",
             "phon": "Clamour",
             "pos": "noun",
             "lvl": 1,
@@ -5728,7 +5728,7 @@
         {
             "id": "dict_chbkookosyoot",
             "kln": "Chēēbkookosyoot",
-            "eng": "Refers to (clan totem) eagle",
+            "eng": "(clan totem) eagle",
             "phon": "Chēēbkookosyoot",
             "pos": "noun",
             "lvl": 1,
@@ -5763,7 +5763,7 @@
         {
             "id": "dict_chuurtayt",
             "kln": "Chuurtayēēt",
-            "eng": "A term meaning cleanliness",
+            "eng": "Cleanliness",
             "phon": "Chuurtayēēt",
             "pos": "noun",
             "lvl": 1,
@@ -5868,7 +5868,7 @@
         {
             "id": "dict_cheebsibaayiinik",
             "kln": "Cheebsibaayiin(-ik)",
-            "eng": "A term meaning climbers",
+            "eng": "Climbers",
             "phon": "Cheebsibaayiin(-ik)",
             "pos": "noun",
             "lvl": 1,
@@ -5903,7 +5903,7 @@
         {
             "id": "dict_cheebsibaayyaat",
             "kln": "Cheebsibaayyaat",
-            "eng": "Refers to climbing plant with thorns used in ceremonies and medically",
+            "eng": "Climbing plant with thorns used in ceremonies and medically",
             "phon": "Cheebsibaayyaat",
             "pos": "noun",
             "lvl": 1,
@@ -5938,7 +5938,7 @@
         {
             "id": "dict_cheebngatiilayiik",
             "kln": "Cheebng'atiilayiik",
-            "eng": "Refers to clitory tips",
+            "eng": "Clitory tips",
             "phon": "Cheebng'atiilayiik",
             "pos": "noun",
             "lvl": 1,
@@ -6008,7 +6008,7 @@
         {
             "id": "dict_cheebkoonta",
             "kln": "Cheebkoonta",
-            "eng": "Refers to coin with a hole",
+            "eng": "Coin with a hole",
             "phon": "Cheebkoonta",
             "pos": "noun",
             "lvl": 1,
@@ -6043,7 +6043,7 @@
         {
             "id": "dict_cheebkoonteet",
             "kln": "Cheebkoonteet",
-            "eng": "Describes coin with hole",
+            "eng": "Coin with hole",
             "phon": "Cheebkoonteet",
             "pos": "noun",
             "lvl": 1,
@@ -6078,7 +6078,7 @@
         {
             "id": "dict_chimchim",
             "kln": "Chimchim",
-            "eng": "A term meaning collude",
+            "eng": "Collude",
             "phon": "Chimchim",
             "pos": "noun",
             "lvl": 1,
@@ -6113,7 +6113,7 @@
         {
             "id": "dict_ch_1",
             "kln": "Chōō",
-            "eng": "Refers to come near",
+            "eng": "Come near",
             "phon": "Chōō",
             "pos": "noun",
             "lvl": 1,
@@ -6148,7 +6148,7 @@
         {
             "id": "dict_chaaku",
             "kln": "Chaaku",
-            "eng": "Refers to come on",
+            "eng": "Come on",
             "phon": "Chaaku",
             "pos": "noun",
             "lvl": 1,
@@ -6183,7 +6183,7 @@
         {
             "id": "dict_cheer_1",
             "kln": "Cheer",
-            "eng": "A term meaning ambush",
+            "eng": "Ambush",
             "phon": "Cheer",
             "pos": "noun",
             "lvl": 1,
@@ -6218,7 +6218,7 @@
         {
             "id": "dict_chun",
             "kln": "Chun",
-            "eng": "A term meaning arrive",
+            "eng": "Arrive",
             "phon": "Chun",
             "pos": "noun",
             "lvl": 1,
@@ -6253,7 +6253,7 @@
         {
             "id": "dict_cheebtabanyaat",
             "kln": "Cheebtabanyaat",
-            "eng": "Refers to a solitude",
+            "eng": "A solitude",
             "phon": "Cheebtabanyaat",
             "pos": "noun",
             "lvl": 1,
@@ -6287,7 +6287,7 @@
         {
             "id": "dict_chebo",
             "kln": "Chebo",
-            "eng": "Refers to belong to",
+            "eng": "Belong to",
             "phon": "Chebo",
             "pos": "noun",
             "lvl": 1,
@@ -6322,7 +6322,7 @@
         {
             "id": "dict_cheebeyiit",
             "kln": "Cheebeyiit",
-            "eng": "A term meaning bicycle",
+            "eng": "Bicycle",
             "phon": "Cheebeyiit",
             "pos": "noun",
             "lvl": 1,
@@ -6391,7 +6391,7 @@
         {
             "id": "dict_chiito",
             "kln": "Chiito",
-            "eng": "Refers to body",
+            "eng": "Body",
             "phon": "Chiito",
             "pos": "noun",
             "lvl": 1,
@@ -6428,7 +6428,7 @@
         {
             "id": "dict_cheebokibtankus",
             "kln": "Cheebokibtankus",
-            "eng": "A term meaning cat",
+            "eng": "Cat",
             "phon": "Cheebokibtankus",
             "pos": "noun",
             "lvl": 1,
@@ -6465,7 +6465,7 @@
         {
             "id": "dict_cheebkooy",
             "kln": "Cheebkooy",
-            "eng": "Refers to cattle disease",
+            "eng": "Cattle disease",
             "phon": "Cheebkooy",
             "pos": "noun",
             "lvl": 1,
@@ -6501,7 +6501,7 @@
         {
             "id": "dict_chil",
             "kln": "Chil",
-            "eng": "A term meaning agonize",
+            "eng": "Agonize",
             "phon": "Chil",
             "pos": "noun",
             "lvl": 1,
@@ -6535,7 +6535,7 @@
         {
             "id": "dict_chub",
             "kln": "Chub",
-            "eng": "A term meaning afflict",
+            "eng": "Afflict",
             "phon": "Chub",
             "pos": "noun",
             "lvl": 1,
@@ -6569,7 +6569,7 @@
         {
             "id": "dict_chaamyt",
             "kln": "Chaamyēēt",
-            "eng": "Describes affection",
+            "eng": "Affection",
             "phon": "Chaamyēēt",
             "pos": "noun",
             "lvl": 1,
@@ -6604,7 +6604,7 @@
         {
             "id": "dict_choorwaantiit_1",
             "kln": "Choorwaantiit",
-            "eng": "Describes affection",
+            "eng": "Affection",
             "phon": "Choorwaantiit",
             "pos": "noun",
             "lvl": 1,
@@ -6639,7 +6639,7 @@
         {
             "id": "dict_cham_1",
             "kln": "Cham",
-            "eng": "A term meaning adore",
+            "eng": "Adore",
             "phon": "Cham",
             "pos": "noun",
             "lvl": 1,
@@ -6675,7 +6675,7 @@
         {
             "id": "dict_chrkyi",
             "kln": "Chōrōkyi",
-            "eng": "A term meaning adore",
+            "eng": "Adore",
             "phon": "Chōrōkyi",
             "pos": "noun",
             "lvl": 1,
@@ -6746,7 +6746,7 @@
         {
             "id": "dict_chrkyi_1",
             "kln": "Chōrōkyi",
-            "eng": "A term meaning admire",
+            "eng": "Admire",
             "phon": "Chōrōkyi",
             "pos": "noun",
             "lvl": 1,
@@ -6780,7 +6780,7 @@
         {
             "id": "dict_chamchino",
             "kln": "Chamchino",
-            "eng": "A term meaning acceptance",
+            "eng": "Acceptance",
             "phon": "Chamchino",
             "pos": "noun",
             "lvl": 1,
@@ -6814,7 +6814,7 @@
         {
             "id": "dict_chaang",
             "kln": "Chaang'",
-            "eng": "A term meaning abundant",
+            "eng": "Abundant",
             "phon": "Chaang'",
             "pos": "noun",
             "lvl": 1,
@@ -6849,7 +6849,7 @@
         {
             "id": "dict_chaangech_1",
             "kln": "Chaang'ech",
-            "eng": "A term meaning abundant",
+            "eng": "Abundant",
             "phon": "Chaang'ech",
             "pos": "noun",
             "lvl": 1,
@@ -6884,7 +6884,7 @@
         {
             "id": "dict_chup",
             "kln": "Chup",
-            "eng": "A term meaning abuse",
+            "eng": "Abuse",
             "phon": "Chup",
             "pos": "noun",
             "lvl": 1,
@@ -6990,7 +6990,7 @@
         {
             "id": "dict_chaamyt_1",
             "kln": "Chaamyēēt",
-            "eng": "A term meaning amity",
+            "eng": "Amity",
             "phon": "Chaamyēēt",
             "pos": "noun",
             "lvl": 1,
@@ -7024,7 +7024,7 @@
         {
             "id": "dict_choorwaantiit_2",
             "kln": "Choorwaantiit",
-            "eng": "A term meaning amity",
+            "eng": "Amity",
             "phon": "Choorwaantiit",
             "pos": "noun",
             "lvl": 1,
@@ -7058,7 +7058,7 @@
         {
             "id": "dict_chun_1",
             "kln": "Chun",
-            "eng": "A term meaning appear",
+            "eng": "Appear",
             "phon": "Chun",
             "pos": "noun",
             "lvl": 1,
@@ -7093,7 +7093,7 @@
         {
             "id": "dict_cheebleleyaat",
             "kln": "Cheebleleyaat",
-            "eng": "A term meaning appealing",
+            "eng": "Appealing",
             "phon": "Cheebleleyaat",
             "pos": "noun",
             "lvl": 1,
@@ -7128,7 +7128,7 @@
         {
             "id": "dict_chamchinet_1",
             "kln": "Chamchinet",
-            "eng": "Denotes approval",
+            "eng": "Approval",
             "phon": "Chamchinet",
             "pos": "noun",
             "lvl": 1,
@@ -7162,7 +7162,7 @@
         {
             "id": "dict_cheebonkolo",
             "kln": "Cheebonkolo",
-            "eng": "A term meaning asiis",
+            "eng": "Asiis",
             "phon": "Cheebonkolo",
             "pos": "noun",
             "lvl": 1,
@@ -7196,7 +7196,7 @@
         {
             "id": "dict_cheebtaleel",
             "kln": "Cheebtaleel",
-            "eng": "A term meaning asiis",
+            "eng": "Asiis",
             "phon": "Cheebtaleel",
             "pos": "noun",
             "lvl": 1,
@@ -7230,7 +7230,7 @@
         {
             "id": "dict_cheebterikiintet",
             "kln": "Cheebterikiintet",
-            "eng": "Refers to a terik woman",
+            "eng": "A terik woman",
             "phon": "Cheebterikiintet",
             "pos": "noun",
             "lvl": 1,
@@ -7264,7 +7264,7 @@
         {
             "id": "dict_cheebterikyaat",
             "kln": "Cheebterikyaat",
-            "eng": "Refers to a terik woman",
+            "eng": "A terik woman",
             "phon": "Cheebterikyaat",
             "pos": "noun",
             "lvl": 1,
@@ -7298,7 +7298,7 @@
         {
             "id": "dict_chamak",
             "kln": "Chamak",
-            "eng": "A term meaning attract",
+            "eng": "Attract",
             "phon": "Chamak",
             "pos": "noun",
             "lvl": 1,
@@ -7333,7 +7333,7 @@
         {
             "id": "dict_cheebeeso",
             "kln": "Cheebeeso",
-            "eng": "A term meaning august-september",
+            "eng": "August-september",
             "phon": "Cheebeeso",
             "pos": "noun",
             "lvl": 1,
@@ -7367,7 +7367,7 @@
         {
             "id": "dict_cheematiira",
             "kln": "Cheematiira",
-            "eng": "Denotes axle",
+            "eng": "Axle",
             "phon": "Cheematiira",
             "pos": "noun",
             "lvl": 1,
@@ -7401,7 +7401,7 @@
         {
             "id": "dict_cheematiireet",
             "kln": "Cheematiireet",
-            "eng": "Denotes axle",
+            "eng": "Axle",
             "phon": "Cheematiireet",
             "pos": "noun",
             "lvl": 1,
@@ -7435,7 +7435,7 @@
         {
             "id": "dict_cheematiirook",
             "kln": "Cheematiirook",
-            "eng": "A term meaning axles",
+            "eng": "Axles",
             "phon": "Cheematiirook",
             "pos": "noun",
             "lvl": 1,
@@ -7470,7 +7470,7 @@
         {
             "id": "dict_cheematiiroosyek",
             "kln": "Cheematiiroosyek",
-            "eng": "A term meaning axles",
+            "eng": "Axles",
             "phon": "Cheematiiroosyek",
             "pos": "noun",
             "lvl": 1,
@@ -7505,7 +7505,7 @@
         {
             "id": "dict_cheematiirooy",
             "kln": "Cheematiirooy",
-            "eng": "A term meaning axles",
+            "eng": "Axles",
             "phon": "Cheematiirooy",
             "pos": "noun",
             "lvl": 1,
@@ -7540,7 +7540,7 @@
         {
             "id": "dict_cheereere",
             "kln": "Cheereere",
-            "eng": "A term meaning baby",
+            "eng": "Baby",
             "phon": "Cheereere",
             "pos": "noun",
             "lvl": 1,
@@ -7576,7 +7576,7 @@
         {
             "id": "dict_cheereereet",
             "kln": "Cheereereet",
-            "eng": "A term meaning baby",
+            "eng": "Baby",
             "phon": "Cheereereet",
             "pos": "noun",
             "lvl": 1,
@@ -7612,7 +7612,7 @@
         {
             "id": "dict_chaange",
             "kln": "Chaang'e",
-            "eng": "Refers to be a lot",
+            "eng": "Be a lot",
             "phon": "Chaang'e",
             "pos": "noun",
             "lvl": 1,
@@ -7646,7 +7646,7 @@
         {
             "id": "dict_chbirnk",
             "kln": "Chēēbirēnk",
-            "eng": "Refers to beer pot",
+            "eng": "Beer pot",
             "phon": "Chēēbirēnk",
             "pos": "noun",
             "lvl": 1,
@@ -7681,7 +7681,7 @@
         {
             "id": "dict_cheebkookoonayiik",
             "kln": "Cheebkookoonayiik",
-            "eng": "A term meaning beetles",
+            "eng": "Beetles",
             "phon": "Cheebkookoonayiik",
             "pos": "noun",
             "lvl": 1,
@@ -7783,7 +7783,7 @@
         {
             "id": "dict_chol",
             "kln": "Chol",
-            "eng": "Refers to be frustrated",
+            "eng": "Be frustrated",
             "phon": "Chol",
             "pos": "noun",
             "lvl": 1,
@@ -7818,7 +7818,7 @@
         {
             "id": "dict_chon_1",
             "kln": "Chon",
-            "eng": "Refers to be frustrated",
+            "eng": "Be frustrated",
             "phon": "Chon",
             "pos": "noun",
             "lvl": 1,
@@ -7853,7 +7853,7 @@
         {
             "id": "dict_chnkinyk",
             "kln": "Chāānkinyēēk",
-            "eng": "Refers to begginers",
+            "eng": "Begginers",
             "phon": "Chāānkinyēēk",
             "pos": "noun",
             "lvl": 1,
@@ -7887,7 +7887,7 @@
         {
             "id": "dict_chiito_1",
             "kln": "Chiito",
-            "eng": "A term meaning being",
+            "eng": "Being",
             "phon": "Chiito",
             "pos": "noun",
             "lvl": 1,
@@ -7921,7 +7921,7 @@
         {
             "id": "dict_chaariiren",
             "kln": "Chaariiren",
-            "eng": "Refers to be lazy",
+            "eng": "Be lazy",
             "phon": "Chaariiren",
             "pos": "noun",
             "lvl": 1,
@@ -7956,7 +7956,7 @@
         {
             "id": "dict_chaamumuu",
             "kln": "Chaamumuu",
-            "eng": "Refers to be lazy",
+            "eng": "Be lazy",
             "phon": "Chaamumuu",
             "pos": "noun",
             "lvl": 1,
@@ -7991,7 +7991,7 @@
         {
             "id": "dict_cheechuu",
             "kln": "Cheechuu",
-            "eng": "Refers to belongs to me",
+            "eng": "Belongs to me",
             "phon": "Cheechuu",
             "pos": "noun",
             "lvl": 1,
@@ -8026,7 +8026,7 @@
         {
             "id": "dict_chichoo",
             "kln": "Chichoo",
-            "eng": "Refers to belongs to me",
+            "eng": "Belongs to me",
             "phon": "Chichoo",
             "pos": "noun",
             "lvl": 1,
@@ -8061,7 +8061,7 @@
         {
             "id": "dict_chechket",
             "kln": "Chechāāket",
-            "eng": "Refers to belongs to us",
+            "eng": "Belongs to us",
             "phon": "Chechāāket",
             "pos": "noun",
             "lvl": 1,
@@ -8096,7 +8096,7 @@
         {
             "id": "dict_chchoo",
             "kln": "Chēēchoo",
-            "eng": "Refers to belongs to us",
+            "eng": "Belongs to us",
             "phon": "Chēēchoo",
             "pos": "noun",
             "lvl": 1,
@@ -8131,7 +8131,7 @@
         {
             "id": "dict_chaaku_1",
             "kln": "Chaaku",
-            "eng": "Refers to be quick",
+            "eng": "Be quick",
             "phon": "Chaaku",
             "pos": "noun",
             "lvl": 1,
@@ -8166,7 +8166,7 @@
         {
             "id": "dict_chbchb",
             "kln": "Chēbchēēb",
-            "eng": "Refers to be quick",
+            "eng": "Be quick",
             "phon": "Chēbchēēb",
             "pos": "noun",
             "lvl": 1,
@@ -8201,7 +8201,7 @@
         {
             "id": "dict_chirchiir",
             "kln": "Chirchiir",
-            "eng": "Refers to be quick",
+            "eng": "Be quick",
             "phon": "Chirchiir",
             "pos": "noun",
             "lvl": 1,
@@ -8236,7 +8236,7 @@
         {
             "id": "dict_chobky",
             "kln": "Chobkēēy",
-            "eng": "Refers to be ready",
+            "eng": "Be ready",
             "phon": "Chobkēēy",
             "pos": "noun",
             "lvl": 1,
@@ -8270,7 +8270,7 @@
         {
             "id": "dict_chaalwaaken_1",
             "kln": "Chaalwaaken",
-            "eng": "Refers to be troublesome",
+            "eng": "Be troublesome",
             "phon": "Chaalwaaken",
             "pos": "noun",
             "lvl": 1,
@@ -8304,7 +8304,7 @@
         {
             "id": "dict_chiis_1",
             "kln": "Chiis",
-            "eng": "Refers to be troublesome",
+            "eng": "Be troublesome",
             "phon": "Chiis",
             "pos": "noun",
             "lvl": 1,
@@ -8338,7 +8338,7 @@
         {
             "id": "dict_cheebkookoon",
             "kln": "Cheebkookoon",
-            "eng": "Refers to bettle",
+            "eng": "Bettle",
             "phon": "Cheebkookoon",
             "pos": "noun",
             "lvl": 1,
@@ -8372,7 +8372,7 @@
         {
             "id": "dict_cheebkookoonyet",
             "kln": "Cheebkookoonyet",
-            "eng": "Refers to bettle",
+            "eng": "Bettle",
             "phon": "Cheebkookoonyet",
             "pos": "noun",
             "lvl": 1,
@@ -8406,7 +8406,7 @@
         {
             "id": "dict_chaabaay",
             "kln": "Chaabaay",
-            "eng": "Refers to be weak",
+            "eng": "Be weak",
             "phon": "Chaabaay",
             "pos": "noun",
             "lvl": 1,
@@ -8440,7 +8440,7 @@
         {
             "id": "dict_chamky_1",
             "kln": "Chamkēēy",
-            "eng": "Refers to be well",
+            "eng": "Be well",
             "phon": "Chamkēēy",
             "pos": "noun",
             "lvl": 1,
@@ -8474,7 +8474,7 @@
         {
             "id": "dict_chwamta_1",
             "kln": "Chwamta",
-            "eng": "A term meaning bin",
+            "eng": "Bin",
             "phon": "Chwamta",
             "pos": "noun",
             "lvl": 1,
@@ -8508,7 +8508,7 @@
         {
             "id": "dict_chaam",
             "kln": "Chaam",
-            "eng": "A term meaning blather",
+            "eng": "Blather",
             "phon": "Chaam",
             "pos": "noun",
             "lvl": 1,
@@ -8616,7 +8616,7 @@
         {
             "id": "dict_cheebngesuunik",
             "kln": "Cheebng'esuunik",
-            "eng": "Refers to bluffs",
+            "eng": "Bluffs",
             "phon": "Cheebng'esuunik",
             "pos": "noun",
             "lvl": 1,
@@ -8650,7 +8650,7 @@
         {
             "id": "dict_chiliil",
             "kln": "Chiliil",
-            "eng": "A term meaning blunder",
+            "eng": "Blunder",
             "phon": "Chiliil",
             "pos": "noun",
             "lvl": 1,
@@ -8684,7 +8684,7 @@
         {
             "id": "dict_chiri",
             "kln": "Chiri",
-            "eng": "A term meaning blunder",
+            "eng": "Blunder",
             "phon": "Chiri",
             "pos": "noun",
             "lvl": 1,
@@ -8718,7 +8718,7 @@
         {
             "id": "dict_chaakchaakan",
             "kln": "Chaakchaakan",
-            "eng": "A term meaning bog",
+            "eng": "Bog",
             "phon": "Chaakchaakan",
             "pos": "noun",
             "lvl": 1,
@@ -8755,7 +8755,7 @@
         {
             "id": "dict_chbkisyoong_1",
             "kln": "Chēēbkisyoong'",
-            "eng": "A term meaning boon",
+            "eng": "Boon",
             "phon": "Chēēbkisyoong'",
             "pos": "noun",
             "lvl": 1,
@@ -8789,7 +8789,7 @@
         {
             "id": "dict_cheemokeet",
             "kln": "Cheemokeet",
-            "eng": "A term meaning boss",
+            "eng": "Boss",
             "phon": "Cheemokeet",
             "pos": "noun",
             "lvl": 1,
@@ -8823,7 +8823,7 @@
         {
             "id": "dict_choboony_1",
             "kln": "Choboony'",
-            "eng": "A term meaning brainy",
+            "eng": "Brainy",
             "phon": "Choboony'",
             "pos": "noun",
             "lvl": 1,
@@ -8857,7 +8857,7 @@
         {
             "id": "dict_chuut",
             "kln": "Chuut",
-            "eng": "Refers to breathe in",
+            "eng": "Breathe in",
             "phon": "Chuut",
             "pos": "noun",
             "lvl": 1,
@@ -8891,7 +8891,7 @@
         {
             "id": "dict_choboony_2",
             "kln": "Choboony'",
-            "eng": "A term meaning bright",
+            "eng": "Bright",
             "phon": "Choboony'",
             "pos": "noun",
             "lvl": 1,
@@ -8927,7 +8927,7 @@
         {
             "id": "dict_choboonyeen",
             "kln": "Choboony'een",
-            "eng": "A term meaning bright",
+            "eng": "Bright",
             "phon": "Choboony'een",
             "pos": "noun",
             "lvl": 1,
@@ -8963,7 +8963,7 @@
         {
             "id": "dict_choboony_3",
             "kln": "Choboony'",
-            "eng": "A term meaning brilliant",
+            "eng": "Brilliant",
             "phon": "Choboony'",
             "pos": "noun",
             "lvl": 1,
@@ -8997,7 +8997,7 @@
         {
             "id": "dict_chobos",
             "kln": "Chobos",
-            "eng": "Describes bronze or gold bracelet",
+            "eng": "Bronze or gold bracelet",
             "phon": "Chobos",
             "pos": "noun",
             "lvl": 1,
@@ -9031,7 +9031,7 @@
         {
             "id": "dict_chobosyeet",
             "kln": "Chobosyeet",
-            "eng": "Describes bronze or gold bracelet",
+            "eng": "Bronze or gold bracelet",
             "phon": "Chobosyeet",
             "pos": "noun",
             "lvl": 1,
@@ -9065,7 +9065,7 @@
         {
             "id": "dict_cheebsiityen",
             "kln": "Cheebsiityen",
-            "eng": "Refers to brownish red",
+            "eng": "Brownish red",
             "phon": "Cheebsiityen",
             "pos": "noun",
             "lvl": 1,
@@ -9099,7 +9099,7 @@
         {
             "id": "dict_cheemokeet_1",
             "kln": "Cheemokeet",
-            "eng": "A term meaning bully",
+            "eng": "Bully",
             "phon": "Cheemokeet",
             "pos": "noun",
             "lvl": 1,
@@ -9270,7 +9270,7 @@
         {
             "id": "dict_cheebaambayeet",
             "kln": "Cheebaambayeet",
-            "eng": "A term meaning buzzard",
+            "eng": "Buzzard",
             "phon": "Cheebaambayeet",
             "pos": "noun",
             "lvl": 1,
@@ -9305,7 +9305,7 @@
         {
             "id": "dict_cheebkookosy",
             "kln": "Cheebkookosyāā",
-            "eng": "A term meaning buzzard",
+            "eng": "Buzzard",
             "phon": "Cheebkookosyāā",
             "pos": "noun",
             "lvl": 1,
@@ -9340,7 +9340,7 @@
         {
             "id": "dict_cheeboombayook",
             "kln": "Cheeboombayook",
-            "eng": "A term meaning buzzard",
+            "eng": "Buzzard",
             "phon": "Cheeboombayook",
             "pos": "noun",
             "lvl": 1,
@@ -9375,7 +9375,7 @@
         {
             "id": "dict_cheebkeseesyaat",
             "kln": "Cheebkeseesyaat",
-            "eng": "Refers to call girl",
+            "eng": "Call girl",
             "phon": "Cheebkeseesyaat",
             "pos": "noun",
             "lvl": 1,
@@ -9409,7 +9409,7 @@
         {
             "id": "dict_cheebkuknyt",
             "kln": "Cheebkukāānyāāt",
-            "eng": "Refers to call girl",
+            "eng": "Call girl",
             "phon": "Cheebkukāānyāāt",
             "pos": "noun",
             "lvl": 1,
@@ -9443,7 +9443,7 @@
         {
             "id": "dict_cheebnyasor",
             "kln": "Cheebny'asor",
-            "eng": "A term meaning canabis",
+            "eng": "Canabis",
             "phon": "Cheebny'asor",
             "pos": "noun",
             "lvl": 1,
@@ -9479,7 +9479,7 @@
         {
             "id": "dict_cheebseebeene",
             "kln": "Cheebseebeene",
-            "eng": "Refers to cancerous wound",
+            "eng": "Cancerous wound",
             "phon": "Cheebseebeene",
             "pos": "noun",
             "lvl": 1,
@@ -9513,7 +9513,7 @@
         {
             "id": "dict_cheebseerkeech",
             "kln": "Cheebseerkeech",
-            "eng": "Refers to cancerous wound",
+            "eng": "Cancerous wound",
             "phon": "Cheebseerkeech",
             "pos": "noun",
             "lvl": 1,
@@ -9547,7 +9547,7 @@
         {
             "id": "dict_cheebseebeenook",
             "kln": "Cheebseebeenook",
-            "eng": "Denotes cancerous wounds",
+            "eng": "Cancerous wounds",
             "phon": "Cheebseebeenook",
             "pos": "noun",
             "lvl": 1,
@@ -9581,7 +9581,7 @@
         {
             "id": "dict_cheebseerkeechayiik_1",
             "kln": "Cheebseerkeechayiik",
-            "eng": "Denotes cancerous wounds",
+            "eng": "Cancerous wounds",
             "phon": "Cheebseerkeechayiik",
             "pos": "noun",
             "lvl": 1,
@@ -9615,7 +9615,7 @@
         {
             "id": "dict_cheesirimay",
             "kln": "Cheesirimay",
-            "eng": "Denotes centepedes",
+            "eng": "Centepedes",
             "phon": "Cheesirimay",
             "pos": "noun",
             "lvl": 1,
@@ -9649,7 +9649,7 @@
         {
             "id": "dict_cheesirimayiik",
             "kln": "Cheesirimayiik",
-            "eng": "Denotes centepedes",
+            "eng": "Centepedes",
             "phon": "Cheesirimayiik",
             "pos": "noun",
             "lvl": 1,
@@ -9683,7 +9683,7 @@
         {
             "id": "dict_cheebchoonke",
             "kln": "Cheebchoonke",
-            "eng": "A term meaning centipede",
+            "eng": "Centipede",
             "phon": "Cheebchoonke",
             "pos": "noun",
             "lvl": 1,
@@ -9719,7 +9719,7 @@
         {
             "id": "dict_cheebchoonkeet",
             "kln": "Cheebchoonkeet",
-            "eng": "A term meaning centipede",
+            "eng": "Centipede",
             "phon": "Cheebchoonkeet",
             "pos": "noun",
             "lvl": 1,
@@ -9755,7 +9755,7 @@
         {
             "id": "dict_cheesirimyaa",
             "kln": "Cheesirimyaa",
-            "eng": "A term meaning centipede",
+            "eng": "Centipede",
             "phon": "Cheesirimyaa",
             "pos": "noun",
             "lvl": 1,
@@ -9791,7 +9791,7 @@
         {
             "id": "dict_cheesirimyt",
             "kln": "Cheesirimyōōt",
-            "eng": "A term meaning centipede",
+            "eng": "Centipede",
             "phon": "Cheesirimyōōt",
             "pos": "noun",
             "lvl": 1,
@@ -9827,7 +9827,7 @@
         {
             "id": "dict_chk",
             "kln": "Chōōk",
-            "eng": "A term meaning case",
+            "eng": "Case",
             "phon": "Chōōk",
             "pos": "noun",
             "lvl": 1,
@@ -9863,7 +9863,7 @@
         {
             "id": "dict_chaas",
             "kln": "Chaas",
-            "eng": "Refers to cause laughter",
+            "eng": "Cause laughter",
             "phon": "Chaas",
             "pos": "noun",
             "lvl": 1,
@@ -9897,7 +9897,7 @@
         {
             "id": "dict_chit_1",
             "kln": "Chit",
-            "eng": "Refers to cause trouble",
+            "eng": "Cause trouble",
             "phon": "Chit",
             "pos": "noun",
             "lvl": 1,
@@ -9931,7 +9931,7 @@
         {
             "id": "dict_cheebngooteet",
             "kln": "Cheebng'ooteet",
-            "eng": "Describes chequered elephant shrew",
+            "eng": "Chequered elephant shrew",
             "phon": "Cheebng'ooteet",
             "pos": "noun",
             "lvl": 1,
@@ -9965,7 +9965,7 @@
         {
             "id": "dict_cheengooteet",
             "kln": "Cheeng'ooteet",
-            "eng": "Describes chequered elephant shrew",
+            "eng": "Chequered elephant shrew",
             "phon": "Cheeng'ooteet",
             "pos": "noun",
             "lvl": 1,
@@ -9999,7 +9999,7 @@
         {
             "id": "dict_chech_1",
             "kln": "Chech",
-            "eng": "A term meaning choke",
+            "eng": "Choke",
             "phon": "Chech",
             "pos": "noun",
             "lvl": 1,
@@ -10034,7 +10034,7 @@
         {
             "id": "dict_cheebkuutyaat_1",
             "kln": "Cheebkuutyaat",
-            "eng": "A term meaning chorister",
+            "eng": "Chorister",
             "phon": "Cheebkuutyaat",
             "pos": "noun",
             "lvl": 1,
@@ -10069,7 +10069,7 @@
         {
             "id": "dict_cheebkaka",
             "kln": "Cheebkaka",
-            "eng": "A term meaning clamorous",
+            "eng": "Clamorous",
             "phon": "Cheebkaka",
             "pos": "noun",
             "lvl": 1,
@@ -10104,7 +10104,7 @@
         {
             "id": "dict_cheebkakayiin",
             "kln": "Cheebkakayiin",
-            "eng": "A term meaning clamorous",
+            "eng": "Clamorous",
             "phon": "Cheebkakayiin",
             "pos": "noun",
             "lvl": 1,
@@ -10139,7 +10139,7 @@
         {
             "id": "dict_chb_1",
             "kln": "Chōb",
-            "eng": "A term meaning cleanse",
+            "eng": "Cleanse",
             "phon": "Chōb",
             "pos": "noun",
             "lvl": 1,
@@ -10174,7 +10174,7 @@
         {
             "id": "dict_chuurte",
             "kln": "Chuurte",
-            "eng": "A term meaning cleanse",
+            "eng": "Cleanse",
             "phon": "Chuurte",
             "pos": "noun",
             "lvl": 1,
@@ -10209,7 +10209,7 @@
         {
             "id": "dict_cheebngesu",
             "kln": "Cheebng'esu",
-            "eng": "A term meaning cliff",
+            "eng": "Cliff",
             "phon": "Cheebng'esu",
             "pos": "noun",
             "lvl": 1,
@@ -10244,7 +10244,7 @@
         {
             "id": "dict_cheebngesuut_1",
             "kln": "Cheebng'esuut",
-            "eng": "A term meaning cliff",
+            "eng": "Cliff",
             "phon": "Cheebng'esuut",
             "pos": "noun",
             "lvl": 1,
@@ -10279,7 +10279,7 @@
         {
             "id": "dict_cheebngesuunik_1",
             "kln": "Cheebng'esuunik",
-            "eng": "Denotes cliffs",
+            "eng": "Cliffs",
             "phon": "Cheebng'esuunik",
             "pos": "noun",
             "lvl": 1,
@@ -10313,7 +10313,7 @@
         {
             "id": "dict_cheeluumeet",
             "kln": "Cheeluumeet",
-            "eng": "Refers to cloth",
+            "eng": "Cloth",
             "phon": "Cheeluumeet",
             "pos": "noun",
             "lvl": 1,
@@ -10348,7 +10348,7 @@
         {
             "id": "dict_cheebkaaluumayit",
             "kln": "Cheebkaaluumayit",
-            "eng": "A term meaning clothe",
+            "eng": "Clothe",
             "phon": "Cheebkaaluumayit",
             "pos": "noun",
             "lvl": 1,
@@ -10383,7 +10383,7 @@
         {
             "id": "dict_chikyi_1",
             "kln": "Chikyi",
-            "eng": "A term meaning coerce",
+            "eng": "Coerce",
             "phon": "Chikyi",
             "pos": "noun",
             "lvl": 1,
@@ -10489,7 +10489,7 @@
         {
             "id": "dict_choorky",
             "kln": "Choorkēēy",
-            "eng": "Refers to come down",
+            "eng": "Come down",
             "phon": "Choorkēēy",
             "pos": "noun",
             "lvl": 1,
@@ -10525,7 +10525,7 @@
         {
             "id": "dict_ch_2",
             "kln": "Chōō",
-            "eng": "Refers to come forward",
+            "eng": "Come forward",
             "phon": "Chōō",
             "pos": "noun",
             "lvl": 1,
@@ -10559,7 +10559,7 @@
         {
             "id": "dict_chun_2",
             "kln": "Chun",
-            "eng": "Refers to come out",
+            "eng": "Come out",
             "phon": "Chun",
             "pos": "noun",
             "lvl": 1,
@@ -10594,7 +10594,7 @@
         {
             "id": "dict_chuy",
             "kln": "Chuy",
-            "eng": "Refers to come out",
+            "eng": "Come out",
             "phon": "Chuy",
             "pos": "noun",
             "lvl": 1,
@@ -10629,7 +10629,7 @@
         {
             "id": "dict_cheebusiit",
             "kln": "Cheebusiit",
-            "eng": "A term meaning basket",
+            "eng": "Basket",
             "phon": "Cheebusiit",
             "pos": "noun",
             "lvl": 1,
@@ -10665,7 +10665,7 @@
         {
             "id": "dict_cheebleleyaat_1",
             "kln": "Cheebleleyaat",
-            "eng": "A term meaning charming",
+            "eng": "Charming",
             "phon": "Cheebleleyaat",
             "pos": "noun",
             "lvl": 1,
@@ -10701,7 +10701,7 @@
         {
             "id": "dict_cheebleleyiinik",
             "kln": "Cheebleleyiin(-ik)",
-            "eng": "A term meaning charming",
+            "eng": "Charming",
             "phon": "Cheebleleyiin(-ik)",
             "pos": "noun",
             "lvl": 1,
@@ -10737,7 +10737,7 @@
         {
             "id": "dict_chuus_1",
             "kln": "Chuus",
-            "eng": "A term meaning collapse",
+            "eng": "Collapse",
             "phon": "Chuus",
             "pos": "noun",
             "lvl": 1,
@@ -10772,7 +10772,7 @@
         {
             "id": "dict_chaang_1",
             "kln": "Chaang'",
-            "eng": "Refers to a lot",
+            "eng": "A lot",
             "phon": "Chaang'",
             "pos": "noun",
             "lvl": 1,
@@ -10807,7 +10807,7 @@
         {
             "id": "dict_churwaan_1",
             "kln": "Churwaan",
-            "eng": "A term meaning cane",
+            "eng": "Cane",
             "phon": "Churwaan",
             "pos": "noun",
             "lvl": 1,
@@ -10844,7 +10844,7 @@
         {
             "id": "dict_cheekuuk",
             "kln": "Cheekuuk",
-            "eng": "Refers to belongs to you",
+            "eng": "Belongs to you",
             "phon": "Cheekuuk",
             "pos": "noun",
             "lvl": 1,
@@ -10878,7 +10878,7 @@
         {
             "id": "dict_choot",
             "kln": "Choot",
-            "eng": "Refers to be tired",
+            "eng": "Be tired",
             "phon": "Choot",
             "pos": "noun",
             "lvl": 1,
@@ -10912,7 +10912,7 @@
         {
             "id": "dict_choboonyeen_1",
             "kln": "Choboony'een",
-            "eng": "A term meaning clever",
+            "eng": "Clever",
             "phon": "Choboony'een",
             "pos": "noun",
             "lvl": 1,
@@ -10948,7 +10948,7 @@
         {
             "id": "dict_cheebkaaluumay",
             "kln": "Cheebkaaluumay",
-            "eng": "Describes clothes",
+            "eng": "Clothes",
             "phon": "Cheebkaaluumay",
             "pos": "noun",
             "lvl": 1,
@@ -10984,7 +10984,7 @@
         {
             "id": "dict_chekcheeku",
             "kln": "Chekcheeku",
-            "eng": "Refers to bring down",
+            "eng": "Bring down",
             "phon": "Chekcheeku",
             "pos": "noun",
             "lvl": 1,
@@ -11018,7 +11018,7 @@
         {
             "id": "dict_cheebsanit",
             "kln": "Cheebsanit",
-            "eng": "A term meaning colour",
+            "eng": "Colour",
             "phon": "Cheebsanit",
             "pos": "noun",
             "lvl": 1,
@@ -11053,7 +11053,7 @@
         {
             "id": "dict_cheebteekaan",
             "kln": "Cheebteekaan",
-            "eng": "Describes bamboo",
+            "eng": "Bamboo",
             "phon": "Cheebteekaan",
             "pos": "noun",
             "lvl": 1,
@@ -16901,7 +16901,6 @@
             "pos": "verb",
             "lvl": 1,
             "root_id": null,
-            "is_loan": true,
             "dialects": [
                 "Sabaot"
             ],
@@ -17968,6 +17967,1900 @@
                 {
                     "kln": "Kagibun Chot missing.",
                     "eng": "The melt was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_chegook",
+            "kln": "Chegook",
+            "eng": "Milk (plural; portions/types of milk)",
+            "phon": "Che-gook",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_food"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_changyin",
+            "kln": "Changyin",
+            "eng": "They are many",
+            "phon": "Chang-yin",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_numbers",
+                "topic_quantity"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_changindo",
+            "kln": "Changindo",
+            "eng": "abundance; large quantity",
+            "phon": "Chang-in-do",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_general"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_chob",
+            "kln": "Chob",
+            "eng": "make; fashion; create",
+            "phon": "Chob",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Kipsigis",
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_work"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Chob teret.",
+                    "eng": "Make a pot."
+                }
+            ]
+        },
+        {
+            "id": "dict_cheego",
+            "kln": "Cheego",
+            "eng": "Milk",
+            "phon": "Chee-go",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_food"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Ie cheego.",
+                    "eng": "Drink milk."
+                }
+            ]
+        },
+        {
+            "id": "dict_cheek",
+            "kln": "Cheek",
+            "eng": "Milk",
+            "phon": "Chee-k",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Kipsigis",
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_food"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_chai",
+            "kln": "Chai",
+            "eng": "Tea",
+            "phon": "Cha-i",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_food"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Ie chai.",
+                    "eng": "Drink tea."
+                }
+            ]
+        },
+        {
+            "id": "dict_chamge",
+            "kln": "Chamge",
+            "eng": "greetings; hello; thank you",
+            "phon": "Cham-ge",
+            "pos": "greeting",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_culture"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Chamge mising'.",
+                    "eng": "Thank you very much."
+                }
+            ]
+        },
+        {
+            "id": "dict_chamiindet",
+            "kln": "Chamiindet",
+            "eng": "Lover; beloved one",
+            "phon": "Cha-miin-det",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": "Chamiik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_family"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_chumbindet",
+            "kln": "Chumbindet",
+            "eng": "Trader; merchant; shopkeeper",
+            "phon": "Chum-bin-det",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "General"
+            ],
+            "plural": "Chumbik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_jobs",
+                "topic_trade"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Chumbindet ab kabet.",
+                    "eng": "The trader at the market."
+                }
+            ]
+        },
+        {
+            "id": "dict_chorindet",
+            "kln": "Chorindet",
+            "eng": "Thief; cattle-rustler",
+            "phon": "Cho-rin-det",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": "Choronik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_war"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_chamanenyun",
+            "kln": "Chamanenyun",
+            "eng": "My love; my beloved",
+            "phon": "Cha-ma-ne-nyun",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_family"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_chumbo",
+            "kln": "Chumbo",
+            "eng": "Married woman; wife",
+            "phon": "Chum-bo",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_family"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_chepyoso",
+            "kln": "Chepyoso",
+            "eng": "Woman; wife",
+            "phon": "Chep-yo-so",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi"
+            ],
+            "plural": "Chepyosok",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_family"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_choor",
+            "kln": "Choor",
+            "eng": "to steal (cattle, goods)",
+            "phon": "Choor",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_commerce",
+                "topic_law"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_choorindet",
+            "kln": "Choorindet",
+            "eng": "thief, cattle-raider",
+            "phon": "Choo-rin-det",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Choorik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_commerce",
+                "topic_law"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_choto",
+            "kln": "Choto",
+            "eng": "those",
+            "phon": "Cho-to",
+            "pos": "pronoun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_chuto",
+            "kln": "Chuto",
+            "eng": "those (over there)",
+            "phon": "Chu-to",
+            "pos": "pronoun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_che",
+            "kln": "Che",
+            "eng": "who / which / that (relative, plural)",
+            "phon": "Che",
+            "pos": "pronoun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Bik che kigase.",
+                    "eng": "The people who heard."
+                }
+            ]
+        },
+        {
+            "id": "dict_chiitoage",
+            "kln": "Chiito age",
+            "eng": "someone / somebody",
+            "phon": "Chii-to a-ge",
+            "pos": "pronoun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": "Bik alak",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kiny'oon chiito age.",
+                    "eng": "Someone came."
+                }
+            ]
+        },
+        {
+            "id": "dict_chamgeimising",
+            "kln": "Chamgei mising",
+            "eng": "Warm greetings (greetings very much)",
+            "phon": "Cham-gei mi-sing",
+            "pos": "phrase",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_greetings"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Chamgei mising, kamet.",
+                    "eng": "Warm greetings, mother."
+                }
+            ]
+        },
+        {
+            "id": "dict_choon",
+            "kln": "Choon",
+            "eng": "Come here (calling/invitation)",
+            "phon": "Choon",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_greetings"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Choon yu.",
+                    "eng": "Come here."
+                }
+            ]
+        },
+        {
+            "id": "dict_chamet",
+            "kln": "Chamet",
+            "eng": "Love; liking",
+            "phon": "Cha-met",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_emotions"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_chini",
+            "kln": "Chini",
+            "eng": "this here (proximal demonstrative, singular)",
+            "phon": "chi-ni",
+            "pos": "pronoun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Chini olai.",
+                    "eng": "This here is good."
+                }
+            ]
+        },
+        {
+            "id": "dict_chine",
+            "kln": "Chine",
+            "eng": "these (proximal plural demonstrative)",
+            "phon": "chi-ne",
+            "pos": "pronoun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_cherua",
+            "kln": "Cherua",
+            "eng": "that there (medial demonstrative, singular)",
+            "phon": "che-rua",
+            "pos": "pronoun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis",
+                "Tugen"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_cheruon",
+            "kln": "Cheruon",
+            "eng": "those there (medial plural demonstrative)",
+            "phon": "che-ruo-n",
+            "pos": "pronoun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_chenan",
+            "kln": "Chenan",
+            "eng": "how? (interrogative manner)",
+            "phon": "che-nan",
+            "pos": "pronoun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Chenan tugul?",
+                    "eng": "How did you come?"
+                }
+            ]
+        },
+        {
+            "id": "dict_cheninga",
+            "kln": "Cheninga",
+            "eng": "how much? how many? (interrogative quantity)",
+            "phon": "che-nin-ga",
+            "pos": "pronoun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_chirep",
+            "kln": "Chirep",
+            "eng": "Good morning (response to morning greeting)",
+            "phon": "Chi-rep",
+            "pos": "interjection",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_greetings"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Chamgei? Chirep!",
+                    "eng": "How are you? Good morning!"
+                }
+            ]
+        },
+        {
+            "id": "dict_chepkunduet",
+            "kln": "Chepkunduet",
+            "eng": "neck coil; twisted iron rings worn at the neck by married women",
+            "phon": "chep-kun-du-et",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Chepkunduetinnik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_clothing",
+                "topic_body"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Chepkunduet ak",
+                    "eng": "the heavy neck rings"
+                }
+            ]
+        },
+        {
+            "id": "dict_chepkuriet",
+            "kln": "Chepkuriet",
+            "eng": "calf-hide; soft skin of young calf used for best quality garments",
+            "phon": "chep-ku-ri-et",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_clothing",
+                "topic_body"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Chepkuriet ak kiiyet",
+                    "eng": "the calf-skin garment"
+                }
+            ]
+        },
+        {
+            "id": "dict_chepkuet",
+            "kln": "Chepkuet",
+            "eng": "goat-hide; untreated or lightly treated goatskin used for everyday clothing",
+            "phon": "chep-ku-et",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Chepkuetiek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_clothing",
+                "topic_body"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Chepkuet ak kiiyetiek",
+                    "eng": "the goat-skin cloak"
+                }
+            ]
+        },
+        {
+            "id": "dict_chepkuiyetiet",
+            "kln": "Chepkuiyetiet",
+            "eng": "thigh band; ornamental leather band worn above the knee by young men and women",
+            "phon": "chep-ku-i-yet-ti-et",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Chepkuiyetietinnik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_clothing",
+                "topic_body"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Chepkuiyetiet ak rūn",
+                    "eng": "the thigh band"
+                }
+            ]
+        },
+        {
+            "id": "dict_chepkisiyet",
+            "kln": "Chepkisiyet",
+            "eng": "leather cape; upper body garment covering from shoulders to waist for women",
+            "phon": "chep-ki-si-yet",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_clothing",
+                "topic_body"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Chepkisiyet ak kiiyetiek",
+                    "eng": "the leather cape"
+                }
+            ]
+        },
+        {
+            "id": "dict_chepkisotiek",
+            "kln": "Chepkisotiek",
+            "eng": "double-stranded bead necklace worn in a specific pattern by newly married women",
+            "phon": "chep-ki-so-ti-ek",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_clothing",
+                "topic_body"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Chepkisotiek ak sityet",
+                    "eng": "the double necklace"
+                }
+            ]
+        },
+        {
+            "id": "dict_chuma",
+            "kln": "Chuma",
+            "eng": "Third age-set in the cycle",
+            "phon": "Chu-ma",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_ageset"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_chetai",
+            "kln": "Chetai",
+            "eng": "bride-wealth ceremony; formal presentation of bride-wealth",
+            "phon": "Che-tai",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_wedding"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Chetai ab koito okony.",
+                    "eng": "The bride-wealth ceremony brings animals."
+                }
+            ]
+        },
+        {
+            "id": "dict_chebonik",
+            "kln": "Chebonik",
+            "eng": "pride in one's prowess or achievement",
+            "phon": "che-BO-nik",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_emotions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Chebonik ab olmusiek",
+                    "eng": "warrior's pride"
+                }
+            ]
+        },
+        {
+            "id": "dict_chepkisir",
+            "kln": "Chepkisir",
+            "eng": "one who brags or boasts excessively",
+            "phon": "chep-KI-sir",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "chepkisirek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_general"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Chepkisir ko koyo ng'aloni",
+                    "eng": "He is a boaster"
+                }
+            ]
+        },
+        {
+            "id": "dict_chepoiyiet",
+            "kln": "Chepoiyiet",
+            "eng": "remorse or regret for harm caused",
+            "phon": "che-POI-yiet",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_emotions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Chepoiyiet anyo mising",
+                    "eng": "deep regret"
+                }
+            ]
+        },
+        {
+            "id": "dict_chikit",
+            "kln": "Chikit",
+            "eng": "stuttering or rapid clicking/snapping sounds",
+            "phon": "Chi-kit",
+            "pos": "interjection",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Kipsigis",
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_sound"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Chikit chikit - muutiek ab em.",
+                    "eng": "Click-click - the grasshopper is jumping about."
+                }
+            ]
+        },
+        {
+            "id": "dict_chuboi",
+            "kln": "Chuboi",
+            "eng": "walk unsteadily or totter (manner expressive)",
+            "phon": "Chu-boi",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Kipsigis",
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_movement"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Chuboi chuboi - pono ab.",
+                    "eng": "Totter totter - the child is learning to walk."
+                }
+            ]
+        },
+        {
+            "id": "dict_cherit",
+            "kln": "Cherit",
+            "eng": "fall with a crashing sound",
+            "phon": "Che-rit",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_sound",
+                "topic_movement"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Cherit! Muret ab.",
+                    "eng": "Crash! The man fell."
+                }
+            ]
+        },
+        {
+            "id": "dict_chirpirp",
+            "kln": "Chirpirp",
+            "eng": "flutter rapidly (bird wings, quick agitation)",
+            "phon": "Chir-pirp",
+            "pos": "adverb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_sound",
+                "topic_birds",
+                "topic_movement"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Chirpirp - simindet ab.",
+                    "eng": "The bird is fluttering."
+                }
+            ]
+        },
+        {
+            "id": "dict_chikitchik",
+            "kln": "Chikitchik",
+            "eng": "rapid clucking or clicking sounds (repeating)",
+            "phon": "Chi-kit-chik",
+            "pos": "adverb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_sound",
+                "topic_animals"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Chikitchik - kip ab.",
+                    "eng": "Cluck cluck - the hen."
+                }
+            ]
+        },
+        {
+            "id": "dict_chirik",
+            "kln": "Chirik",
+            "eng": "sharp shrill sound (bird call, whistle)",
+            "phon": "Chi-rik",
+            "pos": "interjection",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_sound",
+                "topic_birds"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Chirik! Simindet ab.",
+                    "eng": "Chirp! The bird called."
+                }
+            ]
+        },
+        {
+            "id": "dict_chemchem",
+            "kln": "Chemchem",
+            "eng": "sizzling or frying sound (oil, butter)",
+            "phon": "Chem-chem",
+            "pos": "interjection",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_sound",
+                "topic_cooking"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Chemchem! Nyoondo ab.",
+                    "eng": "Sizzle! The cooking pot."
+                }
+            ]
+        },
+        {
+            "id": "dict_chebuin",
+            "kln": "Chebuin",
+            "eng": "to break for (someone); applicative",
+            "phon": "Chebuin",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_chabuin",
+            "kln": "Chabuin",
+            "eng": "to pour for (someone)",
+            "phon": "Chabuin",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_chibuyn",
+            "kln": "Chibuyūn",
+            "eng": "to cause to burn; causative of burn",
+            "phon": "Chibuyūn",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions",
+                "topic_fire"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_cherunk",
+            "kln": "Cherunk",
+            "eng": "Widow / widowed woman",
+            "phon": "Che-runk",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Cherunik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_family",
+                "topic_culture"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Cherunk amun aiyet.",
+                    "eng": "The widow suffers."
+                }
+            ]
+        },
+        {
+            "id": "dict_chukul",
+            "kln": "Chukul",
+            "eng": "to scour and clean a calabash with plant stems",
+            "phon": "Chu-kul",
+            "pos": "verb",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_food",
+                "topic_drinks",
+                "topic_cleaning"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Chukul ēbisik ē sigweet.",
+                    "eng": "Clean the calabash with thorns."
+                }
+            ]
+        },
+        {
+            "id": "dict_chepsaigit",
+            "kln": "Chepsaigit",
+            "eng": "pregnant woman",
+            "phon": "chep-sai-git",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Chepsaigik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_general"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Chepsaigit tung'ik kimei.",
+                    "eng": "The pregnant woman is resting at home."
+                }
+            ]
+        },
+        {
+            "id": "dict_chorubok",
+            "kln": "Chorubok",
+            "eng": "to herd cattle away from poisonous plants",
+            "phon": "Cho-ru-bok",
+            "pos": "verb",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_herding"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Chorubok ilchim koech",
+                    "eng": "Herd the cattle away from dangerous plants"
+                }
+            ]
+        },
+        {
+            "id": "dict_chepnget",
+            "kln": "Chepnget",
+            "eng": "mountain pasture; cool high-altitude grazing area",
+            "phon": "Chep-nget",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Tugen",
+                "Keiyo"
+            ],
+            "plural": "Chepngetik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_geography"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kūr chepnget konyo",
+                    "eng": "Move herds to mountain pastures in dry season"
+                }
+            ]
+        },
+        {
+            "id": "dict_chesuyat",
+            "kln": "Chesuyat",
+            "eng": "famine year when millet fails",
+            "phon": "che-su-yat",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_food",
+                "topic_seasons"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_chepkoit",
+            "kln": "Chepkoit",
+            "eng": "grass roots (emergency famine food)",
+            "phon": "chep-ko-it",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "Kipsigis",
+                "Tugen"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_plants",
+                "topic_food"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_chesigit",
+            "kln": "Chesigit",
+            "eng": "malnutrition, wasting",
+            "phon": "che-si-git",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_food",
+                "topic_health"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_chepnerinik",
+            "kln": "Chepnerinik",
+            "eng": "Claw marks or scratches",
+            "phon": "Chep-ne-ri-nik",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_animals",
+                "topic_hunting"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_cherimani",
+            "kln": "Cherimani",
+            "eng": "Water guard; person managing water flow",
+            "phon": "Che-ri-ma-ni",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "Marakwet",
+                "Keiyo"
+            ],
+            "plural": "Cherimaniik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_agriculture",
+                "topic_culture"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Cherimani ne neech kiboikin pombe.",
+                    "eng": "The water guard controls the main channel."
+                }
+            ]
+        },
+        {
+            "id": "dict_chepsiit",
+            "kln": "Chepsiit",
+            "eng": "River; water source",
+            "phon": "Chep-siit",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Marakwet",
+                "Keiyo",
+                "General"
+            ],
+            "plural": "Chepsoik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_geography",
+                "topic_water"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Chepsiit ne taagin.",
+                    "eng": "The river is strong."
+                }
+            ]
+        },
+        {
+            "id": "dict_chepkoot",
+            "kln": "Chepkoot",
+            "eng": "Waterhole; pool of water",
+            "phon": "Chep-koot",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Marakwet",
+                "Keiyo"
+            ],
+            "plural": "Chepkoosik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_water",
+                "topic_geography"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Chepkoot ne neech lakwet.",
+                    "eng": "The waterhole holds water."
+                }
+            ]
+        },
+        {
+            "id": "dict_chiminik",
+            "kln": "Chiminik",
+            "eng": "To dig; to dig a furrow or channel",
+            "phon": "Chi-mi-nik",
+            "pos": "verb",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "Marakwet",
+                "Keiyo"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_agriculture",
+                "topic_water"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Chimini akit.",
+                    "eng": "Dig a furrow."
+                }
+            ]
+        },
+        {
+            "id": "dict_cheplaai",
+            "kln": "Cheplaai",
+            "eng": "traditional healer; person who treats witchcraft and curses",
+            "phon": "chep-LA-ai",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis",
+                "Keiyo"
+            ],
+            "plural": "Cheplaaiyik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_people"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Cheplaai aet kuraan.",
+                    "eng": "The traditional healer treats the curse."
+                }
+            ]
+        },
+        {
+            "id": "dict_chemuswet",
+            "kln": "Chemuswet",
+            "eng": "dry firewood, well-seasoned wood",
+            "phon": "Che-mus-wet",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_fuel"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Chemuswet en eng' ago.",
+                    "eng": "Dry wood is very good."
+                }
+            ]
+        },
+        {
+            "id": "dict_chumbuo",
+            "kln": "Chumbuo",
+            "eng": "charcoal kiln, earth pit for charcoal making",
+            "phon": "Chum-bu-o",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Chumbuonik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_fuel",
+                "topic_work"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Chumbuo en sakwa.",
+                    "eng": "The charcoal kiln (uses) firewood."
+                }
+            ]
+        },
+        {
+            "id": "dict_cherut",
+            "kln": "Cherut",
+            "eng": "Butter churn (wooden vessel)",
+            "phon": "Che-rut",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "General"
+            ],
+            "plural": "Cheruthik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_general"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Cherut ko ng'wa moni.",
+                    "eng": "The churn is very large."
+                }
+            ]
+        },
+        {
+            "id": "dict_cherinik",
+            "kln": "Cherinik",
+            "eng": "Churning action (shaking cream to make butter)",
+            "phon": "Che-ri-nik",
+            "pos": "verb",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_general"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kipkech cherinik.",
+                    "eng": "She is churning butter."
+                }
+            ]
+        },
+        {
+            "id": "dict_chermetet",
+            "kln": "Chermetet",
+            "eng": "Fresh butter (just made)",
+            "phon": "Cher-me-tet",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_general"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Chermetet ko metot.",
+                    "eng": "The fresh butter is soft."
+                }
+            ]
+        },
+        {
+            "id": "dict_cherutiek",
+            "kln": "Cherutiek",
+            "eng": "Buttermilk (liquid after butter extraction)",
+            "phon": "Che-ru-tiek",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_general"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Cherutiek ko motagat.",
+                    "eng": "The buttermilk is thin."
+                }
+            ]
+        },
+        {
+            "id": "dict_cherutit",
+            "kln": "Cherutit",
+            "eng": "Churning duration (time to make butter)",
+            "phon": "Che-ru-tit",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_general"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Cherutit ko moni.",
+                    "eng": "The churning time is long."
+                }
+            ]
+        },
+        {
+            "id": "dict_chepkakech",
+            "kln": "Chepkakech",
+            "eng": "to ferment, to undergo fermentation",
+            "phon": "chep-ka-kech",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_food"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Busaa chepkakech aramet.",
+                    "eng": "Beer ferments in three days."
+                }
+            ]
+        },
+        {
+            "id": "dict_chepkoikoi",
+            "kln": "Chepkoikoi",
+            "eng": "to pour beer during drinking ceremony",
+            "phon": "chep-koi-koi",
+            "pos": "verb",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_drinks",
+                "topic_social"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_chechey",
+            "kln": "Chechey",
+            "eng": "to stir porridge in circular motion",
+            "phon": "Che-chey",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_cooking"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Chechey kipkororet.",
+                    "eng": "Stir the porridge."
+                }
+            ]
+        },
+        {
+            "id": "dict_chep_1",
+            "kln": "Chep-",
+            "eng": "name prefix for girls; denotes femininity",
+            "phon": "Chep-",
+            "pos": "particle",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_naming"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Chepkemoi, Chepkoech, Chepngetich",
+                    "eng": "Girl names with Chep- prefix"
+                }
+            ]
+        },
+        {
+            "id": "dict_chepkosoi",
+            "kln": "Chepkosoi",
+            "eng": "heiress; daughter inheriting father's property or cattle",
+            "phon": "chep-kō-soi",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Chepkosoyik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_general"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Chepkosoi ong kipumet ab baba.",
+                    "eng": "The daughter inherits cattle from her father."
                 }
             ]
         }

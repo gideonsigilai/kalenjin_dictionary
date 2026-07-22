@@ -1,12 +1,12 @@
 {
     "module_id": "core_dictionary_v1",
-    "version": 1.7,
-    "total_words": 31,
+    "version": 2.3,
+    "total_words": 38,
     "entries": [
         {
             "id": "dict_gaa",
             "kln": "Gaa",
-            "eng": "Refers to home / homestead (variant of kaa)",
+            "eng": "Home; homestead (variant of kaa)",
             "phon": "Gaa",
             "pos": "noun",
             "lvl": 1,
@@ -45,7 +45,7 @@
         {
             "id": "dict_galon",
             "kln": "Galon",
-            "eng": "Refers to gallon (loan - eng)",
+            "eng": "Gallon",
             "phon": "Ga-lon",
             "pos": "noun",
             "lvl": 2,
@@ -83,7 +83,7 @@
         {
             "id": "dict_gam",
             "kln": "Gam",
-            "eng": "Refers to gum / glue (loan - eng)",
+            "eng": "Gum; glue",
             "phon": "Gam",
             "pos": "noun",
             "lvl": 2,
@@ -122,7 +122,7 @@
         {
             "id": "dict_gan",
             "kln": "Gan",
-            "eng": "Refers to gun (loan - eng)",
+            "eng": "Gun",
             "phon": "Gan",
             "pos": "noun",
             "lvl": 2,
@@ -161,7 +161,7 @@
         {
             "id": "dict_gari",
             "kln": "Gari",
-            "eng": "Refers to car / vehicle (loan - swa)",
+            "eng": "Car; vehicle",
             "phon": "Ga-ri",
             "pos": "noun",
             "lvl": 1,
@@ -199,7 +199,7 @@
         {
             "id": "dict_gaseti",
             "kln": "Gaseti",
-            "eng": "Refers to gazette / newspaper (loan - eng)",
+            "eng": "Gazette; newspaper",
             "phon": "Ga-se-ti",
             "pos": "noun",
             "lvl": 2,
@@ -237,7 +237,7 @@
         {
             "id": "dict_gasi",
             "kln": "Gasi",
-            "eng": "Refers to gas (loan - eng)",
+            "eng": "Gas",
             "phon": "Ga-si",
             "pos": "noun",
             "lvl": 1,
@@ -276,7 +276,7 @@
         {
             "id": "dict_gat",
             "kln": "Gat",
-            "eng": "Refers to gate (loan - eng)",
+            "eng": "Gate",
             "phon": "Gat",
             "pos": "noun",
             "lvl": 1,
@@ -314,7 +314,7 @@
         {
             "id": "dict_gaul",
             "kln": "Gaul",
-            "eng": "Refers to goal (loan - eng)",
+            "eng": "Goal",
             "phon": "Ga-ul",
             "pos": "noun",
             "lvl": 2,
@@ -352,7 +352,7 @@
         {
             "id": "dict_gavana",
             "kln": "Gavana",
-            "eng": "Refers to governor (loan - eng)",
+            "eng": "Governor",
             "phon": "Ga-va-na",
             "pos": "noun",
             "lvl": 2,
@@ -390,7 +390,7 @@
         {
             "id": "dict_gei",
             "kln": "Gei",
-            "eng": "The act of harvest (variant of kei)",
+            "eng": "To harvest (variant of kei)",
             "phon": "Gei",
             "pos": "verb",
             "lvl": 2,
@@ -430,7 +430,7 @@
         {
             "id": "dict_gere",
             "kln": "Gere",
-            "eng": "Refers to garage (loan - eng)",
+            "eng": "Garage",
             "phon": "Ge-re",
             "pos": "noun",
             "lvl": 2,
@@ -468,7 +468,7 @@
         {
             "id": "dict_gik",
             "kln": "Gik",
-            "eng": "Refers to things (variant of kik)",
+            "eng": "Things (variant of kik)",
             "phon": "Gik",
             "pos": "noun",
             "lvl": 1,
@@ -506,7 +506,7 @@
         {
             "id": "dict_gita",
             "kln": "Gita",
-            "eng": "Refers to guitar (loan - eng)",
+            "eng": "Guitar",
             "phon": "Gi-ta",
             "pos": "noun",
             "lvl": 2,
@@ -544,7 +544,7 @@
         {
             "id": "dict_glas",
             "kln": "Glas",
-            "eng": "Refers to glass (loan - eng)",
+            "eng": "Glass",
             "phon": "Glas",
             "pos": "noun",
             "lvl": 1,
@@ -582,7 +582,7 @@
         {
             "id": "dict_glopu",
             "kln": "Glopu",
-            "eng": "Refers to globe / light bulb (loan - eng)",
+            "eng": "Globe; light bulb",
             "phon": "Glo-pu",
             "pos": "noun",
             "lvl": 2,
@@ -621,7 +621,7 @@
         {
             "id": "dict_gogo",
             "kln": "Gogo",
-            "eng": "Refers to grandmother (variant of kogo)",
+            "eng": "Grandmother (variant of kogo)",
             "phon": "Go-go",
             "pos": "noun",
             "lvl": 1,
@@ -659,7 +659,7 @@
         {
             "id": "dict_goi",
             "kln": "Goi",
-            "eng": "Refers to until (variant of agoi)",
+            "eng": "Until (variant of agoi)",
             "phon": "Goi",
             "pos": "preposition",
             "lvl": 1,
@@ -697,7 +697,7 @@
         {
             "id": "dict_gomen",
             "kln": "Gomen",
-            "eng": "Refers to government (loan - eng)",
+            "eng": "Government",
             "phon": "Go-men",
             "pos": "noun",
             "lvl": 2,
@@ -736,7 +736,7 @@
         {
             "id": "dict_gona",
             "kln": "Gona",
-            "eng": "Refers to corner (loan - eng)",
+            "eng": "Corner",
             "phon": "Go-na",
             "pos": "noun",
             "lvl": 2,
@@ -774,7 +774,7 @@
         {
             "id": "dict_goochi",
             "kln": "Goochi",
-            "eng": "Refers to give (variant of koochi)",
+            "eng": "To give (variant of koochi)",
             "phon": "Goo-chi",
             "pos": "verb",
             "lvl": 1,
@@ -812,7 +812,7 @@
         {
             "id": "dict_goro",
             "kln": "Goro",
-            "eng": "Refers to expensive (loan/slang)",
+            "eng": "Expensive",
             "phon": "Go-ro",
             "pos": "adjective",
             "lvl": 2,
@@ -852,7 +852,7 @@
         {
             "id": "dict_gost",
             "kln": "Gost",
-            "eng": "Refers to cost (loan - eng)",
+            "eng": "Cost",
             "phon": "Gost",
             "pos": "noun",
             "lvl": 2,
@@ -890,7 +890,7 @@
         {
             "id": "dict_goti",
             "kln": "Goti",
-            "eng": "Refers to court of law (loan - eng)",
+            "eng": "Court of law",
             "phon": "Go-ti",
             "pos": "noun",
             "lvl": 2,
@@ -928,7 +928,7 @@
         {
             "id": "dict_gram",
             "kln": "Gram",
-            "eng": "Refers to gram (loan - eng)",
+            "eng": "Gram",
             "phon": "Gram",
             "pos": "noun",
             "lvl": 2,
@@ -966,7 +966,7 @@
         {
             "id": "dict_guni",
             "kln": "Guni",
-            "eng": "Refers to sack / gunny bag (loan - swa/eng)",
+            "eng": "Sack; gunny bag",
             "phon": "Gu-ni",
             "pos": "noun",
             "lvl": 1,
@@ -1005,7 +1005,7 @@
         {
             "id": "dict_gwan",
             "kln": "Gwan",
-            "eng": "Refers to father (variant of kwan)",
+            "eng": "Father (variant of kwan)",
             "phon": "Gwan",
             "pos": "noun",
             "lvl": 1,
@@ -1045,7 +1045,7 @@
         {
             "id": "dict_gweti",
             "kln": "Gweti",
-            "eng": "Refers to shoes (variant of kweti)",
+            "eng": "Shoes (variant of kweti)",
             "phon": "Gwe-ti",
             "pos": "noun",
             "lvl": 1,
@@ -1088,7 +1088,6 @@
             "pos": "noun",
             "lvl": 1,
             "root_id": null,
-            "is_loan": true,
             "dialects": [
                 "General"
             ],
@@ -1167,6 +1166,174 @@
                     "eng": "The it was greatly needed."
                 }
             ]
+        },
+        {
+            "id": "dict_gunia",
+            "kln": "Gunia",
+            "eng": "Gunny sack; sack (loanword from Swahili)",
+            "phon": "Gu-ni-a",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_household"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_geik",
+            "kln": "Geik",
+            "eng": "they are (present copula, 3rd plural)",
+            "phon": "ge-ik",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_goyetaiet",
+            "kln": "Goyetaiet",
+            "eng": "braided leather cord; thin leather strap worn diagonally across warrior's chest to secure weapons",
+            "phon": "goy-et-ai-et",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Goyetaietinnik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_clothing",
+                "topic_body"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Goyetaiet ak rūn",
+                    "eng": "the braided chest strap"
+                }
+            ]
+        },
+        {
+            "id": "dict_gulu",
+            "kln": "Gulu",
+            "eng": "gurgling sound (water draining or bubbling)",
+            "phon": "Gu-lu",
+            "pos": "interjection",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_sound",
+                "topic_water"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Gulu gulu - boisyek ab ekab.",
+                    "eng": "Glug glug - water flowing from the gourd."
+                }
+            ]
+        },
+        {
+            "id": "dict_gili",
+            "kln": "Gili",
+            "eng": "roll or turn in circular motion",
+            "phon": "Gi-li",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_movement"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Gili gili - raget ab.",
+                    "eng": "Rolling rolling - the ball is rolling."
+                }
+            ]
+        },
+        {
+            "id": "dict_gom",
+            "kln": "Gom",
+            "eng": "hollow resonant sound (echo, metal striking)",
+            "phon": "Gom",
+            "pos": "interjection",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_sound"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Gom gom - chong'em ab.",
+                    "eng": "Dong dong - the bell sounds."
+                }
+            ]
+        },
+        {
+            "id": "dict_gochn",
+            "kln": "Ēgochīn",
+            "eng": "to give together; to distribute",
+            "phon": "Ēgochīn",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": []
         }
     ]
 }

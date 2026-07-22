@@ -1,7 +1,7 @@
 {
     "module_id": "core_dictionary_v1",
-    "version": 2.6,
-    "total_words": 414,
+    "version": 3.5,
+    "total_words": 483,
     "entries": [
         {
             "id": "dict_nai",
@@ -993,7 +993,7 @@
         {
             "id": "dict_ner",
             "kln": "Ner",
-            "eng": "To be fat / Fatten",
+            "eng": "fat / Fatten",
             "phon": "Ner",
             "pos": "verb",
             "lvl": 1,
@@ -1029,7 +1029,7 @@
         {
             "id": "dict_nerech",
             "kln": "Nerech",
-            "eng": "To be angry",
+            "eng": "angry",
             "phon": "Ne-rech",
             "pos": "verb",
             "lvl": 1,
@@ -2763,7 +2763,7 @@
         {
             "id": "dict_nyol",
             "kln": "Nyol",
-            "eng": "To be fitting / Right",
+            "eng": "fitting / Right",
             "phon": "Nyol",
             "pos": "verb",
             "lvl": 1,
@@ -3084,7 +3084,7 @@
         {
             "id": "dict_nyawaan",
             "kln": "Ny'awaan",
-            "eng": "Refers to abadon to waste",
+            "eng": "abadon to waste",
             "phon": "Ny'awaan",
             "pos": "noun",
             "lvl": 1,
@@ -3116,7 +3116,7 @@
         {
             "id": "dict_nwaakiit",
             "kln": "Nwaakiit",
-            "eng": "A term meaning abridge",
+            "eng": "abridge",
             "phon": "Nwaakiit",
             "pos": "noun",
             "lvl": 1,
@@ -3148,7 +3148,7 @@
         {
             "id": "dict_nglooltooyiintet",
             "kln": "Ng'ālooltooyiintet",
-            "eng": "Describes advocate",
+            "eng": "advocate",
             "phon": "Ng'ālooltooyiintet",
             "pos": "noun",
             "lvl": 1,
@@ -3180,7 +3180,7 @@
         {
             "id": "dict_nglooltooyik",
             "kln": "Ng'ālooltooyik",
-            "eng": "Describes advocates",
+            "eng": "advocates",
             "phon": "Ng'ālooltooyik",
             "pos": "noun",
             "lvl": 1,
@@ -3212,7 +3212,7 @@
         {
             "id": "dict_ngaanyaat",
             "kln": "Ng'aanyaat",
-            "eng": "Refers to a grain of sand",
+            "eng": "a grain of sand",
             "phon": "Ng'aanyaat",
             "pos": "noun",
             "lvl": 1,
@@ -3247,7 +3247,7 @@
         {
             "id": "dict_ntasimuutek",
             "kln": "Ntasimuutek",
-            "eng": "Denotes all ceremonial regalia",
+            "eng": "all ceremonial regalia",
             "phon": "Ntasimuutek",
             "pos": "noun",
             "lvl": 1,
@@ -3281,7 +3281,7 @@
         {
             "id": "dict_ngas",
             "kln": "Ng'as",
-            "eng": "Refers to aim high",
+            "eng": "aim high",
             "phon": "Ng'as",
             "pos": "noun",
             "lvl": 1,
@@ -3316,7 +3316,7 @@
         {
             "id": "dict_nyakurur",
             "kln": "Ny'akurur",
-            "eng": "Refers to about to be mature",
+            "eng": "about to be mature",
             "phon": "Ny'akurur",
             "pos": "noun",
             "lvl": 1,
@@ -3351,7 +3351,7 @@
         {
             "id": "dict_nkaryaanteet",
             "kln": "Nkaryaanteet",
-            "eng": "Refers to animal newly born calf",
+            "eng": "animal newly born calf",
             "phon": "Nkaryaanteet",
             "pos": "noun",
             "lvl": 1,
@@ -3386,7 +3386,7 @@
         {
             "id": "dict_naanykeey",
             "kln": "Naany' keey",
-            "eng": "Refers to animal(s) copulate",
+            "eng": "animal(s) copulate",
             "phon": "Naany' keey",
             "pos": "noun",
             "lvl": 1,
@@ -3421,7 +3421,7 @@
         {
             "id": "dict_ngatateek",
             "kln": "Ng'atateek",
-            "eng": "Describes animal waste",
+            "eng": "animal waste",
             "phon": "Ng'atateek",
             "pos": "noun",
             "lvl": 1,
@@ -3453,7 +3453,7 @@
         {
             "id": "dict_ngaabsoonik",
             "kln": "Ng'aabsoonik",
-            "eng": "Denotes annointings",
+            "eng": "annointings",
             "phon": "Ng'aabsoonik",
             "pos": "noun",
             "lvl": 1,
@@ -3485,7 +3485,7 @@
         {
             "id": "dict_ngaab",
             "kln": "Ng'aab",
-            "eng": "A term meaning anoint",
+            "eng": "anoint",
             "phon": "Ng'aab",
             "pos": "noun",
             "lvl": 1,
@@ -3520,7 +3520,7 @@
         {
             "id": "dict_ngaabeet",
             "kln": "Ng'aabeet",
-            "eng": "Denotes anointing",
+            "eng": "anointing",
             "phon": "Ng'aabeet",
             "pos": "noun",
             "lvl": 1,
@@ -3552,7 +3552,7 @@
         {
             "id": "dict_ngaabkeey",
             "kln": "Ng'aabkeey",
-            "eng": "Refers to anoint one another",
+            "eng": "anoint one another",
             "phon": "Ng'aabkeey",
             "pos": "noun",
             "lvl": 1,
@@ -3587,7 +3587,7 @@
         {
             "id": "dict_ngeet",
             "kln": "Ng'eet",
-            "eng": "Describes arise",
+            "eng": "arise",
             "phon": "Ng'eet",
             "pos": "noun",
             "lvl": 1,
@@ -3619,7 +3619,7 @@
         {
             "id": "dict_ntosuur",
             "kln": "Ntosuur",
-            "eng": "A term meaning ashame",
+            "eng": "ashame",
             "phon": "Ntosuur",
             "pos": "noun",
             "lvl": 1,
@@ -3654,7 +3654,7 @@
         {
             "id": "dict_ngooyoonti",
             "kln": "Ng'ooyoonti",
-            "eng": "Refers to bad feeling toward others",
+            "eng": "bad feeling toward others",
             "phon": "Ng'ooyoonti",
             "pos": "noun",
             "lvl": 1,
@@ -3689,7 +3689,7 @@
         {
             "id": "dict_ngooyeen",
             "kln": "Ng'ooyeen",
-            "eng": "Refers to bad feeling towards others",
+            "eng": "bad feeling towards others",
             "phon": "Ng'ooyeen",
             "pos": "noun",
             "lvl": 1,
@@ -3724,7 +3724,7 @@
         {
             "id": "dict_ntiit",
             "kln": "Nōōtiit",
-            "eng": "Refers to bank note",
+            "eng": "bank note",
             "phon": "Nōōtiit",
             "pos": "noun",
             "lvl": 1,
@@ -3759,7 +3759,7 @@
         {
             "id": "dict_ntiink",
             "kln": "Nōōtiinēk",
-            "eng": "Refers to bank notes",
+            "eng": "bank notes",
             "phon": "Nōōtiinēk",
             "pos": "noun",
             "lvl": 1,
@@ -3794,7 +3794,7 @@
         {
             "id": "dict_nakte",
             "kln": "Nakte",
-            "eng": "A term meaning bash",
+            "eng": "bash",
             "phon": "Nakte",
             "pos": "noun",
             "lvl": 1,
@@ -3829,7 +3829,7 @@
         {
             "id": "dict_nyilitan",
             "kln": "Ny'ilitan",
-            "eng": "Refers to be choosy or selective",
+            "eng": "be choosy or selective",
             "phon": "Ny'ilitan",
             "pos": "noun",
             "lvl": 1,
@@ -3864,7 +3864,7 @@
         {
             "id": "dict_ngwech",
             "kln": "Ng'wech",
-            "eng": "Refers to beckon to come",
+            "eng": "beckon to come",
             "phon": "Ng'wech",
             "pos": "noun",
             "lvl": 1,
@@ -3899,7 +3899,7 @@
         {
             "id": "dict_nyiy",
             "kln": "Ny'iy",
-            "eng": "Refers to become filled up",
+            "eng": "become filled up",
             "phon": "Ny'iy",
             "pos": "noun",
             "lvl": 1,
@@ -3934,7 +3934,7 @@
         {
             "id": "dict_nyer",
             "kln": "Ny'er",
-            "eng": "Refers to become very ill",
+            "eng": "become very ill",
             "phon": "Ny'er",
             "pos": "noun",
             "lvl": 1,
@@ -3969,7 +3969,7 @@
         {
             "id": "dict_nwaakan",
             "kln": "Nwaakan",
-            "eng": "Refers to be desperate",
+            "eng": "be desperate",
             "phon": "Nwaakan",
             "pos": "noun",
             "lvl": 1,
@@ -4004,7 +4004,7 @@
         {
             "id": "dict_nyoolu",
             "kln": "Ny'oolu",
-            "eng": "A term meaning befitting",
+            "eng": "befitting",
             "phon": "Ny'oolu",
             "pos": "noun",
             "lvl": 1,
@@ -4039,7 +4039,7 @@
         {
             "id": "dict_ngyn",
             "kln": "Ng'ēēyēn",
-            "eng": "Refers to be dawn",
+            "eng": "be dawn",
             "phon": "Ng'ēēyēn",
             "pos": "noun",
             "lvl": 1,
@@ -4074,7 +4074,7 @@
         {
             "id": "dict_ngerech",
             "kln": "Ng'erech",
-            "eng": "Refers to be glad",
+            "eng": "be glad",
             "phon": "Ng'erech",
             "pos": "noun",
             "lvl": 1,
@@ -4109,7 +4109,7 @@
         {
             "id": "dict_ntus",
             "kln": "Ntus",
-            "eng": "Refers to be humble",
+            "eng": "be humble",
             "phon": "Ntus",
             "pos": "noun",
             "lvl": 1,
@@ -4144,7 +4144,7 @@
         {
             "id": "dict_nyaal",
             "kln": "Ny'aal",
-            "eng": "Refers to be weak and lazy",
+            "eng": "be weak and lazy",
             "phon": "Ny'aal",
             "pos": "noun",
             "lvl": 1,
@@ -4179,7 +4179,7 @@
         {
             "id": "dict_nyiirn",
             "kln": "Ny'iirēn",
-            "eng": "A term meaning beliitle",
+            "eng": "beliitle",
             "phon": "Ny'iirēn",
             "pos": "noun",
             "lvl": 1,
@@ -4214,7 +4214,7 @@
         {
             "id": "dict_nyal",
             "kln": "Ny'al",
-            "eng": "Refers to bent back",
+            "eng": "bent back",
             "phon": "Ny'al",
             "pos": "noun",
             "lvl": 1,
@@ -4249,7 +4249,7 @@
         {
             "id": "dict_ntooy",
             "kln": "Ntooy",
-            "eng": "Refers to be on the front",
+            "eng": "be on the front",
             "phon": "Ntooy",
             "pos": "noun",
             "lvl": 1,
@@ -4284,7 +4284,7 @@
         {
             "id": "dict_noorta",
             "kln": "Noorta",
-            "eng": "Refers to be straight up",
+            "eng": "be straight up",
             "phon": "Noorta",
             "pos": "noun",
             "lvl": 1,
@@ -4319,7 +4319,7 @@
         {
             "id": "dict_ngch",
             "kln": "Ng'ēch",
-            "eng": "Refers to be tense",
+            "eng": "be tense",
             "phon": "Ng'ēch",
             "pos": "noun",
             "lvl": 1,
@@ -4354,7 +4354,7 @@
         {
             "id": "dict_nyas",
             "kln": "Ny'as",
-            "eng": "Refers to be very weak",
+            "eng": "be very weak",
             "phon": "Ny'as",
             "pos": "noun",
             "lvl": 1,
@@ -4389,7 +4389,7 @@
         {
             "id": "dict_naamchiikong",
             "kln": "Naamchiikong'",
-            "eng": "A term meaning black-jack",
+            "eng": "black-jack",
             "phon": "Naamchiikong'",
             "pos": "noun",
             "lvl": 1,
@@ -4424,7 +4424,7 @@
         {
             "id": "dict_nyol_1",
             "kln": "Ny'ol",
-            "eng": "A term meaning blend",
+            "eng": "blend",
             "phon": "Ny'ol",
             "pos": "noun",
             "lvl": 1,
@@ -4459,7 +4459,7 @@
         {
             "id": "dict_nuch",
             "kln": "Nuch",
-            "eng": "A term meaning blow",
+            "eng": "blow",
             "phon": "Nuch",
             "pos": "noun",
             "lvl": 1,
@@ -4494,7 +4494,7 @@
         {
             "id": "dict_ngutuumeen",
             "kln": "Ng'utuumeen",
-            "eng": "Refers to blunt implements",
+            "eng": "blunt implements",
             "phon": "Ng'utuumeen",
             "pos": "noun",
             "lvl": 1,
@@ -4529,7 +4529,7 @@
         {
             "id": "dict_naany",
             "kln": "Naany'",
-            "eng": "Refers to board a vessel",
+            "eng": "board a vessel",
             "phon": "Naany'",
             "pos": "noun",
             "lvl": 1,
@@ -4564,7 +4564,7 @@
         {
             "id": "dict_nonosan",
             "kln": "Nonosan",
-            "eng": "Refers to body swell",
+            "eng": "body swell",
             "phon": "Nonosan",
             "pos": "noun",
             "lvl": 1,
@@ -4599,7 +4599,7 @@
         {
             "id": "dict_nchabukyaantet",
             "kln": "Nchabukyaantet",
-            "eng": "Describes bog area",
+            "eng": "bog area",
             "phon": "Nchabukyaantet",
             "pos": "noun",
             "lvl": 1,
@@ -4631,7 +4631,7 @@
         {
             "id": "dict_ngbbiint",
             "kln": "Ng'ēbēēbiintē",
-            "eng": "Refers to boss like",
+            "eng": "boss like",
             "phon": "Ng'ēbēēbiintē",
             "pos": "noun",
             "lvl": 1,
@@ -4666,7 +4666,7 @@
         {
             "id": "dict_nyikaneet",
             "kln": "Ny'ikaneet",
-            "eng": "Describes brave or courageous person",
+            "eng": "brave or courageous person",
             "phon": "Ny'ikaneet",
             "pos": "noun",
             "lvl": 1,
@@ -4698,7 +4698,7 @@
         {
             "id": "dict_nyeere",
             "kln": "Ny'eere",
-            "eng": "Refers to break down",
+            "eng": "break down",
             "phon": "Ny'eere",
             "pos": "noun",
             "lvl": 1,
@@ -4767,7 +4767,7 @@
         {
             "id": "dict_ngim",
             "kln": "Ng'im",
-            "eng": "Refers to break off a piece of glass,wood , pot etc",
+            "eng": "break off a piece of glass,wood , pot etc",
             "phon": "Ng'im",
             "pos": "noun",
             "lvl": 1,
@@ -4802,7 +4802,7 @@
         {
             "id": "dict_ngasur",
             "kln": "Ng'asur",
-            "eng": "Refers to break something from the middle",
+            "eng": "break something from the middle",
             "phon": "Ng'asur",
             "pos": "noun",
             "lvl": 1,
@@ -4837,7 +4837,7 @@
         {
             "id": "dict_ngb",
             "kln": "Ng'āāb",
-            "eng": "Refers to bring forth a wife or bride",
+            "eng": "bring forth a wife or bride",
             "phon": "Ng'āāb",
             "pos": "noun",
             "lvl": 1,
@@ -4872,7 +4872,7 @@
         {
             "id": "dict_nyis",
             "kln": "Ny'is",
-            "eng": "A term meaning broken",
+            "eng": "broken",
             "phon": "Ny'is",
             "pos": "noun",
             "lvl": 1,
@@ -4907,7 +4907,7 @@
         {
             "id": "dict_ngeetaabya",
             "kln": "Ng'eetaabya",
-            "eng": "A term meaning brother",
+            "eng": "brother",
             "phon": "Ng'eetaabya",
             "pos": "noun",
             "lvl": 1,
@@ -4942,7 +4942,7 @@
         {
             "id": "dict_ngeetiibya",
             "kln": "Ng'eetiibya",
-            "eng": "A term meaning brothers",
+            "eng": "brothers",
             "phon": "Ng'eetiibya",
             "pos": "noun",
             "lvl": 1,
@@ -4977,7 +4977,7 @@
         {
             "id": "dict_nabileese",
             "kln": "Nabileese",
-            "eng": "Refers to brown hyena",
+            "eng": "brown hyena",
             "phon": "Nabileese",
             "pos": "noun",
             "lvl": 1,
@@ -5012,7 +5012,7 @@
         {
             "id": "dict_naanto",
             "kln": "Naanto",
-            "eng": "Refers to brownish cow",
+            "eng": "brownish cow",
             "phon": "Naanto",
             "pos": "noun",
             "lvl": 1,
@@ -5047,7 +5047,7 @@
         {
             "id": "dict_naangchi",
             "kln": "Naang'chi",
-            "eng": "Refers to build grudge against",
+            "eng": "build grudge against",
             "phon": "Naang'chi",
             "pos": "noun",
             "lvl": 1,
@@ -5082,7 +5082,7 @@
         {
             "id": "dict_naangnaangyaat",
             "kln": "Naang'naang'yaat",
-            "eng": "Refers to bush berry",
+            "eng": "bush berry",
             "phon": "Naang'naang'yaat",
             "pos": "noun",
             "lvl": 1,
@@ -5117,7 +5117,7 @@
         {
             "id": "dict_neekiteetweet",
             "kln": "Neekiteetweet",
-            "eng": "Describes bush berry plant/tree",
+            "eng": "bush berry plant/tree",
             "phon": "Neekiteetweet",
             "pos": "noun",
             "lvl": 1,
@@ -5151,7 +5151,7 @@
         {
             "id": "dict_naay",
             "kln": "Naay",
-            "eng": "Refers to cage in",
+            "eng": "cage in",
             "phon": "Naay",
             "pos": "noun",
             "lvl": 1,
@@ -5186,7 +5186,7 @@
         {
             "id": "dict_ngweng",
             "kln": "Ng'weng'",
-            "eng": "Refers to call for an alarm",
+            "eng": "call for an alarm",
             "phon": "Ng'weng'",
             "pos": "noun",
             "lvl": 1,
@@ -5221,7 +5221,7 @@
         {
             "id": "dict_nyaamnyaam",
             "kln": "Ny'aam ny'aam",
-            "eng": "Refers to candy for children or kids",
+            "eng": "candy for children or kids",
             "phon": "Ny'aam ny'aam",
             "pos": "noun",
             "lvl": 1,
@@ -5256,7 +5256,7 @@
         {
             "id": "dict_nchakayiit",
             "kln": "Nchakayiit",
-            "eng": "A term meaning cannabis",
+            "eng": "cannabis",
             "phon": "Nchakayiit",
             "pos": "noun",
             "lvl": 1,
@@ -5291,7 +5291,7 @@
         {
             "id": "dict_nkiyyowy",
             "kln": "Nkiyyowēy",
-            "eng": "Refers to ceremonial friend",
+            "eng": "ceremonial friend",
             "phon": "Nkiyyowēy",
             "pos": "noun",
             "lvl": 1,
@@ -5326,7 +5326,7 @@
         {
             "id": "dict_ntasimnyeet",
             "kln": "Ntasimny'eet",
-            "eng": "Refers to ceremonial regalia or gear",
+            "eng": "ceremonial regalia or gear",
             "phon": "Ntasimny'eet",
             "pos": "noun",
             "lvl": 1,
@@ -5361,7 +5361,7 @@
         {
             "id": "dict_nomchi",
             "kln": "Nomchi",
-            "eng": "Refers to carry on with the course",
+            "eng": "carry on with the course",
             "phon": "Nomchi",
             "pos": "noun",
             "lvl": 1,
@@ -5396,7 +5396,7 @@
         {
             "id": "dict_naakan",
             "kln": "Naakan",
-            "eng": "Refers to cattle feed",
+            "eng": "cattle feed",
             "phon": "Naakan",
             "pos": "noun",
             "lvl": 1,
@@ -5431,7 +5431,7 @@
         {
             "id": "dict_ngoror",
             "kln": "Ng'oror",
-            "eng": "Refers to caugh and spit out",
+            "eng": "caugh and spit out",
             "phon": "Ng'oror",
             "pos": "noun",
             "lvl": 1,
@@ -5466,7 +5466,7 @@
         {
             "id": "dict_ngwaan",
             "kln": "Ng'waan",
-            "eng": "Refers to cause someone to fall down by wedging between the legs",
+            "eng": "cause someone to fall down by wedging between the legs",
             "phon": "Ng'waan",
             "pos": "noun",
             "lvl": 1,
@@ -5501,7 +5501,7 @@
         {
             "id": "dict_nayye",
             "kln": "Nayye",
-            "eng": "Refers to cause to get along well",
+            "eng": "cause to get along well",
             "phon": "Nayye",
             "pos": "noun",
             "lvl": 1,
@@ -5536,7 +5536,7 @@
         {
             "id": "dict_nuun",
             "kln": "Nuun",
-            "eng": "Refers to cause to rot",
+            "eng": "cause to rot",
             "phon": "Nuun",
             "pos": "noun",
             "lvl": 1,
@@ -5571,7 +5571,7 @@
         {
             "id": "dict_noontn",
             "kln": "Noontēn",
-            "eng": "Refers to cause unrest",
+            "eng": "cause unrest",
             "phon": "Noontēn",
             "pos": "noun",
             "lvl": 1,
@@ -5606,7 +5606,7 @@
         {
             "id": "dict_naknakan",
             "kln": "Naknakan",
-            "eng": "Refers to chew food fast",
+            "eng": "chew food fast",
             "phon": "Naknakan",
             "pos": "noun",
             "lvl": 1,
@@ -5641,7 +5641,7 @@
         {
             "id": "dict_ngul",
             "kln": "Ng'ul",
-            "eng": "Refers to chew hard meat",
+            "eng": "chew hard meat",
             "phon": "Ng'ul",
             "pos": "noun",
             "lvl": 1,
@@ -5676,7 +5676,7 @@
         {
             "id": "dict_nkokyeet",
             "kln": "Nkokyeet",
-            "eng": "Refers to chicken",
+            "eng": "chicken",
             "phon": "Nkokyeet",
             "pos": "noun",
             "lvl": 1,
@@ -5711,7 +5711,7 @@
         {
             "id": "dict_ngoom",
             "kln": "Ng'oom",
-            "eng": "Refers to chunk out a bit",
+            "eng": "chunk out a bit",
             "phon": "Ng'oom",
             "pos": "noun",
             "lvl": 1,
@@ -5746,7 +5746,7 @@
         {
             "id": "dict_nyaban",
             "kln": "Ny'aban",
-            "eng": "Refers to claim for something",
+            "eng": "claim for something",
             "phon": "Ny'aban",
             "pos": "noun",
             "lvl": 1,
@@ -5781,7 +5781,7 @@
         {
             "id": "dict_ngongoy",
             "kln": "Ng'ong'oy",
-            "eng": "Refers to clear off the upper layer",
+            "eng": "clear off the upper layer",
             "phon": "Ng'ong'oy",
             "pos": "noun",
             "lvl": 1,
@@ -5816,7 +5816,7 @@
         {
             "id": "dict_nkateenik",
             "kln": "Nkateenik",
-            "eng": "Describes climbers with wild edible fruit",
+            "eng": "climbers with wild edible fruit",
             "phon": "Nkateenik",
             "pos": "noun",
             "lvl": 1,
@@ -5848,7 +5848,7 @@
         {
             "id": "dict_neekite",
             "kln": "Neekite",
-            "eng": "Refers to close to or at",
+            "eng": "close to or at",
             "phon": "Neekite",
             "pos": "noun",
             "lvl": 1,
@@ -5883,7 +5883,7 @@
         {
             "id": "dict_neekiteen",
             "kln": "Neekiteen",
-            "eng": "Refers to close to proximity",
+            "eng": "close to proximity",
             "phon": "Neekiteen",
             "pos": "noun",
             "lvl": 1,
@@ -5953,7 +5953,7 @@
         {
             "id": "dict_naasit",
             "kln": "Naasit",
-            "eng": "Refers to coconut oil",
+            "eng": "coconut oil",
             "phon": "Naasit",
             "pos": "noun",
             "lvl": 1,
@@ -5988,7 +5988,7 @@
         {
             "id": "dict_nor",
             "kln": "Nor",
-            "eng": "Refers to collect things that have been dried up",
+            "eng": "collect things that have been dried up",
             "phon": "Nor",
             "pos": "noun",
             "lvl": 1,
@@ -6023,7 +6023,7 @@
         {
             "id": "dict_nooku",
             "kln": "Nooku",
-            "eng": "Refers to come close",
+            "eng": "come close",
             "phon": "Nooku",
             "pos": "noun",
             "lvl": 1,
@@ -6058,7 +6058,7 @@
         {
             "id": "dict_nyooy",
             "kln": "Ny'ooy",
-            "eng": "Refers to come first",
+            "eng": "come first",
             "phon": "Ny'ooy",
             "pos": "noun",
             "lvl": 1,
@@ -6093,7 +6093,7 @@
         {
             "id": "dict_ngt",
             "kln": "Ng'ēēt",
-            "eng": "Refers to come out of seclusion after circumcision",
+            "eng": "come out of seclusion after circumcision",
             "phon": "Ng'ēēt",
             "pos": "noun",
             "lvl": 1,
@@ -6128,7 +6128,7 @@
         {
             "id": "dict_nkaa",
             "kln": "Nkaa",
-            "eng": "A term meaning although",
+            "eng": "although",
             "phon": "Nkaa",
             "pos": "noun",
             "lvl": 1,
@@ -6162,7 +6162,7 @@
         {
             "id": "dict_nkit",
             "kln": "Nkit",
-            "eng": "A term meaning alone",
+            "eng": "alone",
             "phon": "Nkit",
             "pos": "noun",
             "lvl": 1,
@@ -6197,7 +6197,7 @@
         {
             "id": "dict_nkity",
             "kln": "Nkityō",
-            "eng": "A term meaning alone",
+            "eng": "alone",
             "phon": "Nkityō",
             "pos": "noun",
             "lvl": 1,
@@ -6232,7 +6232,7 @@
         {
             "id": "dict_nto",
             "kln": "Nto",
-            "eng": "A term meaning and",
+            "eng": "and",
             "phon": "Nto",
             "pos": "noun",
             "lvl": 1,
@@ -6267,7 +6267,7 @@
         {
             "id": "dict_nkkk",
             "kln": "Nkōkōōk",
-            "eng": "A term meaning chickens",
+            "eng": "chickens",
             "phon": "Nkōkōōk",
             "pos": "noun",
             "lvl": 1,
@@ -6301,7 +6301,7 @@
         {
             "id": "dict_nguruur",
             "kln": "Ng'uruur",
-            "eng": "A term meaning clear",
+            "eng": "clear",
             "phon": "Ng'uruur",
             "pos": "noun",
             "lvl": 1,
@@ -6336,7 +6336,7 @@
         {
             "id": "dict_net",
             "kln": "Net",
-            "eng": "A term meaning back",
+            "eng": "back",
             "phon": "Net",
             "pos": "noun",
             "lvl": 1,
@@ -6372,7 +6372,7 @@
         {
             "id": "dict_ngasngas",
             "kln": "Ng'asng'as",
-            "eng": "A term meaning brittle",
+            "eng": "brittle",
             "phon": "Ng'asng'as",
             "pos": "noun",
             "lvl": 1,
@@ -6408,7 +6408,7 @@
         {
             "id": "dict_ngasngaseen",
             "kln": "Ng'asng'aseen",
-            "eng": "A term meaning brittle",
+            "eng": "brittle",
             "phon": "Ng'asng'aseen",
             "pos": "noun",
             "lvl": 1,
@@ -6444,7 +6444,7 @@
         {
             "id": "dict_ngsngsch",
             "kln": "Ng'āsng'āsēch",
-            "eng": "A term meaning brittle",
+            "eng": "brittle",
             "phon": "Ng'āsng'āsēch",
             "pos": "noun",
             "lvl": 1,
@@ -6480,7 +6480,7 @@
         {
             "id": "dict_ngaal",
             "kln": "Ng'aal",
-            "eng": "A term meaning cheat",
+            "eng": "cheat",
             "phon": "Ng'aal",
             "pos": "noun",
             "lvl": 1,
@@ -6515,7 +6515,7 @@
         {
             "id": "dict_nyeem",
             "kln": "Ny'eem",
-            "eng": "A term meaning abuse",
+            "eng": "abuse",
             "phon": "Ny'eem",
             "pos": "noun",
             "lvl": 1,
@@ -6553,7 +6553,7 @@
         {
             "id": "dict_nyeenyuu",
             "kln": "Ny'eeny'uu",
-            "eng": "Refers to belongs to me",
+            "eng": "belongs to me",
             "phon": "Ny'eeny'uu",
             "pos": "noun",
             "lvl": 1,
@@ -6588,7 +6588,7 @@
         {
             "id": "dict_nynyoo",
             "kln": "Ny'ēēny'oo",
-            "eng": "Refers to belongs to us",
+            "eng": "belongs to us",
             "phon": "Ny'ēēny'oo",
             "pos": "noun",
             "lvl": 1,
@@ -6623,7 +6623,7 @@
         {
             "id": "dict_nakta",
             "kln": "Nakta",
-            "eng": "A term meaning bin",
+            "eng": "bin",
             "phon": "Nakta",
             "pos": "noun",
             "lvl": 1,
@@ -6657,7 +6657,7 @@
         {
             "id": "dict_nyaanyaawa",
             "kln": "Ny'aany'aawa",
-            "eng": "A term meaning bog",
+            "eng": "bog",
             "phon": "Ny'aany'aawa",
             "pos": "noun",
             "lvl": 1,
@@ -6694,7 +6694,7 @@
         {
             "id": "dict_nyaanyaaweet",
             "kln": "Ny'aany'aaweet",
-            "eng": "A term meaning bog",
+            "eng": "bog",
             "phon": "Ny'aany'aaweet",
             "pos": "noun",
             "lvl": 1,
@@ -6731,7 +6731,7 @@
         {
             "id": "dict_ngoom_1",
             "kln": "Ng'oom",
-            "eng": "A term meaning brainy",
+            "eng": "brainy",
             "phon": "Ng'oom",
             "pos": "noun",
             "lvl": 1,
@@ -6765,7 +6765,7 @@
         {
             "id": "dict_ngas_1",
             "kln": "Ng'as",
-            "eng": "Refers to breathe in",
+            "eng": "breathe in",
             "phon": "Ng'as",
             "pos": "noun",
             "lvl": 1,
@@ -6799,7 +6799,7 @@
         {
             "id": "dict_ngoom_2",
             "kln": "Ng'oom",
-            "eng": "A term meaning bright",
+            "eng": "bright",
             "phon": "Ng'oom",
             "pos": "noun",
             "lvl": 1,
@@ -6835,7 +6835,7 @@
         {
             "id": "dict_nyasore",
             "kln": "Ny'asore",
-            "eng": "A term meaning canabis",
+            "eng": "canabis",
             "phon": "Ny'asore",
             "pos": "noun",
             "lvl": 1,
@@ -6871,7 +6871,7 @@
         {
             "id": "dict_nyasorook",
             "kln": "Ny'asorook",
-            "eng": "A term meaning canabis",
+            "eng": "canabis",
             "phon": "Ny'asorook",
             "pos": "noun",
             "lvl": 1,
@@ -6907,7 +6907,7 @@
         {
             "id": "dict_nyasorooy",
             "kln": "Ny'asorooy",
-            "eng": "A term meaning canabis",
+            "eng": "canabis",
             "phon": "Ny'asorooy",
             "pos": "noun",
             "lvl": 1,
@@ -6943,7 +6943,7 @@
         {
             "id": "dict_ntasiim",
             "kln": "Ntasiim",
-            "eng": "A term meaning cleanse",
+            "eng": "cleanse",
             "phon": "Ntasiim",
             "pos": "noun",
             "lvl": 1,
@@ -6978,7 +6978,7 @@
         {
             "id": "dict_nkekuut",
             "kln": "Nkekuut",
-            "eng": "A term meaning cliff",
+            "eng": "cliff",
             "phon": "Nkekuut",
             "pos": "noun",
             "lvl": 1,
@@ -7013,7 +7013,7 @@
         {
             "id": "dict_nkekuunik",
             "kln": "Nkekuunik",
-            "eng": "Denotes cliffs",
+            "eng": "cliffs",
             "phon": "Nkekuunik",
             "pos": "noun",
             "lvl": 1,
@@ -7047,7 +7047,7 @@
         {
             "id": "dict_naach",
             "kln": "Naach",
-            "eng": "A term meaning clothe",
+            "eng": "clothe",
             "phon": "Naach",
             "pos": "noun",
             "lvl": 1,
@@ -7082,7 +7082,7 @@
         {
             "id": "dict_naa",
             "kln": "Naa",
-            "eng": "A term meaning at",
+            "eng": "at",
             "phon": "Naa",
             "pos": "noun",
             "lvl": 1,
@@ -7117,7 +7117,7 @@
         {
             "id": "dict_ngtil",
             "kln": "Ng'ētil",
-            "eng": "A term meaning break",
+            "eng": "break",
             "phon": "Ng'ētil",
             "pos": "noun",
             "lvl": 1,
@@ -7155,7 +7155,7 @@
         {
             "id": "dict_nyiis",
             "kln": "Ny'iis",
-            "eng": "A term meaning break",
+            "eng": "break",
             "phon": "Ny'iis",
             "pos": "noun",
             "lvl": 1,
@@ -7193,7 +7193,7 @@
         {
             "id": "dict_nyk",
             "kln": "Ny'ōōk",
-            "eng": "Refers to be brave",
+            "eng": "be brave",
             "phon": "Ny'ōōk",
             "pos": "noun",
             "lvl": 1,
@@ -7227,7 +7227,7 @@
         {
             "id": "dict_nyaas",
             "kln": "Ny'aas",
-            "eng": "Refers to be irresponsible",
+            "eng": "be irresponsible",
             "phon": "Ny'aas",
             "pos": "noun",
             "lvl": 1,
@@ -7261,7 +7261,7 @@
         {
             "id": "dict_ntos",
             "kln": "Ntos",
-            "eng": "Describes blister",
+            "eng": "blister",
             "phon": "Ntos",
             "pos": "noun",
             "lvl": 1,
@@ -7296,7 +7296,7 @@
         {
             "id": "dict_nyikan",
             "kln": "Ny'ikan",
-            "eng": "A term meaning brave",
+            "eng": "brave",
             "phon": "Ny'ikan",
             "pos": "noun",
             "lvl": 1,
@@ -7332,7 +7332,7 @@
         {
             "id": "dict_nyikn",
             "kln": "Ny'ikāān",
-            "eng": "A term meaning brave",
+            "eng": "brave",
             "phon": "Ny'ikāān",
             "pos": "noun",
             "lvl": 1,
@@ -7368,7 +7368,7 @@
         {
             "id": "dict_nteenee",
             "kln": "Nteenee",
-            "eng": "A term meaning but",
+            "eng": "but",
             "phon": "Nteenee",
             "pos": "noun",
             "lvl": 1,
@@ -7404,7 +7404,7 @@
         {
             "id": "dict_nt",
             "kln": "Ntēē",
-            "eng": "A term meaning but",
+            "eng": "but",
             "phon": "Ntēē",
             "pos": "noun",
             "lvl": 1,
@@ -7440,7 +7440,7 @@
         {
             "id": "dict_nto_1",
             "kln": "Nto",
-            "eng": "A term meaning but",
+            "eng": "but",
             "phon": "Nto",
             "pos": "noun",
             "lvl": 1,
@@ -7476,7 +7476,7 @@
         {
             "id": "dict_ngecher",
             "kln": "Ng'echer",
-            "eng": "Refers to chair",
+            "eng": "chair",
             "phon": "Ng'echer",
             "pos": "noun",
             "lvl": 1,
@@ -7511,7 +7511,7 @@
         {
             "id": "dict_ngechereet",
             "kln": "Ng'echereet",
-            "eng": "Refers to chair",
+            "eng": "chair",
             "phon": "Ng'echereet",
             "pos": "noun",
             "lvl": 1,
@@ -7546,7 +7546,7 @@
         {
             "id": "dict_ngchrk",
             "kln": "Ng'ēchērōōk",
-            "eng": "A term meaning chairs",
+            "eng": "chairs",
             "phon": "Ng'ēchērōōk",
             "pos": "noun",
             "lvl": 1,
@@ -7580,7 +7580,7 @@
         {
             "id": "dict_ngiiriteet",
             "kln": "Ng'iiriteet",
-            "eng": "Describes chameleon",
+            "eng": "chameleon",
             "phon": "Ng'iiriteet",
             "pos": "noun",
             "lvl": 1,
@@ -7615,7 +7615,7 @@
         {
             "id": "dict_nyiiriityet",
             "kln": "Ny'iiriityet",
-            "eng": "Describes chameleon",
+            "eng": "chameleon",
             "phon": "Ny'iiriityet",
             "pos": "noun",
             "lvl": 1,
@@ -7650,7 +7650,7 @@
         {
             "id": "dict_nyiiriitay",
             "kln": "Ny'iiriitay",
-            "eng": "Describes chameleons",
+            "eng": "chameleons",
             "phon": "Ny'iiriitay",
             "pos": "noun",
             "lvl": 1,
@@ -7685,7 +7685,7 @@
         {
             "id": "dict_nyiiriitayiik",
             "kln": "Ny'iiriitayiik",
-            "eng": "Describes chameleons",
+            "eng": "chameleons",
             "phon": "Ny'iiriitayiik",
             "pos": "noun",
             "lvl": 1,
@@ -7720,7 +7720,7 @@
         {
             "id": "dict_nooneet",
             "kln": "Nooneet",
-            "eng": "Describes bag",
+            "eng": "bag",
             "phon": "Nooneet",
             "pos": "noun",
             "lvl": 1,
@@ -7755,7 +7755,7 @@
         {
             "id": "dict_nat",
             "kln": "Nat",
-            "eng": "A term meaning castrate",
+            "eng": "castrate",
             "phon": "Nat",
             "pos": "noun",
             "lvl": 1,
@@ -7790,7 +7790,7 @@
         {
             "id": "dict_nato",
             "kln": "Nato",
-            "eng": "A term meaning castration",
+            "eng": "castration",
             "phon": "Nato",
             "pos": "noun",
             "lvl": 1,
@@ -7825,7 +7825,7 @@
         {
             "id": "dict_neekweet",
             "kln": "Neekweet",
-            "eng": "Describes child",
+            "eng": "child",
             "phon": "Neekweet",
             "pos": "noun",
             "lvl": 1,
@@ -7861,7 +7861,7 @@
         {
             "id": "dict_neekwaantiit",
             "kln": "Neekwaantiit",
-            "eng": "A term meaning childhood",
+            "eng": "childhood",
             "phon": "Neekwaantiit",
             "pos": "noun",
             "lvl": 1,
@@ -7895,7 +7895,7 @@
         {
             "id": "dict_neekook",
             "kln": "Neekook",
-            "eng": "A term meaning children",
+            "eng": "children",
             "phon": "Neekook",
             "pos": "noun",
             "lvl": 1,
@@ -7931,7 +7931,7 @@
         {
             "id": "dict_naany_1",
             "kln": "Naany'",
-            "eng": "Refers to climb inti or up",
+            "eng": "climb inti or up",
             "phon": "Naany'",
             "pos": "noun",
             "lvl": 1,
@@ -7965,7 +7965,7 @@
         {
             "id": "dict_naykeet",
             "kln": "Naykeet",
-            "eng": "Refers to coagulated blood",
+            "eng": "coagulated blood",
             "phon": "Naykeet",
             "pos": "noun",
             "lvl": 1,
@@ -8001,7 +8001,7 @@
         {
             "id": "dict_naykeetook",
             "kln": "Naykeetook",
-            "eng": "Refers to coagulated blood",
+            "eng": "coagulated blood",
             "phon": "Naykeetook",
             "pos": "noun",
             "lvl": 1,
@@ -8037,7 +8037,7 @@
         {
             "id": "dict_netuu",
             "kln": "Netuu",
-            "eng": "Refers to come last",
+            "eng": "come last",
             "phon": "Netuu",
             "pos": "noun",
             "lvl": 1,
@@ -8071,7 +8071,7 @@
         {
             "id": "dict_ntootyaanteet",
             "kln": "Ntootyaanteet",
-            "eng": "Denotes banana",
+            "eng": "banana",
             "phon": "Ntootyaanteet",
             "pos": "noun",
             "lvl": 1,
@@ -8140,7 +8140,7 @@
         {
             "id": "dict_nyoroos",
             "kln": "Ny'oroos",
-            "eng": "Refers to be stubborn",
+            "eng": "be stubborn",
             "phon": "Ny'oroos",
             "pos": "noun",
             "lvl": 1,
@@ -8174,7 +8174,7 @@
         {
             "id": "dict_ngutum",
             "kln": "Ng'utum",
-            "eng": "A term meaning blunt",
+            "eng": "blunt",
             "phon": "Ng'utum",
             "pos": "noun",
             "lvl": 1,
@@ -8209,7 +8209,7 @@
         {
             "id": "dict_ns",
             "kln": "Nēs",
-            "eng": "A term meaning blush",
+            "eng": "blush",
             "phon": "Nēs",
             "pos": "noun",
             "lvl": 1,
@@ -8243,7 +8243,7 @@
         {
             "id": "dict_ngeetiik",
             "kln": "Ng'eetiik",
-            "eng": "Denotes boys",
+            "eng": "boys",
             "phon": "Ng'eetiik",
             "pos": "noun",
             "lvl": 1,
@@ -8278,7 +8278,7 @@
         {
             "id": "dict_ngt_1",
             "kln": "Ng'ētē",
-            "eng": "A term meaning circumcise",
+            "eng": "circumcise",
             "phon": "Ng'ētē",
             "pos": "noun",
             "lvl": 1,
@@ -8314,7 +8314,7 @@
         {
             "id": "dict_namba_1",
             "kln": "Namba",
-            "eng": "A term meaning aggregate",
+            "eng": "aggregate",
             "phon": "Namba",
             "pos": "noun",
             "lvl": 1,
@@ -8348,7 +8348,7 @@
         {
             "id": "dict_nyakuur",
             "kln": "Ny'akuur",
-            "eng": "Refers to about to get ready",
+            "eng": "about to get ready",
             "phon": "Ny'akuur",
             "pos": "noun",
             "lvl": 1,
@@ -8382,7 +8382,7 @@
         {
             "id": "dict_nyakuuren",
             "kln": "Ny'akuuren",
-            "eng": "Refers to about to get ready",
+            "eng": "about to get ready",
             "phon": "Ny'akuuren",
             "pos": "noun",
             "lvl": 1,
@@ -8416,7 +8416,7 @@
         {
             "id": "dict_nereek",
             "kln": "Nereek",
-            "eng": "A term meaning anger",
+            "eng": "anger",
             "phon": "Nereek",
             "pos": "noun",
             "lvl": 1,
@@ -8452,7 +8452,7 @@
         {
             "id": "dict_nereekek",
             "kln": "Nereekek",
-            "eng": "A term meaning anger",
+            "eng": "anger",
             "phon": "Nereekek",
             "pos": "noun",
             "lvl": 1,
@@ -8488,7 +8488,7 @@
         {
             "id": "dict_nyit",
             "kln": "Ny'it",
-            "eng": "A term meaning annoy",
+            "eng": "annoy",
             "phon": "Ny'it",
             "pos": "noun",
             "lvl": 1,
@@ -8524,7 +8524,7 @@
         {
             "id": "dict_nereech",
             "kln": "Nereech",
-            "eng": "Refers to be angry",
+            "eng": "be angry",
             "phon": "Nereech",
             "pos": "noun",
             "lvl": 1,
@@ -8558,7 +8558,7 @@
         {
             "id": "dict_nyru",
             "kln": "Ny'ēēru",
-            "eng": "Refers to be angry",
+            "eng": "be angry",
             "phon": "Ny'ēēru",
             "pos": "noun",
             "lvl": 1,
@@ -8592,7 +8592,7 @@
         {
             "id": "dict_nyeenywaa",
             "kln": "Ny'eeny'waa",
-            "eng": "Refers to belong(s) to them",
+            "eng": "belong(s) to them",
             "phon": "Ny'eeny'waa",
             "pos": "noun",
             "lvl": 1,
@@ -8626,7 +8626,7 @@
         {
             "id": "dict_nenywaan",
             "kln": "Neny'waan",
-            "eng": "Refers to belong(s) to them",
+            "eng": "belong(s) to them",
             "phon": "Neny'waan",
             "pos": "noun",
             "lvl": 1,
@@ -8660,7 +8660,7 @@
         {
             "id": "dict_nyeenguung",
             "kln": "Ny'eeng'uung'",
-            "eng": "Refers to belongs to you",
+            "eng": "belongs to you",
             "phon": "Ny'eeng'uung'",
             "pos": "noun",
             "lvl": 1,
@@ -8694,7 +8694,7 @@
         {
             "id": "dict_nget_1",
             "kln": "Ng'et",
-            "eng": "Refers to be tired",
+            "eng": "be tired",
             "phon": "Ng'et",
             "pos": "noun",
             "lvl": 1,
@@ -8728,7 +8728,7 @@
         {
             "id": "dict_ngaanta",
             "kln": "Ng'aanta",
-            "eng": "A term meaning betray",
+            "eng": "betray",
             "phon": "Ng'aanta",
             "pos": "noun",
             "lvl": 1,
@@ -8763,7 +8763,7 @@
         {
             "id": "dict_nyasore_1",
             "kln": "Ny'asore",
-            "eng": "A term meaning bhang",
+            "eng": "bhang",
             "phon": "Ny'asore",
             "pos": "noun",
             "lvl": 1,
@@ -8799,7 +8799,7 @@
         {
             "id": "dict_nyasoreet",
             "kln": "Ny'asoreet",
-            "eng": "A term meaning bhang",
+            "eng": "bhang",
             "phon": "Ny'asoreet",
             "pos": "noun",
             "lvl": 1,
@@ -8835,7 +8835,7 @@
         {
             "id": "dict_nyasorook_1",
             "kln": "Ny'asorook",
-            "eng": "A term meaning bhang",
+            "eng": "bhang",
             "phon": "Ny'asorook",
             "pos": "noun",
             "lvl": 1,
@@ -8871,7 +8871,7 @@
         {
             "id": "dict_nyasorooy_1",
             "kln": "Ny'asorooy",
-            "eng": "A term meaning bhang",
+            "eng": "bhang",
             "phon": "Ny'asorooy",
             "pos": "noun",
             "lvl": 1,
@@ -8907,7 +8907,7 @@
         {
             "id": "dict_nyy",
             "kln": "Ny'ēy",
-            "eng": "A term meaning bite",
+            "eng": "bite",
             "phon": "Ny'ēy",
             "pos": "noun",
             "lvl": 1,
@@ -8941,7 +8941,7 @@
         {
             "id": "dict_ngwaa",
             "kln": "Ng'waa",
-            "eng": "A term meaning bitter",
+            "eng": "bitter",
             "phon": "Ng'waa",
             "pos": "noun",
             "lvl": 1,
@@ -8976,7 +8976,7 @@
         {
             "id": "dict_ngwaan_1",
             "kln": "Ng'waan",
-            "eng": "A term meaning bitter",
+            "eng": "bitter",
             "phon": "Ng'waan",
             "pos": "noun",
             "lvl": 1,
@@ -9011,7 +9011,7 @@
         {
             "id": "dict_ngwoonch",
             "kln": "Ng'woonēch",
-            "eng": "A term meaning bitter",
+            "eng": "bitter",
             "phon": "Ng'woonēch",
             "pos": "noun",
             "lvl": 1,
@@ -9046,7 +9046,7 @@
         {
             "id": "dict_nyaanyaawook",
             "kln": "Ny'aany'aawook",
-            "eng": "A term meaning bogs",
+            "eng": "bogs",
             "phon": "Ny'aany'aawook",
             "pos": "noun",
             "lvl": 1,
@@ -9080,7 +9080,7 @@
         {
             "id": "dict_nyaanyaawooy",
             "kln": "Ny'aany'aawooy",
-            "eng": "A term meaning bogs",
+            "eng": "bogs",
             "phon": "Ny'aany'aawooy",
             "pos": "noun",
             "lvl": 1,
@@ -9114,7 +9114,7 @@
         {
             "id": "dict_ngeeteet",
             "kln": "Ng'eeteet",
-            "eng": "A term meaning boy",
+            "eng": "boy",
             "phon": "Ng'eeteet",
             "pos": "noun",
             "lvl": 1,
@@ -9150,7 +9150,7 @@
         {
             "id": "dict_ngasngaseen_1",
             "kln": "Ng'asng'aseen",
-            "eng": "A term meaning breakable",
+            "eng": "breakable",
             "phon": "Ng'asng'aseen",
             "pos": "noun",
             "lvl": 1,
@@ -9184,7 +9184,7 @@
         {
             "id": "dict_ngsngsch_1",
             "kln": "Ng'āsng'āsēch",
-            "eng": "A term meaning breakable",
+            "eng": "breakable",
             "phon": "Ng'āsng'āsēch",
             "pos": "noun",
             "lvl": 1,
@@ -9218,7 +9218,7 @@
         {
             "id": "dict_nyirnyir",
             "kln": "Ny'irny'ir",
-            "eng": "Refers to break into pieces",
+            "eng": "break into pieces",
             "phon": "Ny'irny'ir",
             "pos": "noun",
             "lvl": 1,
@@ -9252,7 +9252,7 @@
         {
             "id": "dict_nyikiisyeet",
             "kln": "Ny'ikiisyeet",
-            "eng": "Refers to burden",
+            "eng": "burden",
             "phon": "Ny'ikiisyeet",
             "pos": "noun",
             "lvl": 1,
@@ -9357,7 +9357,7 @@
         {
             "id": "dict_nchy",
             "kln": "Nchōōy",
-            "eng": "Refers to call for help",
+            "eng": "call for help",
             "phon": "Nchōōy",
             "pos": "noun",
             "lvl": 1,
@@ -9391,7 +9391,7 @@
         {
             "id": "dict_ns_1",
             "kln": "Nēs",
-            "eng": "A term meaning charcoal",
+            "eng": "charcoal",
             "phon": "Nēs",
             "pos": "noun",
             "lvl": 1,
@@ -9427,7 +9427,7 @@
         {
             "id": "dict_nsk",
             "kln": "Nēsēēk",
-            "eng": "A term meaning charcoal",
+            "eng": "charcoal",
             "phon": "Nēsēēk",
             "pos": "noun",
             "lvl": 1,
@@ -9463,7 +9463,7 @@
         {
             "id": "dict_nesy",
             "kln": "Nesyāā",
-            "eng": "A term meaning charcoal",
+            "eng": "charcoal",
             "phon": "Nesyāā",
             "pos": "noun",
             "lvl": 1,
@@ -9499,7 +9499,7 @@
         {
             "id": "dict_nsyoot",
             "kln": "Nēsyoot",
-            "eng": "A term meaning charcoal",
+            "eng": "charcoal",
             "phon": "Nēsyoot",
             "pos": "noun",
             "lvl": 1,
@@ -9535,7 +9535,7 @@
         {
             "id": "dict_ngwoonchi",
             "kln": "Ng'woonchi",
-            "eng": "Refers to cause pain",
+            "eng": "cause pain",
             "phon": "Ng'woonchi",
             "pos": "noun",
             "lvl": 1,
@@ -9569,7 +9569,7 @@
         {
             "id": "dict_nyy_1",
             "kln": "Ny'ēy",
-            "eng": "A term meaning chew",
+            "eng": "chew",
             "phon": "Ny'ēy",
             "pos": "noun",
             "lvl": 1,
@@ -9604,7 +9604,7 @@
         {
             "id": "dict_nyiy_1",
             "kln": "Ny'iy",
-            "eng": "A term meaning chew",
+            "eng": "chew",
             "phon": "Ny'iy",
             "pos": "noun",
             "lvl": 1,
@@ -9674,7 +9674,7 @@
         {
             "id": "dict_ngoom_3",
             "kln": "Ng'oom",
-            "eng": "Refers to chip off",
+            "eng": "chip off",
             "phon": "Ng'oom",
             "pos": "noun",
             "lvl": 1,
@@ -9708,7 +9708,7 @@
         {
             "id": "dict_ngaal_1",
             "kln": "Ng'aal",
-            "eng": "Refers to chop off",
+            "eng": "chop off",
             "phon": "Ng'aal",
             "pos": "noun",
             "lvl": 1,
@@ -9742,7 +9742,7 @@
         {
             "id": "dict_ngaan",
             "kln": "Ng'aan",
-            "eng": "Refers to chop off",
+            "eng": "chop off",
             "phon": "Ng'aan",
             "pos": "noun",
             "lvl": 1,
@@ -9776,7 +9776,7 @@
         {
             "id": "dict_ngm",
             "kln": "Ng'ōōm",
-            "eng": "A term meaning clever",
+            "eng": "clever",
             "phon": "Ng'ōōm",
             "pos": "noun",
             "lvl": 1,
@@ -9812,7 +9812,7 @@
         {
             "id": "dict_ngoomeen",
             "kln": "Ng'oomeen",
-            "eng": "A term meaning clever",
+            "eng": "clever",
             "phon": "Ng'oomeen",
             "pos": "noun",
             "lvl": 1,
@@ -9848,7 +9848,7 @@
         {
             "id": "dict_nkoryeet",
             "kln": "Nkoryeet",
-            "eng": "Describes clothes",
+            "eng": "clothes",
             "phon": "Nkoryeet",
             "pos": "noun",
             "lvl": 1,
@@ -9884,7 +9884,7 @@
         {
             "id": "dict_nkuryt",
             "kln": "Nkuryēēt",
-            "eng": "Describes clothes",
+            "eng": "clothes",
             "phon": "Nkuryēēt",
             "pos": "noun",
             "lvl": 1,
@@ -9920,7 +9920,7 @@
         {
             "id": "dict_nyrrt",
             "kln": "Ny'ōrōōrēēt",
-            "eng": "A term meaning chain",
+            "eng": "chain",
             "phon": "Ny'ōrōōrēēt",
             "pos": "noun",
             "lvl": 1,
@@ -9956,7 +9956,7 @@
         {
             "id": "dict_nyrrsyk",
             "kln": "Ny'ōrōōrōōsyēk",
-            "eng": "A term meaning chains",
+            "eng": "chains",
             "phon": "Ny'ōrōōrōōsyēk",
             "pos": "noun",
             "lvl": 1,
@@ -9991,7 +9991,7 @@
         {
             "id": "dict_nguruur_1",
             "kln": "Ng'uruur",
-            "eng": "A term meaning clean",
+            "eng": "clean",
             "phon": "Ng'uruur",
             "pos": "noun",
             "lvl": 1,
@@ -11664,7 +11664,7 @@
         {
             "id": "dict_ngomitu",
             "kln": "Ngomitu",
-            "eng": "To be cunning; to be clever",
+            "eng": "cunning; to be clever",
             "phon": "Ngomitu",
             "pos": "verb",
             "lvl": 2,
@@ -11693,7 +11693,7 @@
         {
             "id": "dict_niokoritu",
             "kln": "Niokoritu",
-            "eng": "To be cowardly; to act as a coward",
+            "eng": "cowardly; to act as a coward",
             "phon": "Niokoritu",
             "pos": "verb",
             "lvl": 2,
@@ -12129,7 +12129,7 @@
         {
             "id": "dict_nyitake",
             "kln": "Nyitake",
-            "eng": "to be very ill",
+            "eng": "very ill",
             "phon": "Nyitake",
             "pos": "verb",
             "lvl": 2,
@@ -13693,6 +13693,1597 @@
                 {
                     "kln": "Kagibun Ngutut missing.",
                     "eng": "The kiss was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_ngelyepta_1",
+            "kln": "Ng'elyepta",
+            "eng": "Tongue",
+            "phon": "Ng'el-yep-ta",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": "Ng'elyepwek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_body"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_ngokta",
+            "kln": "Ngokta",
+            "eng": "dog",
+            "phon": "Ngok-ta",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis",
+                "Keiyo"
+            ],
+            "plural": "Ngok",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_animals"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagat ngokta",
+                    "eng": "The dog barked"
+                }
+            ]
+        },
+        {
+            "id": "dict_ndama",
+            "kln": "Ndama",
+            "eng": "potato",
+            "phon": "Nda-ma",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "General"
+            ],
+            "plural": "Ndamaik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_plants",
+                "topic_food"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_ngwet",
+            "kln": "Ngwet",
+            "eng": "black-thorn acacia (Acacia mellifera)",
+            "phon": "Ng-wet",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Ngwek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_plants"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_ndisiryet",
+            "kln": "Ndisiryet",
+            "eng": "bean",
+            "phon": "Ndi-sir-yet",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Ndisiik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_farming",
+                "topic_food"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kagimin ndisiik.",
+                    "eng": "We planted beans."
+                }
+            ]
+        },
+        {
+            "id": "dict_ngungunyek",
+            "kln": "Ng'ung'unyek",
+            "eng": "soil, earth",
+            "phon": "Ng'u-ng'u-nyek",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_farming",
+                "topic_agriculture"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Ng'ung'unyek che kararan.",
+                    "eng": "Good soil."
+                }
+            ]
+        },
+        {
+            "id": "dict_nyalilit",
+            "kln": "Nyalilit",
+            "eng": "dew",
+            "phon": "Nya-li-lit",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_water",
+                "topic_weather"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_novemba",
+            "kln": "Novemba",
+            "eng": "November",
+            "phon": "No-vem-ba",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_time",
+                "topic_calendar"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_netai",
+            "kln": "Ne-tai",
+            "eng": "First",
+            "phon": "Ne-tai",
+            "pos": "adjective",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_numbers",
+                "topic_math"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Lakwet ne tai.",
+                    "eng": "The first child."
+                }
+            ]
+        },
+        {
+            "id": "dict_neaeng",
+            "kln": "Ne-aeng",
+            "eng": "Second",
+            "phon": "Ne-a-eng",
+            "pos": "adjective",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_numbers",
+                "topic_math"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Lakwet ne aeng.",
+                    "eng": "The second child."
+                }
+            ]
+        },
+        {
+            "id": "dict_nesomok",
+            "kln": "Ne-somok",
+            "eng": "Third",
+            "phon": "Ne-so-mok",
+            "pos": "adjective",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_numbers",
+                "topic_math"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_neangwan",
+            "kln": "Ne-ang'wan",
+            "eng": "Fourth",
+            "phon": "Ne-ang'-wan",
+            "pos": "adjective",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_numbers",
+                "topic_math"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_nemut",
+            "kln": "Ne-mut",
+            "eng": "Fifth",
+            "phon": "Ne-mut",
+            "pos": "adjective",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_numbers",
+                "topic_math"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_nelet",
+            "kln": "Ne-let",
+            "eng": "Last",
+            "phon": "Ne-let",
+            "pos": "adjective",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_numbers",
+                "topic_math"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Lakwet ne let.",
+                    "eng": "The last child."
+                }
+            ]
+        },
+        {
+            "id": "dict_ngololyet",
+            "kln": "Ng'ololyet",
+            "eng": "Group / crowd",
+            "phon": "Ng'o-lol-yet",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Ng'ololwek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_numbers",
+                "topic_quantity"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_neoo",
+            "kln": "Ne oo",
+            "eng": "big one; the big (relative form)",
+            "phon": "Ne-oo",
+            "pos": "adjective",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": "che echen",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_general"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Ne oo koot.",
+                    "eng": "The house is big."
+                }
+            ]
+        },
+        {
+            "id": "dict_nemingin",
+            "kln": "Ne mingin",
+            "eng": "small one (relative form)",
+            "phon": "Ne-mi-ngin",
+            "pos": "adjective",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": "che mengech",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_general"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_nekoi",
+            "kln": "Ne koi",
+            "eng": "long one; tall one (relative form)",
+            "phon": "Ne-ko-i",
+            "pos": "adjective",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": "che koik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_general"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Ketit ne koi.",
+                    "eng": "A tall tree."
+                }
+            ]
+        },
+        {
+            "id": "dict_netoror",
+            "kln": "Ne toror",
+            "eng": "tall one; high one (relative form)",
+            "phon": "Ne-to-ror",
+            "pos": "adjective",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": "che tororik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_general"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_nenuach",
+            "kln": "Ne nuach",
+            "eng": "short one (relative form)",
+            "phon": "Ne-nu-ach",
+            "pos": "adjective",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": "che nuachen",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_general"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_netepes",
+            "kln": "Ne tepes",
+            "eng": "wide one; broad one (relative form)",
+            "phon": "Ne-te-pes",
+            "pos": "adjective",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": "che tepesen",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_general"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_netenden",
+            "kln": "Ne tenden",
+            "eng": "narrow one; thin one (relative form)",
+            "phon": "Ne-ten-den",
+            "pos": "adjective",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": "che tendenik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_general"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_nebuch",
+            "kln": "Ne buch",
+            "eng": "empty one (relative form)",
+            "phon": "Ne-buch",
+            "pos": "adjective",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_general"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_nechang",
+            "kln": "Ne chang",
+            "eng": "many/much one (relative form)",
+            "phon": "Ne-chang",
+            "pos": "adjective",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_general"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_nyiit",
+            "kln": "Nyiit",
+            "eng": "full; filled up",
+            "phon": "Nyi-it",
+            "pos": "adjective",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_general"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_ngomnatet",
+            "kln": "Ng'omnatet",
+            "eng": "Wisdom; cleverness; intelligence",
+            "phon": "Ng'om-na-tet",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_mind"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Ng'omnatet ab boiyot.",
+                    "eng": "The wisdom of an elder."
+                }
+            ]
+        },
+        {
+            "id": "dict_ngisi_1",
+            "kln": "Ngisi",
+            "eng": "Clever; sharp-witted",
+            "phon": "Ngi-si",
+            "pos": "adjective",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_mind"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_nyokor",
+            "kln": "Nyokor",
+            "eng": "afraid; to be startled",
+            "phon": "Nyo-kor",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_general"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_namei",
+            "kln": "Namei",
+            "eng": "is holding; holds",
+            "phon": "Na-mei",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_work"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_namchi",
+            "kln": "Namchi",
+            "eng": "hold for (someone)",
+            "phon": "Nam-chi",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_work"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_ngen",
+            "kln": "Ng'en",
+            "eng": "to know, to be wise",
+            "phon": "Ng'en",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_mind"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Ang'en.",
+                    "eng": "I know."
+                }
+            ]
+        },
+        {
+            "id": "dict_ngatunet",
+            "kln": "Ngatunet",
+            "eng": "Command; law; decree",
+            "phon": "Nga-tu-net",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": "Ngatutik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_culture"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_nyongi",
+            "kln": "Nyongi",
+            "eng": "Age-set name",
+            "phon": "Nyo-ngi",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_culture"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_ngatutiet",
+            "kln": "Ng'atutiet",
+            "eng": "Law; commandment; rule",
+            "phon": "Nga-tu-tiet",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": "Ng'atutik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_law",
+                "topic_culture"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Rib ng'atutiet.",
+                    "eng": "Obey the law."
+                }
+            ]
+        },
+        {
+            "id": "dict_ngatutik_1",
+            "kln": "Ng'atutik",
+            "eng": "Laws; rules; commandments",
+            "phon": "Nga-tu-tik",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_law",
+                "topic_culture"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Rib ng'atutik.",
+                    "eng": "Obey the laws."
+                }
+            ]
+        },
+        {
+            "id": "dict_ngaleet",
+            "kln": "Ng'aleet",
+            "eng": "Word; matter; case brought before the council",
+            "phon": "Nga-leet",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": "Ng'alek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_law",
+                "topic_culture"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_ngotwet",
+            "kln": "Ngotwet",
+            "eng": "Spear",
+            "phon": "Ngo-twet",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Ngotwek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_war",
+                "topic_tools"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kilat ngotwet.",
+                    "eng": "He threw the spear."
+                }
+            ]
+        },
+        {
+            "id": "dict_ngetunyony",
+            "kln": "Ng'etunyony",
+            "eng": "Lion",
+            "phon": "Ng'e-tu-nyo-ny",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Ng'etunyonik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_animals"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_ngetet_1",
+            "kln": "Ng'etet",
+            "eng": "Dog",
+            "phon": "Ng'e-tet",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Ng'etaik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_animals"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Ng'etet ne o.",
+                    "eng": "A big dog."
+                }
+            ]
+        },
+        {
+            "id": "dict_ngoki",
+            "kln": "Ng'oki",
+            "eng": "sin, wrongdoing, transgression",
+            "phon": "Ng'o-ki",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": "Ng'okisiek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_religion",
+                "topic_culture"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Ng'oki ne oo.",
+                    "eng": "A great sin."
+                }
+            ]
+        },
+        {
+            "id": "dict_ngaleek",
+            "kln": "Ng'aleek",
+            "eng": "Words, speech, sayings",
+            "phon": "Nga-leek",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_culture"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Ng'aleek che kararan.",
+                    "eng": "Beautiful words."
+                }
+            ]
+        },
+        {
+            "id": "dict_ngalekabkeny",
+            "kln": "Ng'alek ab keny",
+            "eng": "Old sayings, words of long ago",
+            "phon": "Nga-lek ab ke-ny",
+            "pos": "phrase",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_culture"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_ngetunda",
+            "kln": "Ng'etunda",
+            "eng": "Lion",
+            "phon": "Nge-tun-da",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Ng'etunik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_culture",
+                "topic_animals"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_ngokta_1",
+            "kln": "Ng'okta",
+            "eng": "Dog",
+            "phon": "Ngok-ta",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Ng'ok",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_culture",
+                "topic_animals"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_ngwonyab",
+            "kln": "Ng'wony ab",
+            "eng": "under; below (of something)",
+            "phon": "Ngwo-ny ab",
+            "pos": "preposition",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_direction"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Ng'wony ab ketit.",
+                    "eng": "Under the tree."
+                }
+            ]
+        },
+        {
+            "id": "dict_nee",
+            "kln": "Nee",
+            "eng": "he / she / it (emphatic)",
+            "phon": "Nee",
+            "pos": "pronoun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_nengung_1",
+            "kln": "Nengung",
+            "eng": "yours (singular)",
+            "phon": "Ne-ngung",
+            "pos": "pronoun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": "Chengung",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_nyu",
+            "kln": "Nyu",
+            "eng": "my",
+            "phon": "Nyu",
+            "pos": "pronoun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kaa nyu.",
+                    "eng": "My home."
+                }
+            ]
+        },
+        {
+            "id": "dict_nini",
+            "kln": "Nini",
+            "eng": "this one (near, emphatic)",
+            "phon": "Ni-ni",
+            "pos": "pronoun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_ngaleel",
+            "kln": "Ng'aleel",
+            "eng": "To speak; to talk",
+            "phon": "Nga-leel",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_sound"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Ang'aleel.",
+                    "eng": "I am speaking."
+                }
+            ]
+        },
+        {
+            "id": "dict_ngwanyo",
+            "kln": "Ngwanyo",
+            "eng": "Foot",
+            "phon": "Ngwa-nyo",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": "Ngwanyoik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_body"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Name ngwanyo.",
+                    "eng": "My foot hurts."
+                }
+            ]
+        },
+        {
+            "id": "dict_noyineng",
+            "kln": "Noyineng'",
+            "eng": "when? (interrogative temporal)",
+            "phon": "noy-i-neng'",
+            "pos": "pronoun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_noik",
+            "kln": "Noik",
+            "eng": "you are (present copula, 2nd singular)",
+            "phon": "no-ik",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_ngoik",
+            "kln": "Ngoik",
+            "eng": "we are (present copula, 1st plural)",
+            "phon": "ngo-ik",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_nyarkwong",
+            "kln": "Nyarkwong",
+            "eng": "blacksmith; metalworker",
+            "phon": "Nyar-kwong",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Nyarkwongwet",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_trade",
+                "topic_professions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Nyarkwong kipkond toibei.",
+                    "eng": "The blacksmith makes hoes."
+                }
+            ]
+        },
+        {
+            "id": "dict_ngetunin",
+            "kln": "Ng'etunin",
+            "eng": "longing or yearning for someone deceased",
+            "phon": "ng-eh-TOO-nin",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Tugen",
+                "Keiyo"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_emotions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Ng'etunin ab nyae",
+                    "eng": "longing for the dead"
+                }
+            ]
+        },
+        {
+            "id": "dict_nmin",
+            "kln": "Némin",
+            "eng": "to laugh with; to laugh together",
+            "phon": "Némin",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions",
+                "topic_emotions"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_nemechyn",
+            "kln": "Nemechyūn",
+            "eng": "to cause to laugh; to make laugh",
+            "phon": "Nemechyūn",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions",
+                "topic_emotions"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_nyochn",
+            "kln": "Nyochīn",
+            "eng": "to grind with; to grind together",
+            "phon": "Nyochīn",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions",
+                "topic_food"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_nemetin",
+            "kln": "Nemetin",
+            "eng": "to laugh at (someone); to mock",
+            "phon": "Nemetin",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions",
+                "topic_emotions"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_nyerugat",
+            "kln": "Nyerugat",
+            "eng": "to go into labour, begin labour",
+            "phon": "nye-ru-gat",
+            "pos": "verb",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_general"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Chepsaigit nyerugit aiyo.",
+                    "eng": "The pregnant woman has started labour."
+                }
+            ]
+        },
+        {
+            "id": "dict_nyn",
+            "kln": "Nyōn",
+            "eng": "the grazing of cattle; pastoral herding",
+            "phon": "Nyōn",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_herding"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Nyōn ilchim kechon ata",
+                    "eng": "Cattle grazing is ongoing work"
+                }
+            ]
+        },
+        {
+            "id": "dict_nyaam",
+            "kln": "Nyaam",
+            "eng": "to go hungry, to lack food",
+            "phon": "nya-am",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_food"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_ngetun",
+            "kln": "Ng'etun",
+            "eng": "to call or cry out (bird sounds)",
+            "phon": "Ng'e-tun",
+            "pos": "verb",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_birds"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kipkechech ng'etun eng' arget.",
+                    "eng": "The francolin calls out at dawn."
+                }
+            ]
+        },
+        {
+            "id": "dict_ngorot",
+            "kln": "Ngorot",
+            "eng": "sleeping mat (woven grass)",
+            "phon": "Ngo-rot",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Ngorotik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_household"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Ngorot a kisagat.",
+                    "eng": "soft sleeping mat"
+                }
+            ]
+        },
+        {
+            "id": "dict_ngarai",
+            "kln": "Ngarai",
+            "eng": "ash (used for skin whitening or decoration)",
+            "phon": "Ngar-ai",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Tugen",
+                "Keiyo"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_ornaments"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Ngarai ab kobo.",
+                    "eng": "Ash of the body."
+                }
+            ]
+        },
+        {
+            "id": "dict_nyama",
+            "kln": "Nyama",
+            "eng": "Clarified butter (rendered fat)",
+            "phon": "Nya-ma",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "Keiyo",
+                "Marakwet"
+            ],
+            "plural": "Nyamakik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_general"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Nyama ko yato.",
+                    "eng": "The clarified butter is clear."
+                }
+            ]
+        },
+        {
+            "id": "dict_nyamait",
+            "kln": "Nyamait",
+            "eng": "Clarified butter residue (sediment)",
+            "phon": "Nya-ma-it",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "Marakwet"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_general"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Nyamait ko pinyein.",
+                    "eng": "The residue is settled."
+                }
+            ]
+        },
+        {
+            "id": "dict_ngore",
+            "kln": "Ng'ore",
+            "eng": "To foretell; to prophesy",
+            "phon": "ng-o-re",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_supernatural",
+                "topic_religion"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Orkoiyot ne ng'ore ketinde.",
+                    "eng": "The seer foretells the future."
                 }
             ]
         }

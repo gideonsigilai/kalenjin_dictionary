@@ -40,6 +40,8 @@ def load_existing():
     id_set = set()      # existing ids
     for f in sorted(glob.glob(os.path.join(JSON_DIR, "*.json"))):
         letter = os.path.splitext(os.path.basename(f))[0]
+        if len(letter) != 1 or not letter.isalpha():
+            continue  # skip helper files like _all_klns.json
         data = json.load(open(f, encoding='utf-8'))
         files[letter] = data
         for e in data['entries']:

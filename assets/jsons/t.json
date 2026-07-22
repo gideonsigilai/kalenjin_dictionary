@@ -1,12 +1,12 @@
 {
     "module_id": "core_dictionary_v1",
-    "version": 2.6,
-    "total_words": 590,
+    "version": 3.3,
+    "total_words": 653,
     "entries": [
         {
             "id": "dict_ta",
             "kln": "Ta",
-            "eng": "Refers to still / yet",
+            "eng": "Still / yet",
             "phon": "Ta",
             "pos": "adverb",
             "lvl": 1,
@@ -43,7 +43,7 @@
         {
             "id": "dict_taa",
             "kln": "Taa",
-            "eng": "Refers to lamp (variant)",
+            "eng": "Lamp (variant)",
             "phon": "Ta-a",
             "pos": "noun",
             "lvl": 1,
@@ -80,7 +80,7 @@
         {
             "id": "dict_taban",
             "kln": "Taban",
-            "eng": "Refers to finish / complete (variant)",
+            "eng": "Finish / complete (variant)",
             "phon": "Ta-ban",
             "pos": "verb",
             "lvl": 2,
@@ -117,7 +117,7 @@
         {
             "id": "dict_tagat",
             "kln": "Tagat",
-            "eng": "Refers to chest (anatomy - variant)",
+            "eng": "Chest (anatomy - variant)",
             "phon": "Ta-gat",
             "pos": "noun",
             "lvl": 2,
@@ -154,7 +154,7 @@
         {
             "id": "dict_tai",
             "kln": "Tai",
-            "eng": "Refers to front / before / the past",
+            "eng": "Front / before / the past",
             "phon": "Tai",
             "pos": "adverb",
             "lvl": 1,
@@ -194,7 +194,7 @@
         {
             "id": "dict_taita",
             "kln": "Taita",
-            "eng": "Refers to the front / ahead",
+            "eng": "The front / ahead",
             "phon": "Tai-ta",
             "pos": "noun",
             "lvl": 2,
@@ -206,7 +206,8 @@
             "plural": null,
             "syn_ids": [
                 "dict_taban",
-                "dict_tagat"
+                "dict_tagat",
+                "dict_toi"
             ],
             "ant_ids": [
                 "dict_let"
@@ -233,7 +234,7 @@
         {
             "id": "dict_tak",
             "kln": "Tak",
-            "eng": "Refers to or (variant)",
+            "eng": "Or (variant)",
             "phon": "Tak",
             "pos": "conjunction",
             "lvl": 2,
@@ -270,7 +271,7 @@
         {
             "id": "dict_takwenya",
             "kln": "Takwenya",
-            "eng": "Refers to hello / greetings (morning/anytime)",
+            "eng": "Hello / greetings (morning/anytime)",
             "phon": "Tak-wen-ya",
             "pos": "greeting",
             "lvl": 1,
@@ -307,7 +308,7 @@
         {
             "id": "dict_tam",
             "kln": "Tam",
-            "eng": "Refers to sweet / tasty",
+            "eng": "Sweet / tasty",
             "phon": "Tam",
             "pos": "adjective",
             "lvl": 1,
@@ -347,7 +348,7 @@
         {
             "id": "dict_taman",
             "kln": "Taman",
-            "eng": "A term meaning ten",
+            "eng": "Ten",
             "phon": "Ta-man",
             "pos": "number",
             "lvl": 1,
@@ -381,7 +382,7 @@
         {
             "id": "dict_tamba",
             "kln": "Tamba",
-            "eng": "Refers to walk / travel",
+            "eng": "Walk / travel",
             "phon": "Tam-ba",
             "pos": "verb",
             "lvl": 1,
@@ -418,7 +419,7 @@
         {
             "id": "dict_tan",
             "kln": "Tan",
-            "eng": "Refers to tough / hard",
+            "eng": "Tough / hard",
             "phon": "Tan",
             "pos": "adjective",
             "lvl": 2,
@@ -457,7 +458,7 @@
         {
             "id": "dict_tangus",
             "kln": "Tangus",
-            "eng": "Refers to soft / flexible / pliable",
+            "eng": "Soft / flexible / pliable",
             "phon": "Tan-gus",
             "pos": "adjective",
             "lvl": 2,
@@ -496,7 +497,7 @@
         {
             "id": "dict_tap",
             "kln": "Tap",
-            "eng": "The act of touch",
+            "eng": "Touch",
             "phon": "Tap",
             "pos": "verb",
             "lvl": 2,
@@ -533,7 +534,7 @@
         {
             "id": "dict_tar",
             "kln": "Tar",
-            "eng": "The act of finish completely",
+            "eng": "Finish completely",
             "phon": "Tar",
             "pos": "verb",
             "lvl": 2,
@@ -605,7 +606,7 @@
         {
             "id": "dict_tat",
             "kln": "Tat",
-            "eng": "A term meaning roof",
+            "eng": "Roof",
             "phon": "Tat",
             "pos": "noun",
             "lvl": 2,
@@ -642,7 +643,7 @@
         {
             "id": "dict_te",
             "kln": "Te",
-            "eng": "Refers to stay / remain",
+            "eng": "Stay / remain",
             "phon": "Te",
             "pos": "verb",
             "lvl": 1,
@@ -682,7 +683,7 @@
         {
             "id": "dict_teb",
             "kln": "Teb",
-            "eng": "A term meaning ask",
+            "eng": "Ask",
             "phon": "Teb",
             "pos": "verb",
             "lvl": 1,
@@ -720,7 +721,7 @@
         {
             "id": "dict_teben",
             "kln": "Teben",
-            "eng": "A term meaning question",
+            "eng": "Question",
             "phon": "Te-ben",
             "pos": "noun",
             "lvl": 2,
@@ -757,7 +758,7 @@
         {
             "id": "dict_tebye",
             "kln": "Tebye",
-            "eng": "Refers to sit / stay (plural/long term)",
+            "eng": "Sit / stay (plural/long term)",
             "phon": "Teb-ye",
             "pos": "verb",
             "lvl": 2,
@@ -794,7 +795,7 @@
         {
             "id": "dict_tee",
             "kln": "Tee",
-            "eng": "The act of respect / honor",
+            "eng": "Respect / honor",
             "phon": "Tee",
             "pos": "verb",
             "lvl": 2,
@@ -832,7 +833,7 @@
         {
             "id": "dict_teegisto",
             "kln": "Teegisto",
-            "eng": "A term meaning respect",
+            "eng": "Respect",
             "phon": "Tee-gi-sto",
             "pos": "noun",
             "lvl": 1,
@@ -870,7 +871,7 @@
         {
             "id": "dict_teget",
             "kln": "Teget",
-            "eng": "Describes chest",
+            "eng": "Chest",
             "phon": "Te-get",
             "pos": "noun",
             "lvl": 1,
@@ -906,7 +907,7 @@
         {
             "id": "dict_tek",
             "kln": "Tek",
-            "eng": "Denotes bamboo",
+            "eng": "Bamboo",
             "phon": "Tek",
             "pos": "noun",
             "lvl": 2,
@@ -941,7 +942,7 @@
         {
             "id": "dict_tel",
             "kln": "Tel",
-            "eng": "Refers to count / number",
+            "eng": "Count / number",
             "phon": "Tel",
             "pos": "verb",
             "lvl": 2,
@@ -979,7 +980,7 @@
         {
             "id": "dict_tem",
             "kln": "Tem",
-            "eng": "Refers to dig / cultivate",
+            "eng": "Dig / cultivate",
             "phon": "Tem",
             "pos": "verb",
             "lvl": 1,
@@ -1017,7 +1018,7 @@
         {
             "id": "dict_tendwet",
             "kln": "Tendwet",
-            "eng": "Refers to harp / song",
+            "eng": "Harp / song",
             "phon": "Tend-wet",
             "pos": "noun",
             "lvl": 2,
@@ -1055,7 +1056,7 @@
         {
             "id": "dict_tep",
             "kln": "Tep",
-            "eng": "Refers to ask (variant)",
+            "eng": "Ask (variant)",
             "phon": "Tep",
             "pos": "verb",
             "lvl": 2,
@@ -1093,7 +1094,7 @@
         {
             "id": "dict_ter",
             "kln": "Ter",
-            "eng": "A term meaning different",
+            "eng": "Different",
             "phon": "Ter",
             "pos": "adjective",
             "lvl": 1,
@@ -1132,7 +1133,7 @@
         {
             "id": "dict_teret",
             "kln": "Teret",
-            "eng": "Denotes pot (cooking pot)",
+            "eng": "Pot (cooking pot)",
             "phon": "Te-ret",
             "pos": "noun",
             "lvl": 1,
@@ -1168,7 +1169,7 @@
         {
             "id": "dict_tes",
             "kln": "Tes",
-            "eng": "Refers to add / increase / put",
+            "eng": "Add / increase / put",
             "phon": "Tes",
             "pos": "verb",
             "lvl": 1,
@@ -1206,7 +1207,7 @@
         {
             "id": "dict_teta",
             "kln": "Teta",
-            "eng": "A term meaning cow",
+            "eng": "Cow",
             "phon": "Te-ta",
             "pos": "noun",
             "lvl": 1,
@@ -1244,7 +1245,7 @@
         {
             "id": "dict_ti",
             "kln": "Ti",
-            "eng": "Refers to stop / stand (variant)",
+            "eng": "Stop / stand (variant)",
             "phon": "Ti",
             "pos": "verb",
             "lvl": 2,
@@ -1282,7 +1283,7 @@
         {
             "id": "dict_tia",
             "kln": "Tia",
-            "eng": "Refers to how many? / how much?",
+            "eng": "How many? / how much?",
             "phon": "Tia",
             "pos": "interrogative",
             "lvl": 1,
@@ -1320,7 +1321,7 @@
         {
             "id": "dict_tiang",
             "kln": "Tiang",
-            "eng": "Refers to stalk (of maize/sorghum)",
+            "eng": "Stalk (of maize/sorghum)",
             "phon": "Ti-ang",
             "pos": "noun",
             "lvl": 2,
@@ -1358,7 +1359,7 @@
         {
             "id": "dict_tiat",
             "kln": "Tiat",
-            "eng": "Refers to bottom / lower side",
+            "eng": "Bottom / lower side",
             "phon": "Ti-at",
             "pos": "noun",
             "lvl": 2,
@@ -1397,7 +1398,7 @@
         {
             "id": "dict_tich",
             "kln": "Tich",
-            "eng": "Refers to cattle enclosure / kraal",
+            "eng": "Cattle enclosure / kraal",
             "phon": "Tich",
             "pos": "noun",
             "lvl": 2,
@@ -1435,7 +1436,7 @@
         {
             "id": "dict_tien",
             "kln": "Tien",
-            "eng": "The act of sing",
+            "eng": "Sing",
             "phon": "Ti-en",
             "pos": "verb",
             "lvl": 1,
@@ -1473,7 +1474,7 @@
         {
             "id": "dict_tienindet",
             "kln": "Tienindet",
-            "eng": "Describes singer",
+            "eng": "Singer",
             "phon": "Ti-e-nin-det",
             "pos": "noun",
             "lvl": 2,
@@ -1508,7 +1509,7 @@
         {
             "id": "dict_tiim",
             "kln": "Tiim",
-            "eng": "A term meaning forest",
+            "eng": "Forest",
             "phon": "Ti-im",
             "pos": "noun",
             "lvl": 1,
@@ -1546,7 +1547,7 @@
         {
             "id": "dict_til",
             "kln": "Til",
-            "eng": "The act of cut / to decide",
+            "eng": "Cut / to decide",
             "phon": "Til",
             "pos": "verb",
             "lvl": 1,
@@ -1620,7 +1621,7 @@
         {
             "id": "dict_tim",
             "kln": "Tim",
-            "eng": "Refers to bush / forest (variant)",
+            "eng": "Bush / forest (variant)",
             "phon": "Tim",
             "pos": "noun",
             "lvl": 1,
@@ -1658,7 +1659,7 @@
         {
             "id": "dict_tindiny",
             "kln": "Tindiny",
-            "eng": "Refers to narrow / small / thin",
+            "eng": "Narrow / small / thin",
             "phon": "Tin-diny",
             "pos": "adjective",
             "lvl": 2,
@@ -1697,7 +1698,7 @@
         {
             "id": "dict_tinye",
             "kln": "Tinye",
-            "eng": "Refers to have / possess",
+            "eng": "Have / possess",
             "phon": "Tin-ye",
             "pos": "verb",
             "lvl": 1,
@@ -1735,7 +1736,7 @@
         {
             "id": "dict_tiondo",
             "kln": "Tiondo",
-            "eng": "A term meaning animal",
+            "eng": "Animal",
             "phon": "Tion-do",
             "pos": "noun",
             "lvl": 1,
@@ -1772,7 +1773,7 @@
         {
             "id": "dict_tiptem",
             "kln": "Tiptem",
-            "eng": "A term meaning girl",
+            "eng": "Girl",
             "phon": "Tip-tem",
             "pos": "noun",
             "lvl": 2,
@@ -1811,7 +1812,7 @@
         {
             "id": "dict_tisap",
             "kln": "Tisap",
-            "eng": "A term meaning seven",
+            "eng": "Seven",
             "phon": "Ti-sap",
             "pos": "number",
             "lvl": 1,
@@ -1848,7 +1849,7 @@
         {
             "id": "dict_tiya",
             "kln": "Tiya",
-            "eng": "Refers to how much (variant)",
+            "eng": "How much (variant)",
             "phon": "Ti-ya",
             "pos": "interrogative",
             "lvl": 1,
@@ -1885,7 +1886,7 @@
         {
             "id": "dict_to",
             "kln": "To",
-            "eng": "Refers to guest / stranger",
+            "eng": "Guest / stranger",
             "phon": "To",
             "pos": "noun",
             "lvl": 1,
@@ -1923,7 +1924,7 @@
         {
             "id": "dict_toek",
             "kln": "Toek",
-            "eng": "Denotes guests",
+            "eng": "Guests",
             "phon": "To-ek",
             "pos": "noun",
             "lvl": 1,
@@ -1958,7 +1959,7 @@
         {
             "id": "dict_togoch",
             "kln": "Togoch",
-            "eng": "A term meaning face",
+            "eng": "Face",
             "phon": "To-goch",
             "pos": "noun",
             "lvl": 1,
@@ -1995,7 +1996,7 @@
         {
             "id": "dict_toi",
             "kln": "Toi",
-            "eng": "Refers to front / ahead (variant)",
+            "eng": "Front / ahead (variant)",
             "phon": "Toi",
             "pos": "noun",
             "lvl": 2,
@@ -2007,6 +2008,7 @@
             "plural": null,
             "syn_ids": [
                 "dict_taban",
+                "dict_taita",
                 "dict_tak"
             ],
             "ant_ids": [],
@@ -2032,7 +2034,7 @@
         {
             "id": "dict_tol",
             "kln": "Tol",
-            "eng": "A term meaning jump",
+            "eng": "Jump",
             "phon": "Tol",
             "pos": "verb",
             "lvl": 1,
@@ -2070,7 +2072,7 @@
         {
             "id": "dict_tom",
             "kln": "Tom",
-            "eng": "Refers to not yet",
+            "eng": "Not yet",
             "phon": "Tom",
             "pos": "adverb",
             "lvl": 1,
@@ -2109,7 +2111,7 @@
         {
             "id": "dict_tonon",
             "kln": "Tonon",
-            "eng": "A term meaning stand",
+            "eng": "Stand",
             "phon": "To-non",
             "pos": "verb",
             "lvl": 1,
@@ -2149,7 +2151,7 @@
         {
             "id": "dict_tor",
             "kln": "Tor",
-            "eng": "Refers to stab / pierce",
+            "eng": "Stab / pierce",
             "phon": "Tor",
             "pos": "verb",
             "lvl": 2,
@@ -2187,7 +2189,7 @@
         {
             "id": "dict_tore",
             "kln": "Tore",
-            "eng": "A term meaning help",
+            "eng": "Help",
             "phon": "To-re",
             "pos": "verb",
             "lvl": 1,
@@ -2225,7 +2227,7 @@
         {
             "id": "dict_toror",
             "kln": "Toror",
-            "eng": "Refers to high / tall",
+            "eng": "High / tall",
             "phon": "To-ror",
             "pos": "adjective",
             "lvl": 1,
@@ -2265,7 +2267,7 @@
         {
             "id": "dict_tot",
             "kln": "Tot",
-            "eng": "Refers to little / small amount",
+            "eng": "Little / small amount",
             "phon": "Tot",
             "pos": "adjective",
             "lvl": 1,
@@ -2304,7 +2306,7 @@
         {
             "id": "dict_tow",
             "kln": "Tow",
-            "eng": "Refers to guest / visitor",
+            "eng": "Guest / visitor",
             "phon": "Tow",
             "pos": "noun",
             "lvl": 1,
@@ -2341,7 +2343,7 @@
         {
             "id": "dict_tu",
             "kln": "Tu",
-            "eng": "Refers to black / dark",
+            "eng": "Black / dark",
             "phon": "Tu",
             "pos": "adjective",
             "lvl": 1,
@@ -2380,7 +2382,7 @@
         {
             "id": "dict_tuga",
             "kln": "Tuga",
-            "eng": "Refers to cattle (plural of teta)",
+            "eng": "Cattle (plural of teta)",
             "phon": "Tu-ga",
             "pos": "noun",
             "lvl": 1,
@@ -2418,7 +2420,7 @@
         {
             "id": "dict_tugel",
             "kln": "Tugel",
-            "eng": "Refers to shop (loan - swa/eng)",
+            "eng": "Shop (loan - swa/eng)",
             "phon": "Tu-gel",
             "pos": "noun",
             "lvl": 2,
@@ -2457,7 +2459,7 @@
         {
             "id": "dict_tugen",
             "kln": "Tugen",
-            "eng": "Refers to tugen (sub-tribe)",
+            "eng": "Tugen (sub-tribe)",
             "phon": "Tu-gen",
             "pos": "noun",
             "lvl": 1,
@@ -2533,7 +2535,7 @@
         {
             "id": "dict_tuguk",
             "kln": "Tuguk",
-            "eng": "A term meaning things",
+            "eng": "Things",
             "phon": "Tu-guk",
             "pos": "noun",
             "lvl": 1,
@@ -2570,7 +2572,7 @@
         {
             "id": "dict_tugul",
             "kln": "Tugul",
-            "eng": "Refers to all / every / whole",
+            "eng": "All / every / whole",
             "phon": "Tu-gul",
             "pos": "adjective",
             "lvl": 1,
@@ -2610,7 +2612,7 @@
         {
             "id": "dict_tui",
             "kln": "Tui",
-            "eng": "Refers to black (adjective)",
+            "eng": "Black (adjective)",
             "phon": "Tui",
             "pos": "adjective",
             "lvl": 1,
@@ -2649,7 +2651,7 @@
         {
             "id": "dict_tuiy",
             "kln": "Tuiy",
-            "eng": "Refers to meet / converge",
+            "eng": "Meet / converge",
             "phon": "Tuiy",
             "pos": "verb",
             "lvl": 1,
@@ -2687,7 +2689,7 @@
         {
             "id": "dict_tuiyet",
             "kln": "Tuiyet",
-            "eng": "Denotes meeting",
+            "eng": "Meeting",
             "phon": "Tui-yet",
             "pos": "noun",
             "lvl": 1,
@@ -2722,7 +2724,7 @@
         {
             "id": "dict_tul",
             "kln": "Tul",
-            "eng": "A term meaning thunder",
+            "eng": "Thunder",
             "phon": "Tul",
             "pos": "noun",
             "lvl": 2,
@@ -2760,7 +2762,7 @@
         {
             "id": "dict_tula",
             "kln": "Tula",
-            "eng": "Refers to migrate / move residence",
+            "eng": "Migrate / move residence",
             "phon": "Tu-la",
             "pos": "verb",
             "lvl": 2,
@@ -2798,7 +2800,7 @@
         {
             "id": "dict_tulwet",
             "kln": "Tulwet",
-            "eng": "Describes mountain / hill",
+            "eng": "Mountain / hill",
             "phon": "Tul-wet",
             "pos": "noun",
             "lvl": 1,
@@ -2833,7 +2835,7 @@
         {
             "id": "dict_tum",
             "kln": "Tum",
-            "eng": "A term meaning ceremony",
+            "eng": "Ceremony",
             "phon": "Tum",
             "pos": "noun",
             "lvl": 1,
@@ -2871,7 +2873,7 @@
         {
             "id": "dict_tumdo",
             "kln": "Tumdo",
-            "eng": "Refers to ceremony / initiation / wedding",
+            "eng": "Ceremony / initiation / wedding",
             "phon": "Tum-do",
             "pos": "noun",
             "lvl": 1,
@@ -2909,7 +2911,7 @@
         {
             "id": "dict_tun",
             "kln": "Tun",
-            "eng": "Refers to tomorrow / later (future marker)",
+            "eng": "Tomorrow / later (future marker)",
             "phon": "Tun",
             "pos": "adverb",
             "lvl": 1,
@@ -2948,7 +2950,7 @@
         {
             "id": "dict_tupcho",
             "kln": "Tupcho",
-            "eng": "Refers to brother / sister (sibling)",
+            "eng": "Brother / sister (sibling)",
             "phon": "Tup-cho",
             "pos": "noun",
             "lvl": 1,
@@ -2985,7 +2987,7 @@
         {
             "id": "dict_tur",
             "kln": "Tur",
-            "eng": "Refers to break (stick/bone)",
+            "eng": "Break (stick/bone)",
             "phon": "Tur",
             "pos": "verb",
             "lvl": 2,
@@ -3023,7 +3025,7 @@
         {
             "id": "dict_tus",
             "kln": "Tus",
-            "eng": "Refers to thousands (loan - eng)",
+            "eng": "Thousands (loan - eng)",
             "phon": "Tus",
             "pos": "noun",
             "lvl": 1,
@@ -3061,7 +3063,7 @@
         {
             "id": "dict_tut",
             "kln": "Tut",
-            "eng": "Refers to enter (plural)",
+            "eng": "Enter (plural)",
             "phon": "Tut",
             "pos": "verb",
             "lvl": 2,
@@ -3100,7 +3102,7 @@
         {
             "id": "dict_twa",
             "kln": "Twa",
-            "eng": "Refers to die (used for animals)",
+            "eng": "Die (used for animals)",
             "phon": "Twa",
             "pos": "verb",
             "lvl": 2,
@@ -3140,7 +3142,7 @@
         {
             "id": "dict_twal",
             "kln": "Twal",
-            "eng": "A term meaning bell",
+            "eng": "Bell",
             "phon": "Twal",
             "pos": "noun",
             "lvl": 2,
@@ -3178,7 +3180,7 @@
         {
             "id": "dict_twan",
             "kln": "Twan",
-            "eng": "Refers to cooked / ready",
+            "eng": "Cooked / ready",
             "phon": "Twan",
             "pos": "adjective",
             "lvl": 2,
@@ -3218,7 +3220,7 @@
         {
             "id": "dict_twer",
             "kln": "Twer",
-            "eng": "Refers to sweep / clean",
+            "eng": "Sweep / clean",
             "phon": "Twer",
             "pos": "verb",
             "lvl": 2,
@@ -3256,7 +3258,7 @@
         {
             "id": "dict_tyem",
             "kln": "Tyem",
-            "eng": "Refers to try / attempt",
+            "eng": "Try / attempt",
             "phon": "Tyem",
             "pos": "verb",
             "lvl": 1,
@@ -3293,7 +3295,7 @@
         {
             "id": "dict_tyen",
             "kln": "Tyen",
-            "eng": "A term meaning sing",
+            "eng": "Sing",
             "phon": "Tyen",
             "pos": "verb",
             "lvl": 1,
@@ -3331,7 +3333,7 @@
         {
             "id": "dict_tyondo",
             "kln": "Tyondo",
-            "eng": "A term meaning animal",
+            "eng": "Animal",
             "phon": "Tyon-do",
             "pos": "noun",
             "lvl": 1,
@@ -3369,7 +3371,7 @@
         {
             "id": "dict_tag",
             "kln": "Tag",
-            "eng": "Refers to or (variant)",
+            "eng": "Or (variant)",
             "phon": "Tag",
             "pos": "conjunction",
             "lvl": 2,
@@ -3406,7 +3408,7 @@
         {
             "id": "dict_tal",
             "kln": "Tal",
-            "eng": "A term meaning create",
+            "eng": "Create",
             "phon": "Tal",
             "pos": "verb",
             "lvl": 2,
@@ -3443,7 +3445,7 @@
         {
             "id": "dict_tang",
             "kln": "Tang",
-            "eng": "Refers to wait (variant)",
+            "eng": "Wait (variant)",
             "phon": "Tang",
             "pos": "verb",
             "lvl": 2,
@@ -3480,7 +3482,7 @@
         {
             "id": "dict_taw",
             "kln": "Taw",
-            "eng": "A term meaning find",
+            "eng": "Find",
             "phon": "Taw",
             "pos": "verb",
             "lvl": 2,
@@ -3517,7 +3519,7 @@
         {
             "id": "dict_tik",
             "kln": "Tik",
-            "eng": "Refers to girls (plural of chepta)",
+            "eng": "Girls (plural of chepta)",
             "phon": "Tik",
             "pos": "noun",
             "lvl": 1,
@@ -3557,7 +3559,7 @@
         {
             "id": "dict_teweer",
             "kln": "Teweer",
-            "eng": "A term meaning abash",
+            "eng": "Abash",
             "phon": "Teweer",
             "pos": "noun",
             "lvl": 1,
@@ -3592,7 +3594,7 @@
         {
             "id": "dict_taabtanaat",
             "kln": "Taabtanaat",
-            "eng": "A term meaning abloom",
+            "eng": "Abloom",
             "phon": "Taabtanaat",
             "pos": "noun",
             "lvl": 1,
@@ -3661,7 +3663,7 @@
         {
             "id": "dict_toroch",
             "kln": "Toroch",
-            "eng": "Refers to accord receiption",
+            "eng": "Accord receiption",
             "phon": "Toroch",
             "pos": "noun",
             "lvl": 1,
@@ -3696,7 +3698,7 @@
         {
             "id": "dict_tooru",
             "kln": "Tooru",
-            "eng": "Refers to account openly",
+            "eng": "Account openly",
             "phon": "Tooru",
             "pos": "noun",
             "lvl": 1,
@@ -3731,7 +3733,7 @@
         {
             "id": "dict_tiit",
             "kln": "Tiit",
-            "eng": "Refers to accuse someone",
+            "eng": "Accuse someone",
             "phon": "Tiit",
             "pos": "noun",
             "lvl": 1,
@@ -3766,7 +3768,7 @@
         {
             "id": "dict_takomta",
             "kln": "Takomta",
-            "eng": "Refers to a dam",
+            "eng": "Dam",
             "phon": "Takomta",
             "pos": "noun",
             "lvl": 1,
@@ -3801,7 +3803,7 @@
         {
             "id": "dict_taabarbuch",
             "kln": "Taabarbuch",
-            "eng": "Refers to a daughter who grew up to be great from nothing",
+            "eng": "A daughter who grew up to be great from nothing",
             "phon": "Taabarbuch",
             "pos": "noun",
             "lvl": 1,
@@ -3871,7 +3873,7 @@
         {
             "id": "dict_teseet",
             "kln": "Teseet",
-            "eng": "Describes adding",
+            "eng": "Adding",
             "phon": "Teseet",
             "pos": "noun",
             "lvl": 1,
@@ -3903,7 +3905,7 @@
         {
             "id": "dict_tikn",
             "kln": "Tikāān",
-            "eng": "A term meaning admonish",
+            "eng": "Admonish",
             "phon": "Tikāān",
             "pos": "noun",
             "lvl": 1,
@@ -3938,7 +3940,7 @@
         {
             "id": "dict_teechi",
             "kln": "Teechi",
-            "eng": "A term meaning advice",
+            "eng": "Advice",
             "phon": "Teechi",
             "pos": "noun",
             "lvl": 1,
@@ -3973,7 +3975,7 @@
         {
             "id": "dict_teeta",
             "kln": "Teeta",
-            "eng": "A term meaning afterbirth",
+            "eng": "Afterbirth",
             "phon": "Teeta",
             "pos": "noun",
             "lvl": 1,
@@ -4008,7 +4010,7 @@
         {
             "id": "dict_taraab",
             "kln": "Taraab",
-            "eng": "Refers to after that what next?",
+            "eng": "After that what next?",
             "phon": "Taraab",
             "pos": "noun",
             "lvl": 1,
@@ -4043,7 +4045,7 @@
         {
             "id": "dict_taaretiik",
             "kln": "Taaretiik",
-            "eng": "Describes aiders",
+            "eng": "Aiders",
             "phon": "Taaretiik",
             "pos": "noun",
             "lvl": 1,
@@ -4075,7 +4077,7 @@
         {
             "id": "dict_trb",
             "kln": "Tērēb",
-            "eng": "Refers to alight at  or on",
+            "eng": "Alight at or on",
             "phon": "Tērēb",
             "pos": "noun",
             "lvl": 1,
@@ -4110,7 +4112,7 @@
         {
             "id": "dict_tool",
             "kln": "Tool",
-            "eng": "A term meaning allot",
+            "eng": "Allot",
             "phon": "Tool",
             "pos": "noun",
             "lvl": 1,
@@ -4145,7 +4147,7 @@
         {
             "id": "dict_tmirmir",
             "kln": "Tāmirmir",
-            "eng": "Refers to almost dark",
+            "eng": "Almost dark",
             "phon": "Tāmirmir",
             "pos": "noun",
             "lvl": 1,
@@ -4180,7 +4182,7 @@
         {
             "id": "dict_taayweet",
             "kln": "Taayweet",
-            "eng": "Refers to african partridge",
+            "eng": "African partridge",
             "phon": "Taayweet",
             "pos": "noun",
             "lvl": 1,
@@ -4215,7 +4217,7 @@
         {
             "id": "dict_tangany",
             "kln": "Tang'any'",
-            "eng": "Refers to amaze at",
+            "eng": "Amaze at",
             "phon": "Tang'any'",
             "pos": "noun",
             "lvl": 1,
@@ -4250,7 +4252,7 @@
         {
             "id": "dict_taynaan",
             "kln": "Taynaan",
-            "eng": "A term meaning amazed",
+            "eng": "Amazed",
             "phon": "Taynaan",
             "pos": "noun",
             "lvl": 1,
@@ -4320,7 +4322,7 @@
         {
             "id": "dict_tamimiyoon",
             "kln": "Tamimiyoon",
-            "eng": "Refers to amorphoous things",
+            "eng": "Amorphoous things",
             "phon": "Tamimiyoon",
             "pos": "noun",
             "lvl": 1,
@@ -4355,7 +4357,7 @@
         {
             "id": "dict_tamimiyweet",
             "kln": "Tamimiyweet",
-            "eng": "Denotes amorphous",
+            "eng": "Amorphous",
             "phon": "Tamimiyweet",
             "pos": "noun",
             "lvl": 1,
@@ -4387,7 +4389,7 @@
         {
             "id": "dict_tiyoot",
             "kln": "Tiyoot",
-            "eng": "Refers to an anchor",
+            "eng": "Anchor",
             "phon": "Tiyoot",
             "pos": "noun",
             "lvl": 1,
@@ -4422,7 +4424,7 @@
         {
             "id": "dict_tamtamo",
             "kln": "Tamtamo",
-            "eng": "Refers to an attempt on hard thing",
+            "eng": "Attempt on hard thing",
             "phon": "Tamtamo",
             "pos": "noun",
             "lvl": 1,
@@ -4457,7 +4459,7 @@
         {
             "id": "dict_takat",
             "kln": "Takat",
-            "eng": "Refers to animal chest",
+            "eng": "Animal chest",
             "phon": "Takat",
             "pos": "noun",
             "lvl": 1,
@@ -4492,7 +4494,7 @@
         {
             "id": "dict_tyoonyto",
             "kln": "Tyoony'to",
-            "eng": "Refers to animal excluding a person, a tree,fish,bird or insects and ant",
+            "eng": "Animal excluding a person, a tree, fish, bird or insects and ant",
             "phon": "Tyoony'to",
             "pos": "noun",
             "lvl": 1,
@@ -4527,7 +4529,7 @@
         {
             "id": "dict_tyoongiik",
             "kln": "Tyoong'iik",
-            "eng": "Denotes animals",
+            "eng": "Animals",
             "phon": "Tyoong'iik",
             "pos": "noun",
             "lvl": 1,
@@ -4559,7 +4561,7 @@
         {
             "id": "dict_takatooy",
             "kln": "Takatooy",
-            "eng": "Refers to animals chests",
+            "eng": "Animals chests",
             "phon": "Takatooy",
             "pos": "noun",
             "lvl": 1,
@@ -4594,7 +4596,7 @@
         {
             "id": "dict_teenkeen",
             "kln": "Teenkeen",
-            "eng": "Refers to apply love herbs to someone to tame someone",
+            "eng": "Apply love herbs to someone to tame someone",
             "phon": "Teenkeen",
             "pos": "noun",
             "lvl": 1,
@@ -4629,7 +4631,7 @@
         {
             "id": "dict_tkwuut",
             "kln": "Tēkēwuut",
-            "eng": "Refers to area under eaves",
+            "eng": "Area under eaves",
             "phon": "Tēkēwuut",
             "pos": "noun",
             "lvl": 1,
@@ -4664,7 +4666,7 @@
         {
             "id": "dict_teketuut",
             "kln": "Teketuut",
-            "eng": "Refers to area under overhanging of roof",
+            "eng": "Area under overhanging of roof",
             "phon": "Teketuut",
             "pos": "noun",
             "lvl": 1,
@@ -4699,7 +4701,7 @@
         {
             "id": "dict_tokooseen",
             "kln": "Tokooseen",
-            "eng": "A term meaning ascending",
+            "eng": "Ascending",
             "phon": "Tokooseen",
             "pos": "noun",
             "lvl": 1,
@@ -4734,7 +4736,7 @@
         {
             "id": "dict_tuuyoosya",
             "kln": "Tuuyoosya",
-            "eng": "A term meaning assemblies",
+            "eng": "Assemblies",
             "phon": "Tuuyoosya",
             "pos": "noun",
             "lvl": 1,
@@ -4769,7 +4771,7 @@
         {
             "id": "dict_tlbist",
             "kln": "Tālbistā",
-            "eng": "Refers to at ease",
+            "eng": "At ease",
             "phon": "Tālbistā",
             "pos": "noun",
             "lvl": 1,
@@ -4804,7 +4806,7 @@
         {
             "id": "dict_trikiintt",
             "kln": "Tērikiintēt",
-            "eng": "Refers to a terik person",
+            "eng": "Terik person",
             "phon": "Tērikiintēt",
             "pos": "noun",
             "lvl": 1,
@@ -4839,7 +4841,7 @@
         {
             "id": "dict_tamtameet",
             "kln": "Tamtameet",
-            "eng": "Denotes attempting a hard thing/difficult thing/event",
+            "eng": "Attempting a hard thing / difficult thing / event",
             "phon": "Tamtameet",
             "pos": "noun",
             "lvl": 1,
@@ -4871,7 +4873,7 @@
         {
             "id": "dict_taay",
             "kln": "Taay",
-            "eng": "Refers to at the beginning",
+            "eng": "At the beginning",
             "phon": "Taay",
             "pos": "noun",
             "lvl": 1,
@@ -4906,7 +4908,7 @@
         {
             "id": "dict_tamuus",
             "kln": "Tamuus",
-            "eng": "A term meaning awkward",
+            "eng": "Awkward",
             "phon": "Tamuus",
             "pos": "noun",
             "lvl": 1,
@@ -4941,7 +4943,7 @@
         {
             "id": "dict_tomoneet",
             "kln": "Tomoneet",
-            "eng": "Refers to a woman who has given birth shortly",
+            "eng": "Woman who has given birth shortly",
             "phon": "Tomoneet",
             "pos": "noun",
             "lvl": 1,
@@ -4976,7 +4978,7 @@
         {
             "id": "dict_toorya",
             "kln": "Toorya",
-            "eng": "Refers to bad body shape",
+            "eng": "Bad body shape",
             "phon": "Toorya",
             "pos": "noun",
             "lvl": 1,
@@ -5011,7 +5013,7 @@
         {
             "id": "dict_teembeet",
             "kln": "Teembeet",
-            "eng": "Denotes bamboo structure used for carrying sick people",
+            "eng": "Bamboo structure used for carrying sick people",
             "phon": "Teembeet",
             "pos": "noun",
             "lvl": 1,
@@ -5045,7 +5047,7 @@
         {
             "id": "dict_tuytuuy",
             "kln": "Tuytuuy",
-            "eng": "Refers to bark off",
+            "eng": "Bark off",
             "phon": "Tuytuuy",
             "pos": "noun",
             "lvl": 1,
@@ -5080,7 +5082,7 @@
         {
             "id": "dict_toloyta",
             "kln": "Toloyta",
-            "eng": "Refers to base of a house building",
+            "eng": "Base of a house building",
             "phon": "Toloyta",
             "pos": "noun",
             "lvl": 1,
@@ -5115,7 +5117,7 @@
         {
             "id": "dict_taliileen",
             "kln": "Taliileen",
-            "eng": "A term meaning beaming",
+            "eng": "Beaming",
             "phon": "Taliileen",
             "pos": "noun",
             "lvl": 1,
@@ -5150,7 +5152,7 @@
         {
             "id": "dict_taamnook",
             "kln": "Taamnook",
-            "eng": "A term meaning beards",
+            "eng": "Beards",
             "phon": "Taamnook",
             "pos": "noun",
             "lvl": 1,
@@ -5185,7 +5187,7 @@
         {
             "id": "dict_twoon",
             "kln": "Tōwoon",
-            "eng": "Refers to bear last child",
+            "eng": "Bear last child",
             "phon": "Tōwoon",
             "pos": "noun",
             "lvl": 1,
@@ -5220,7 +5222,7 @@
         {
             "id": "dict_twaat",
             "kln": "Twaat",
-            "eng": "Refers to bear first born child",
+            "eng": "Bear first born child",
             "phon": "Twaat",
             "pos": "noun",
             "lvl": 1,
@@ -5255,7 +5257,7 @@
         {
             "id": "dict_tete",
             "kln": "Tete",
-            "eng": "Refers to bear many children",
+            "eng": "Bear many children",
             "phon": "Tete",
             "pos": "noun",
             "lvl": 1,
@@ -5290,7 +5292,7 @@
         {
             "id": "dict_tembes",
             "kln": "Tembes",
-            "eng": "Refers to be at ease",
+            "eng": "Be at ease",
             "phon": "Tembes",
             "pos": "noun",
             "lvl": 1,
@@ -5325,7 +5327,7 @@
         {
             "id": "dict_tiiny",
             "kln": "Tiiny'",
-            "eng": "Refers to beat to stick and hardened together",
+            "eng": "Beat to stick and hardened together",
             "phon": "Tiiny'",
             "pos": "noun",
             "lvl": 1,
@@ -5360,7 +5362,7 @@
         {
             "id": "dict_tuub",
             "kln": "Tuub",
-            "eng": "Refers to be brothers and sisters",
+            "eng": "Be brothers and sisters",
             "phon": "Tuub",
             "pos": "noun",
             "lvl": 1,
@@ -5395,7 +5397,7 @@
         {
             "id": "dict_toob",
             "kln": "Toob",
-            "eng": "Refers to become dark as it matures over time",
+            "eng": "Become dark as it matures over time",
             "phon": "Toob",
             "pos": "noun",
             "lvl": 1,
@@ -5430,7 +5432,7 @@
         {
             "id": "dict_tuunuunken",
             "kln": "Tuunuunken",
-            "eng": "Refers to become foggy and misty",
+            "eng": "Become foggy and misty",
             "phon": "Tuunuunken",
             "pos": "noun",
             "lvl": 1,
@@ -5465,7 +5467,7 @@
         {
             "id": "dict_tbngt",
             "kln": "Tōbōng'tē",
-            "eng": "Refers to be depressed",
+            "eng": "Be depressed",
             "phon": "Tōbōng'tē",
             "pos": "noun",
             "lvl": 1,
@@ -5500,7 +5502,7 @@
         {
             "id": "dict_teer",
             "kln": "Teer",
-            "eng": "Refers to be different",
+            "eng": "Be different",
             "phon": "Teer",
             "pos": "noun",
             "lvl": 1,
@@ -5535,7 +5537,7 @@
         {
             "id": "dict_toongoongnyet",
             "kln": "Toong'oong'ny'et",
-            "eng": "Refers to beetle",
+            "eng": "Beetle",
             "phon": "Toong'oong'ny'et",
             "pos": "noun",
             "lvl": 1,
@@ -5570,7 +5572,7 @@
         {
             "id": "dict_toboot",
             "kln": "Toboot",
-            "eng": "Refers to be fearful",
+            "eng": "Be fearful",
             "phon": "Toboot",
             "pos": "noun",
             "lvl": 1,
@@ -5605,7 +5607,7 @@
         {
             "id": "dict_taambayaay",
             "kln": "Taambayaay",
-            "eng": "Refers to be flooded",
+            "eng": "Be flooded",
             "phon": "Taambayaay",
             "pos": "noun",
             "lvl": 1,
@@ -5640,7 +5642,7 @@
         {
             "id": "dict_tyaankan",
             "kln": "Tyaankan",
-            "eng": "Refers to be fuzzy in the head",
+            "eng": "Be fuzzy in the head",
             "phon": "Tyaankan",
             "pos": "noun",
             "lvl": 1,
@@ -5675,7 +5677,7 @@
         {
             "id": "dict_toochi",
             "kln": "Toochi",
-            "eng": "A term meaning beggin",
+            "eng": "Begging",
             "phon": "Toochi",
             "pos": "noun",
             "lvl": 1,
@@ -5710,7 +5712,7 @@
         {
             "id": "dict_tchi",
             "kln": "Tāāchi",
-            "eng": "Refers to begin something for",
+            "eng": "Begin something for",
             "phon": "Tāāchi",
             "pos": "noun",
             "lvl": 1,
@@ -5745,7 +5747,7 @@
         {
             "id": "dict_terees",
             "kln": "Terees",
-            "eng": "Refers to be hoarse",
+            "eng": "Be hoarse",
             "phon": "Terees",
             "pos": "noun",
             "lvl": 1,
@@ -5780,7 +5782,7 @@
         {
             "id": "dict_twoolyoot",
             "kln": "Twoolyoot",
-            "eng": "A term meaning bell",
+            "eng": "Bell",
             "phon": "Twoolyoot",
             "pos": "noun",
             "lvl": 1,
@@ -5815,7 +5817,7 @@
         {
             "id": "dict_tnkn",
             "kln": "Tāānkēn",
-            "eng": "Refers to bent head backward so that the neck is exposed",
+            "eng": "Bent head backward so that the neck is exposed",
             "phon": "Tāānkēn",
             "pos": "noun",
             "lvl": 1,
@@ -5850,7 +5852,7 @@
         {
             "id": "dict_tniit",
             "kln": "Tēēniit",
-            "eng": "Refers to be of size like",
+            "eng": "Be of size like",
             "phon": "Tēēniit",
             "pos": "noun",
             "lvl": 1,
@@ -5885,7 +5887,7 @@
         {
             "id": "dict_tabon",
             "kln": "Tabon",
-            "eng": "Refers to be on a side",
+            "eng": "Be on a side",
             "phon": "Tabon",
             "pos": "noun",
             "lvl": 1,
@@ -5920,7 +5922,7 @@
         {
             "id": "dict_teech",
             "kln": "Teech",
-            "eng": "Refers to be on  stand by to attack",
+            "eng": "Be on stand by to attack",
             "phon": "Teech",
             "pos": "noun",
             "lvl": 1,
@@ -5955,7 +5957,7 @@
         {
             "id": "dict_takuur",
             "kln": "Takuur",
-            "eng": "Refers to be pompous",
+            "eng": "Be pompous",
             "phon": "Takuur",
             "pos": "noun",
             "lvl": 1,
@@ -5990,7 +5992,7 @@
         {
             "id": "dict_tuubcha",
             "kln": "Tuubcha",
-            "eng": "Refers to be siblings",
+            "eng": "Be siblings",
             "phon": "Tuubcha",
             "pos": "noun",
             "lvl": 1,
@@ -6060,7 +6062,7 @@
         {
             "id": "dict_tnn",
             "kln": "Tōōnōōn",
-            "eng": "Refers to be upright",
+            "eng": "Be upright",
             "phon": "Tōōnōōn",
             "pos": "noun",
             "lvl": 1,
@@ -6095,7 +6097,7 @@
         {
             "id": "dict_tisyeet",
             "kln": "Tisyeet",
-            "eng": "Refers to birth marks or scar",
+            "eng": "Birth marks or scar",
             "phon": "Tisyeet",
             "pos": "noun",
             "lvl": 1,
@@ -6130,7 +6132,7 @@
         {
             "id": "dict_takamaanik",
             "kln": "Takamaanik",
-            "eng": "Refers to black berries",
+            "eng": "Black berries",
             "phon": "Takamaanik",
             "pos": "noun",
             "lvl": 1,
@@ -6165,7 +6167,7 @@
         {
             "id": "dict_tkmoonwt",
             "kln": "Tākāmoonwēēt",
-            "eng": "Refers to black berry",
+            "eng": "Black berry",
             "phon": "Tākāmoonwēēt",
             "pos": "noun",
             "lvl": 1,
@@ -6200,7 +6202,7 @@
         {
             "id": "dict_tuuyiit",
             "kln": "Tuuyiit",
-            "eng": "A term meaning blacken",
+            "eng": "Blacken",
             "phon": "Tuuyiit",
             "pos": "noun",
             "lvl": 1,
@@ -6235,7 +6237,7 @@
         {
             "id": "dict_tiliit",
             "kln": "Tiliit",
-            "eng": "Refers to black with white end tail",
+            "eng": "Black with white end tail",
             "phon": "Tiliit",
             "pos": "noun",
             "lvl": 1,
@@ -6270,7 +6272,7 @@
         {
             "id": "dict_taskan",
             "kln": "Taskan",
-            "eng": "Refers to bleed excesively after circumcison",
+            "eng": "Bleed excesively after circumcison",
             "phon": "Taskan",
             "pos": "noun",
             "lvl": 1,
@@ -6305,7 +6307,7 @@
         {
             "id": "dict_tikoyiik",
             "kln": "Tikoyiik",
-            "eng": "Refers to blisters on the buttocks due to long sitting",
+            "eng": "Blisters on the buttocks due to long sitting",
             "phon": "Tikoyiik",
             "pos": "noun",
             "lvl": 1,
@@ -6340,7 +6342,7 @@
         {
             "id": "dict_temen",
             "kln": "Temen",
-            "eng": "A term meaning block",
+            "eng": "Block",
             "phon": "Temen",
             "pos": "noun",
             "lvl": 1,
@@ -6375,7 +6377,7 @@
         {
             "id": "dict_tbiinknt",
             "kln": "Tābiinkēnāāt",
-            "eng": "A term meaning blockhead",
+            "eng": "Blockhead",
             "phon": "Tābiinkēnāāt",
             "pos": "noun",
             "lvl": 1,
@@ -6410,7 +6412,7 @@
         {
             "id": "dict_tokom",
             "kln": "Tokom",
-            "eng": "Refers to block up water",
+            "eng": "Block up water",
             "phon": "Tokom",
             "pos": "noun",
             "lvl": 1,
@@ -6445,7 +6447,7 @@
         {
             "id": "dict_tiikiityoonteet",
             "kln": "Tiikiityoonteet",
-            "eng": "Denotes blood vessel",
+            "eng": "Blood vessel",
             "phon": "Tiikiityoonteet",
             "pos": "noun",
             "lvl": 1,
@@ -6477,7 +6479,7 @@
         {
             "id": "dict_tiikiitek",
             "kln": "Tiikiitek",
-            "eng": "Refers to blood vessels",
+            "eng": "Blood vessels",
             "phon": "Tiikiitek",
             "pos": "noun",
             "lvl": 1,
@@ -6512,7 +6514,7 @@
         {
             "id": "dict_teweeryeet",
             "kln": "Teweeryeet",
-            "eng": "Describes blot",
+            "eng": "Blot",
             "phon": "Teweeryeet",
             "pos": "noun",
             "lvl": 1,
@@ -6544,7 +6546,7 @@
         {
             "id": "dict_telelchineet",
             "kln": "Telelchineet",
-            "eng": "Denotes body of resemblance",
+            "eng": "Body of resemblance",
             "phon": "Telelchineet",
             "pos": "noun",
             "lvl": 1,
@@ -6576,7 +6578,7 @@
         {
             "id": "dict_tookuutk",
             "kln": "Tookuutēk",
-            "eng": "A term meaning boldness",
+            "eng": "Boldness",
             "phon": "Tookuutēk",
             "pos": "noun",
             "lvl": 1,
@@ -6611,7 +6613,7 @@
         {
             "id": "dict_torochta",
             "kln": "Torochta",
-            "eng": "Refers to border people or community",
+            "eng": "Border people or community",
             "phon": "Torochta",
             "pos": "noun",
             "lvl": 1,
@@ -6646,7 +6648,7 @@
         {
             "id": "dict_tiloolwt",
             "kln": "Tiloolwēēt",
-            "eng": "Refers to bracken fern",
+            "eng": "Bracken fern",
             "phon": "Tiloolwēēt",
             "pos": "noun",
             "lvl": 1,
@@ -6681,7 +6683,7 @@
         {
             "id": "dict_tukeer",
             "kln": "Tukeer",
-            "eng": "A term meaning brag",
+            "eng": "Brag",
             "phon": "Tukeer",
             "pos": "noun",
             "lvl": 1,
@@ -6716,7 +6718,7 @@
         {
             "id": "dict_tekte",
             "kln": "Tekte",
-            "eng": "Refers to brag about",
+            "eng": "Brag about",
             "phon": "Tekte",
             "pos": "noun",
             "lvl": 1,
@@ -6751,7 +6753,7 @@
         {
             "id": "dict_tnkcht",
             "kln": "Tāānkōōchēt",
-            "eng": "A term meaning brainteaser",
+            "eng": "Brainteaser",
             "phon": "Tāānkōōchēt",
             "pos": "noun",
             "lvl": 1,
@@ -6786,7 +6788,7 @@
         {
             "id": "dict_tr",
             "kln": "Tēr",
-            "eng": "Refers to break apart",
+            "eng": "Break apart",
             "phon": "Tēr",
             "pos": "noun",
             "lvl": 1,
@@ -6821,7 +6823,7 @@
         {
             "id": "dict_tirtir",
             "kln": "Tirtir",
-            "eng": "Refers to break into smaller parts",
+            "eng": "Break into smaller parts",
             "phon": "Tirtir",
             "pos": "noun",
             "lvl": 1,
@@ -6856,7 +6858,7 @@
         {
             "id": "dict_tyty",
             "kln": "Tēytēy",
-            "eng": "Refers to break into tiny pieces",
+            "eng": "Break into tiny pieces",
             "phon": "Tēytēy",
             "pos": "noun",
             "lvl": 1,
@@ -6891,7 +6893,7 @@
         {
             "id": "dict_twk",
             "kln": "Twēk",
-            "eng": "Refers to break silence",
+            "eng": "Break silence",
             "phon": "Twēk",
             "pos": "noun",
             "lvl": 1,
@@ -6926,7 +6928,7 @@
         {
             "id": "dict_tuy",
             "kln": "Tuy",
-            "eng": "Refers to break with something",
+            "eng": "Break with something",
             "phon": "Tuy",
             "pos": "noun",
             "lvl": 1,
@@ -6961,7 +6963,7 @@
         {
             "id": "dict_tuubchoosya",
             "kln": "Tuubchoosya",
-            "eng": "A term meaning brethren",
+            "eng": "Brethren",
             "phon": "Tuubchoosya",
             "pos": "noun",
             "lvl": 1,
@@ -6996,7 +6998,7 @@
         {
             "id": "dict_tuubchoosyek",
             "kln": "Tuubchoosyek",
-            "eng": "Describes brethrens",
+            "eng": "Brethrens",
             "phon": "Tuubchoosyek",
             "pos": "noun",
             "lvl": 1,
@@ -7028,7 +7030,7 @@
         {
             "id": "dict_tkltt",
             "kln": "Tēkēltēēt",
-            "eng": "A term meaning briar",
+            "eng": "Briar",
             "phon": "Tēkēltēēt",
             "pos": "noun",
             "lvl": 1,
@@ -7063,7 +7065,7 @@
         {
             "id": "dict_tkltnik",
             "kln": "Tēkēltēēnik",
-            "eng": "Refers to briars",
+            "eng": "Briars",
             "phon": "Tēkēltēēnik",
             "pos": "noun",
             "lvl": 1,
@@ -7098,7 +7100,7 @@
         {
             "id": "dict_tankilil",
             "kln": "Tankilil",
-            "eng": "Refers to brightly shining",
+            "eng": "Brightly shining",
             "phon": "Tankilil",
             "pos": "noun",
             "lvl": 1,
@@ -7133,7 +7135,7 @@
         {
             "id": "dict_tuubcht",
             "kln": "Tuubchēēt",
-            "eng": "Refers to brother or sister",
+            "eng": "Brother or sister",
             "phon": "Tuubchēēt",
             "pos": "noun",
             "lvl": 1,
@@ -7168,7 +7170,7 @@
         {
             "id": "dict_toollyoo",
             "kln": "Toolēēlyoo",
-            "eng": "A term meaning brown",
+            "eng": "Brown",
             "phon": "Toolēēlyoo",
             "pos": "noun",
             "lvl": 1,
@@ -7203,7 +7205,7 @@
         {
             "id": "dict_tabukaan",
             "kln": "Tabukaan",
-            "eng": "A term meaning bubble",
+            "eng": "Bubble",
             "phon": "Tabukaan",
             "pos": "noun",
             "lvl": 1,
@@ -7238,7 +7240,7 @@
         {
             "id": "dict_tuukeet",
             "kln": "Tuukeet",
-            "eng": "Describes business building",
+            "eng": "Business building",
             "phon": "Tuukeet",
             "pos": "noun",
             "lvl": 1,
@@ -7270,7 +7272,7 @@
         {
             "id": "dict_tuukaanik",
             "kln": "Tuukaanik",
-            "eng": "Describes business buildings",
+            "eng": "Business buildings",
             "phon": "Tuukaanik",
             "pos": "noun",
             "lvl": 1,
@@ -7304,7 +7306,7 @@
         {
             "id": "dict_tiiriir",
             "kln": "Tiiriir",
-            "eng": "A term meaning butt",
+            "eng": "Butt",
             "phon": "Tiiriir",
             "pos": "noun",
             "lvl": 1,
@@ -7374,7 +7376,7 @@
         {
             "id": "dict_taangingii",
             "kln": "Taang'ing'ii",
-            "eng": "Refers to buzz or nag",
+            "eng": "Buzz or nag",
             "phon": "Taang'ing'ii",
             "pos": "noun",
             "lvl": 1,
@@ -7409,7 +7411,7 @@
         {
             "id": "dict_tuch",
             "kln": "Tuch",
-            "eng": "A term meaning camouflage",
+            "eng": "Camouflage",
             "phon": "Tuch",
             "pos": "noun",
             "lvl": 1,
@@ -7444,7 +7446,7 @@
         {
             "id": "dict_teeree",
             "kln": "Teeree",
-            "eng": "Refers to cancel debt",
+            "eng": "Cancel debt",
             "phon": "Teeree",
             "pos": "noun",
             "lvl": 1,
@@ -7479,7 +7481,7 @@
         {
             "id": "dict_tembesta",
             "kln": "Tembesta",
-            "eng": "A term meaning carmel",
+            "eng": "Carmel",
             "phon": "Tembesta",
             "pos": "noun",
             "lvl": 1,
@@ -7514,7 +7516,7 @@
         {
             "id": "dict_twaar",
             "kln": "Twaar",
-            "eng": "Refers to carry heavy load",
+            "eng": "Carry heavy load",
             "phon": "Twaar",
             "pos": "noun",
             "lvl": 1,
@@ -7549,7 +7551,7 @@
         {
             "id": "dict_tmch",
             "kln": "Tōmōch",
-            "eng": "Refers to cease for a while",
+            "eng": "Cease for a while",
             "phon": "Tōmōch",
             "pos": "noun",
             "lvl": 1,
@@ -7584,7 +7586,7 @@
         {
             "id": "dict_taraakoon",
             "kln": "Taraakoon",
-            "eng": "Refers to cedar trees",
+            "eng": "Cedar trees",
             "phon": "Taraakoon",
             "pos": "noun",
             "lvl": 1,
@@ -7619,7 +7621,7 @@
         {
             "id": "dict_tonoywek",
             "kln": "Tonoywek",
-            "eng": "Refers to central posts",
+            "eng": "Central posts",
             "phon": "Tonoywek",
             "pos": "noun",
             "lvl": 1,
@@ -7654,7 +7656,7 @@
         {
             "id": "dict_toloywa",
             "kln": "Toloywa",
-            "eng": "Refers to central posts, beams",
+            "eng": "Central posts, beams",
             "phon": "Toloywa",
             "pos": "noun",
             "lvl": 1,
@@ -7689,7 +7691,7 @@
         {
             "id": "dict_toloywek",
             "kln": "Toloywek",
-            "eng": "Denotes central posts or beams",
+            "eng": "Central posts or beams",
             "phon": "Toloywek",
             "pos": "noun",
             "lvl": 1,
@@ -7724,7 +7726,7 @@
         {
             "id": "dict_tonoyta",
             "kln": "Tonoyta",
-            "eng": "Refers to central post where all the rafters rest on",
+            "eng": "Central post where all the rafters rest on",
             "phon": "Tonoyta",
             "pos": "noun",
             "lvl": 1,
@@ -7794,7 +7796,7 @@
         {
             "id": "dict_tokomta",
             "kln": "Tokomta",
-            "eng": "Refers to ceremonial hole filled with cattle fresh dung used in observing twin or rain ceremonies",
+            "eng": "Ceremonial hole filled with cattle fresh dung used in observing twin or rain ceremonies",
             "phon": "Tokomta",
             "pos": "noun",
             "lvl": 1,
@@ -7829,7 +7831,7 @@
         {
             "id": "dict_toor",
             "kln": "Toor",
-            "eng": "Refers to carry on head",
+            "eng": "Carry on head",
             "phon": "Toor",
             "pos": "noun",
             "lvl": 1,
@@ -7864,7 +7866,7 @@
         {
             "id": "dict_timbit",
             "kln": "Timbit",
-            "eng": "Refers to carry or drag along a heavy thing",
+            "eng": "Carry or drag along a heavy thing",
             "phon": "Timbit",
             "pos": "noun",
             "lvl": 1,
@@ -7899,7 +7901,7 @@
         {
             "id": "dict_taantanaat",
             "kln": "Taantanaat",
-            "eng": "Refers to carry someone around",
+            "eng": "Carry someone around",
             "phon": "Taantanaat",
             "pos": "noun",
             "lvl": 1,
@@ -7934,7 +7936,7 @@
         {
             "id": "dict_taantan",
             "kln": "Taantan",
-            "eng": "Refers to carry someone or something by holding at the ends",
+            "eng": "Carry someone or something by holding at the ends",
             "phon": "Taantan",
             "pos": "noun",
             "lvl": 1,
@@ -7969,7 +7971,7 @@
         {
             "id": "dict_tesiimik",
             "kln": "Tesiimik",
-            "eng": "Denotes castrated goats",
+            "eng": "Castrated goats",
             "phon": "Tesiimik",
             "pos": "noun",
             "lvl": 1,
@@ -8001,7 +8003,7 @@
         {
             "id": "dict_tbngt_1",
             "kln": "Tōbōōng'tē",
-            "eng": "Refers to cause to be depressed",
+            "eng": "Cause to be depressed",
             "phon": "Tōbōōng'tē",
             "pos": "noun",
             "lvl": 1,
@@ -8036,7 +8038,7 @@
         {
             "id": "dict_tamar",
             "kln": "Tamar",
-            "eng": "Refers to cause to be mad",
+            "eng": "Cause to be mad",
             "phon": "Tamar",
             "pos": "noun",
             "lvl": 1,
@@ -8071,7 +8073,7 @@
         {
             "id": "dict_tangaany",
             "kln": "Tang'aany'",
-            "eng": "Refers to cause to be poo",
+            "eng": "Cause to be poo",
             "phon": "Tang'aany'",
             "pos": "noun",
             "lvl": 1,
@@ -8106,7 +8108,7 @@
         {
             "id": "dict_tl",
             "kln": "Tōl",
-            "eng": "Refers to cause to burst",
+            "eng": "Cause to burst",
             "phon": "Tōl",
             "pos": "noun",
             "lvl": 1,
@@ -8141,7 +8143,7 @@
         {
             "id": "dict_takyi",
             "kln": "Takyi",
-            "eng": "Refers to cause to follow another direction",
+            "eng": "Cause to follow another direction",
             "phon": "Takyi",
             "pos": "noun",
             "lvl": 1,
@@ -8176,7 +8178,7 @@
         {
             "id": "dict_tuskn",
             "kln": "Tuskēēn",
-            "eng": "Refers to cause to give out smoke",
+            "eng": "Cause to give out smoke",
             "phon": "Tuskēēn",
             "pos": "noun",
             "lvl": 1,
@@ -8211,7 +8213,7 @@
         {
             "id": "dict_tuuy",
             "kln": "Tuuyē",
-            "eng": "Refers to cause to meet",
+            "eng": "Cause to meet",
             "phon": "Tuuyē",
             "pos": "noun",
             "lvl": 1,
@@ -8246,7 +8248,7 @@
         {
             "id": "dict_teebiisyek",
             "kln": "Teebiisyek",
-            "eng": "Denotes chevrons",
+            "eng": "Chevrons",
             "phon": "Teebiisyek",
             "pos": "noun",
             "lvl": 1,
@@ -8278,7 +8280,7 @@
         {
             "id": "dict_tkryaa",
             "kln": "Tēkēryaa",
-            "eng": "Refers to child born after older siblings died",
+            "eng": "Child born after older siblings died",
             "phon": "Tēkēryaa",
             "pos": "noun",
             "lvl": 1,
@@ -8313,7 +8315,7 @@
         {
             "id": "dict_tkryoontet",
             "kln": "Tēkēryoontet",
-            "eng": "Describes child born after others died",
+            "eng": "Child born after others died",
             "phon": "Tēkēryoontet",
             "pos": "noun",
             "lvl": 1,
@@ -8348,7 +8350,7 @@
         {
             "id": "dict_tkryt",
             "kln": "Tēkēryāāt",
-            "eng": "Refers to child born after the older siblings died",
+            "eng": "Child born after the older siblings died",
             "phon": "Tēkēryāāt",
             "pos": "noun",
             "lvl": 1,
@@ -8383,7 +8385,7 @@
         {
             "id": "dict_tkriik",
             "kln": "Tēkēriik",
-            "eng": "Describes children born after older siblings died",
+            "eng": "Children born after older siblings died",
             "phon": "Tēkēriik",
             "pos": "noun",
             "lvl": 1,
@@ -8418,7 +8420,7 @@
         {
             "id": "dict_taarkook",
             "kln": "Taarkook",
-            "eng": "Refers to children milk gourds",
+            "eng": "Children milk gourds",
             "phon": "Taarkook",
             "pos": "noun",
             "lvl": 1,
@@ -8453,7 +8455,7 @@
         {
             "id": "dict_taarkooy",
             "kln": "Taarkooy",
-            "eng": "Refers to children milk gourds",
+            "eng": "Children milk gourds",
             "phon": "Taarkooy",
             "pos": "noun",
             "lvl": 1,
@@ -8488,7 +8490,7 @@
         {
             "id": "dict_tirikoonti",
             "kln": "Tirikoonti",
-            "eng": "Refers to children game of shooting at the stones or tree seeds",
+            "eng": "Children game of shooting at the stones or tree seeds",
             "phon": "Tirikoonti",
             "pos": "noun",
             "lvl": 1,
@@ -8523,7 +8525,7 @@
         {
             "id": "dict_tenyteeny",
             "kln": "Teny'teeny'",
-            "eng": "Refers to child's early steady walks",
+            "eng": "Child's early steady walks",
             "phon": "Teny'teeny'",
             "pos": "noun",
             "lvl": 1,
@@ -8558,7 +8560,7 @@
         {
             "id": "dict_tarkook",
             "kln": "Tarkook",
-            "eng": "Refers to child's gourds",
+            "eng": "Child's gourds",
             "phon": "Tarkook",
             "pos": "noun",
             "lvl": 1,
@@ -8593,7 +8595,7 @@
         {
             "id": "dict_taamnooy",
             "kln": "Taamnooy",
-            "eng": "A term meaning chin",
+            "eng": "Chin",
             "phon": "Taamnooy",
             "pos": "noun",
             "lvl": 1,
@@ -8628,7 +8630,7 @@
         {
             "id": "dict_tyniik",
             "kln": "Tyēēniik",
-            "eng": "Refers to choir",
+            "eng": "Choir",
             "phon": "Tyēēniik",
             "pos": "noun",
             "lvl": 1,
@@ -8663,7 +8665,7 @@
         {
             "id": "dict_tantuseen",
             "kln": "Tantuseen",
-            "eng": "Refers to clean people",
+            "eng": "Clean people",
             "phon": "Tantuseen",
             "pos": "noun",
             "lvl": 1,
@@ -8698,7 +8700,7 @@
         {
             "id": "dict_tis",
             "kln": "Tis",
-            "eng": "Refers to cleans or purify someone or object by pouring blood of a sacrificed animal",
+            "eng": "Cleans or purify someone or object by pouring blood of a sacrificed animal",
             "phon": "Tis",
             "pos": "noun",
             "lvl": 1,
@@ -8733,7 +8735,7 @@
         {
             "id": "dict_tm",
             "kln": "Tēm",
-            "eng": "Refers to clear an area",
+            "eng": "Clear an area",
             "phon": "Tēm",
             "pos": "noun",
             "lvl": 1,
@@ -8768,7 +8770,7 @@
         {
             "id": "dict_tiriiyoosyek",
             "kln": "Tiriiyoosyek",
-            "eng": "Describes clear fields in the forest surrounded by bushes",
+            "eng": "Clear fields in the forest surrounded by bushes",
             "phon": "Tiriiyoosyek",
             "pos": "noun",
             "lvl": 1,
@@ -8803,7 +8805,7 @@
         {
             "id": "dict_tirichta",
             "kln": "Tirichta",
-            "eng": "Refers to clearing in the forest",
+            "eng": "Clearing in the forest",
             "phon": "Tirichta",
             "pos": "noun",
             "lvl": 1,
@@ -8838,7 +8840,7 @@
         {
             "id": "dict_tinytiny",
             "kln": "Tiny'tiny'",
-            "eng": "Refers to clear out comething",
+            "eng": "Clear out comething",
             "phon": "Tiny'tiny'",
             "pos": "noun",
             "lvl": 1,
@@ -8873,7 +8875,7 @@
         {
             "id": "dict_tokos",
             "kln": "Tokos",
-            "eng": "Refers to climb down the hill",
+            "eng": "Climb down the hill",
             "phon": "Tokos",
             "pos": "noun",
             "lvl": 1,
@@ -8908,7 +8910,7 @@
         {
             "id": "dict_tuber",
             "kln": "Tuber",
-            "eng": "Refers to closed in",
+            "eng": "Closed in",
             "phon": "Tuber",
             "pos": "noun",
             "lvl": 1,
@@ -8943,7 +8945,7 @@
         {
             "id": "dict_tuunuunkent",
             "kln": "Tuunuunkenāāt",
-            "eng": "A term meaning clouded",
+            "eng": "Clouded",
             "phon": "Tuunuunkenāāt",
             "pos": "noun",
             "lvl": 1,
@@ -8978,7 +8980,7 @@
         {
             "id": "dict_ts",
             "kln": "Tōōs",
-            "eng": "A term meaning coagulate",
+            "eng": "Coagulate",
             "phon": "Tōōs",
             "pos": "noun",
             "lvl": 1,
@@ -9013,7 +9015,7 @@
         {
             "id": "dict_turkuuch",
             "kln": "Turkuuch",
-            "eng": "Refers to cock crow",
+            "eng": "Cock crow",
             "phon": "Turkuuch",
             "pos": "noun",
             "lvl": 1,
@@ -9048,7 +9050,7 @@
         {
             "id": "dict_taayeet",
             "kln": "Taayeet",
-            "eng": "Describes coiled brass wire used as a necklace by women",
+            "eng": "Coiled brass wire used as a necklace by women",
             "phon": "Taayeet",
             "pos": "noun",
             "lvl": 1,
@@ -9083,7 +9085,7 @@
         {
             "id": "dict_tungwa",
             "kln": "Tung'wa",
-            "eng": "A term meaning cold",
+            "eng": "Cold",
             "phon": "Tung'wa",
             "pos": "noun",
             "lvl": 1,
@@ -9118,7 +9120,7 @@
         {
             "id": "dict_taach",
             "kln": "Taach",
-            "eng": "Refers to collect ,accept with open hands",
+            "eng": "Collect, accept with open hands",
             "phon": "Taach",
             "pos": "noun",
             "lvl": 1,
@@ -9153,7 +9155,7 @@
         {
             "id": "dict_tukuul",
             "kln": "Tukuul",
-            "eng": "Refers to collect all",
+            "eng": "Collect all",
             "phon": "Tukuul",
             "pos": "noun",
             "lvl": 1,
@@ -9188,7 +9190,7 @@
         {
             "id": "dict_taambooyaat",
             "kln": "Taambooyaat",
-            "eng": "Refers to collection of water mass in a valley",
+            "eng": "Collection of water mass in a valley",
             "phon": "Taambooyaat",
             "pos": "noun",
             "lvl": 1,
@@ -9223,7 +9225,7 @@
         {
             "id": "dict_taambooyen",
             "kln": "Taambooyen",
-            "eng": "Refers to collect water on a valley or trough",
+            "eng": "Collect water on a valley or trough",
             "phon": "Taambooyen",
             "pos": "noun",
             "lvl": 1,
@@ -9258,7 +9260,7 @@
         {
             "id": "dict_tuungu",
             "kln": "Tuung'u",
-            "eng": "Refers to come off in bulk",
+            "eng": "Come off in bulk",
             "phon": "Tuung'u",
             "pos": "noun",
             "lvl": 1,
@@ -9293,7 +9295,7 @@
         {
             "id": "dict_taawuno",
             "kln": "Taawuno",
-            "eng": "A term meaning commencement",
+            "eng": "Commencement",
             "phon": "Taawuno",
             "pos": "noun",
             "lvl": 1,
@@ -9328,7 +9330,7 @@
         {
             "id": "dict_tes_1",
             "kln": "Tes",
-            "eng": "A term meaning add",
+            "eng": "Add",
             "phon": "Tes",
             "pos": "noun",
             "lvl": 1,
@@ -9363,7 +9365,7 @@
         {
             "id": "dict_trng",
             "kln": "Tērēng'",
-            "eng": "A term meaning back",
+            "eng": "Back",
             "phon": "Tērēng'",
             "pos": "noun",
             "lvl": 1,
@@ -9399,7 +9401,7 @@
         {
             "id": "dict_tooku",
             "kln": "Tooku",
-            "eng": "Refers to be seen",
+            "eng": "Be seen",
             "phon": "Tooku",
             "pos": "noun",
             "lvl": 1,
@@ -9433,7 +9435,7 @@
         {
             "id": "dict_tasusta",
             "kln": "Tasusta",
-            "eng": "A term meaning boil",
+            "eng": "Boil",
             "phon": "Tasusta",
             "pos": "noun",
             "lvl": 1,
@@ -9470,7 +9472,7 @@
         {
             "id": "dict_tuluuch",
             "kln": "Tuluuch",
-            "eng": "A term meaning box",
+            "eng": "Box",
             "phon": "Tuluuch",
             "pos": "noun",
             "lvl": 1,
@@ -9505,7 +9507,7 @@
         {
             "id": "dict_toongoongook",
             "kln": "Toong'oong'ook",
-            "eng": "A term meaning beetles",
+            "eng": "Beetles",
             "phon": "Toong'oong'ook",
             "pos": "noun",
             "lvl": 1,
@@ -9539,7 +9541,7 @@
         {
             "id": "dict_tete_1",
             "kln": "Tete",
-            "eng": "A term meaning blather",
+            "eng": "Blather",
             "phon": "Tete",
             "pos": "noun",
             "lvl": 1,
@@ -9573,7 +9575,7 @@
         {
             "id": "dict_tilyaaleen",
             "kln": "Tilyaaleen",
-            "eng": "A term meaning brilliant",
+            "eng": "Brilliant",
             "phon": "Tilyaaleen",
             "pos": "noun",
             "lvl": 1,
@@ -9607,7 +9609,7 @@
         {
             "id": "dict_toollyoo_1",
             "kln": "Toolēēlyoo",
-            "eng": "Refers to brownish red",
+            "eng": "Brownish red",
             "phon": "Toolēēlyoo",
             "pos": "noun",
             "lvl": 1,
@@ -9641,7 +9643,7 @@
         {
             "id": "dict_tetiimt",
             "kln": "Tēetiimēēt",
-            "eng": "A term meaning bridge",
+            "eng": "Bridge",
             "phon": "Tēetiimēēt",
             "pos": "noun",
             "lvl": 1,
@@ -9677,7 +9679,7 @@
         {
             "id": "dict_ton",
             "kln": "Ton",
-            "eng": "A term meaning chop",
+            "eng": "Chop",
             "phon": "Ton",
             "pos": "noun",
             "lvl": 1,
@@ -9711,7 +9713,7 @@
         {
             "id": "dict_til_1",
             "kln": "Til",
-            "eng": "A term meaning break",
+            "eng": "Break",
             "phon": "Til",
             "pos": "noun",
             "lvl": 1,
@@ -9749,7 +9751,7 @@
         {
             "id": "dict_tuy_1",
             "kln": "Tuy",
-            "eng": "A term meaning break",
+            "eng": "Break",
             "phon": "Tuy",
             "pos": "noun",
             "lvl": 1,
@@ -9787,7 +9789,7 @@
         {
             "id": "dict_tng",
             "kln": "Tōng'",
-            "eng": "A term meaning all",
+            "eng": "All",
             "phon": "Tōng'",
             "pos": "noun",
             "lvl": 1,
@@ -9822,7 +9824,7 @@
         {
             "id": "dict_tukul",
             "kln": "Tukul",
-            "eng": "A term meaning all",
+            "eng": "All",
             "phon": "Tukul",
             "pos": "noun",
             "lvl": 1,
@@ -9857,7 +9859,7 @@
         {
             "id": "dict_taay_1",
             "kln": "Taay",
-            "eng": "A term meaning ahead",
+            "eng": "Ahead",
             "phon": "Taay",
             "pos": "noun",
             "lvl": 1,
@@ -9926,7 +9928,7 @@
         {
             "id": "dict_teleliik",
             "kln": "Teleliik",
-            "eng": "Denotes agents",
+            "eng": "Agents",
             "phon": "Teleliik",
             "pos": "noun",
             "lvl": 1,
@@ -9960,7 +9962,7 @@
         {
             "id": "dict_taa_1",
             "kln": "Taa",
-            "eng": "Refers to as long as",
+            "eng": "As long as",
             "phon": "Taa",
             "pos": "noun",
             "lvl": 1,
@@ -9994,7 +9996,7 @@
         {
             "id": "dict_tml",
             "kln": "Tēmēl",
-            "eng": "A term meaning bar",
+            "eng": "Bar",
             "phon": "Tēmēl",
             "pos": "noun",
             "lvl": 1,
@@ -10029,7 +10031,7 @@
         {
             "id": "dict_temenayiik",
             "kln": "Temenayiik",
-            "eng": "Describes bee wax",
+            "eng": "Bee wax",
             "phon": "Temenayiik",
             "pos": "noun",
             "lvl": 1,
@@ -10064,7 +10066,7 @@
         {
             "id": "dict_titir",
             "kln": "Titir",
-            "eng": "Refers to be firm",
+            "eng": "Be firm",
             "phon": "Titir",
             "pos": "noun",
             "lvl": 1,
@@ -10099,7 +10101,7 @@
         {
             "id": "dict_toombo",
             "kln": "Toombo",
-            "eng": "A term meaning before",
+            "eng": "Before",
             "phon": "Toombo",
             "pos": "noun",
             "lvl": 1,
@@ -10133,7 +10135,7 @@
         {
             "id": "dict_taawuno_1",
             "kln": "Taawuno",
-            "eng": "A term meaning beggining",
+            "eng": "Beggining",
             "phon": "Taawuno",
             "pos": "noun",
             "lvl": 1,
@@ -10168,7 +10170,7 @@
         {
             "id": "dict_tsuswek",
             "kln": "Tāsuswek",
-            "eng": "Describes blain",
+            "eng": "Blain",
             "phon": "Tāsuswek",
             "pos": "noun",
             "lvl": 1,
@@ -10202,7 +10204,7 @@
         {
             "id": "dict_tisya",
             "kln": "Tisya",
-            "eng": "A term meaning blemish",
+            "eng": "Blemish",
             "phon": "Tisya",
             "pos": "noun",
             "lvl": 1,
@@ -10236,7 +10238,7 @@
         {
             "id": "dict_termemuutyet",
             "kln": "Termemuutyet",
-            "eng": "Describes blister",
+            "eng": "Blister",
             "phon": "Termemuutyet",
             "pos": "noun",
             "lvl": 1,
@@ -10271,7 +10273,7 @@
         {
             "id": "dict_tsuswek_1",
             "kln": "Tāsuswek",
-            "eng": "Describes boils",
+            "eng": "Boils",
             "phon": "Tāsuswek",
             "pos": "noun",
             "lvl": 1,
@@ -10306,7 +10308,7 @@
         {
             "id": "dict_tabanwa",
             "kln": "Tabanwa",
-            "eng": "A term meaning boundaries",
+            "eng": "Boundaries",
             "phon": "Tabanwa",
             "pos": "noun",
             "lvl": 1,
@@ -10341,7 +10343,7 @@
         {
             "id": "dict_ter_1",
             "kln": "Ter",
-            "eng": "Refers to break off",
+            "eng": "Break off",
             "phon": "Ter",
             "pos": "noun",
             "lvl": 1,
@@ -10375,7 +10377,7 @@
         {
             "id": "dict_twooriintt",
             "kln": "Twooriintēt",
-            "eng": "A term meaning carrier",
+            "eng": "Carrier",
             "phon": "Twooriintēt",
             "pos": "noun",
             "lvl": 1,
@@ -10411,7 +10413,7 @@
         {
             "id": "dict_tolochta",
             "kln": "Tolochta",
-            "eng": "Refers to central post",
+            "eng": "Central post",
             "phon": "Tolochta",
             "pos": "noun",
             "lvl": 1,
@@ -10446,7 +10448,7 @@
         {
             "id": "dict_tonoyta_1",
             "kln": "Tonoyta",
-            "eng": "Refers to central post",
+            "eng": "Central post",
             "phon": "Tonoyta",
             "pos": "noun",
             "lvl": 1,
@@ -10481,7 +10483,7 @@
         {
             "id": "dict_tich_1",
             "kln": "Tich",
-            "eng": "A term meaning cattle",
+            "eng": "Cattle",
             "phon": "Tich",
             "pos": "noun",
             "lvl": 1,
@@ -10516,7 +10518,7 @@
         {
             "id": "dict_tuuka",
             "kln": "Tuuka",
-            "eng": "A term meaning cattle",
+            "eng": "Cattle",
             "phon": "Tuuka",
             "pos": "noun",
             "lvl": 1,
@@ -10551,7 +10553,7 @@
         {
             "id": "dict_tuum",
             "kln": "Tuum",
-            "eng": "Refers to child feast",
+            "eng": "Child feast",
             "phon": "Tuum",
             "pos": "noun",
             "lvl": 1,
@@ -10585,7 +10587,7 @@
         {
             "id": "dict_ter_2",
             "kln": "Ter",
-            "eng": "A term meaning chirp",
+            "eng": "Chirp",
             "phon": "Ter",
             "pos": "noun",
             "lvl": 1,
@@ -10619,7 +10621,7 @@
         {
             "id": "dict_tml_1",
             "kln": "Tēmēl",
-            "eng": "A term meaning close",
+            "eng": "Close",
             "phon": "Tēmēl",
             "pos": "noun",
             "lvl": 1,
@@ -10655,7 +10657,7 @@
         {
             "id": "dict_tungwaat",
             "kln": "Tung'waat",
-            "eng": "A term meaning cold",
+            "eng": "Cold",
             "phon": "Tung'waat",
             "pos": "noun",
             "lvl": 1,
@@ -10691,7 +10693,7 @@
         {
             "id": "dict_turbub",
             "kln": "Turbub",
-            "eng": "A term meaning collapse",
+            "eng": "Collapse",
             "phon": "Turbub",
             "pos": "noun",
             "lvl": 1,
@@ -10726,7 +10728,7 @@
         {
             "id": "dict_tlbist_1",
             "kln": "Tālbistā",
-            "eng": "A term meaning comfort",
+            "eng": "Comfort",
             "phon": "Tālbistā",
             "pos": "noun",
             "lvl": 1,
@@ -10760,7 +10762,7 @@
         {
             "id": "dict_tbsinto",
             "kln": "Tēbēēsinto",
-            "eng": "A term meaning broadness",
+            "eng": "Broadness",
             "phon": "Tēbēēsinto",
             "pos": "noun",
             "lvl": 1,
@@ -10795,7 +10797,7 @@
         {
             "id": "dict_tul_1",
             "kln": "Tul",
-            "eng": "A term meaning bark",
+            "eng": "Bark",
             "phon": "Tul",
             "pos": "noun",
             "lvl": 1,
@@ -10829,7 +10831,7 @@
         {
             "id": "dict_tankus",
             "kln": "Tankus",
-            "eng": "Refers to be sick",
+            "eng": "Be sick",
             "phon": "Tankus",
             "pos": "noun",
             "lvl": 1,
@@ -10864,7 +10866,7 @@
         {
             "id": "dict_tabsr",
             "kln": "Tabsēr",
-            "eng": "A term meaning boast",
+            "eng": "Boast",
             "phon": "Tabsēr",
             "pos": "noun",
             "lvl": 1,
@@ -10899,7 +10901,7 @@
         {
             "id": "dict_tukeer_1",
             "kln": "Tukeer",
-            "eng": "A term meaning boast",
+            "eng": "Boast",
             "phon": "Tukeer",
             "pos": "noun",
             "lvl": 1,
@@ -10934,7 +10936,7 @@
         {
             "id": "dict_toollyoonech",
             "kln": "Toolēēlyoonech",
-            "eng": "A term meaning brown-red",
+            "eng": "Brown-red",
             "phon": "Toolēēlyoonech",
             "pos": "noun",
             "lvl": 1,
@@ -10968,7 +10970,7 @@
         {
             "id": "dict_tub",
             "kln": "Tub",
-            "eng": "A term meaning bury",
+            "eng": "Bury",
             "phon": "Tub",
             "pos": "noun",
             "lvl": 1,
@@ -11002,7 +11004,7 @@
         {
             "id": "dict_tukul_1",
             "kln": "Tukul",
-            "eng": "A term meaning aggregate",
+            "eng": "Aggregate",
             "phon": "Tukul",
             "pos": "noun",
             "lvl": 1,
@@ -11036,7 +11038,7 @@
         {
             "id": "dict_tangtangan",
             "kln": "Tang'tang'an",
-            "eng": "Refers to break into pieces",
+            "eng": "Break into pieces",
             "phon": "Tang'tang'an",
             "pos": "noun",
             "lvl": 1,
@@ -11070,7 +11072,7 @@
         {
             "id": "dict_tar_1",
             "kln": "Tar",
-            "eng": "A term meaning chew",
+            "eng": "Chew",
             "phon": "Tar",
             "pos": "noun",
             "lvl": 1,
@@ -11209,7 +11211,7 @@
         {
             "id": "dict_toong",
             "kln": "Toong'",
-            "eng": "Refers to become less",
+            "eng": "Become less",
             "phon": "Toong'",
             "pos": "noun",
             "lvl": 1,
@@ -11245,7 +11247,7 @@
         {
             "id": "dict_tw",
             "kln": "Twā",
-            "eng": "Refers to be finished",
+            "eng": "Be finished",
             "phon": "Twā",
             "pos": "noun",
             "lvl": 1,
@@ -11279,7 +11281,7 @@
         {
             "id": "dict_tokosta",
             "kln": "Tokosta",
-            "eng": "A term meaning ascend",
+            "eng": "Ascend",
             "phon": "Tokosta",
             "pos": "noun",
             "lvl": 1,
@@ -11314,7 +11316,7 @@
         {
             "id": "dict_tooch",
             "kln": "Tooch",
-            "eng": "A term meaning ascend",
+            "eng": "Ascend",
             "phon": "Tooch",
             "pos": "noun",
             "lvl": 1,
@@ -11349,7 +11351,7 @@
         {
             "id": "dict_tumwa",
             "kln": "Tumwa",
-            "eng": "A term meaning bushes",
+            "eng": "Bushes",
             "phon": "Tumwa",
             "pos": "noun",
             "lvl": 1,
@@ -11383,7 +11385,7 @@
         {
             "id": "dict_tuumw",
             "kln": "Tuumwā",
-            "eng": "Describes ceremonies",
+            "eng": "Ceremonies",
             "phon": "Tuumwā",
             "pos": "noun",
             "lvl": 1,
@@ -11418,7 +11420,7 @@
         {
             "id": "dict_tuumweek",
             "kln": "Tuumweek",
-            "eng": "Describes ceremonies",
+            "eng": "Ceremonies",
             "phon": "Tuumweek",
             "pos": "noun",
             "lvl": 1,
@@ -11453,7 +11455,7 @@
         {
             "id": "dict_tuum_1",
             "kln": "Tuum",
-            "eng": "A term meaning ceremony",
+            "eng": "Ceremony",
             "phon": "Tuum",
             "pos": "noun",
             "lvl": 1,
@@ -11488,7 +11490,7 @@
         {
             "id": "dict_tuumto",
             "kln": "Tuumto",
-            "eng": "A term meaning ceremony",
+            "eng": "Ceremony",
             "phon": "Tuumto",
             "pos": "noun",
             "lvl": 1,
@@ -11523,7 +11525,7 @@
         {
             "id": "dict_tukul_2",
             "kln": "Tukul",
-            "eng": "A term meaning altogether",
+            "eng": "Altogether",
             "phon": "Tukul",
             "pos": "noun",
             "lvl": 1,
@@ -11557,7 +11559,7 @@
         {
             "id": "dict_taaretiintet_1",
             "kln": "Taaretiintet",
-            "eng": "A term meaning aider",
+            "eng": "Aider",
             "phon": "Taaretiintet",
             "pos": "noun",
             "lvl": 1,
@@ -11591,7 +11593,7 @@
         {
             "id": "dict_taaretiin",
             "kln": "Taaretiin",
-            "eng": "A term meaning aider",
+            "eng": "Aider",
             "phon": "Taaretiin",
             "pos": "noun",
             "lvl": 1,
@@ -11625,7 +11627,7 @@
         {
             "id": "dict_taareteet",
             "kln": "Taareteet",
-            "eng": "A term meaning aid",
+            "eng": "Aid",
             "phon": "Taareteet",
             "pos": "noun",
             "lvl": 1,
@@ -11662,7 +11664,7 @@
         {
             "id": "dict_taaret",
             "kln": "Taaret",
-            "eng": "A term meaning aid",
+            "eng": "Aid",
             "phon": "Taaret",
             "pos": "noun",
             "lvl": 1,
@@ -11699,7 +11701,7 @@
         {
             "id": "dict_toort",
             "kln": "Toorēt",
-            "eng": "A term meaning aid",
+            "eng": "Aid",
             "phon": "Toorēt",
             "pos": "noun",
             "lvl": 1,
@@ -11736,7 +11738,7 @@
         {
             "id": "dict_toortt",
             "kln": "Toorētēēt",
-            "eng": "A term meaning aid",
+            "eng": "Aid",
             "phon": "Toorētēēt",
             "pos": "noun",
             "lvl": 1,
@@ -11773,7 +11775,7 @@
         {
             "id": "dict_teseet_1",
             "kln": "Teseet",
-            "eng": "Denotes addition",
+            "eng": "Addition",
             "phon": "Teseet",
             "pos": "noun",
             "lvl": 1,
@@ -11807,7 +11809,7 @@
         {
             "id": "dict_tesiisyeet",
             "kln": "Tesiisyeet",
-            "eng": "Denotes addition",
+            "eng": "Addition",
             "phon": "Tesiisyeet",
             "pos": "noun",
             "lvl": 1,
@@ -11841,7 +11843,7 @@
         {
             "id": "dict_tas_1",
             "kln": "Tas",
-            "eng": "A term meaning amplify",
+            "eng": "Amplify",
             "phon": "Tas",
             "pos": "noun",
             "lvl": 1,
@@ -11875,7 +11877,7 @@
         {
             "id": "dict_tes_2",
             "kln": "Tes",
-            "eng": "A term meaning amplify",
+            "eng": "Amplify",
             "phon": "Tes",
             "pos": "noun",
             "lvl": 1,
@@ -11909,7 +11911,7 @@
         {
             "id": "dict_teeb",
             "kln": "Teeb",
-            "eng": "A term meaning ask",
+            "eng": "Ask",
             "phon": "Teeb",
             "pos": "noun",
             "lvl": 1,
@@ -11943,7 +11945,7 @@
         {
             "id": "dict_teekaat",
             "kln": "Teekaat",
-            "eng": "Describes bamboo",
+            "eng": "Bamboo",
             "phon": "Teekaat",
             "pos": "noun",
             "lvl": 1,
@@ -11980,7 +11982,7 @@
         {
             "id": "dict_teek",
             "kln": "Teek",
-            "eng": "Describes bamboo",
+            "eng": "Bamboo",
             "phon": "Teek",
             "pos": "noun",
             "lvl": 1,
@@ -12017,7 +12019,7 @@
         {
             "id": "dict_teekaa",
             "kln": "Teekaa",
-            "eng": "Describes bamboo",
+            "eng": "Bamboo",
             "phon": "Teekaa",
             "pos": "noun",
             "lvl": 1,
@@ -12054,7 +12056,7 @@
         {
             "id": "dict_teekik",
             "kln": "Teekik",
-            "eng": "Describes bamboo",
+            "eng": "Bamboo",
             "phon": "Teekik",
             "pos": "noun",
             "lvl": 1,
@@ -12091,7 +12093,7 @@
         {
             "id": "dict_taamna_1",
             "kln": "Taamna",
-            "eng": "A term meaning beard",
+            "eng": "Beard",
             "phon": "Taamna",
             "pos": "noun",
             "lvl": 1,
@@ -12126,7 +12128,7 @@
         {
             "id": "dict_taamneet_1",
             "kln": "Taamneet",
-            "eng": "A term meaning beard",
+            "eng": "Beard",
             "phon": "Taamneet",
             "pos": "noun",
             "lvl": 1,
@@ -12161,7 +12163,7 @@
         {
             "id": "dict_taamnooy_1",
             "kln": "Taamnooy",
-            "eng": "A term meaning beard",
+            "eng": "Beard",
             "phon": "Taamnooy",
             "pos": "noun",
             "lvl": 1,
@@ -12196,7 +12198,7 @@
         {
             "id": "dict_tembes_1",
             "kln": "Tembes",
-            "eng": "Refers to be calm",
+            "eng": "Be calm",
             "phon": "Tembes",
             "pos": "noun",
             "lvl": 1,
@@ -12230,7 +12232,7 @@
         {
             "id": "dict_tuutung",
             "kln": "Tuutung'",
-            "eng": "Refers to be calm",
+            "eng": "Be calm",
             "phon": "Tuutung'",
             "pos": "noun",
             "lvl": 1,
@@ -12264,7 +12266,7 @@
         {
             "id": "dict_twoolik",
             "kln": "Twoolik",
-            "eng": "A term meaning bells",
+            "eng": "Bells",
             "phon": "Twoolik",
             "pos": "noun",
             "lvl": 1,
@@ -12298,7 +12300,7 @@
         {
             "id": "dict_tobtoben",
             "kln": "Tobtoben",
-            "eng": "Refers to be nervous",
+            "eng": "Be nervous",
             "phon": "Tobtoben",
             "pos": "noun",
             "lvl": 1,
@@ -12544,7 +12546,7 @@
         {
             "id": "dict_tuuy_1",
             "kln": "Tuuy",
-            "eng": "A term meaning black",
+            "eng": "Black",
             "phon": "Tuuy",
             "pos": "noun",
             "lvl": 1,
@@ -12578,7 +12580,7 @@
         {
             "id": "dict_tuuych",
             "kln": "Tuuyēēch",
-            "eng": "A term meaning black",
+            "eng": "Black",
             "phon": "Tuuyēēch",
             "pos": "noun",
             "lvl": 1,
@@ -12612,7 +12614,7 @@
         {
             "id": "dict_tekel",
             "kln": "Tekel",
-            "eng": "A term meaning block",
+            "eng": "Block",
             "phon": "Tekel",
             "pos": "noun",
             "lvl": 1,
@@ -12648,7 +12650,7 @@
         {
             "id": "dict_teken",
             "kln": "Teken",
-            "eng": "A term meaning block",
+            "eng": "Block",
             "phon": "Teken",
             "pos": "noun",
             "lvl": 1,
@@ -12684,7 +12686,7 @@
         {
             "id": "dict_tml_2",
             "kln": "Tēmēl",
-            "eng": "A term meaning block",
+            "eng": "Block",
             "phon": "Tēmēl",
             "pos": "noun",
             "lvl": 1,
@@ -12720,7 +12722,7 @@
         {
             "id": "dict_taabtan",
             "kln": "Taabtan",
-            "eng": "A term meaning bloom",
+            "eng": "Bloom",
             "phon": "Taabtan",
             "pos": "noun",
             "lvl": 1,
@@ -12756,7 +12758,7 @@
         {
             "id": "dict_taabteet",
             "kln": "Taabteet",
-            "eng": "A term meaning bloom",
+            "eng": "Bloom",
             "phon": "Taabteet",
             "pos": "noun",
             "lvl": 1,
@@ -12792,7 +12794,7 @@
         {
             "id": "dict_toobtook",
             "kln": "Toobtook",
-            "eng": "A term meaning bloom",
+            "eng": "Bloom",
             "phon": "Toobtook",
             "pos": "noun",
             "lvl": 1,
@@ -12828,7 +12830,7 @@
         {
             "id": "dict_taabtook",
             "kln": "Taabtook",
-            "eng": "A term meaning blooms",
+            "eng": "Blooms",
             "phon": "Taabtook",
             "pos": "noun",
             "lvl": 1,
@@ -12862,7 +12864,7 @@
         {
             "id": "dict_taabtooy",
             "kln": "Taabtooy",
-            "eng": "A term meaning blooms",
+            "eng": "Blooms",
             "phon": "Taabtooy",
             "pos": "noun",
             "lvl": 1,
@@ -12896,7 +12898,7 @@
         {
             "id": "dict_tukwaay",
             "kln": "Tukwaay",
-            "eng": "A term meaning both",
+            "eng": "Both",
             "phon": "Tukwaay",
             "pos": "noun",
             "lvl": 1,
@@ -12930,7 +12932,7 @@
         {
             "id": "dict_tuwaay",
             "kln": "Tuwaay",
-            "eng": "A term meaning both",
+            "eng": "Both",
             "phon": "Tuwaay",
             "pos": "noun",
             "lvl": 1,
@@ -12964,7 +12966,7 @@
         {
             "id": "dict_tilaaloon",
             "kln": "Tilaaloon",
-            "eng": "Describes bracken ferns",
+            "eng": "Bracken ferns",
             "phon": "Tilaaloon",
             "pos": "noun",
             "lvl": 1,
@@ -12998,7 +13000,7 @@
         {
             "id": "dict_tilooloonik",
             "kln": "Tilooloonik",
-            "eng": "Describes bracken ferns",
+            "eng": "Bracken ferns",
             "phon": "Tilooloonik",
             "pos": "noun",
             "lvl": 1,
@@ -13032,7 +13034,7 @@
         {
             "id": "dict_tbs",
             "kln": "Tēbēēs",
-            "eng": "A term meaning broad",
+            "eng": "Broad",
             "phon": "Tēbēēs",
             "pos": "noun",
             "lvl": 1,
@@ -13068,7 +13070,7 @@
         {
             "id": "dict_tbsn",
             "kln": "Tēbēēsēēn",
-            "eng": "A term meaning broad",
+            "eng": "Broad",
             "phon": "Tēbēēsēēn",
             "pos": "noun",
             "lvl": 1,
@@ -13104,7 +13106,7 @@
         {
             "id": "dict_teekan",
             "kln": "Teekan",
-            "eng": "Denotes building",
+            "eng": "Building",
             "phon": "Teekan",
             "pos": "noun",
             "lvl": 1,
@@ -13138,7 +13140,7 @@
         {
             "id": "dict_teekseet",
             "kln": "Teekseet",
-            "eng": "Denotes building",
+            "eng": "Building",
             "phon": "Teekseet",
             "pos": "noun",
             "lvl": 1,
@@ -13172,7 +13174,7 @@
         {
             "id": "dict_tyl",
             "kln": "Tyōl",
-            "eng": "A term meaning burst",
+            "eng": "Burst",
             "phon": "Tyōl",
             "pos": "noun",
             "lvl": 1,
@@ -13208,7 +13210,7 @@
         {
             "id": "dict_taaburbuur",
             "kln": "Taaburbuur",
-            "eng": "Refers to butterfly",
+            "eng": "Butterfly",
             "phon": "Taaburbuur",
             "pos": "noun",
             "lvl": 1,
@@ -13242,7 +13244,7 @@
         {
             "id": "dict_taaburbuuryet",
             "kln": "Taaburbuuryet",
-            "eng": "Refers to butterfly",
+            "eng": "Butterfly",
             "phon": "Taaburbuuryet",
             "pos": "noun",
             "lvl": 1,
@@ -13276,7 +13278,7 @@
         {
             "id": "dict_taambeesyet",
             "kln": "Taambeesyet",
-            "eng": "A term meaning camel",
+            "eng": "Camel",
             "phon": "Taambeesyet",
             "pos": "noun",
             "lvl": 1,
@@ -13310,7 +13312,7 @@
         {
             "id": "dict_tmbs",
             "kln": "Tāāmbēēs",
-            "eng": "A term meaning camel",
+            "eng": "Camel",
             "phon": "Tāāmbēēs",
             "pos": "noun",
             "lvl": 1,
@@ -13344,7 +13346,7 @@
         {
             "id": "dict_taambeesiik",
             "kln": "Taambeesiik",
-            "eng": "A term meaning camels",
+            "eng": "Camels",
             "phon": "Taambeesiik",
             "pos": "noun",
             "lvl": 1,
@@ -13378,7 +13380,7 @@
         {
             "id": "dict_tembesaak",
             "kln": "Tembesaak",
-            "eng": "A term meaning camels",
+            "eng": "Camels",
             "phon": "Tembesaak",
             "pos": "noun",
             "lvl": 1,
@@ -13412,7 +13414,7 @@
         {
             "id": "dict_tebees",
             "kln": "Tebees",
-            "eng": "A term meaning careless",
+            "eng": "Careless",
             "phon": "Tebees",
             "pos": "noun",
             "lvl": 1,
@@ -13446,7 +13448,7 @@
         {
             "id": "dict_tebeeseech",
             "kln": "Tebeeseech",
-            "eng": "A term meaning careless",
+            "eng": "Careless",
             "phon": "Tebeeseech",
             "pos": "noun",
             "lvl": 1,
@@ -13480,7 +13482,7 @@
         {
             "id": "dict_torookiisyek",
             "kln": "Torookiisyek",
-            "eng": "A term meaning cedar",
+            "eng": "Cedar",
             "phon": "Torookiisyek",
             "pos": "noun",
             "lvl": 1,
@@ -13514,7 +13516,7 @@
         {
             "id": "dict_torookyoontt",
             "kln": "Torookyoontēt",
-            "eng": "A term meaning cedar",
+            "eng": "Cedar",
             "phon": "Torookyoontēt",
             "pos": "noun",
             "lvl": 1,
@@ -13548,7 +13550,7 @@
         {
             "id": "dict_tesiim",
             "kln": "Tesiim",
-            "eng": "Refers to castrated goat",
+            "eng": "Castrated goat",
             "phon": "Tesiim",
             "pos": "noun",
             "lvl": 1,
@@ -13582,7 +13584,7 @@
         {
             "id": "dict_tesiimyet",
             "kln": "Tesiimyet",
-            "eng": "Refers to castrated goat",
+            "eng": "Castrated goat",
             "phon": "Tesiimyet",
             "pos": "noun",
             "lvl": 1,
@@ -13684,7 +13686,7 @@
         {
             "id": "dict_tekeetik",
             "kln": "Tekeetik",
-            "eng": "Denotes chests",
+            "eng": "Chests",
             "phon": "Tekeetik",
             "pos": "noun",
             "lvl": 1,
@@ -13718,7 +13720,7 @@
         {
             "id": "dict_tekootik",
             "kln": "Tekootik",
-            "eng": "Denotes chests",
+            "eng": "Chests",
             "phon": "Tekootik",
             "pos": "noun",
             "lvl": 1,
@@ -13752,7 +13754,7 @@
         {
             "id": "dict_teebey",
             "kln": "Teebey",
-            "eng": "A term meaning chevron",
+            "eng": "Chevron",
             "phon": "Teebey",
             "pos": "noun",
             "lvl": 1,
@@ -13786,7 +13788,7 @@
         {
             "id": "dict_teebeyiit",
             "kln": "Teebeyiit",
-            "eng": "A term meaning chevron",
+            "eng": "Chevron",
             "phon": "Teebeyiit",
             "pos": "noun",
             "lvl": 1,
@@ -13925,7 +13927,7 @@
         {
             "id": "dict_tilyoonuutek",
             "kln": "Tilyoonuutek",
-            "eng": "Denotes clan members",
+            "eng": "Clan members",
             "phon": "Tilyoonuutek",
             "pos": "noun",
             "lvl": 1,
@@ -13959,7 +13961,7 @@
         {
             "id": "dict_tilyoosyek",
             "kln": "Tilyoosyek",
-            "eng": "Denotes clan members",
+            "eng": "Clan members",
             "phon": "Tilyoosyek",
             "pos": "noun",
             "lvl": 1,
@@ -13993,7 +13995,7 @@
         {
             "id": "dict_tiliil",
             "kln": "Tiliil",
-            "eng": "A term meaning clean",
+            "eng": "Clean",
             "phon": "Tiliil",
             "pos": "noun",
             "lvl": 1,
@@ -14029,7 +14031,7 @@
         {
             "id": "dict_tiliileen",
             "kln": "Tiliileen",
-            "eng": "A term meaning clean",
+            "eng": "Clean",
             "phon": "Tiliileen",
             "pos": "noun",
             "lvl": 1,
@@ -14065,7 +14067,7 @@
         {
             "id": "dict_tuuluunkn",
             "kln": "Tuuluunkēn",
-            "eng": "A term meaning cloudy",
+            "eng": "Cloudy",
             "phon": "Tuuluunkēn",
             "pos": "noun",
             "lvl": 1,
@@ -14100,7 +14102,7 @@
         {
             "id": "dict_tikn_1",
             "kln": "Tikāān",
-            "eng": "A term meaning coach",
+            "eng": "Coach",
             "phon": "Tikāān",
             "pos": "noun",
             "lvl": 1,
@@ -14134,7 +14136,7 @@
         {
             "id": "dict_ta_1",
             "kln": "Ta",
-            "eng": "A term meaning coil",
+            "eng": "Coil",
             "phon": "Ta",
             "pos": "noun",
             "lvl": 1,
@@ -14169,7 +14171,7 @@
         {
             "id": "dict_taayky",
             "kln": "Taaykēēy",
-            "eng": "A term meaning coil",
+            "eng": "Coil",
             "phon": "Taaykēēy",
             "pos": "noun",
             "lvl": 1,
@@ -14204,7 +14206,7 @@
         {
             "id": "dict_tuuy_2",
             "kln": "Tuuyē",
-            "eng": "Refers to bring together",
+            "eng": "Bring together",
             "phon": "Tuuyē",
             "pos": "noun",
             "lvl": 1,
@@ -19710,6 +19712,1504 @@
                     "eng": "The shadow was greatly needed."
                 }
             ]
+        },
+        {
+            "id": "dict_twanget",
+            "kln": "Twanget",
+            "eng": "Wild animal / beast",
+            "phon": "Twa-nget",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Tiong'ik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_animals"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Twanget ab tim.",
+                    "eng": "A wild beast of the forest."
+                }
+            ]
+        },
+        {
+            "id": "dict_tiongik",
+            "kln": "Tiong'ik",
+            "eng": "Wild animals / beasts",
+            "phon": "Ti-ong-ik",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_animals"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_timwek",
+            "kln": "Timwek",
+            "eng": "forests",
+            "phon": "Tim-wek",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_plants",
+                "topic_nature"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_tiang_1",
+            "kln": "Tiang'",
+            "eng": "stalk of maize or sorghum",
+            "phon": "Ti-ang'",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Tiang'ek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_plants"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_temindet",
+            "kln": "Temindet",
+            "eng": "farmer, cultivator",
+            "phon": "Te-min-det",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Temik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_farming",
+                "topic_agriculture"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Temindet ne mi imbar.",
+                    "eng": "The farmer who is in the field."
+                }
+            ]
+        },
+        {
+            "id": "dict_temik",
+            "kln": "Temik",
+            "eng": "farmers, cultivators",
+            "phon": "Te-mik",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_farming",
+                "topic_agriculture"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_tulonoi",
+            "kln": "Tulonoi",
+            "eng": "Mountains / hills",
+            "phon": "Tu-lo-noi",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_geography",
+                "topic_nature"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_tisab",
+            "kln": "Tisab",
+            "eng": "Seven",
+            "phon": "Ti-sab",
+            "pos": "numeral",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_numbers",
+                "topic_math"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_tamanakagenge",
+            "kln": "Taman ak agenge",
+            "eng": "Eleven",
+            "phon": "Ta-man ak a-ge-nge",
+            "pos": "numeral",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_numbers",
+                "topic_math"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_tamanakaeng",
+            "kln": "Taman ak aeng",
+            "eng": "Twelve",
+            "phon": "Ta-man ak a-eng",
+            "pos": "numeral",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_numbers",
+                "topic_math"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_tamanaksomok",
+            "kln": "Taman ak somok",
+            "eng": "Thirteen",
+            "phon": "Ta-man ak so-mok",
+            "pos": "numeral",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_numbers",
+                "topic_math"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_tamanakangwan",
+            "kln": "Taman ak ang'wan",
+            "eng": "Fourteen",
+            "phon": "Ta-man ak ang'-wan",
+            "pos": "numeral",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_numbers",
+                "topic_math"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_tamanakmut",
+            "kln": "Taman ak mut",
+            "eng": "Fifteen",
+            "phon": "Ta-man ak mut",
+            "pos": "numeral",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_numbers",
+                "topic_math"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_tisaptaman",
+            "kln": "Tisap taman",
+            "eng": "Seventy",
+            "phon": "Ti-sap ta-man",
+            "pos": "numeral",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_numbers",
+                "topic_math"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_titit",
+            "kln": "Titit",
+            "eng": "A little / small amount",
+            "phon": "Ti-tit",
+            "pos": "adjective",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis",
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_numbers",
+                "topic_quantity"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kone titit.",
+                    "eng": "Give me a little."
+                }
+            ]
+        },
+        {
+            "id": "dict_tuten",
+            "kln": "Tuten",
+            "eng": "Few",
+            "phon": "Tu-ten",
+            "pos": "adjective",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_numbers",
+                "topic_quantity"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_tororindo",
+            "kln": "Tororindo",
+            "eng": "height; tallness",
+            "phon": "To-ror-in-do",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_general"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_teg",
+            "kln": "Teg",
+            "eng": "To build / To construct",
+            "phon": "Teg",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_building",
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kiteg koot.",
+                    "eng": "He built a house."
+                }
+            ]
+        },
+        {
+            "id": "dict_teksei",
+            "kln": "Teksei",
+            "eng": "is building; builds",
+            "phon": "Tek-sei",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_work",
+                "topic_household"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_techot",
+            "kln": "Techot",
+            "eng": "building; construction",
+            "phon": "Te-chot",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_work",
+                "topic_household"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_toretet",
+            "kln": "Toretet",
+            "eng": "Help; assistance",
+            "phon": "To-re-tet",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": "Toretosiek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_toretindet",
+            "kln": "Toretindet",
+            "eng": "Helper; assistant",
+            "phon": "To-re-tin-det",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": "Toretik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_tebi",
+            "kln": "Tebi",
+            "eng": "to sit, stay, dwell",
+            "phon": "Te-bi",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_health",
+                "topic_body"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tebi eng' ng'eny.",
+                    "eng": "Sit on the stool."
+                }
+            ]
+        },
+        {
+            "id": "dict_tuiyo",
+            "kln": "Tuiyo",
+            "eng": "To meet; to gather; to assemble",
+            "phon": "Tui-yo",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_culture",
+                "topic_law"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tuiyo boisiek.",
+                    "eng": "The elders gathered."
+                }
+            ]
+        },
+        {
+            "id": "dict_tiongik_1",
+            "kln": "Tiongik",
+            "eng": "Wild animals; game",
+            "phon": "Ti-o-ngik",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_animals"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tiongik che chang eng' timdo.",
+                    "eng": "Many wild animals in the forest."
+                }
+            ]
+        },
+        {
+            "id": "dict_tiong",
+            "kln": "Tiong'",
+            "eng": "Wild animal; beast",
+            "phon": "Ti-ong'",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": "Tiongik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_animals"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tiong' ne o.",
+                    "eng": "A large wild animal."
+                }
+            ]
+        },
+        {
+            "id": "dict_tipik",
+            "kln": "Tipik",
+            "eng": "Girls; young unmarried females (plural)",
+            "phon": "Ti-pik",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_family",
+                "topic_culture"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_tiipiot",
+            "kln": "Tiipiot",
+            "eng": "Girl; young unmarried female",
+            "phon": "Tii-pi-ot",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": "Tipik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_family",
+                "topic_culture"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_tarusiek",
+            "kln": "Tarusiek",
+            "eng": "Initiate name/status; teachings given to initiates in seclusion",
+            "phon": "Ta-ru-siek",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_culture"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_tunot",
+            "kln": "Tunot",
+            "eng": "Marriage; the married state",
+            "phon": "Tu-not",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_family",
+                "topic_culture"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_tugapkoito",
+            "kln": "Tugap koito",
+            "eng": "Cattle given as bride price (dowry cattle)",
+            "phon": "Tu-gap-ko-i-to",
+            "pos": "phrase",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_culture",
+                "topic_family",
+                "topic_animals"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_tienik",
+            "kln": "Tienik",
+            "eng": "Singers",
+            "phon": "Ti-e-nik",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_music",
+                "topic_people"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_tiengot",
+            "kln": "Tiengot",
+            "eng": "Song",
+            "phon": "Ti-en-got",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Tienik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_culture"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kigoiten tiengot.",
+                    "eng": "He sang a song."
+                }
+            ]
+        },
+        {
+            "id": "dict_tiei",
+            "kln": "Tiei",
+            "eng": "To sing",
+            "phon": "Ti-e-i",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_culture"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_taiit",
+            "kln": "Taiit",
+            "eng": "the front; the face; the forepart",
+            "phon": "Ta-iit",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_direction"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_tie",
+            "kln": "Tie",
+            "eng": "To sing",
+            "phon": "Ti-e",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_sound",
+                "topic_music"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Atie.",
+                    "eng": "I am singing."
+                }
+            ]
+        },
+        {
+            "id": "dict_totik",
+            "kln": "Totik",
+            "eng": "euphemism: went to the ancestors, died (for respectful/ritual contexts)",
+            "phon": "To-tik",
+            "pos": "verb",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis",
+                "Keiyo"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_death",
+                "topic_ancestors"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kipchirchir totik kinyalai.",
+                    "eng": "Kipchirchir has gone to the ancestors."
+                }
+            ]
+        },
+        {
+            "id": "dict_tuiyetabratet",
+            "kln": "Tuiyetab Ratet",
+            "eng": "wedding song; song sung at marriage ceremony",
+            "phon": "Tu-i-yet ab Ra-tet",
+            "pos": "phrase",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_wedding",
+                "topic_music"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tuiyetab Ratet ab kiplogowet.",
+                    "eng": "The bride's mother sings wedding songs."
+                }
+            ]
+        },
+        {
+            "id": "dict_tibu",
+            "kln": "Tibu",
+            "eng": "thud or hollow percussion sound (object striking)",
+            "phon": "Ti-bu",
+            "pos": "interjection",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Kipsigis",
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_sound"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tibu! Gigit ab riget.",
+                    "eng": "Thud! Something heavy fell to the ground."
+                }
+            ]
+        },
+        {
+            "id": "dict_toko",
+            "kln": "Toko",
+            "eng": "plopping or soft thumping sound",
+            "phon": "To-ko",
+            "pos": "interjection",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Tugen"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_sound"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Toko toko - boisyek ab raget.",
+                    "eng": "Plop plop - stones falling into the water."
+                }
+            ]
+        },
+        {
+            "id": "dict_temichn",
+            "kln": "Temichīn",
+            "eng": "to plant for; to cultivate together",
+            "phon": "Temichīn",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions",
+                "topic_agriculture"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_tilichn",
+            "kln": "Tilichīn",
+            "eng": "to stretch together; to pull together",
+            "phon": "Tilichīn",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_tapok",
+            "kln": "Tapok",
+            "eng": "Poor man / destitute person",
+            "phon": "Ta-pok",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Tipik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_culture"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tapok amun aiyet.",
+                    "eng": "The poor man suffers."
+                }
+            ]
+        },
+        {
+            "id": "dict_tiyet",
+            "kln": "Tiyet",
+            "eng": "Clan land / Territory",
+            "phon": "Ti-yet",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Tiyetwek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_culture",
+                "topic_land",
+                "topic_community"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tiyet ab oret.",
+                    "eng": "The land of the clan."
+                }
+            ]
+        },
+        {
+            "id": "dict_toot",
+            "kln": "Toot",
+            "eng": "Fat; grease; rendered animal fat",
+            "phon": "toot",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_general"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_tootin",
+            "kln": "Tootin",
+            "eng": "To grease; to soften hide with fat",
+            "phon": "too-tin",
+            "pos": "verb",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_general"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_teginyan",
+            "kln": "Teginyan",
+            "eng": "to wean, separation ritual",
+            "phon": "te-gin-yan",
+            "pos": "verb",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_ritual"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_tugoi",
+            "kln": "Tugoi",
+            "eng": "to shelter cattle from hail or harsh weather",
+            "phon": "Tu-goi",
+            "pos": "verb",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Tugen"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_weather"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tugoi ilchim koech",
+                    "eng": "Shelter the cattle from the storm"
+                }
+            ]
+        },
+        {
+            "id": "dict_tapna",
+            "kln": "Tapna",
+            "eng": "salt given to cattle; mineral lick",
+            "phon": "Tap-na",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi"
+            ],
+            "plural": "Tapniot",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_general"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Ilchim om tapna",
+                    "eng": "Cattle need salt"
+                }
+            ]
+        },
+        {
+            "id": "dict_toech",
+            "kln": "Toech",
+            "eng": "to remove ticks from cattle",
+            "phon": "To-ech",
+            "pos": "verb",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_general"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Toech ilchim komech",
+                    "eng": "Remove the ticks from the cattle"
+                }
+            ]
+        },
+        {
+            "id": "dict_timirmiet",
+            "kln": "Timirmiet",
+            "eng": "tick; parasite on cattle",
+            "phon": "Ti-mir-miet",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi"
+            ],
+            "plural": "Timirmiyik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_general"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Ilchim koongik timirmiet",
+                    "eng": "The cattle are infested with ticks"
+                }
+            ]
+        },
+        {
+            "id": "dict_tonoi",
+            "kln": "Tonoi",
+            "eng": "drought; severe dry period",
+            "phon": "To-noi",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Tonoiyik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_weather"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tonoi kechon aita",
+                    "eng": "Drought is a crisis"
+                }
+            ]
+        },
+        {
+            "id": "dict_tung",
+            "kln": "Tung",
+            "eng": "bird nest",
+            "phon": "Tung",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": "Tungik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_birds"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tung ab kipkechech.",
+                    "eng": "Nest of the francolin."
+                }
+            ]
+        },
+        {
+            "id": "dict_teruet",
+            "kln": "Teruet",
+            "eng": "to hunt or search for (in water/grass)",
+            "phon": "Te-ru-et",
+            "pos": "verb",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_birds"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kipkongai teruet eng' chiit.",
+                    "eng": "The heron hunts in the water."
+                }
+            ]
+        },
+        {
+            "id": "dict_tinet",
+            "kln": "Tinet",
+            "eng": "to display or show off feathers",
+            "phon": "Ti-net",
+            "pos": "verb",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_birds"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kipkabongo tinet ng' arget.",
+                    "eng": "The widow bird displays at dawn."
+                }
+            ]
+        },
+        {
+            "id": "dict_tiroriot",
+            "kln": "Tiroriot",
+            "eng": "Lion's roar",
+            "phon": "Ti-ro-ri-ot",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_animals",
+                "topic_communication"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tiroriot ab kiptaai ne konyo mutwaiwai.",
+                    "eng": "The lion's roar came at nightfall."
+                }
+            ]
+        },
+        {
+            "id": "dict_taagin",
+            "kln": "Taagin",
+            "eng": "Strong; powerful",
+            "phon": "Taa-gin",
+            "pos": "adjective",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Marakwet",
+                "Keiyo",
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_water",
+                "topic_qualities"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Chepsiit ne taagin.",
+                    "eng": "The river is powerful."
+                }
+            ]
+        },
+        {
+            "id": "dict_turkana",
+            "kln": "Turkana",
+            "eng": "Turkana (ethnic group)",
+            "phon": "Tur-ka-na",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Sabaot",
+                "Pokot",
+                "Nandi"
+            ],
+            "plural": "Turkanaek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_culture"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Turkana kole ng'alang' en murie.",
+                    "eng": "Turkana raise camels and livestock."
+                }
+            ]
+        },
+        {
+            "id": "dict_tapir",
+            "kln": "Tapir",
+            "eng": "dry season",
+            "phon": "Ta-pir",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Tapireek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_weather"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tapir akoonet.",
+                    "eng": "The dry season has arrived."
+                }
+            ]
+        },
+        {
+            "id": "dict_tapkei",
+            "kln": "Tapkei",
+            "eng": "three-stone fireplace for cooking",
+            "phon": "Tap-kei",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi"
+            ],
+            "plural": "Tapkeik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_cooking",
+                "topic_home"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Tapkei ab kaa.",
+                    "eng": "The fireplace of the home."
+                }
+            ]
+        },
+        {
+            "id": "dict_tabinin",
+            "kln": "Tabinin",
+            "eng": "to find direction by sun position",
+            "phon": "Ta-bi-nin",
+            "pos": "verb",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_general"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_tonotab",
+            "kln": "Tonotab",
+            "eng": "wild bee",
+            "phon": "To-no-tab",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Tonotabin",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_animals",
+                "topic_food"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_tuutyin",
+            "kln": "Tuutyin",
+            "eng": "moss or algae (on rocks used for direction-finding)",
+            "phon": "Tuut-yin",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Tuutyinik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_general"
+            ],
+            "cult_id": null,
+            "ex": []
         }
     ]
 }

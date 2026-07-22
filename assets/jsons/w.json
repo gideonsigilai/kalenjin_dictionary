@@ -1,12 +1,12 @@
 {
     "module_id": "core_dictionary_v1",
-    "version": 2.3,
-    "total_words": 140,
+    "version": 2.9,
+    "total_words": 142,
     "entries": [
         {
             "id": "dict_wa",
             "kln": "Wa",
-            "eng": "Refers to be (plural)",
+            "eng": "be (plural)",
             "phon": "Wa",
             "pos": "verb",
             "lvl": 1,
@@ -40,7 +40,7 @@
         {
             "id": "dict_wach",
             "kln": "Wach",
-            "eng": "Refers to shout / scream",
+            "eng": "shout / scream",
             "phon": "Wach",
             "pos": "verb",
             "lvl": 1,
@@ -80,9 +80,9 @@
         {
             "id": "dict_wae",
             "kln": "Wae",
-            "eng": "Refers to answer (call)",
+            "eng": "answer (call)",
             "phon": "Wa-e",
-            "pos": "verb",
+            "pos": "noun",
             "lvl": 1,
             "root_id": null,
             "dialects": [
@@ -115,48 +115,9 @@
             ]
         },
         {
-            "id": "dict_wageni",
-            "kln": "Wageni",
-            "eng": "Refers to guests (loan - swa)",
-            "phon": "Wa-ge-ni",
-            "pos": "noun",
-            "lvl": 2,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_wakat",
-                "dict_wali"
-            ],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_people",
-                "topic_social"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Kagibun Wageni missing.",
-                    "eng": "The guests (loan - swa) was greatly needed."
-                },
-                {
-                    "kln": "Kigeero Wageni amut.",
-                    "eng": "We saw guests (loan - swa) yesterday."
-                },
-                {
-                    "kln": "Tos igoochech Wageni.",
-                    "eng": "Please give us the guests (loan - swa)."
-                }
-            ]
-        },
-        {
             "id": "dict_wakat",
             "kln": "Wakat",
-            "eng": "Refers to time (loan - swa)",
+            "eng": "time (loan - swa)",
             "phon": "Wa-kat",
             "pos": "noun",
             "lvl": 2,
@@ -194,7 +155,7 @@
         {
             "id": "dict_waki",
             "kln": "Waki",
-            "eng": "Refers to builder / mason (loan - swa)",
+            "eng": "builder / mason (loan - swa)",
             "phon": "Wa-ki",
             "pos": "noun",
             "lvl": 2,
@@ -233,9 +194,9 @@
         {
             "id": "dict_wal",
             "kln": "Wal",
-            "eng": "Refers to reply / answer / change / exchange",
+            "eng": "reply / answer / change / exchange",
             "phon": "Wal",
-            "pos": "verb",
+            "pos": "noun",
             "lvl": 1,
             "root_id": null,
             "dialects": [
@@ -273,7 +234,7 @@
         {
             "id": "dict_wala",
             "kln": "Wala",
-            "eng": "Refers to or / otherwise",
+            "eng": "or / otherwise",
             "phon": "Wa-la",
             "pos": "conjunction",
             "lvl": 1,
@@ -310,7 +271,7 @@
         {
             "id": "dict_wali",
             "kln": "Wali",
-            "eng": "Refers to cooked rice (loan - swa)",
+            "eng": "cooked rice (loan - swa)",
             "phon": "Wa-li",
             "pos": "noun",
             "lvl": 2,
@@ -348,7 +309,7 @@
         {
             "id": "dict_walut",
             "kln": "Walut",
-            "eng": "Refers to answer / reply (noun)",
+            "eng": "answer / reply (noun)",
             "phon": "Wa-lut",
             "pos": "noun",
             "lvl": 1,
@@ -387,7 +348,7 @@
         {
             "id": "dict_wan_choose",
             "kln": "Wan",
-            "eng": "Refers to choose / select",
+            "eng": "choose / select",
             "phon": "Wan",
             "pos": "verb",
             "lvl": 2,
@@ -424,7 +385,7 @@
         {
             "id": "dict_wanda",
             "kln": "Wanda",
-            "eng": "Refers to road / journey",
+            "eng": "road / journey",
             "phon": "Wan-da",
             "pos": "noun",
             "lvl": 1,
@@ -462,7 +423,7 @@
         {
             "id": "dict_wany",
             "kln": "Wany",
-            "eng": "Refers to finish / complete",
+            "eng": "finish / complete",
             "phon": "Wany",
             "pos": "verb",
             "lvl": 1,
@@ -501,7 +462,7 @@
         {
             "id": "dict_war_peel",
             "kln": "War",
-            "eng": "A term meaning peel",
+            "eng": "peel",
             "phon": "War",
             "pos": "verb",
             "lvl": 2,
@@ -533,47 +494,9 @@
             ]
         },
         {
-            "id": "dict_wari",
-            "kln": "Wari",
-            "eng": "Refers to worry (loan - eng)",
-            "phon": "Wa-ri",
-            "pos": "verb",
-            "lvl": 2,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_wal",
-                "dict_wakat"
-            ],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_feelings"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Kagibun Wari missing.",
-                    "eng": "The worry (loan - eng) was greatly needed."
-                },
-                {
-                    "kln": "Miite Wari eng' yuto.",
-                    "eng": "There is worry (loan - eng) over there."
-                },
-                {
-                    "kln": "Tos igoochech Wari.",
-                    "eng": "Please give us the worry (loan - eng)."
-                }
-            ]
-        },
-        {
             "id": "dict_wat_whip",
             "kln": "Wat",
-            "eng": "Refers to whip / lash",
+            "eng": "whip / lash",
             "phon": "Wat",
             "pos": "verb",
             "lvl": 2,
@@ -610,7 +533,7 @@
         {
             "id": "dict_waya",
             "kln": "Waya",
-            "eng": "Refers to wire (loan - eng)",
+            "eng": "wire (loan - eng)",
             "phon": "Wa-ya",
             "pos": "noun",
             "lvl": 2,
@@ -649,7 +572,7 @@
         {
             "id": "dict_we",
             "kln": "We",
-            "eng": "Refers to you (singular - informal)",
+            "eng": "you (singular - informal)",
             "phon": "We",
             "pos": "pronoun",
             "lvl": 1,
@@ -687,7 +610,7 @@
         {
             "id": "dict_wech_turn",
             "kln": "Wech",
-            "eng": "Refers to turn (direction)",
+            "eng": "turn (direction)",
             "phon": "Wech",
             "pos": "verb",
             "lvl": 2,
@@ -724,7 +647,7 @@
         {
             "id": "dict_wei_truly",
             "kln": "Wei",
-            "eng": "Refers to truly / truth",
+            "eng": "truly / truth",
             "phon": "Wei",
             "pos": "adverb",
             "lvl": 2,
@@ -761,7 +684,7 @@
         {
             "id": "dict_wek",
             "kln": "Wek",
-            "eng": "Refers to return / come back",
+            "eng": "return / come back",
             "phon": "Wek",
             "pos": "verb",
             "lvl": 1,
@@ -800,7 +723,7 @@
         {
             "id": "dict_wekyigei",
             "kln": "Wekyigei",
-            "eng": "Refers to return yourself / go back",
+            "eng": "return yourself / go back",
             "phon": "Wek-yi-gei",
             "pos": "verb",
             "lvl": 1,
@@ -837,7 +760,7 @@
         {
             "id": "dict_wele",
             "kln": "Wele",
-            "eng": "Refers to turn over / change side",
+            "eng": "turn over / change side",
             "phon": "We-le",
             "pos": "verb",
             "lvl": 2,
@@ -874,7 +797,7 @@
         {
             "id": "dict_wem",
             "kln": "Wem",
-            "eng": "Refers to graze (variant)",
+            "eng": "graze (variant)",
             "phon": "Wem",
             "pos": "verb",
             "lvl": 2,
@@ -911,7 +834,7 @@
         {
             "id": "dict_wenda",
             "kln": "Wenda",
-            "eng": "Refers to journey / walk",
+            "eng": "journey / walk",
             "phon": "Wen-da",
             "pos": "noun",
             "lvl": 1,
@@ -948,7 +871,7 @@
         {
             "id": "dict_wendi",
             "kln": "Wendi",
-            "eng": "Refers to going (he/she is going)",
+            "eng": "going (he/she is going)",
             "phon": "Wen-di",
             "pos": "verb",
             "lvl": 1,
@@ -987,7 +910,7 @@
         {
             "id": "dict_wendot",
             "kln": "Wendot",
-            "eng": "Refers to walk / stroll",
+            "eng": "walk / stroll",
             "phon": "Wen-dot",
             "pos": "verb",
             "lvl": 1,
@@ -1024,7 +947,7 @@
         {
             "id": "dict_weri",
             "kln": "Weri",
-            "eng": "Refers to son / boy (address)",
+            "eng": "son / boy (address)",
             "phon": "We-ri",
             "pos": "noun",
             "lvl": 1,
@@ -1064,7 +987,7 @@
         {
             "id": "dict_werit",
             "kln": "Werit",
-            "eng": "Refers to the son / the boy",
+            "eng": "the son / the boy",
             "phon": "We-rit",
             "pos": "noun",
             "lvl": 1,
@@ -1103,7 +1026,7 @@
         {
             "id": "dict_wese",
             "kln": "Wese",
-            "eng": "Refers to ewes / female sheep",
+            "eng": "ewes / female sheep",
             "phon": "We-se",
             "pos": "noun",
             "lvl": 1,
@@ -1141,7 +1064,7 @@
         {
             "id": "dict_wesi_swim",
             "kln": "Wesi",
-            "eng": "A term meaning swim",
+            "eng": "swim",
             "phon": "We-si",
             "pos": "verb",
             "lvl": 2,
@@ -1178,7 +1101,7 @@
         {
             "id": "dict_wet_throw",
             "kln": "Wet",
-            "eng": "Denotes throw (variant)",
+            "eng": "throw (variant)",
             "phon": "Wet",
             "pos": "verb",
             "lvl": 2,
@@ -1214,7 +1137,7 @@
         {
             "id": "dict_wewa",
             "kln": "Wewa",
-            "eng": "Refers to move / shift",
+            "eng": "move / shift",
             "phon": "We-wa",
             "pos": "verb",
             "lvl": 2,
@@ -1252,7 +1175,7 @@
         {
             "id": "dict_wi",
             "kln": "Wi",
-            "eng": "Refers to finish (variant)",
+            "eng": "finish (variant)",
             "phon": "Wi",
             "pos": "verb",
             "lvl": 2,
@@ -1289,7 +1212,7 @@
         {
             "id": "dict_wiki",
             "kln": "Wiki",
-            "eng": "Refers to week (loan - eng)",
+            "eng": "week (loan - eng)",
             "phon": "Wi-ki",
             "pos": "noun",
             "lvl": 1,
@@ -1327,7 +1250,7 @@
         {
             "id": "dict_win_help",
             "kln": "Win",
-            "eng": "Refers to help (variant)",
+            "eng": "help (variant)",
             "phon": "Win",
             "pos": "verb",
             "lvl": 2,
@@ -1364,7 +1287,7 @@
         {
             "id": "dict_wir",
             "kln": "Wir",
-            "eng": "Refers to throw / cast",
+            "eng": "throw / cast",
             "phon": "Wir",
             "pos": "verb",
             "lvl": 1,
@@ -1404,7 +1327,7 @@
         {
             "id": "dict_wirta",
             "kln": "Wirta",
-            "eng": "Refers to throw away",
+            "eng": "throw away",
             "phon": "Wir-ta",
             "pos": "verb",
             "lvl": 1,
@@ -1441,9 +1364,9 @@
         {
             "id": "dict_wis",
             "kln": "Wis",
-            "eng": "Refers to flow (river)",
+            "eng": "flow (river)",
             "phon": "Wis",
-            "pos": "verb",
+            "pos": "noun",
             "lvl": 2,
             "root_id": null,
             "dialects": [
@@ -1478,7 +1401,7 @@
         {
             "id": "dict_wit",
             "kln": "Wit",
-            "eng": "A term meaning sharpen",
+            "eng": "sharpen",
             "phon": "Wit",
             "pos": "verb",
             "lvl": 2,
@@ -1515,7 +1438,7 @@
         {
             "id": "dict_wo_go",
             "kln": "Wo",
-            "eng": "The act of go",
+            "eng": "go",
             "phon": "Wo",
             "pos": "verb",
             "lvl": 1,
@@ -1553,7 +1476,7 @@
         {
             "id": "dict_woi",
             "kln": "Woi",
-            "eng": "Refers to oh! (exclamation)",
+            "eng": "oh! (exclamation)",
             "phon": "Woi",
             "pos": "interjection",
             "lvl": 1,
@@ -1590,7 +1513,7 @@
         {
             "id": "dict_wok",
             "kln": "Wok",
-            "eng": "Refers to bark / shout",
+            "eng": "bark / shout",
             "phon": "Wok",
             "pos": "verb",
             "lvl": 2,
@@ -1630,9 +1553,9 @@
         {
             "id": "dict_wol",
             "kln": "Wol",
-            "eng": "Refers to answer / reply",
+            "eng": "answer / reply",
             "phon": "Wol",
-            "pos": "verb",
+            "pos": "noun",
             "lvl": 1,
             "root_id": null,
             "dialects": [
@@ -1667,7 +1590,7 @@
         {
             "id": "dict_wolut",
             "kln": "Wolut",
-            "eng": "Refers to answer / result",
+            "eng": "answer / result",
             "phon": "Wo-lut",
             "pos": "noun",
             "lvl": 1,
@@ -1704,7 +1627,7 @@
         {
             "id": "dict_wong",
             "kln": "Wong",
-            "eng": "Refers to take / receive (variant)",
+            "eng": "take / receive (variant)",
             "phon": "Wong",
             "pos": "verb",
             "lvl": 2,
@@ -1739,47 +1662,9 @@
             ]
         },
         {
-            "id": "dict_wote",
-            "kln": "Wote",
-            "eng": "Refers to all (loan - swa)",
-            "phon": "Wo-te",
-            "pos": "adjective",
-            "lvl": 2,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_werit",
-                "dict_wali"
-            ],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_quantity"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Tos igoochech Wote.",
-                    "eng": "Please give us the all (loan - swa)."
-                },
-                {
-                    "kln": "Kigeero Wote amut.",
-                    "eng": "We saw all (loan - swa) yesterday."
-                },
-                {
-                    "kln": "Kagibun Wote missing.",
-                    "eng": "The all (loan - swa) was greatly needed."
-                }
-            ]
-        },
-        {
             "id": "dict_woto",
             "kln": "Woto",
-            "eng": "Refers to there / that place",
+            "eng": "there / that place",
             "phon": "Wo-to",
             "pos": "adverb",
             "lvl": 1,
@@ -1818,7 +1703,7 @@
         {
             "id": "dict_wui",
             "kln": "Wui",
-            "eng": "Refers to hard / difficult",
+            "eng": "hard / difficult",
             "phon": "Wui",
             "pos": "adjective",
             "lvl": 1,
@@ -1857,7 +1742,7 @@
         {
             "id": "dict_wus",
             "kln": "Wus",
-            "eng": "Refers to blow (wind/air)",
+            "eng": "blow (wind/air)",
             "phon": "Wus",
             "pos": "verb",
             "lvl": 1,
@@ -1895,7 +1780,7 @@
         {
             "id": "dict_wut",
             "kln": "Wut",
-            "eng": "Refers to pierce / stab",
+            "eng": "pierce / stab",
             "phon": "Wut",
             "pos": "verb",
             "lvl": 1,
@@ -1933,7 +1818,7 @@
         {
             "id": "dict_wai",
             "kln": "Wai",
-            "eng": "Refers to moan / lament",
+            "eng": "moan / lament",
             "phon": "Wai",
             "pos": "verb",
             "lvl": 2,
@@ -1971,7 +1856,7 @@
         {
             "id": "dict_wak",
             "kln": "Wak",
-            "eng": "Refers to build (construct)",
+            "eng": "build (construct)",
             "phon": "Wak",
             "pos": "verb",
             "lvl": 1,
@@ -2009,7 +1894,7 @@
         {
             "id": "dict_waka",
             "kln": "Waka",
-            "eng": "Refers to shine / brighten",
+            "eng": "shine / brighten",
             "phon": "Wa-ka",
             "pos": "verb",
             "lvl": 2,
@@ -2048,7 +1933,7 @@
         {
             "id": "dict_wana",
             "kln": "Wana",
-            "eng": "Refers to who (variant)",
+            "eng": "who (variant)",
             "phon": "Wa-na",
             "pos": "pronoun",
             "lvl": 2,
@@ -2085,7 +1970,7 @@
         {
             "id": "dict_wang",
             "kln": "Wang",
-            "eng": "Refers to eye (variant)",
+            "eng": "eye (variant)",
             "phon": "Wang",
             "pos": "noun",
             "lvl": 2,
@@ -2122,7 +2007,7 @@
         {
             "id": "dict_wara",
             "kln": "Wara",
-            "eng": "Refers to rescue / save",
+            "eng": "rescue / save",
             "phon": "Wa-ra",
             "pos": "verb",
             "lvl": 2,
@@ -2159,7 +2044,7 @@
         {
             "id": "dict_wek_v2",
             "kln": "Wek",
-            "eng": "Denotes return / come back",
+            "eng": "return / come back",
             "phon": "Wek",
             "pos": "verb",
             "lvl": 1,
@@ -2198,7 +2083,7 @@
         {
             "id": "dict_wel",
             "kln": "Wel",
-            "eng": "Refers to roll / turn",
+            "eng": "roll / turn",
             "phon": "Wel",
             "pos": "verb",
             "lvl": 2,
@@ -2235,7 +2120,7 @@
         {
             "id": "dict_wen",
             "kln": "Wen",
-            "eng": "Refers to wander / roam",
+            "eng": "wander / roam",
             "phon": "Wen",
             "pos": "verb",
             "lvl": 2,
@@ -2272,7 +2157,7 @@
         {
             "id": "dict_wend",
             "kln": "Wend",
-            "eng": "Refers to go (variant)",
+            "eng": "go (variant)",
             "phon": "Wend",
             "pos": "verb",
             "lvl": 2,
@@ -2309,7 +2194,7 @@
         {
             "id": "dict_weng",
             "kln": "Weng",
-            "eng": "Refers to ripen (fruit)",
+            "eng": "ripen (fruit)",
             "phon": "Weng",
             "pos": "verb",
             "lvl": 2,
@@ -2347,7 +2232,7 @@
         {
             "id": "dict_wer",
             "kln": "Wer",
-            "eng": "Refers to sing (variant)",
+            "eng": "sing (variant)",
             "phon": "Wer",
             "pos": "verb",
             "lvl": 2,
@@ -2384,7 +2269,7 @@
         {
             "id": "dict_wet_throw_v2",
             "kln": "Wet",
-            "eng": "Refers to throw (variant)",
+            "eng": "throw (variant)",
             "phon": "Wet",
             "pos": "verb",
             "lvl": 2,
@@ -2421,7 +2306,7 @@
         {
             "id": "dict_wik",
             "kln": "Wik",
-            "eng": "Describes carry (heavy load)",
+            "eng": "carry (heavy load)",
             "phon": "Wik",
             "pos": "verb",
             "lvl": 2,
@@ -2457,7 +2342,7 @@
         {
             "id": "dict_wil",
             "kln": "Wil",
-            "eng": "The act of oil / anoint",
+            "eng": "oil / anoint",
             "phon": "Wil",
             "pos": "verb",
             "lvl": 2,
@@ -2495,7 +2380,7 @@
         {
             "id": "dict_won",
             "kln": "Won",
-            "eng": "Refers to come (variant)",
+            "eng": "come (variant)",
             "phon": "Won",
             "pos": "verb",
             "lvl": 2,
@@ -2535,7 +2420,7 @@
         {
             "id": "dict_wor",
             "kln": "Wor",
-            "eng": "Refers to cut (variant)",
+            "eng": "cut (variant)",
             "phon": "Wor",
             "pos": "verb",
             "lvl": 2,
@@ -2572,7 +2457,7 @@
         {
             "id": "dict_wot",
             "kln": "Wot",
-            "eng": "Refers to stride / step over",
+            "eng": "stride / step over",
             "phon": "Wot",
             "pos": "verb",
             "lvl": 2,
@@ -2609,7 +2494,7 @@
         {
             "id": "dict_wu",
             "kln": "Wu",
-            "eng": "Refers to drink (variant)",
+            "eng": "drink (variant)",
             "phon": "Wu",
             "pos": "verb",
             "lvl": 2,
@@ -2646,7 +2531,7 @@
         {
             "id": "dict_wul",
             "kln": "Wul",
-            "eng": "Refers to fight (variant)",
+            "eng": "fight (variant)",
             "phon": "Wul",
             "pos": "verb",
             "lvl": 2,
@@ -2685,7 +2570,7 @@
         {
             "id": "dict_wun",
             "kln": "Wun",
-            "eng": "Refers to wash (objects)",
+            "eng": "wash (objects)",
             "phon": "Wun",
             "pos": "verb",
             "lvl": 1,
@@ -2723,7 +2608,7 @@
         {
             "id": "dict_wup",
             "kln": "Wup",
-            "eng": "A term meaning bless",
+            "eng": "bless",
             "phon": "Wup",
             "pos": "verb",
             "lvl": 1,
@@ -2763,7 +2648,7 @@
         {
             "id": "dict_wur",
             "kln": "Wur",
-            "eng": "Refers to shade / shadow",
+            "eng": "shade / shadow",
             "phon": "Wur",
             "pos": "noun",
             "lvl": 1,
@@ -2800,7 +2685,7 @@
         {
             "id": "dict_wye",
             "kln": "Wye",
-            "eng": "Refers to breathe (variant)",
+            "eng": "breathe (variant)",
             "phon": "Wye",
             "pos": "verb",
             "lvl": 2,
@@ -2837,7 +2722,7 @@
         {
             "id": "dict_wyo",
             "kln": "Wyo",
-            "eng": "Refers to arrive (variant)",
+            "eng": "arrive (variant)",
             "phon": "Wyo",
             "pos": "verb",
             "lvl": 2,
@@ -2874,9 +2759,9 @@
         {
             "id": "dict_wyok",
             "kln": "Wyok",
-            "eng": "Refers to run (variant)",
+            "eng": "run (variant)",
             "phon": "Wyok",
-            "pos": "verb",
+            "pos": "noun",
             "lvl": 2,
             "root_id": "dict_labat",
             "dialects": [
@@ -2912,7 +2797,7 @@
         {
             "id": "dict_wsunt",
             "kln": "Wōōsunēt",
-            "eng": "A term meaning abortion",
+            "eng": "abortion",
             "phon": "Wōōsunēt",
             "pos": "noun",
             "lvl": 1,
@@ -2947,7 +2832,7 @@
         {
             "id": "dict_wyiis",
             "kln": "Wāyiis",
-            "eng": "Refers to affirming expression",
+            "eng": "affirming expression",
             "phon": "Wāyiis",
             "pos": "noun",
             "lvl": 1,
@@ -2982,7 +2867,7 @@
         {
             "id": "dict_wook",
             "kln": "Wook",
-            "eng": "A term meaning alternatives",
+            "eng": "alternatives",
             "phon": "Wook",
             "pos": "noun",
             "lvl": 1,
@@ -3017,7 +2902,7 @@
         {
             "id": "dict_wl",
             "kln": "Wāl",
-            "eng": "A term meaning answer",
+            "eng": "answer",
             "phon": "Wāl",
             "pos": "noun",
             "lvl": 1,
@@ -3052,7 +2937,7 @@
         {
             "id": "dict_wluutik",
             "kln": "Wāluutik",
-            "eng": "A term for answers",
+            "eng": "answers",
             "phon": "Wāluutik",
             "pos": "noun",
             "lvl": 1,
@@ -3087,7 +2972,7 @@
         {
             "id": "dict_wiiseet",
             "kln": "Wiiseet",
-            "eng": "Refers to a run",
+            "eng": "a run",
             "phon": "Wiiseet",
             "pos": "noun",
             "lvl": 1,
@@ -3122,7 +3007,7 @@
         {
             "id": "dict_wiisiin",
             "kln": "Wiisiin",
-            "eng": "A term meaning athlete",
+            "eng": "athlete",
             "phon": "Wiisiin",
             "pos": "noun",
             "lvl": 1,
@@ -3157,9 +3042,9 @@
         {
             "id": "dict_wiirn",
             "kln": "Wiirēn",
-            "eng": "Refers to be inflated",
+            "eng": "be inflated",
             "phon": "Wiirēn",
-            "pos": "noun",
+            "pos": "verb",
             "lvl": 1,
             "root_id": null,
             "dialects": [
@@ -3192,9 +3077,9 @@
         {
             "id": "dict_wuu",
             "kln": "Wuu",
-            "eng": "Refers to be like in quality and actions",
+            "eng": "be like in quality and actions",
             "phon": "Wuu",
-            "pos": "noun",
+            "pos": "verb",
             "lvl": 1,
             "root_id": null,
             "dialects": [
@@ -3227,9 +3112,9 @@
         {
             "id": "dict_wukan",
             "kln": "Wukan",
-            "eng": "Refers to be surprised",
+            "eng": "be surprised",
             "phon": "Wukan",
-            "pos": "noun",
+            "pos": "verb",
             "lvl": 1,
             "root_id": null,
             "dialects": [
@@ -3262,9 +3147,9 @@
         {
             "id": "dict_wuuyt",
             "kln": "Wuuyēt",
-            "eng": "Refers to be unstable",
+            "eng": "be unstable",
             "phon": "Wuuyēt",
-            "pos": "noun",
+            "pos": "verb",
             "lvl": 1,
             "root_id": "dict_wuuy",
             "dialects": [
@@ -3297,9 +3182,9 @@
         {
             "id": "dict_wntk",
             "kln": "Wōōntēēk",
-            "eng": "Refers to boiled blood",
+            "eng": "boiled blood",
             "phon": "Wōōntēēk",
-            "pos": "noun",
+            "pos": "verb",
             "lvl": 1,
             "root_id": null,
             "dialects": [
@@ -3332,7 +3217,7 @@
         {
             "id": "dict_wr",
             "kln": "Wōr",
-            "eng": "Refers to bore a hole on the wall or rock",
+            "eng": "bore a hole on the wall or rock",
             "phon": "Wōr",
             "pos": "noun",
             "lvl": 1,
@@ -3367,7 +3252,7 @@
         {
             "id": "dict_wy",
             "kln": "Wōōyē",
-            "eng": "Refers to bring fighting groups together",
+            "eng": "bring fighting groups together",
             "phon": "Wōōyē",
             "pos": "noun",
             "lvl": 1,
@@ -3402,7 +3287,7 @@
         {
             "id": "dict_wuunweet",
             "kln": "Wuunweet",
-            "eng": "Denotes bullock",
+            "eng": "bullock",
             "phon": "Wuunweet",
             "pos": "noun",
             "lvl": 1,
@@ -3434,7 +3319,7 @@
         {
             "id": "dict_wuunk",
             "kln": "Wuunōōk",
-            "eng": "A term meaning bullocks",
+            "eng": "bullocks",
             "phon": "Wuunōōk",
             "pos": "noun",
             "lvl": 1,
@@ -3469,7 +3354,7 @@
         {
             "id": "dict_waliik",
             "kln": "Waliik",
-            "eng": "Describes changers",
+            "eng": "changers",
             "phon": "Waliik",
             "pos": "noun",
             "lvl": 1,
@@ -3501,9 +3386,9 @@
         {
             "id": "dict_woosiit",
             "kln": "Woosiit",
-            "eng": "Refers to carve a dummy",
+            "eng": "carve a dummy",
             "phon": "Woosiit",
-            "pos": "noun",
+            "pos": "verb",
             "lvl": 1,
             "root_id": null,
             "dialects": [
@@ -3536,9 +3421,9 @@
         {
             "id": "dict_wuuly",
             "kln": "Wuulyē",
-            "eng": "Refers to cause a quarell",
+            "eng": "cause a quarell",
             "phon": "Wuulyē",
-            "pos": "noun",
+            "pos": "verb",
             "lvl": 1,
             "root_id": null,
             "dialects": [
@@ -3571,9 +3456,9 @@
         {
             "id": "dict_wrrn",
             "kln": "Wōōrōōrēn",
-            "eng": "Refers to cause a riot",
+            "eng": "cause a riot",
             "phon": "Wōōrōōrēn",
-            "pos": "noun",
+            "pos": "verb",
             "lvl": 1,
             "root_id": null,
             "dialects": [
@@ -3606,9 +3491,9 @@
         {
             "id": "dict_warwaar",
             "kln": "Warwaar",
-            "eng": "Refers to cause a stir",
+            "eng": "cause a stir",
             "phon": "Warwaar",
-            "pos": "noun",
+            "pos": "verb",
             "lvl": 1,
             "root_id": null,
             "dialects": [
@@ -3641,9 +3526,9 @@
         {
             "id": "dict_wuuy",
             "kln": "Wuuy",
-            "eng": "Refers to cause to migrate",
+            "eng": "cause to migrate",
             "phon": "Wuuy",
-            "pos": "noun",
+            "pos": "verb",
             "lvl": 1,
             "root_id": null,
             "dialects": [
@@ -3676,9 +3561,9 @@
         {
             "id": "dict_wuus",
             "kln": "Wuus",
-            "eng": "Refers to cause to swin",
+            "eng": "cause to swin",
             "phon": "Wuus",
-            "pos": "noun",
+            "pos": "verb",
             "lvl": 1,
             "root_id": null,
             "dialects": [
@@ -3711,9 +3596,9 @@
         {
             "id": "dict_waay",
             "kln": "Waay",
-            "eng": "Refers to chop off tree to make posts",
+            "eng": "chop off tree to make posts",
             "phon": "Waay",
-            "pos": "noun",
+            "pos": "verb",
             "lvl": 1,
             "root_id": null,
             "dialects": [
@@ -3746,7 +3631,7 @@
         {
             "id": "dict_waanyiik",
             "kln": "Waany'iik",
-            "eng": "Describes clearers",
+            "eng": "clearers",
             "phon": "Waany'iik",
             "pos": "noun",
             "lvl": 1,
@@ -3778,9 +3663,9 @@
         {
             "id": "dict_woolu",
             "kln": "Woolu",
-            "eng": "Refers to come back from the beggining",
+            "eng": "come back from the beggining",
             "phon": "Woolu",
-            "pos": "noun",
+            "pos": "verb",
             "lvl": 1,
             "root_id": null,
             "dialects": [
@@ -3813,9 +3698,9 @@
         {
             "id": "dict_was",
             "kln": "Was",
-            "eng": "A term meaning boil",
+            "eng": "boil",
             "phon": "Was",
-            "pos": "noun",
+            "pos": "verb",
             "lvl": 1,
             "root_id": null,
             "dialects": [
@@ -3850,7 +3735,7 @@
         {
             "id": "dict_w",
             "kln": "Wōō",
-            "eng": "A term meaning big",
+            "eng": "big",
             "phon": "Wōō",
             "pos": "noun",
             "lvl": 1,
@@ -3885,7 +3770,7 @@
         {
             "id": "dict_wych",
             "kln": "Wōōyēch",
-            "eng": "A term meaning big",
+            "eng": "big",
             "phon": "Wōōyēch",
             "pos": "noun",
             "lvl": 1,
@@ -3920,7 +3805,7 @@
         {
             "id": "dict_walo",
             "kln": "Walo",
-            "eng": "A term meaning change",
+            "eng": "change",
             "phon": "Walo",
             "pos": "noun",
             "lvl": 1,
@@ -3954,7 +3839,7 @@
         {
             "id": "dict_wuusyo",
             "kln": "Wuusyo",
-            "eng": "A term meaning anyway",
+            "eng": "anyway",
             "phon": "Wuusyo",
             "pos": "noun",
             "lvl": 1,
@@ -3989,7 +3874,7 @@
         {
             "id": "dict_waak",
             "kln": "Waak",
-            "eng": "A term meaning april",
+            "eng": "april",
             "phon": "Waak",
             "pos": "noun",
             "lvl": 1,
@@ -4024,7 +3909,7 @@
         {
             "id": "dict_waaki",
             "kln": "Waaki",
-            "eng": "A term meaning april",
+            "eng": "april",
             "phon": "Waaki",
             "pos": "noun",
             "lvl": 1,
@@ -4059,7 +3944,7 @@
         {
             "id": "dict_walany",
             "kln": "Walany'",
-            "eng": "A term meaning barter",
+            "eng": "barter",
             "phon": "Walany'",
             "pos": "noun",
             "lvl": 1,
@@ -4093,9 +3978,9 @@
         {
             "id": "dict_woosiit_1",
             "kln": "Woosiit",
-            "eng": "A term meaning carve",
+            "eng": "carve",
             "phon": "Woosiit",
-            "pos": "noun",
+            "pos": "verb",
             "lvl": 1,
             "root_id": null,
             "dialects": [
@@ -4127,7 +4012,7 @@
         {
             "id": "dict_wuy",
             "kln": "Wuy",
-            "eng": "A term meaning close",
+            "eng": "close",
             "phon": "Wuy",
             "pos": "noun",
             "lvl": 1,
@@ -4163,7 +4048,7 @@
         {
             "id": "dict_wiisiintt",
             "kln": "Wiisiintēt",
-            "eng": "Refers to an athlete",
+            "eng": "an athlete",
             "phon": "Wiisiintēt",
             "pos": "noun",
             "lvl": 1,
@@ -4197,7 +4082,7 @@
         {
             "id": "dict_wiisiik",
             "kln": "Wiisiik",
-            "eng": "Denotes athletes",
+            "eng": "athletes",
             "phon": "Wiisiik",
             "pos": "noun",
             "lvl": 1,
@@ -4231,7 +4116,7 @@
         {
             "id": "dict_wriit",
             "kln": "Wēēriit",
-            "eng": "A term meaning boy",
+            "eng": "boy",
             "phon": "Wēēriit",
             "pos": "noun",
             "lvl": 1,
@@ -4267,7 +4152,7 @@
         {
             "id": "dict_wuuyinto",
             "kln": "Wuuyinto",
-            "eng": "Refers to burden",
+            "eng": "burden",
             "phon": "Wuuyinto",
             "pos": "noun",
             "lvl": 1,
@@ -4304,7 +4189,7 @@
         {
             "id": "dict_way",
             "kln": "Way",
-            "eng": "Refers to chip off",
+            "eng": "chip off",
             "phon": "Way",
             "pos": "noun",
             "lvl": 1,
@@ -4338,7 +4223,7 @@
         {
             "id": "dict_ws",
             "kln": "Wōōs",
-            "eng": "A term meaning abort",
+            "eng": "abort",
             "phon": "Wōōs",
             "pos": "noun",
             "lvl": 1,
@@ -4373,9 +4258,9 @@
         {
             "id": "dict_woon",
             "kln": "Woon",
-            "eng": "Refers to chase away",
+            "eng": "chase away",
             "phon": "Woon",
-            "pos": "noun",
+            "pos": "verb",
             "lvl": 1,
             "root_id": null,
             "dialects": [
@@ -4408,7 +4293,7 @@
         {
             "id": "dict_wuuyt_1",
             "kln": "Wuuyēēt",
-            "eng": "A term meaning bush",
+            "eng": "bush",
             "phon": "Wuuyēēt",
             "pos": "noun",
             "lvl": 1,
@@ -4443,7 +4328,7 @@
         {
             "id": "dict_wuun",
             "kln": "Wuun",
-            "eng": "A term meaning clean",
+            "eng": "clean",
             "phon": "Wuun",
             "pos": "noun",
             "lvl": 1,
@@ -4479,7 +4364,7 @@
         {
             "id": "dict_wluut",
             "kln": "Wāluut",
-            "eng": "Refers to an answer",
+            "eng": "an answer",
             "phon": "Wāluut",
             "pos": "noun",
             "lvl": 1,
@@ -4513,7 +4398,7 @@
         {
             "id": "dict_wluutyt",
             "kln": "Wāluutyēt",
-            "eng": "Refers to an answer",
+            "eng": "an answer",
             "phon": "Wāluutyēt",
             "pos": "noun",
             "lvl": 1,
@@ -4547,7 +4432,7 @@
         {
             "id": "dict_wryoonti",
             "kln": "Wēēryoonti",
-            "eng": "A term meaning boyhood",
+            "eng": "boyhood",
             "phon": "Wēēryoonti",
             "pos": "noun",
             "lvl": 1,
@@ -4581,7 +4466,7 @@
         {
             "id": "dict_wryoontiit",
             "kln": "Wēēryoontiit",
-            "eng": "A term meaning boyhood",
+            "eng": "boyhood",
             "phon": "Wēēryoontiit",
             "pos": "noun",
             "lvl": 1,
@@ -4852,7 +4737,6 @@
             "pos": "noun",
             "lvl": 2,
             "root_id": null,
-            "is_loan": true,
             "dialects": [
                 "Nandi"
             ],
@@ -5018,6 +4902,118 @@
                     "eng": "The turn over from side to side was greatly needed."
                 }
             ]
+        },
+        {
+            "id": "dict_waru",
+            "kln": "Waru",
+            "eng": "Irish potato",
+            "phon": "Wa-ru",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_plants",
+                "topic_food"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_werik",
+            "kln": "Werik",
+            "eng": "Boys; sons (plural)",
+            "phon": "We-rik",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_family",
+                "topic_culture"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_wakomie",
+            "kln": "Wa komie",
+            "eng": "Go well / safe journey (farewell)",
+            "phon": "Wa ko-mie",
+            "pos": "phrase",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_greetings"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Wa komie.",
+                    "eng": "Go well."
+                }
+            ]
+        },
+        {
+            "id": "dict_wachn",
+            "kln": "Wachūn",
+            "eng": "to see repeatedly; to watch",
+            "phon": "Wachūn",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions",
+                "topic_perception"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_waichn",
+            "kln": "Waichīn",
+            "eng": "to see together; to witness",
+            "phon": "Waichīn",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions",
+                "topic_perception"
+            ],
+            "cult_id": null,
+            "ex": []
         }
     ]
 }

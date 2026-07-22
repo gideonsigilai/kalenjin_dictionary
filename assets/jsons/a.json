@@ -1,7 +1,7 @@
 {
     "module_id": "core_dictionary_v1",
-    "version": 2.7,
-    "total_words": 241,
+    "version": 3.4,
+    "total_words": 297,
     "entries": [
         {
             "id": "dict_achamin",
@@ -125,6 +125,7 @@
             ],
             "plural": null,
             "syn_ids": [
+                "dict_ap",
                 "dict_bo",
                 "dict_pa"
             ],
@@ -2083,7 +2084,7 @@
         {
             "id": "dict_atiintyoonteet",
             "kln": "Atiintyoonteet",
-            "eng": "Denotes account",
+            "eng": "Account",
             "phon": "Atiintyoonteet",
             "pos": "noun",
             "lvl": 1,
@@ -2115,7 +2116,7 @@
         {
             "id": "dict_atiinten",
             "kln": "Atiinten",
-            "eng": "Refers to account for history",
+            "eng": "Account for history",
             "phon": "Atiinten",
             "pos": "noun",
             "lvl": 1,
@@ -2149,7 +2150,7 @@
         {
             "id": "dict_atiintoonik",
             "kln": "Atiintoonik",
-            "eng": "A term for accounts",
+            "eng": "Accounts",
             "phon": "Atiintoonik",
             "pos": "noun",
             "lvl": 1,
@@ -2181,7 +2182,7 @@
         {
             "id": "dict_anyiiny",
             "kln": "Any'iiny'",
-            "eng": "Refers to add taste",
+            "eng": "Add taste",
             "phon": "Any'iiny'",
             "pos": "noun",
             "lvl": 1,
@@ -2215,7 +2216,7 @@
         {
             "id": "dict_abusan",
             "kln": "Abusan",
-            "eng": "Refers to a fool",
+            "eng": "Fool",
             "phon": "Abusan",
             "pos": "noun",
             "lvl": 1,
@@ -2227,6 +2228,7 @@
             "plural": null,
             "syn_ids": [
                 "dict_anyiiny",
+                "dict_apusan",
                 "dict_atiinten"
             ],
             "ant_ids": [],
@@ -2250,7 +2252,7 @@
         {
             "id": "dict_abuseet",
             "kln": "Abuseet",
-            "eng": "Refers to a fooling",
+            "eng": "Fooling",
             "phon": "Abuseet",
             "pos": "noun",
             "lvl": 1,
@@ -2285,7 +2287,7 @@
         {
             "id": "dict_aty",
             "kln": "Atyā",
-            "eng": "Refers to after there",
+            "eng": "After there",
             "phon": "Atyā",
             "pos": "noun",
             "lvl": 1,
@@ -2320,7 +2322,7 @@
         {
             "id": "dict_arookeneet",
             "kln": "Arookeneet",
-            "eng": "A term for agony",
+            "eng": "Agony",
             "phon": "Arookeneet",
             "pos": "noun",
             "lvl": 1,
@@ -2354,7 +2356,7 @@
         {
             "id": "dict_aa",
             "kln": "Aa",
-            "eng": "Refers to alas! a doubt",
+            "eng": "Alas! a doubt",
             "phon": "Aa",
             "pos": "noun",
             "lvl": 1,
@@ -2389,7 +2391,7 @@
         {
             "id": "dict_akot",
             "kln": "Akot",
-            "eng": "Refers to along side",
+            "eng": "Along side",
             "phon": "Akot",
             "pos": "noun",
             "lvl": 1,
@@ -2424,7 +2426,7 @@
         {
             "id": "dict_ankut",
             "kln": "Ankut",
-            "eng": "Refers to along with",
+            "eng": "Along with",
             "phon": "Ankut",
             "pos": "noun",
             "lvl": 1,
@@ -2459,7 +2461,7 @@
         {
             "id": "dict_aweesyo",
             "kln": "Aweesyo",
-            "eng": "A term meaning aggression",
+            "eng": "Aggression",
             "phon": "Aweesyo",
             "pos": "noun",
             "lvl": 1,
@@ -2526,7 +2528,7 @@
         {
             "id": "dict_arooruneet",
             "kln": "Arooruneet",
-            "eng": "Refers to an account",
+            "eng": "Account",
             "phon": "Arooruneet",
             "pos": "noun",
             "lvl": 1,
@@ -2561,7 +2563,7 @@
         {
             "id": "dict_ayiintet",
             "kln": "Ayiintet",
-            "eng": "Refers to an ancestor",
+            "eng": "Ancestor",
             "phon": "Ayiintet",
             "pos": "noun",
             "lvl": 1,
@@ -2596,7 +2598,7 @@
         {
             "id": "dict_ayweet",
             "kln": "Ayweet",
-            "eng": "Refers to an axe",
+            "eng": "Axe",
             "phon": "Ayweet",
             "pos": "noun",
             "lvl": 1,
@@ -2631,7 +2633,7 @@
         {
             "id": "dict_ankoo",
             "kln": "Ankoo",
-            "eng": "Refers to and even if",
+            "eng": "And even if",
             "phon": "Ankoo",
             "pos": "noun",
             "lvl": 1,
@@ -2666,7 +2668,7 @@
         {
             "id": "dict_ambr",
             "kln": "Amēēbērē",
-            "eng": "Refers to and not",
+            "eng": "And not",
             "phon": "Amēēbērē",
             "pos": "noun",
             "lvl": 1,
@@ -2701,7 +2703,7 @@
         {
             "id": "dict_aas",
             "kln": "Aasē",
-            "eng": "Refers to an embrace during a greeting",
+            "eng": "Embrace during a greeting",
             "phon": "Aasē",
             "pos": "noun",
             "lvl": 1,
@@ -2736,7 +2738,7 @@
         {
             "id": "dict_arror",
             "kln": "Arror",
-            "eng": "Refers to a northern variant of tuken dialect",
+            "eng": "Northern variant of tuken dialect",
             "phon": "Arror",
             "pos": "noun",
             "lvl": 1,
@@ -2770,7 +2772,7 @@
         {
             "id": "dict_ake",
             "kln": "Ake",
-            "eng": "A term meaning another",
+            "eng": "Another",
             "phon": "Ake",
             "pos": "noun",
             "lvl": 1,
@@ -2805,7 +2807,7 @@
         {
             "id": "dict_anum",
             "kln": "Anum",
-            "eng": "A term meaning anyone",
+            "eng": "Anyone",
             "phon": "Anum",
             "pos": "noun",
             "lvl": 1,
@@ -2840,7 +2842,7 @@
         {
             "id": "dict_anka",
             "kln": "Anka",
-            "eng": "A term meaning apparently",
+            "eng": "Apparently",
             "phon": "Anka",
             "pos": "noun",
             "lvl": 1,
@@ -2875,7 +2877,7 @@
         {
             "id": "dict_awnt",
             "kln": "Awēnēēt",
-            "eng": "Refers to armed rescue",
+            "eng": "Armed rescue",
             "phon": "Awēnēēt",
             "pos": "noun",
             "lvl": 1,
@@ -2910,7 +2912,7 @@
         {
             "id": "dict_aryaat",
             "kln": "Aryaat",
-            "eng": "A term meaning ash",
+            "eng": "Ash",
             "phon": "Aryaat",
             "pos": "noun",
             "lvl": 1,
@@ -2945,7 +2947,7 @@
         {
             "id": "dict_atkey",
             "kln": "Atkey",
-            "eng": "Refers to a shortwhile ago",
+            "eng": "Shortwhile ago",
             "phon": "Atkey",
             "pos": "noun",
             "lvl": 1,
@@ -2980,7 +2982,7 @@
         {
             "id": "dict_ankurwt",
             "kln": "Ankurwēēt",
-            "eng": "Refers to a tree that grows in the sacred alter",
+            "eng": "Tree that grows in the sacred alter",
             "phon": "Ankurwēēt",
             "pos": "noun",
             "lvl": 1,
@@ -3015,7 +3017,7 @@
         {
             "id": "dict_abunwaasiintet",
             "kln": "Abunwaasiintet",
-            "eng": "Refers to a trickster character",
+            "eng": "Trickster character",
             "phon": "Abunwaasiintet",
             "pos": "noun",
             "lvl": 1,
@@ -3050,7 +3052,7 @@
         {
             "id": "dict_aab",
             "kln": "Aab",
-            "eng": "Refers to at the start",
+            "eng": "At the start",
             "phon": "Aab",
             "pos": "noun",
             "lvl": 1,
@@ -3085,7 +3087,7 @@
         {
             "id": "dict_aroosyek",
             "kln": "Aroosyek",
-            "eng": "Refers to avenues",
+            "eng": "Avenues",
             "phon": "Aroosyek",
             "pos": "noun",
             "lvl": 1,
@@ -3120,7 +3122,7 @@
         {
             "id": "dict_ataal",
             "kln": "Ataal",
-            "eng": "Refers to awkward person",
+            "eng": "Awkward person",
             "phon": "Ataal",
             "pos": "noun",
             "lvl": 1,
@@ -3155,7 +3157,7 @@
         {
             "id": "dict_ayw",
             "kln": "Aywā",
-            "eng": "A term meaning axe",
+            "eng": "Axe",
             "phon": "Aywā",
             "pos": "noun",
             "lvl": 1,
@@ -3190,7 +3192,7 @@
         {
             "id": "dict_arareen",
             "kln": "Arareen",
-            "eng": "Refers to bad smelling from milk products or babies",
+            "eng": "Bad smelling from milk products or babies",
             "phon": "Arareen",
             "pos": "noun",
             "lvl": 1,
@@ -3225,7 +3227,7 @@
         {
             "id": "dict_aayya",
             "kln": "Aayya",
-            "eng": "Refers to bad wish",
+            "eng": "Bad wish",
             "phon": "Aayya",
             "pos": "noun",
             "lvl": 1,
@@ -3294,7 +3296,7 @@
         {
             "id": "dict_areetan",
             "kln": "Areetan",
-            "eng": "Refers to be stubborn or uneasy on something",
+            "eng": "Be stubborn or uneasy on something",
             "phon": "Areetan",
             "pos": "noun",
             "lvl": 1,
@@ -3329,7 +3331,7 @@
         {
             "id": "dict_abriin",
             "kln": "Abēēriin",
-            "eng": "Refers to (birds)of, youthful",
+            "eng": "(birds)of, youthful",
             "phon": "Abēēriin",
             "pos": "noun",
             "lvl": 1,
@@ -3364,7 +3366,7 @@
         {
             "id": "dict_aruus",
             "kln": "Aruus",
-            "eng": "Refers to black with white spots",
+            "eng": "Black with white spots",
             "phon": "Aruus",
             "pos": "noun",
             "lvl": 1,
@@ -3399,7 +3401,7 @@
         {
             "id": "dict_aryeembun",
             "kln": "Aryeembun",
-            "eng": "Refers to blow horn to signal people",
+            "eng": "Blow horn to signal people",
             "phon": "Aryeembun",
             "pos": "noun",
             "lvl": 1,
@@ -3434,7 +3436,7 @@
         {
             "id": "dict_amiseet",
             "kln": "Amiseet",
-            "eng": "Denotes bone-marrow",
+            "eng": "Bone-marrow",
             "phon": "Amiseet",
             "pos": "noun",
             "lvl": 1,
@@ -3466,7 +3468,7 @@
         {
             "id": "dict_amsoosyek",
             "kln": "Amsoosyek",
-            "eng": "Describes bone marrows",
+            "eng": "Bone marrows",
             "phon": "Amsoosyek",
             "pos": "noun",
             "lvl": 1,
@@ -3498,7 +3500,7 @@
         {
             "id": "dict_ankuunto",
             "kln": "Ankuunto",
-            "eng": "Refers to border line",
+            "eng": "Border line",
             "phon": "Ankuunto",
             "pos": "noun",
             "lvl": 1,
@@ -3533,7 +3535,7 @@
         {
             "id": "dict_akutaanik",
             "kln": "Akutaanik",
-            "eng": "Denotes bowels",
+            "eng": "Bowels",
             "phon": "Akutaanik",
             "pos": "noun",
             "lvl": 1,
@@ -3635,7 +3637,7 @@
         {
             "id": "dict_akweyaat",
             "kln": "Akweyaat",
-            "eng": "Refers to bull or ram testicles",
+            "eng": "Bull or ram testicles",
             "phon": "Akweyaat",
             "pos": "noun",
             "lvl": 1,
@@ -3670,7 +3672,7 @@
         {
             "id": "dict_anger",
             "kln": "Ang'er",
-            "eng": "A term meaning burdensome",
+            "eng": "Burdensome",
             "phon": "Ang'er",
             "pos": "noun",
             "lvl": 1,
@@ -3705,7 +3707,7 @@
         {
             "id": "dict_antayiintet",
             "kln": "Antayiintet",
-            "eng": "Describes business person",
+            "eng": "Business person",
             "phon": "Antayiintet",
             "pos": "noun",
             "lvl": 1,
@@ -3737,7 +3739,7 @@
         {
             "id": "dict_alchi",
             "kln": "Alchi",
-            "eng": "Refers to buy for",
+            "eng": "Buy for",
             "phon": "Alchi",
             "pos": "noun",
             "lvl": 1,
@@ -3807,7 +3809,7 @@
         {
             "id": "dict_ay",
             "kln": "Ay",
-            "eng": "Refers to calf of leg",
+            "eng": "Calf of leg",
             "phon": "Ay",
             "pos": "noun",
             "lvl": 1,
@@ -3842,7 +3844,7 @@
         {
             "id": "dict_areeren",
             "kln": "Areeren",
-            "eng": "A term meaning challenge",
+            "eng": "Challenge",
             "phon": "Areeren",
             "pos": "noun",
             "lvl": 1,
@@ -3877,7 +3879,7 @@
         {
             "id": "dict_awoostiit",
             "kln": "Awoostiit",
-            "eng": "Refers to carving of a calf to induce cow to let milk",
+            "eng": "Carving of a calf to induce cow to let milk",
             "phon": "Awoostiit",
             "pos": "noun",
             "lvl": 1,
@@ -3912,7 +3914,7 @@
         {
             "id": "dict_ataan",
             "kln": "Ataan",
-            "eng": "Refers to cause someone to be unskilled",
+            "eng": "Cause someone to be unskilled",
             "phon": "Ataan",
             "pos": "noun",
             "lvl": 1,
@@ -3947,7 +3949,7 @@
         {
             "id": "dict_arbuuben",
             "kln": "Arbuuben",
-            "eng": "Refers to cause to flee",
+            "eng": "Cause to flee",
             "phon": "Arbuuben",
             "pos": "noun",
             "lvl": 1,
@@ -3982,7 +3984,7 @@
         {
             "id": "dict_arungoonyoonteet",
             "kln": "Arung'oony'oonteet",
-            "eng": "Denotes chaste",
+            "eng": "Chaste",
             "phon": "Arung'oony'oonteet",
             "pos": "noun",
             "lvl": 1,
@@ -4014,7 +4016,7 @@
         {
             "id": "dict_aroorook",
             "kln": "Aroorook",
-            "eng": "A term meaning cheetahs",
+            "eng": "Cheetahs",
             "phon": "Aroorook",
             "pos": "noun",
             "lvl": 1,
@@ -4049,7 +4051,7 @@
         {
             "id": "dict_amaalta",
             "kln": "Amaalta",
-            "eng": "Refers to chicken disease that attracts mites and fleas",
+            "eng": "Chicken disease that attracts mites and fleas",
             "phon": "Amaalta",
             "pos": "noun",
             "lvl": 1,
@@ -4084,7 +4086,7 @@
         {
             "id": "dict_amaal",
             "kln": "Amaal",
-            "eng": "Refers to chicken disease that attracts mites and fleas around the eyes",
+            "eng": "Chicken disease that attracts mites and fleas around the eyes",
             "phon": "Amaal",
             "pos": "noun",
             "lvl": 1,
@@ -4119,7 +4121,7 @@
         {
             "id": "dict_amtaawuut",
             "kln": "Amtaawuut",
-            "eng": "Refers to child's birth mark",
+            "eng": "Child's birth mark",
             "phon": "Amtaawuut",
             "pos": "noun",
             "lvl": 1,
@@ -4154,7 +4156,7 @@
         {
             "id": "dict_amtaawuutyet",
             "kln": "Amtaawuutyet",
-            "eng": "Denotes child's birth mark when its mother ate proscribed food during pregnancy",
+            "eng": "Child's birth mark when its mother ate proscribed food during pregnancy",
             "phon": "Amtaawuutyet",
             "pos": "noun",
             "lvl": 1,
@@ -4188,7 +4190,7 @@
         {
             "id": "dict_atiintoon",
             "kln": "Atiintoon",
-            "eng": "A term meaning chronicles",
+            "eng": "Chronicles",
             "phon": "Atiintoon",
             "pos": "noun",
             "lvl": 1,
@@ -4258,7 +4260,7 @@
         {
             "id": "dict_ankurwk",
             "kln": "Ankurwāāk",
-            "eng": "Refers to colleus barbetus",
+            "eng": "Colleus barbetus",
             "phon": "Ankurwāāk",
             "pos": "noun",
             "lvl": 1,
@@ -4328,7 +4330,7 @@
         {
             "id": "dict_ankot",
             "kln": "Ankot",
-            "eng": "A term meaning although",
+            "eng": "Although",
             "phon": "Ankot",
             "pos": "noun",
             "lvl": 1,
@@ -4362,7 +4364,7 @@
         {
             "id": "dict_aniikeey",
             "kln": "Aniikeey",
-            "eng": "A term meaning alone",
+            "eng": "Alone",
             "phon": "Aniikeey",
             "pos": "noun",
             "lvl": 1,
@@ -4397,7 +4399,7 @@
         {
             "id": "dict_atketukul",
             "kln": "Atketukul",
-            "eng": "Refers to all times",
+            "eng": "All times",
             "phon": "Atketukul",
             "pos": "noun",
             "lvl": 1,
@@ -4431,7 +4433,7 @@
         {
             "id": "dict_angoony",
             "kln": "Ang'oony'",
-            "eng": "A term meaning aggressive",
+            "eng": "Aggressive",
             "phon": "Ang'oony'",
             "pos": "noun",
             "lvl": 1,
@@ -4466,7 +4468,7 @@
         {
             "id": "dict_aroor",
             "kln": "Aroor",
-            "eng": "Refers to account for",
+            "eng": "Account for",
             "phon": "Aroor",
             "pos": "noun",
             "lvl": 1,
@@ -4500,7 +4502,7 @@
         {
             "id": "dict_am_1",
             "kln": "Am",
-            "eng": "A term meaning among",
+            "eng": "Among",
             "phon": "Am",
             "pos": "noun",
             "lvl": 1,
@@ -4534,7 +4536,7 @@
         {
             "id": "dict_ambu",
             "kln": "Ambu",
-            "eng": "A term meaning among",
+            "eng": "Among",
             "phon": "Ambu",
             "pos": "noun",
             "lvl": 1,
@@ -4568,7 +4570,7 @@
         {
             "id": "dict_ak_1",
             "kln": "Ak",
-            "eng": "A term meaning and",
+            "eng": "And",
             "phon": "Ak",
             "pos": "noun",
             "lvl": 1,
@@ -4603,7 +4605,7 @@
         {
             "id": "dict_akoo",
             "kln": "Akoo",
-            "eng": "A term meaning and",
+            "eng": "And",
             "phon": "Akoo",
             "pos": "noun",
             "lvl": 1,
@@ -4638,7 +4640,7 @@
         {
             "id": "dict_akuy",
             "kln": "Akuy",
-            "eng": "Refers to and elder",
+            "eng": "And elder",
             "phon": "Akuy",
             "pos": "noun",
             "lvl": 1,
@@ -4672,7 +4674,7 @@
         {
             "id": "dict_amta",
             "kln": "Amta",
-            "eng": "A term meaning announce",
+            "eng": "Announce",
             "phon": "Amta",
             "pos": "noun",
             "lvl": 1,
@@ -4708,7 +4710,7 @@
         {
             "id": "dict_amtee",
             "kln": "Amtee",
-            "eng": "A term meaning announce",
+            "eng": "Announce",
             "phon": "Amtee",
             "pos": "noun",
             "lvl": 1,
@@ -4744,7 +4746,7 @@
         {
             "id": "dict_amtayeet",
             "kln": "Amtayeet",
-            "eng": "A term for announcement",
+            "eng": "Announcement",
             "phon": "Amtayeet",
             "pos": "noun",
             "lvl": 1,
@@ -4779,7 +4781,7 @@
         {
             "id": "dict_alkaat",
             "kln": "Alkaat",
-            "eng": "A term meaning assist",
+            "eng": "Assist",
             "phon": "Alkaat",
             "pos": "noun",
             "lvl": 1,
@@ -4813,7 +4815,7 @@
         {
             "id": "dict_ayoonik",
             "kln": "Ayoonik",
-            "eng": "A term meaning axes",
+            "eng": "Axes",
             "phon": "Ayoonik",
             "pos": "noun",
             "lvl": 1,
@@ -4848,7 +4850,7 @@
         {
             "id": "dict_aywoonik",
             "kln": "Aywoonik",
-            "eng": "A term meaning axes",
+            "eng": "Axes",
             "phon": "Aywoonik",
             "pos": "noun",
             "lvl": 1,
@@ -4883,7 +4885,7 @@
         {
             "id": "dict_arbub",
             "kln": "Arbub",
-            "eng": "Denotes bad luck",
+            "eng": "Bad luck",
             "phon": "Arbub",
             "pos": "noun",
             "lvl": 1,
@@ -4918,7 +4920,7 @@
         {
             "id": "dict_amu_1",
             "kln": "Amu",
-            "eng": "A term meaning beacause",
+            "eng": "Beacause",
             "phon": "Amu",
             "pos": "noun",
             "lvl": 1,
@@ -4953,7 +4955,7 @@
         {
             "id": "dict_amuu",
             "kln": "Amuu",
-            "eng": "A term meaning beacause",
+            "eng": "Beacause",
             "phon": "Amuu",
             "pos": "noun",
             "lvl": 1,
@@ -4988,7 +4990,7 @@
         {
             "id": "dict_aba",
             "kln": "Aba",
-            "eng": "A term meaning begetter",
+            "eng": "Begetter",
             "phon": "Aba",
             "pos": "noun",
             "lvl": 1,
@@ -5022,7 +5024,7 @@
         {
             "id": "dict_atbto",
             "kln": "Atēbto",
-            "eng": "A term meaning behaviour",
+            "eng": "Behaviour",
             "phon": "Atēbto",
             "pos": "noun",
             "lvl": 1,
@@ -5057,7 +5059,7 @@
         {
             "id": "dict_atbuutk",
             "kln": "Atēbuutēk",
-            "eng": "A term meaning behaviour",
+            "eng": "Behaviour",
             "phon": "Atēbuutēk",
             "pos": "noun",
             "lvl": 1,
@@ -5092,7 +5094,7 @@
         {
             "id": "dict_amsa",
             "kln": "Amsa",
-            "eng": "Refers to bone marrow",
+            "eng": "Bone marrow",
             "phon": "Amsa",
             "pos": "noun",
             "lvl": 1,
@@ -5128,7 +5130,7 @@
         {
             "id": "dict_amseet",
             "kln": "Amseet",
-            "eng": "Refers to bone marrow",
+            "eng": "Bone marrow",
             "phon": "Amseet",
             "pos": "noun",
             "lvl": 1,
@@ -5164,7 +5166,7 @@
         {
             "id": "dict_amsook",
             "kln": "Amsook",
-            "eng": "Refers to bone marrow",
+            "eng": "Bone marrow",
             "phon": "Amsook",
             "pos": "noun",
             "lvl": 1,
@@ -5200,7 +5202,7 @@
         {
             "id": "dict_amsooy",
             "kln": "Amsooy",
-            "eng": "Refers to bone marrow",
+            "eng": "Bone marrow",
             "phon": "Amsooy",
             "pos": "noun",
             "lvl": 1,
@@ -5236,7 +5238,7 @@
         {
             "id": "dict_almeeryeet",
             "kln": "Almeeryeet",
-            "eng": "A term meaning bravery",
+            "eng": "Bravery",
             "phon": "Almeeryeet",
             "pos": "noun",
             "lvl": 1,
@@ -5270,7 +5272,7 @@
         {
             "id": "dict_almryaa",
             "kln": "Almēēryaa",
-            "eng": "A term meaning bravery",
+            "eng": "Bravery",
             "phon": "Almēēryaa",
             "pos": "noun",
             "lvl": 1,
@@ -5304,7 +5306,7 @@
         {
             "id": "dict_akweyaa",
             "kln": "Akweyaa",
-            "eng": "Refers to bull's or ram's testicles",
+            "eng": "Bull's or ram's testicles",
             "phon": "Akweyaa",
             "pos": "noun",
             "lvl": 1,
@@ -5338,7 +5340,7 @@
         {
             "id": "dict_akweyaan",
             "kln": "Akweyaan",
-            "eng": "Refers to bull's or ram's testicles",
+            "eng": "Bull's or ram's testicles",
             "phon": "Akweyaan",
             "pos": "noun",
             "lvl": 1,
@@ -5372,7 +5374,7 @@
         {
             "id": "dict_amuu_1",
             "kln": "Amuu",
-            "eng": "Refers to by reason of",
+            "eng": "By reason of",
             "phon": "Amuu",
             "pos": "noun",
             "lvl": 1,
@@ -5406,7 +5408,7 @@
         {
             "id": "dict_atbto_1",
             "kln": "Atēbto",
-            "eng": "A term meaning chance",
+            "eng": "Chance",
             "phon": "Atēbto",
             "pos": "noun",
             "lvl": 1,
@@ -5440,7 +5442,7 @@
         {
             "id": "dict_awoos",
             "kln": "Awoos",
-            "eng": "A term meaning carving",
+            "eng": "Carving",
             "phon": "Awoos",
             "pos": "noun",
             "lvl": 1,
@@ -5475,7 +5477,7 @@
         {
             "id": "dict_awoosit",
             "kln": "Awoosit",
-            "eng": "A term meaning carving",
+            "eng": "Carving",
             "phon": "Awoosit",
             "pos": "noun",
             "lvl": 1,
@@ -5510,7 +5512,7 @@
         {
             "id": "dict_awoostiin",
             "kln": "Awoostiin",
-            "eng": "A term meaning carving",
+            "eng": "Carving",
             "phon": "Awoostiin",
             "pos": "noun",
             "lvl": 1,
@@ -5545,7 +5547,7 @@
         {
             "id": "dict_araara",
             "kln": "Araara",
-            "eng": "A term meaning cheetah",
+            "eng": "Cheetah",
             "phon": "Araara",
             "pos": "noun",
             "lvl": 1,
@@ -5579,7 +5581,7 @@
         {
             "id": "dict_aarek",
             "kln": "Aarek",
-            "eng": "A term meaning chickens",
+            "eng": "Chickens",
             "phon": "Aarek",
             "pos": "noun",
             "lvl": 1,
@@ -5613,7 +5615,7 @@
         {
             "id": "dict_arek_1",
             "kln": "Arek",
-            "eng": "Refers to chicks",
+            "eng": "Chicks",
             "phon": "Arek",
             "pos": "noun",
             "lvl": 1,
@@ -5648,7 +5650,7 @@
         {
             "id": "dict_atintyontet",
             "kln": "Atintyontet",
-            "eng": "Denotes chronicle",
+            "eng": "Chronicle",
             "phon": "Atintyontet",
             "pos": "noun",
             "lvl": 1,
@@ -5682,7 +5684,7 @@
         {
             "id": "dict_atiintyoonteet_1",
             "kln": "Atiintyoonteet",
-            "eng": "Denotes chronicle",
+            "eng": "Chronicle",
             "phon": "Atiintyoonteet",
             "pos": "noun",
             "lvl": 1,
@@ -5716,7 +5718,7 @@
         {
             "id": "dict_aroor_1",
             "kln": "Aroor",
-            "eng": "A term meaning clarify",
+            "eng": "Clarify",
             "phon": "Aroor",
             "pos": "noun",
             "lvl": 1,
@@ -5750,7 +5752,7 @@
         {
             "id": "dict_arooru",
             "kln": "Arooru",
-            "eng": "A term meaning clarify",
+            "eng": "Clarify",
             "phon": "Arooru",
             "pos": "noun",
             "lvl": 1,
@@ -5784,7 +5786,7 @@
         {
             "id": "dict_aroor_2",
             "kln": "Aroor",
-            "eng": "A term meaning clear",
+            "eng": "Clear",
             "phon": "Aroor",
             "pos": "noun",
             "lvl": 1,
@@ -5819,7 +5821,7 @@
         {
             "id": "dict_antayiisyeet",
             "kln": "Antayiisyeet",
-            "eng": "A term meaning business",
+            "eng": "Business",
             "phon": "Antayiisyeet",
             "pos": "noun",
             "lvl": 1,
@@ -5855,7 +5857,7 @@
         {
             "id": "dict_alte",
             "kln": "Alte",
-            "eng": "A term meaning betray",
+            "eng": "Betray",
             "phon": "Alte",
             "pos": "noun",
             "lvl": 1,
@@ -5890,7 +5892,7 @@
         {
             "id": "dict_acheeryoon",
             "kln": "Acheeryoon",
-            "eng": "A term meaning boy",
+            "eng": "Boy",
             "phon": "Acheeryoon",
             "pos": "noun",
             "lvl": 1,
@@ -5926,7 +5928,7 @@
         {
             "id": "dict_aste",
             "kln": "Aste",
-            "eng": "Refers to become less",
+            "eng": "Become less",
             "phon": "Aste",
             "pos": "noun",
             "lvl": 1,
@@ -5962,7 +5964,7 @@
         {
             "id": "dict_aasta",
             "kln": "Aasta",
-            "eng": "Refers to become less",
+            "eng": "Become less",
             "phon": "Aasta",
             "pos": "noun",
             "lvl": 1,
@@ -5998,7 +6000,7 @@
         {
             "id": "dict_asinkay",
             "kln": "Asinkay",
-            "eng": "A term meaning chain",
+            "eng": "Chain",
             "phon": "Asinkay",
             "pos": "noun",
             "lvl": 1,
@@ -6034,7 +6036,7 @@
         {
             "id": "dict_asinkaan",
             "kln": "Asinkaan",
-            "eng": "A term meaning chain",
+            "eng": "Chain",
             "phon": "Asinkaan",
             "pos": "noun",
             "lvl": 1,
@@ -6725,6 +6727,7 @@
             "pos": "interjection",
             "lvl": 2,
             "root_id": null,
+            "is_loan": true,
             "dialects": [
                 "Nandi"
             ],
@@ -6990,7 +6993,9 @@
                 "Nandi"
             ],
             "plural": null,
-            "syn_ids": [],
+            "syn_ids": [
+                "dict_ab"
+            ],
             "ant_ids": [],
             "topic_ids": [
                 "topic_grammar"
@@ -7048,7 +7053,9 @@
                 "Nandi"
             ],
             "plural": "Apusanik",
-            "syn_ids": [],
+            "syn_ids": [
+                "dict_abusan"
+            ],
             "ant_ids": [],
             "topic_ids": [
                 "topic_emotions"
@@ -7368,7 +7375,9 @@
                 "Nandi"
             ],
             "plural": "Akutapoiyo",
-            "syn_ids": [],
+            "syn_ids": [
+                "dict_aboiyo"
+            ],
             "ant_ids": [],
             "topic_ids": [
                 "topic_family"
@@ -7833,7 +7842,9 @@
                 "Kipsigis"
             ],
             "plural": null,
-            "syn_ids": [],
+            "syn_ids": [
+                "dict_apoiyo"
+            ],
             "ant_ids": [],
             "topic_ids": [
                 "topic_family"
@@ -7963,6 +7974,1332 @@
                 {
                     "kln": "Kagibun Anyinyat missing.",
                     "eng": "The egyptian crowfoot grass was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_amdo",
+            "kln": "Amdo",
+            "eng": "To graze / to eat (of livestock)",
+            "phon": "Am-do",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_farm"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_arawa",
+            "kln": "Arawa",
+            "eng": "Moon / Month",
+            "phon": "A-ra-wa",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Kipsigis"
+            ],
+            "plural": "Arawek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_time",
+                "topic_calendar",
+                "topic_nature"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_arawek",
+            "kln": "Arawek",
+            "eng": "Moons / Months",
+            "phon": "A-ra-wek",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_time",
+                "topic_calendar"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_aprili",
+            "kln": "Aprili",
+            "eng": "April",
+            "phon": "A-pri-li",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_time",
+                "topic_calendar"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_agosti",
+            "kln": "Agosti",
+            "eng": "August",
+            "phon": "A-gos-ti",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_time",
+                "topic_calendar"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_alhamisi",
+            "kln": "Alhamisi",
+            "eng": "Thursday",
+            "phon": "Al-ha-mi-si",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_time",
+                "topic_calendar"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_artamakagenge",
+            "kln": "Artam ak agenge",
+            "eng": "Twenty-one",
+            "phon": "Ar-tam ak a-ge-nge",
+            "pos": "numeral",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_numbers",
+                "topic_math"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_angwantaman",
+            "kln": "Ang'wan taman",
+            "eng": "Forty",
+            "phon": "Ang'-wan ta-man",
+            "pos": "numeral",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_numbers",
+                "topic_math"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_aengbogol",
+            "kln": "Aeng bogol",
+            "eng": "Two hundred",
+            "phon": "A-eng bo-gol",
+            "pos": "numeral",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_numbers",
+                "topic_math"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_amei",
+            "kln": "Amei",
+            "eng": "He/she eats; is eating",
+            "phon": "A-mei",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_food"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Amei lakwet kimyet.",
+                    "eng": "The child is eating food."
+                }
+            ]
+        },
+        {
+            "id": "dict_amen",
+            "kln": "Amen",
+            "eng": "Eat! (imperative)",
+            "phon": "A-men",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_food"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Amen kimyet ako!",
+                    "eng": "Eat your food now!"
+                }
+            ]
+        },
+        {
+            "id": "dict_amsi",
+            "kln": "Amsi",
+            "eng": "To eat with / eat for (applicative)",
+            "phon": "Am-si",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_food"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_ario",
+            "kln": "Ario",
+            "eng": "I am hungry",
+            "phon": "A-ri-o",
+            "pos": "phrase",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_food",
+                "topic_body"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_akere",
+            "kln": "Akere",
+            "eng": "I see",
+            "phon": "A-ke-re",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_senses"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Akere inye.",
+                    "eng": "I see you."
+                }
+            ]
+        },
+        {
+            "id": "dict_akas",
+            "kln": "Akas",
+            "eng": "I hear",
+            "phon": "A-kas",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_senses"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Akas logoiwek.",
+                    "eng": "I hear the words."
+                }
+            ]
+        },
+        {
+            "id": "dict_angen",
+            "kln": "Ang'en",
+            "eng": "I know",
+            "phon": "A-ng'en",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_mind"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Ang'en logoiywek.",
+                    "eng": "I know the words."
+                }
+            ]
+        },
+        {
+            "id": "dict_abwat",
+            "kln": "Abwat",
+            "eng": "I think; I remember",
+            "phon": "A-bwat",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_mind"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_askari",
+            "kln": "Askari",
+            "eng": "Soldier; guard; askari",
+            "phon": "As-ka-ri",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "General"
+            ],
+            "plural": "Askarik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_conflict",
+                "topic_jobs"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Askari ne rib.",
+                    "eng": "A guard who watches."
+                }
+            ]
+        },
+        {
+            "id": "dict_aptai",
+            "kln": "Aptai",
+            "eng": "right hand; right side",
+            "phon": "Ap-tai",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_direction",
+                "topic_body"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_apkatam",
+            "kln": "Apkatam",
+            "eng": "left hand; left side",
+            "phon": "Ap-ka-tam",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_direction",
+                "topic_body"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_anee",
+            "kln": "Anee",
+            "eng": "I / me (emphatic)",
+            "phon": "A-nee",
+            "pos": "pronoun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_acheg",
+            "kln": "Acheg",
+            "eng": "we / us",
+            "phon": "A-cheg",
+            "pos": "pronoun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Acheg che kigase.",
+                    "eng": "We are the ones who heard."
+                }
+            ]
+        },
+        {
+            "id": "dict_ano",
+            "kln": "Ano",
+            "eng": "where?",
+            "phon": "A-no",
+            "pos": "adverb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Imenye ano?",
+                    "eng": "Where do you live?"
+                }
+            ]
+        },
+        {
+            "id": "dict_amunne",
+            "kln": "Amun ne",
+            "eng": "why?",
+            "phon": "A-mun ne",
+            "pos": "adverb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_amun",
+            "kln": "Amun",
+            "eng": "because",
+            "phon": "A-mun",
+            "pos": "conjunction",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_anan",
+            "kln": "Anan",
+            "eng": "or; either... or",
+            "phon": "A-nan",
+            "pos": "conjunction",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Chai anan maiwek?",
+                    "eng": "Tea or milk?"
+                }
+            ]
+        },
+        {
+            "id": "dict_age",
+            "kln": "Age",
+            "eng": "another / a certain one",
+            "phon": "A-ge",
+            "pos": "pronoun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": "Alak",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kone age.",
+                    "eng": "Give me another one."
+                }
+            ]
+        },
+        {
+            "id": "dict_asi",
+            "kln": "Asi",
+            "eng": "so that / in order that",
+            "phon": "A-si",
+            "pos": "conjunction",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kone asi anai.",
+                    "eng": "Give it to me so that I may see."
+                }
+            ]
+        },
+        {
+            "id": "dict_amache",
+            "kln": "Amache",
+            "eng": "I want / I would like",
+            "phon": "A-ma-che",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_greetings"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_asante",
+            "kln": "Asante",
+            "eng": "Thank you",
+            "phon": "A-san-te",
+            "pos": "interjection",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_greetings"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_aiyo",
+            "kln": "Aiyo",
+            "eng": "who? (interrogative singular, animate)",
+            "phon": "ai-yo",
+            "pos": "pronoun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Aiyo tugul?",
+                    "eng": "Who came?"
+                }
+            ]
+        },
+        {
+            "id": "dict_aiyonwet",
+            "kln": "Aiyonwet",
+            "eng": "who? (interrogative plural)",
+            "phon": "ai-yon-wet",
+            "pos": "pronoun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_ananie",
+            "kln": "Ananie",
+            "eng": "what things? (interrogative plural, inanimate)",
+            "phon": "a-nan-ie",
+            "pos": "pronoun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_alingo",
+            "kln": "Aling'o",
+            "eng": "where? (interrogative locative)",
+            "phon": "a-ling'-o",
+            "pos": "pronoun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Aling'o tugul?",
+                    "eng": "Where did you go?"
+                }
+            ]
+        },
+        {
+            "id": "dict_alingo_1",
+            "kln": "Alingo",
+            "eng": "where to? (interrogative directional)",
+            "phon": "a-lin-go",
+            "pos": "pronoun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_aitik",
+            "kln": "Aitik",
+            "eng": "there is, there exists (existential copula)",
+            "phon": "ai-tik",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Aitik ilat eng' keny.",
+                    "eng": "There is a house over there."
+                }
+            ]
+        },
+        {
+            "id": "dict_amunit",
+            "kln": "Amunit",
+            "eng": "May you be well (blessing after parting)",
+            "phon": "A-mu-nit",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_greetings"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Amunit bo.",
+                    "eng": "Go well; be well."
+                }
+            ]
+        },
+        {
+            "id": "dict_arakgil",
+            "kln": "Arakgil",
+            "eng": "perennial river",
+            "phon": "A-rak-gil",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": "Arakgilik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_water"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_arakmosit",
+            "kln": "Arakmosit",
+            "eng": "seasonal river",
+            "phon": "A-rak-mo-sit",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi"
+            ],
+            "plural": "Arakmositik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_water"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_aengtaman",
+            "kln": "Aeng taman",
+            "eng": "Twenty",
+            "phon": "A-eng ta-man",
+            "pos": "numeral",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_numbers",
+                "topic_math"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Aeng taman kipisiryat",
+                    "eng": "Twenty youths"
+                }
+            ]
+        },
+        {
+            "id": "dict_aiyok",
+            "kln": "Aiyok",
+            "eng": "Few; a small number",
+            "phon": "Ai-yok",
+            "pos": "adjective",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_quantity"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Aiyok lakwek",
+                    "eng": "Few children"
+                }
+            ]
+        },
+        {
+            "id": "dict_aylt",
+            "kln": "Ayālēt",
+            "eng": "to feed; to give food to",
+            "phon": "Ayālēt",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions",
+                "topic_food"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Ayālēt chi kimyet",
+                    "eng": "Feed him/her food"
+                }
+            ]
+        },
+        {
+            "id": "dict_awechn",
+            "kln": "Awechīn",
+            "eng": "to teach; to show how",
+            "phon": "Awechīn",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions",
+                "topic_education"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Awechīn lakwet koonyēt",
+                    "eng": "Teach the child to read"
+                }
+            ]
+        },
+        {
+            "id": "dict_arwechit",
+            "kln": "Arwechit",
+            "eng": "to bring down; to cause to fall",
+            "phon": "Arwechit",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions",
+                "topic_direction"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_alinchin",
+            "kln": "Alinchin",
+            "eng": "to soften (for someone)",
+            "phon": "Alinchin",
+            "pos": "verb",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_aramet",
+            "kln": "Aramet",
+            "eng": "Headman / settlement leader",
+            "phon": "Ar-a-met",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Arametik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_culture",
+                "topic_law"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Aramet amun kaal kokwet.",
+                    "eng": "The headman calls the council."
+                }
+            ]
+        },
+        {
+            "id": "dict_abt",
+            "kln": "Abōt",
+            "eng": "Lineage head / Patriarch",
+            "phon": "A-bot",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Abotin",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_culture",
+                "topic_family",
+                "topic_leadership"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Abōt ab bororiet.",
+                    "eng": "Head of the clan."
+                }
+            ]
+        },
+        {
+            "id": "dict_aiboi",
+            "kln": "Aiboi",
+            "eng": "to thrive, be healthy and strong",
+            "phon": "ai-boi",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_health"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_armasit",
+            "kln": "Armasit",
+            "eng": "cutting implement for cord",
+            "phon": "ar-ma-sit",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Charmasit",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_tools"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_arimet",
+            "kln": "Arimet",
+            "eng": "star; used for night navigation during pastoral migration",
+            "phon": "A-ri-met",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi"
+            ],
+            "plural": "Arimtaek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_herding"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Arimet kotem kūr",
+                    "eng": "Stars guide the migration"
+                }
+            ]
+        },
+        {
+            "id": "dict_akit",
+            "kln": "Akit",
+            "eng": "Furrow; irrigation channel",
+            "phon": "A-kit",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "Marakwet",
+                "Keiyo"
+            ],
+            "plural": "Akitanet",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_agriculture",
+                "topic_water"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Akit kootikit eng' gaa.",
+                    "eng": "The furrow flows towards home."
+                }
+            ]
+        },
+        {
+            "id": "dict_aramtani",
+            "kln": "Aramtani",
+            "eng": "Arab trader",
+            "phon": "A-ram-ta-ni",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis",
+                "Keiyo"
+            ],
+            "plural": "Aramtanik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_trade"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Aramtani kaara ng'arait en kipsai.",
+                    "eng": "The Arab trader brought jewelry and beads."
+                }
+            ]
+        },
+        {
+            "id": "dict_amiet",
+            "kln": "Amiet",
+            "eng": "to split firewood",
+            "phon": "A-mi-et",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_fuel",
+                "topic_work"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Amiet sakwa.",
+                    "eng": "Split the firewood."
+                }
+            ]
+        },
+        {
+            "id": "dict_akinet",
+            "kln": "Akinet",
+            "eng": "to collect firewood",
+            "phon": "A-ki-net",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_fuel",
+                "topic_chores"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Akinet sakwa.",
+                    "eng": "Collect firewood."
+                }
+            ]
+        },
+        {
+            "id": "dict_aseria",
+            "kln": "Aseria",
+            "eng": "to extract or remove (tooth extraction)",
+            "phon": "A-se-ria",
+            "pos": "verb",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_body",
+                "topic_initiation"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Aseria sechei.",
+                    "eng": "To remove the incisor."
+                }
+            ]
+        },
+        {
+            "id": "dict_arap_1",
+            "kln": "Arap-",
+            "eng": "name prefix meaning 'son of'; used in patronymics",
+            "phon": "A-rap-",
+            "pos": "particle",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_naming"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Arap Kiplagat",
+                    "eng": "Son of Kiplagat"
                 }
             ]
         }

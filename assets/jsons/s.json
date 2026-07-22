@@ -1,7 +1,7 @@
 {
     "module_id": "core_dictionary_v1",
-    "version": 2.6,
-    "total_words": 552,
+    "version": 3.4,
+    "total_words": 660,
     "entries": [
         {
             "id": "dict_sa",
@@ -292,7 +292,8 @@
             ],
             "plural": "Sanis",
             "syn_ids": [
-                "dict_sa"
+                "dict_sa",
+                "dict_sanit"
             ],
             "ant_ids": [],
             "topic_ids": [
@@ -376,7 +377,9 @@
                 "General"
             ],
             "plural": "Segem",
-            "syn_ids": [],
+            "syn_ids": [
+                "dict_segemyat"
+            ],
             "ant_ids": [],
             "topic_ids": [
                 "topic_insects",
@@ -517,7 +520,8 @@
             ],
             "plural": null,
             "syn_ids": [
-                "dict_pesa"
+                "dict_pesa",
+                "dict_silingit"
             ],
             "ant_ids": [],
             "topic_ids": [
@@ -995,6 +999,7 @@
             ],
             "plural": "Sugulis",
             "syn_ids": [
+                "dict_sukul",
                 "dict_sul"
             ],
             "ant_ids": [],
@@ -1027,7 +1032,8 @@
             ],
             "plural": "Sumek",
             "syn_ids": [
-                "dict_put"
+                "dict_put",
+                "dict_sumek"
             ],
             "ant_ids": [],
             "topic_ids": [
@@ -1301,7 +1307,9 @@
                 "General"
             ],
             "plural": "Sabitik",
-            "syn_ids": [],
+            "syn_ids": [
+                "dict_sabitet"
+            ],
             "ant_ids": [],
             "topic_ids": [
                 "topic_animals"
@@ -2554,38 +2562,6 @@
             ]
         },
         {
-            "id": "dict_sing",
-            "kln": "Sing",
-            "eng": "Sing (Loan - Eng)",
-            "phon": "Sing",
-            "pos": "verb",
-            "lvl": 1,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "General"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_tien"
-            ],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_music"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Sing tienindet.",
-                    "eng": "Sing a song."
-                },
-                {
-                    "kln": "Kasing.",
-                    "eng": "He sang."
-                }
-            ]
-        },
-        {
             "id": "dict_sisto",
             "kln": "Sisto",
             "eng": "Sister (Loan - Eng)",
@@ -2788,7 +2764,9 @@
                 "General"
             ],
             "plural": "Soromik",
-            "syn_ids": [],
+            "syn_ids": [
+                "dict_soromyet"
+            ],
             "ant_ids": [],
             "topic_ids": [
                 "topic_body"
@@ -3218,7 +3196,7 @@
         {
             "id": "dict_sulta",
             "kln": "Sulta",
-            "eng": "A term meaning accomplished",
+            "eng": "Accomplished",
             "phon": "Sulta",
             "pos": "noun",
             "lvl": 1,
@@ -3250,9 +3228,9 @@
         {
             "id": "dict_sikiisychi",
             "kln": "Sikiisyēēchi",
-            "eng": "Refers to act as mid-wife",
+            "eng": "Act as mid-wife",
             "phon": "Sikiisyēēchi",
-            "pos": "noun",
+            "pos": "verb",
             "lvl": 1,
             "root_id": null,
             "dialects": [
@@ -3282,9 +3260,9 @@
         {
             "id": "dict_siiyoon",
             "kln": "Siiyoon",
-            "eng": "Refers to add another wife",
+            "eng": "Add another wife",
             "phon": "Siiyoon",
-            "pos": "noun",
+            "pos": "verb",
             "lvl": 1,
             "root_id": null,
             "dialects": [
@@ -3316,7 +3294,7 @@
         {
             "id": "dict_soowuutek",
             "kln": "Soowuutek",
-            "eng": "Denotes adorations",
+            "eng": "Adorations",
             "phon": "Soowuutek",
             "pos": "noun",
             "lvl": 1,
@@ -3348,7 +3326,7 @@
         {
             "id": "dict_sakaasakyeet",
             "kln": "Sakaasakyeet",
-            "eng": "A term for african satinwood",
+            "eng": "African satinwood",
             "phon": "Sakaasakyeet",
             "pos": "noun",
             "lvl": 1,
@@ -3383,7 +3361,7 @@
         {
             "id": "dict_sabteet",
             "kln": "Sabteet",
-            "eng": "Refers to a gourd sliced into half used for drinking",
+            "eng": "Gourd sliced into half used for drinking",
             "phon": "Sabteet",
             "pos": "noun",
             "lvl": 1,
@@ -3418,7 +3396,7 @@
         {
             "id": "dict_soboot",
             "kln": "Soboot",
-            "eng": "A term meaning alive",
+            "eng": "Alive",
             "phon": "Soboot",
             "pos": "noun",
             "lvl": 1,
@@ -3453,7 +3431,7 @@
         {
             "id": "dict_saburyeet",
             "kln": "Saburyeet",
-            "eng": "A term for aluminium or steel cooking vessel",
+            "eng": "Aluminium or steel cooking vessel",
             "phon": "Saburyeet",
             "pos": "noun",
             "lvl": 1,
@@ -3488,7 +3466,7 @@
         {
             "id": "dict_siingooyta",
             "kln": "Siing'ooyta",
-            "eng": "Refers to a large antelope with spiralled-horns",
+            "eng": "Large antelope with spiralled horns",
             "phon": "Siing'ooyta",
             "pos": "noun",
             "lvl": 1,
@@ -3523,7 +3501,7 @@
         {
             "id": "dict_sirityeet",
             "kln": "Sirityeet",
-            "eng": "Describes age-mate",
+            "eng": "Age-mate",
             "phon": "Sirityeet",
             "pos": "noun",
             "lvl": 1,
@@ -3555,7 +3533,7 @@
         {
             "id": "dict_saamooyyaat",
             "kln": "Saamooyyaat",
-            "eng": "Refers to an awl",
+            "eng": "Awl",
             "phon": "Saamooyyaat",
             "pos": "noun",
             "lvl": 1,
@@ -3590,7 +3568,7 @@
         {
             "id": "dict_saakuutiin",
             "kln": "Saakuutiin",
-            "eng": "Refers to an evil-eyed",
+            "eng": "Evil-eyed person",
             "phon": "Saakuutiin",
             "pos": "noun",
             "lvl": 1,
@@ -3625,9 +3603,9 @@
         {
             "id": "dict_serweet",
             "kln": "Serweet",
-            "eng": "Describes anihilate",
+            "eng": "Annihilate",
             "phon": "Serweet",
-            "pos": "noun",
+            "pos": "verb",
             "lvl": 1,
             "root_id": null,
             "dialects": [
@@ -3657,7 +3635,7 @@
         {
             "id": "dict_seetaa",
             "kln": "Seetaa",
-            "eng": "Refers to animal or cow with horns pointing downward",
+            "eng": "Animal or cow with horns pointing downward",
             "phon": "Seetaa",
             "pos": "noun",
             "lvl": 1,
@@ -3692,7 +3670,7 @@
         {
             "id": "dict_sabureek",
             "kln": "Sabureek",
-            "eng": "Refers to animal hairs, fur",
+            "eng": "Animal hairs; fur",
             "phon": "Sabureek",
             "pos": "noun",
             "lvl": 1,
@@ -3727,7 +3705,7 @@
         {
             "id": "dict_sikoon",
             "kln": "Sikoon",
-            "eng": "Refers to animals only excrete dung",
+            "eng": "Animals excrete dung",
             "phon": "Sikoon",
             "pos": "noun",
             "lvl": 1,
@@ -3762,7 +3740,7 @@
         {
             "id": "dict_skrrk",
             "kln": "Sōkōrōrēēk",
-            "eng": "Refers to animal urine",
+            "eng": "Animal urine",
             "phon": "Sōkōrōrēēk",
             "pos": "noun",
             "lvl": 1,
@@ -3797,7 +3775,7 @@
         {
             "id": "dict_siin",
             "kln": "Siin",
-            "eng": "Refers to animal with short tail",
+            "eng": "Animal with short tail",
             "phon": "Siin",
             "pos": "noun",
             "lvl": 1,
@@ -3832,7 +3810,7 @@
         {
             "id": "dict_sukuruut",
             "kln": "Sukuruut",
-            "eng": "Refers to an owl",
+            "eng": "Owl",
             "phon": "Sukuruut",
             "pos": "noun",
             "lvl": 1,
@@ -3865,46 +3843,11 @@
             ]
         },
         {
-            "id": "dict_subay",
-            "kln": "Subay",
-            "eng": "Refers to answered as eeba (eepo)",
-            "phon": "Subay",
-            "pos": "noun",
-            "lvl": 1,
-            "root_id": null,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_sabureek",
-                "dict_saakuutiin"
-            ],
-            "ant_ids": [],
-            "topic_ids": [],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Kagibun Subay missing.",
-                    "eng": "The answered as eeba (eepo) was greatly needed."
-                },
-                {
-                    "kln": "Machei Subay nguno.",
-                    "eng": "He wants answered as eeba (eepo) now."
-                },
-                {
-                    "kln": "Kigeero Subay amut.",
-                    "eng": "We saw answered as eeba (eepo) yesterday."
-                }
-            ]
-        },
-        {
             "id": "dict_sembeerte",
             "kln": "Sembeerte",
-            "eng": "Refers to appear disorganised",
+            "eng": "Appear disorganised",
             "phon": "Sembeerte",
-            "pos": "noun",
+            "pos": "verb",
             "lvl": 1,
             "root_id": null,
             "dialects": [
@@ -3937,7 +3880,7 @@
         {
             "id": "dict_siibta",
             "kln": "Siibta",
-            "eng": "A term meaning aroma",
+            "eng": "Aroma",
             "phon": "Siibta",
             "pos": "noun",
             "lvl": 1,
@@ -3972,9 +3915,9 @@
         {
             "id": "dict_sokot",
             "kln": "Sokot",
-            "eng": "A term meaning arrange",
+            "eng": "Arrange",
             "phon": "Sokot",
-            "pos": "noun",
+            "pos": "verb",
             "lvl": 1,
             "root_id": null,
             "dialects": [
@@ -4007,9 +3950,9 @@
         {
             "id": "dict_saaysa",
             "kln": "Saaysa",
-            "eng": "Refers to ask elders for a pardon to avert an impending curse",
+            "eng": "Ask elders for pardon to avert an impending curse",
             "phon": "Saaysa",
-            "pos": "noun",
+            "pos": "verb",
             "lvl": 1,
             "root_id": null,
             "dialects": [
@@ -4042,9 +3985,9 @@
         {
             "id": "dict_soom",
             "kln": "Soom",
-            "eng": "Refers to ask for",
+            "eng": "Ask for",
             "phon": "Soom",
-            "pos": "noun",
+            "pos": "verb",
             "lvl": 1,
             "root_id": null,
             "dialects": [
@@ -4077,9 +4020,9 @@
         {
             "id": "dict_saaysaay",
             "kln": "Saaysaay",
-            "eng": "Refers to ask forgiveness",
+            "eng": "Ask forgiveness",
             "phon": "Saaysaay",
-            "pos": "noun",
+            "pos": "verb",
             "lvl": 1,
             "root_id": "dict_saaysa",
             "dialects": [
@@ -4112,7 +4055,7 @@
         {
             "id": "dict_sukutyaat",
             "kln": "Sukutyaat",
-            "eng": "Refers to a spring",
+            "eng": "Spring (water source)",
             "phon": "Sukutyaat",
             "pos": "noun",
             "lvl": 1,
@@ -4147,7 +4090,7 @@
         {
             "id": "dict_suuryee",
             "kln": "Suuryee",
-            "eng": "A term meaning assault",
+            "eng": "Assault",
             "phon": "Suuryee",
             "pos": "noun",
             "lvl": 1,
@@ -4180,44 +4123,9 @@
             ]
         },
         {
-            "id": "dict_suub",
-            "kln": "Suub",
-            "eng": "Refers to assault sexually",
-            "phon": "Suub",
-            "pos": "noun",
-            "lvl": 1,
-            "root_id": null,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_sabureek",
-                "dict_saakuutiin"
-            ],
-            "ant_ids": [],
-            "topic_ids": [],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Kagibun Suub missing.",
-                    "eng": "The assault sexually was greatly needed."
-                },
-                {
-                    "kln": "Machei Suub nguno.",
-                    "eng": "He wants assault sexually now."
-                },
-                {
-                    "kln": "Kigeero Suub amut.",
-                    "eng": "We saw assault sexually yesterday."
-                }
-            ]
-        },
-        {
             "id": "dict_sooyeet",
             "kln": "Sooyeet",
-            "eng": "Refers to atmosphere",
+            "eng": "Atmosphere",
             "phon": "Sooyeet",
             "pos": "noun",
             "lvl": 1,
@@ -4252,7 +4160,7 @@
         {
             "id": "dict_sireet",
             "kln": "Sireet",
-            "eng": "Describes auction",
+            "eng": "Auction",
             "phon": "Sireet",
             "pos": "noun",
             "lvl": 1,
@@ -4284,7 +4192,7 @@
         {
             "id": "dict_siirsyek",
             "kln": "Siirōōsyek",
-            "eng": "Describes auctioning centres",
+            "eng": "Auctioning centres",
             "phon": "Siirōōsyek",
             "pos": "noun",
             "lvl": 1,
@@ -4316,7 +4224,7 @@
         {
             "id": "dict_siriintet",
             "kln": "Siriintet",
-            "eng": "Denotes author",
+            "eng": "Author",
             "phon": "Siriintet",
             "pos": "noun",
             "lvl": 1,
@@ -4348,9 +4256,9 @@
         {
             "id": "dict_saan",
             "kln": "Saan",
-            "eng": "Refers to avoid a repeat",
+            "eng": "Avoid a repeat",
             "phon": "Saan",
-            "pos": "noun",
+            "pos": "verb",
             "lvl": 1,
             "root_id": null,
             "dialects": [
@@ -4383,9 +4291,9 @@
         {
             "id": "dict_siista",
             "kln": "Siista",
-            "eng": "A term meaning away",
+            "eng": "Away",
             "phon": "Siista",
-            "pos": "noun",
+            "pos": "adverb",
             "lvl": 1,
             "root_id": "dict_siis",
             "dialects": [
@@ -4418,7 +4326,7 @@
         {
             "id": "dict_siiroon",
             "kln": "Siiroon",
-            "eng": "A term meaning awl",
+            "eng": "Awl (tool)",
             "phon": "Siiroon",
             "pos": "noun",
             "lvl": 1,
@@ -4453,7 +4361,7 @@
         {
             "id": "dict_skrwt",
             "kln": "Sēkērwēēt",
-            "eng": "Refers to back of neck",
+            "eng": "Back of neck",
             "phon": "Sēkērwēēt",
             "pos": "noun",
             "lvl": 1,
@@ -4488,7 +4396,7 @@
         {
             "id": "dict_sokornateet",
             "kln": "Sokornateet",
-            "eng": "Denotes bad behaviour",
+            "eng": "Bad behaviour",
             "phon": "Sokornateet",
             "pos": "noun",
             "lvl": 1,
@@ -4520,7 +4428,7 @@
         {
             "id": "dict_soosuuryet",
             "kln": "Soosuuryet",
-            "eng": "Denotes banana leaf",
+            "eng": "Banana leaf",
             "phon": "Soosuuryet",
             "pos": "noun",
             "lvl": 1,
@@ -4552,7 +4460,7 @@
         {
             "id": "dict_soosuur",
             "kln": "Soosuur",
-            "eng": "Refers to banana leaves",
+            "eng": "Banana leaves",
             "phon": "Soosuur",
             "pos": "noun",
             "lvl": 1,
@@ -4587,7 +4495,7 @@
         {
             "id": "dict_syayiriik",
             "kln": "Syayiriik",
-            "eng": "Refers to barley",
+            "eng": "Barley",
             "phon": "Syayiriik",
             "pos": "noun",
             "lvl": 1,
@@ -4622,7 +4530,7 @@
         {
             "id": "dict_snt",
             "kln": "Sōōnēēt",
-            "eng": "Refers to barren animal or woman",
+            "eng": "Barren animal or woman",
             "phon": "Sōōnēēt",
             "pos": "noun",
             "lvl": 1,
@@ -4657,7 +4565,7 @@
         {
             "id": "dict_sooynook",
             "kln": "Sooynook",
-            "eng": "Refers to basket made of reeds hanged over fire place used as a storage",
+            "eng": "Basket made of reeds hanged over fire place for storage",
             "phon": "Sooynook",
             "pos": "noun",
             "lvl": 1,
@@ -4692,7 +4600,7 @@
         {
             "id": "dict_sirimnyoontt",
             "kln": "Sirimny'oontēt",
-            "eng": "Refers to bead necklace",
+            "eng": "Bead necklace",
             "phon": "Sirimny'oontēt",
             "pos": "noun",
             "lvl": 1,
@@ -4727,7 +4635,7 @@
         {
             "id": "dict_sirimik",
             "kln": "Sirimik",
-            "eng": "Describes bead necklaces",
+            "eng": "Bead necklaces",
             "phon": "Sirimik",
             "pos": "noun",
             "lvl": 1,
@@ -4759,9 +4667,9 @@
         {
             "id": "dict_sob",
             "kln": "Sob",
-            "eng": "Refers to be alive",
+            "eng": "Be alive",
             "phon": "Sob",
-            "pos": "noun",
+            "pos": "verb",
             "lvl": 1,
             "root_id": null,
             "dialects": [
@@ -4794,9 +4702,9 @@
         {
             "id": "dict_srrn",
             "kln": "Sēērēērēn",
-            "eng": "Refers to be all over the place",
+            "eng": "Be all over the place",
             "phon": "Sēērēērēn",
-            "pos": "noun",
+            "pos": "verb",
             "lvl": 1,
             "root_id": null,
             "dialects": [
@@ -4829,9 +4737,9 @@
         {
             "id": "dict_sengeeng",
             "kln": "Seng'eeng'",
-            "eng": "Refers to be an idiot",
+            "eng": "Be an idiot",
             "phon": "Seng'eeng'",
-            "pos": "noun",
+            "pos": "verb",
             "lvl": 1,
             "root_id": null,
             "dialects": [
@@ -4864,7 +4772,7 @@
         {
             "id": "dict_sikiisyeet",
             "kln": "Sikiisyeet",
-            "eng": "Describes bearing of children",
+            "eng": "Bearing of children",
             "phon": "Sikiisyeet",
             "pos": "noun",
             "lvl": 1,
@@ -4896,9 +4804,9 @@
         {
             "id": "dict_sanka",
             "kln": "Sanka",
-            "eng": "Refers to be at liberty",
+            "eng": "Be at liberty",
             "phon": "Sanka",
-            "pos": "noun",
+            "pos": "verb",
             "lvl": 1,
             "root_id": null,
             "dialects": [
@@ -4931,9 +4839,9 @@
         {
             "id": "dict_synt",
             "kln": "Syēēntē",
-            "eng": "Refers to beat up",
+            "eng": "Beat up",
             "phon": "Syēēntē",
-            "pos": "noun",
+            "pos": "verb",
             "lvl": 1,
             "root_id": null,
             "dialects": [
@@ -4966,9 +4874,9 @@
         {
             "id": "dict_snn",
             "kln": "Sōōnēn",
-            "eng": "Refers to be barren",
+            "eng": "Be barren",
             "phon": "Sōōnēn",
-            "pos": "noun",
+            "pos": "verb",
             "lvl": 1,
             "root_id": null,
             "dialects": [
@@ -12948,7 +12856,9 @@
                 "Nandi"
             ],
             "plural": "Soromok",
-            "syn_ids": [],
+            "syn_ids": [
+                "dict_sorom"
+            ],
             "ant_ids": [],
             "topic_ids": [
                 "topic_body"
@@ -13297,7 +13207,9 @@
                 "Nandi"
             ],
             "plural": "Sukulisiek",
-            "syn_ids": [],
+            "syn_ids": [
+                "dict_sugul"
+            ],
             "ant_ids": [],
             "topic_ids": [
                 "topic_education"
@@ -13327,7 +13239,9 @@
                 "Nandi"
             ],
             "plural": null,
-            "syn_ids": [],
+            "syn_ids": [
+                "dict_silik"
+            ],
             "ant_ids": [],
             "topic_ids": [
                 "topic_commerce"
@@ -13417,7 +13331,9 @@
                 "Nandi"
             ],
             "plural": null,
-            "syn_ids": [],
+            "syn_ids": [
+                "dict_sani"
+            ],
             "ant_ids": [],
             "topic_ids": [
                 "topic_containers"
@@ -13591,7 +13507,9 @@
                 "Nandi"
             ],
             "plural": "Segemik",
-            "syn_ids": [],
+            "syn_ids": [
+                "dict_segemiat"
+            ],
             "ant_ids": [],
             "topic_ids": [
                 "topic_food"
@@ -16754,7 +16672,9 @@
                 "Kipsigis, Nandi"
             ],
             "plural": "Sabitaik",
-            "syn_ids": [],
+            "syn_ids": [
+                "dict_sabit"
+            ],
             "ant_ids": [],
             "topic_ids": [
                 "topic_animals"
@@ -17789,6 +17709,2699 @@
                     "eng": "The grope was greatly needed."
                 }
             ]
+        },
+        {
+            "id": "dict_sumek",
+            "kln": "Sumek",
+            "eng": "Hair",
+            "phon": "Su-mek",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": "Sumek",
+            "syn_ids": [
+                "dict_sumet"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_body"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_sisiet",
+            "kln": "Sisiet",
+            "eng": "Eyelash / eyebrow",
+            "phon": "Si-si-et",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": "Sisiosiek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_body"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_soet",
+            "kln": "Soet",
+            "eng": "Buffalo",
+            "phon": "So-et",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Sook",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_animals"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Soet ab tim.",
+                    "eng": "The buffalo of the forest."
+                }
+            ]
+        },
+        {
+            "id": "dict_sese",
+            "kln": "Sese",
+            "eng": "dog",
+            "phon": "Se-se",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": "Sesenik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_animals"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_sesenik",
+            "kln": "Sesenik",
+            "eng": "dogs",
+            "phon": "Se-se-nik",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_animals"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_susut",
+            "kln": "Susut",
+            "eng": "a blade of grass",
+            "phon": "Su-sut",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Suswek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_plants"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_segutiet",
+            "kln": "Segutiet",
+            "eng": "root",
+            "phon": "Se-gu-ti-et",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Sogek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_plants"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Sogek che koi.",
+                    "eng": "Long roots."
+                }
+            ]
+        },
+        {
+            "id": "dict_sogek",
+            "kln": "Sogek",
+            "eng": "roots",
+            "phon": "So-gek",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_plants"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_sirmet",
+            "kln": "Sirmet",
+            "eng": "seed, kernel",
+            "phon": "Sir-met",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Sirmayik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_plants"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_sukumawiki",
+            "kln": "Sukumawiki",
+            "eng": "kale, collard greens",
+            "phon": "Su-ku-ma-wi-ki",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_plants",
+                "topic_food"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_samaki",
+            "kln": "Samaki",
+            "eng": "Fish",
+            "phon": "Sa-ma-ki",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_food"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_sufuria",
+            "kln": "Sufuria",
+            "eng": "metal cooking pot",
+            "phon": "Su-fu-ri-a",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_cooking",
+                "topic_household"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_suswet",
+            "kln": "Suswet",
+            "eng": "Grass",
+            "phon": "Sus-wet",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": "Suswek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_nature",
+                "topic_farm"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_septemba",
+            "kln": "Septemba",
+            "eng": "September",
+            "phon": "Sep-tem-ba",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_time",
+                "topic_calendar"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_sonde",
+            "kln": "Sonde",
+            "eng": "Sunday / Week",
+            "phon": "Son-de",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_time",
+                "topic_calendar"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_somoktaman",
+            "kln": "Somok taman",
+            "eng": "Thirty",
+            "phon": "So-mok ta-man",
+            "pos": "numeral",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_numbers",
+                "topic_math"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_sisiittaman",
+            "kln": "Sisiit taman",
+            "eng": "Eighty",
+            "phon": "Si-siit ta-man",
+            "pos": "numeral",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_numbers",
+                "topic_math"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_sokoltaman",
+            "kln": "Sokol taman",
+            "eng": "Ninety",
+            "phon": "So-kol ta-man",
+            "pos": "numeral",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_numbers",
+                "topic_math"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_somokbogol",
+            "kln": "Somok bogol",
+            "eng": "Three hundred",
+            "phon": "So-mok bo-gol",
+            "pos": "numeral",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_numbers",
+                "topic_math"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_sangat",
+            "kln": "Sang'at",
+            "eng": "Boastful; showing off; arrogant",
+            "phon": "Sang-at",
+            "pos": "adjective",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_general"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_soko",
+            "kln": "Soko",
+            "eng": "market",
+            "phon": "So-ko",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_sooko"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_places"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kwo soko.",
+                    "eng": "He went to the market."
+                }
+            ]
+        },
+        {
+            "id": "dict_sirikwa",
+            "kln": "Sirikwa",
+            "eng": "ancient settlement pit-dwellings; old fortified homestead ruins",
+            "phon": "Si-rik-wa",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_places",
+                "topic_culture"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Sirikwa che kong'oi.",
+                    "eng": "The old Sirikwa holes."
+                }
+            ]
+        },
+        {
+            "id": "dict_sawe",
+            "kln": "Sawe",
+            "eng": "Age-set name",
+            "phon": "Sa-we",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_culture"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_somindet",
+            "kln": "Somindet",
+            "eng": "Beggar",
+            "phon": "So-min-det",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": "Somik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_community",
+                "topic_jobs"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_sowet",
+            "kln": "Sowet",
+            "eng": "Buffalo",
+            "phon": "So-wet",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Sowek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_animals"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_sesenet",
+            "kln": "Sesenet",
+            "eng": "Dog",
+            "phon": "Se-se-net",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Kipsigis"
+            ],
+            "plural": "Sesenik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_animals"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_sundet",
+            "kln": "Sundet",
+            "eng": "Horn (of an animal)",
+            "phon": "Sun-det",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Sundek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_animals",
+                "topic_body"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_sae",
+            "kln": "Sae",
+            "eng": "to pray; to worship",
+            "phon": "Sa-e",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_religion"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Sae Asis.",
+                    "eng": "Pray to God."
+                }
+            ]
+        },
+        {
+            "id": "dict_saaet",
+            "kln": "Saaet",
+            "eng": "prayer; act of praying",
+            "phon": "Sa-a-et",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": "Saaewek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_religion"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Saaet ne myee.",
+                    "eng": "A good prayer."
+                }
+            ]
+        },
+        {
+            "id": "dict_setanit",
+            "kln": "Setanit",
+            "eng": "Satan; the devil",
+            "phon": "Se-ta-nit",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_religion"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Setanit ne ya.",
+                    "eng": "The evil Satan."
+                }
+            ]
+        },
+        {
+            "id": "dict_sadaka",
+            "kln": "Sadaka",
+            "eng": "offering; alms; sacrifice (church)",
+            "phon": "Sa-da-ka",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_religion"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_sandet",
+            "kln": "Sandet",
+            "eng": "Circumciser; one who performs the operation",
+            "phon": "San-det",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Sandaik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_culture"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_sionik",
+            "kln": "Sionik",
+            "eng": "Polygamy; the practice of having more than one wife",
+            "phon": "Si-o-nik",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_culture",
+                "topic_family"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_seguutyet",
+            "kln": "Seguutyet",
+            "eng": "Skin bracelet or grass band tied on during the ratet wedding ceremony",
+            "phon": "Se-gu-tyet",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_culture",
+                "topic_family"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_sereetyet",
+            "kln": "Sereetyet",
+            "eng": "Fresh green grass used in the grass-tying wedding ceremony",
+            "phon": "Se-ree-tyet",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_culture",
+                "topic_family"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_sanik",
+            "kln": "Sanik",
+            "eng": "In-laws; the affinal relatives joined through marriage",
+            "phon": "Sa-nik",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_family"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_simotwek",
+            "kln": "Simotwek",
+            "eng": "twins",
+            "phon": "Si-mot-wek",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_family"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_sirutik",
+            "kln": "Sirutik",
+            "eng": "Traditions, customs, ways handed down",
+            "phon": "Si-ru-tik",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_culture"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_saet",
+            "kln": "Saet",
+            "eng": "Prayer, act of praying",
+            "phon": "Sa-et",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Saaik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_culture"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_sirwet",
+            "kln": "Sirwet",
+            "eng": "Line, mark; a written/carved sign",
+            "phon": "Sir-wet",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Sirwek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_culture"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_sooko",
+            "kln": "Sooko",
+            "eng": "market",
+            "phon": "Soo-ko",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [
+                "dict_soko"
+            ],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_commerce"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Wende sooko.",
+                    "eng": "Go to the market."
+                }
+            ]
+        },
+        {
+            "id": "dict_shilingit",
+            "kln": "Shilingit",
+            "eng": "shilling",
+            "phon": "Shi-li-ngit",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "General"
+            ],
+            "plural": "Shilingisiek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_commerce"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_saang_1",
+            "kln": "Saang'",
+            "eng": "outside; out; outdoors",
+            "phon": "Saang",
+            "pos": "adverb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_direction"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Wende saang'.",
+                    "eng": "Go outside."
+                }
+            ]
+        },
+        {
+            "id": "dict_seremising",
+            "kln": "Sere mising",
+            "eng": "Goodbye (heartfelt farewell)",
+            "phon": "Se-re mi-sing",
+            "pos": "phrase",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_greetings"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_segemik",
+            "kln": "Segemik",
+            "eng": "bees",
+            "phon": "Se-ge-mik",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_animals",
+                "topic_food"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_sildo",
+            "kln": "Sildo",
+            "eng": "thus, in this manner (manner focus particle)",
+            "phon": "sil-do",
+            "pos": "particle",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Sildo tugul.",
+                    "eng": "He came in this manner."
+                }
+            ]
+        },
+        {
+            "id": "dict_silong",
+            "kln": "Silong",
+            "eng": "just so, right there (locative focus particle)",
+            "phon": "si-long",
+            "pos": "particle",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_sipei",
+            "kln": "Sipei",
+            "eng": "already, just now (perfect/recent aspect particle)",
+            "phon": "si-pei",
+            "pos": "particle",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_sinyo",
+            "kln": "Sinyo",
+            "eng": "Yes, agreed (affirmation)",
+            "phon": "Sin-yo",
+            "pos": "interjection",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_greetings"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Sinyo! Kichaam ko.",
+                    "eng": "Yes! I agree with it."
+                }
+            ]
+        },
+        {
+            "id": "dict_suet",
+            "kln": "Suet",
+            "eng": "euphemism: passed away, died (substitute for stating death directly)",
+            "phon": "Su-et",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_death",
+                "topic_ritual"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Arap suetun yoo.",
+                    "eng": "Arap passed away now."
+                }
+            ]
+        },
+        {
+            "id": "dict_siwet",
+            "kln": "Siwet",
+            "eng": "Valley (wide, flat-bottomed drainage zone)",
+            "phon": "Si-wet",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis",
+                "Tugen"
+            ],
+            "plural": "Siwetiot",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_geography"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Siwet en tuugul",
+                    "eng": "A wide valley"
+                }
+            ]
+        },
+        {
+            "id": "dict_sagaiyot",
+            "kln": "Sagaiyot",
+            "eng": "red ochre paste prepared with animal fat for body decoration",
+            "phon": "sa-gai-yot",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis",
+                "Tugen"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_body"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Sagaiyot ak inyul",
+                    "eng": "to apply the ochre"
+                }
+            ]
+        },
+        {
+            "id": "dict_soiyuetinnik",
+            "kln": "Soiyuetinnik",
+            "eng": "graduated arrangement of beads strung on fiber, worn across the chest by initiated girls",
+            "phon": "soi-yu-et-in-nik",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_clothing",
+                "topic_body"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Soiyuetinnik ak muret",
+                    "eng": "the girl wears the chest beads"
+                }
+            ]
+        },
+        {
+            "id": "dict_sonaiyetinyot",
+            "kln": "Sonaiyetinyot",
+            "eng": "small colored glass beads; imported beads used in ornamental belts",
+            "phon": "so-na-i-ye-tin-yot",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_clothing",
+                "topic_body"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Sonaiyetinyot ak rūn",
+                    "eng": "beads for the belt"
+                }
+            ]
+        },
+        {
+            "id": "dict_soiyuetarak",
+            "kln": "Soiyuetarak",
+            "eng": "necklace of red or white beads worn by unmarried girls as status marker",
+            "phon": "soi-yu-e-ta-rak",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_clothing",
+                "topic_body"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Soiyuetarak ak muret",
+                    "eng": "the girl wears her beads"
+                }
+            ]
+        },
+        {
+            "id": "dict_sagaiyetinyul",
+            "kln": "Sagaiyetinyul",
+            "eng": "ochre application; ritual practice of coating body with ochre for ceremonies",
+            "phon": "sa-gai-ye-tin-yul",
+            "pos": "verb",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_body"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Sagaiyetinyul ak kiyiet",
+                    "eng": "to paint with ochre"
+                }
+            ]
+        },
+        {
+            "id": "dict_sonaiyetotaiyot",
+            "kln": "Sonaiyetotaiyot",
+            "eng": "white beads; porcelain or shell beads indicating purity or ritual status",
+            "phon": "so-na-i-ye-to-tai-yot",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_clothing",
+                "topic_body"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Sonaiyetotaiyot ak rūn",
+                    "eng": "the white beads"
+                }
+            ]
+        },
+        {
+            "id": "dict_seito",
+            "kln": "Seito",
+            "eng": "betrothal; agreement to marry",
+            "phon": "Sei-to",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_wedding"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Seito ab koito okony.",
+                    "eng": "Betrothal brings bride-wealth negotiations."
+                }
+            ]
+        },
+        {
+            "id": "dict_sageret",
+            "kln": "Sageret",
+            "eng": "wedding feast; celebration meal",
+            "phon": "Sa-ger-et",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Sageretin",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_wedding",
+                "topic_food"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Sageret ab ratet.",
+                    "eng": "Wedding feast."
+                }
+            ]
+        },
+        {
+            "id": "dict_sosuun",
+            "kln": "Sosuun",
+            "eng": "Calabash-full (unit of capacity for grain/milk)",
+            "phon": "So-suun",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Sosuunin",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_measurement"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Sosuun ab uji",
+                    "eng": "A calabash of millet porridge"
+                }
+            ]
+        },
+        {
+            "id": "dict_sisi",
+            "kln": "Sisi",
+            "eng": "hissing sound (snake, steam, air escaping)",
+            "phon": "Si-si",
+            "pos": "interjection",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis",
+                "Tugen"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_sound",
+                "topic_animals"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Sisi! Olio ab em.",
+                    "eng": "Hiss! The snake is nearby."
+                }
+            ]
+        },
+        {
+            "id": "dict_sarin",
+            "kln": "Sariūn",
+            "eng": "to cause to heal; to heal (someone)",
+            "phon": "Sariūn",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions",
+                "topic_health"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_sgn",
+            "kln": "Sūgūn",
+            "eng": "to shorten; to make short",
+            "phon": "Sūgūn",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_sitolin",
+            "kln": "Sitolin",
+            "eng": "to guard for (someone); to keep watch",
+            "phon": "Sitolin",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_salin",
+            "kln": "Salin",
+            "eng": "to grind with stone for (someone)",
+            "phon": "Salin",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions",
+                "topic_food"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_sapkin",
+            "kln": "Sapkin",
+            "eng": "to blow for (someone); applicative",
+            "phon": "Sapkin",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_sapuk",
+            "kln": "Sapuk",
+            "eng": "Orphan / fatherless child",
+            "phon": "Sa-puk",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Sapukin",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_family",
+                "topic_culture"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Sapuk amun aiyet.",
+                    "eng": "The orphan is pitied."
+                }
+            ]
+        },
+        {
+            "id": "dict_sigweet",
+            "kln": "Sigweet",
+            "eng": "thorny plant stems used to clean calabashes",
+            "phon": "Sig-weet",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_plants",
+                "topic_food",
+                "topic_cleaning"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Sigweet ē sikunyē ēbisik.",
+                    "eng": "Plant stems scrub the calabash."
+                }
+            ]
+        },
+        {
+            "id": "dict_suumet",
+            "kln": "Suumet",
+            "eng": "afterbirth, placenta",
+            "phon": "suu-met",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Usuumet",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_general"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Suumet igobo aiyo.",
+                    "eng": "The afterbirth was expelled."
+                }
+            ]
+        },
+        {
+            "id": "dict_suuny",
+            "kln": "Suuny",
+            "eng": "colostrum, first milk",
+            "phon": "suun-y",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Usuuny",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_food"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Suuny aibet kipsiset.",
+                    "eng": "Colostrum nourishes the newborn."
+                }
+            ]
+        },
+        {
+            "id": "dict_suom",
+            "kln": "Suom",
+            "eng": "porridge, soft grain food",
+            "phon": "su-om",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi"
+            ],
+            "plural": "Usuom",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_food"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_sipkis",
+            "kln": "Sipkis",
+            "eng": "teething",
+            "phon": "sip-kis",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_body"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kipsiset sipkis aiyang'.",
+                    "eng": "The baby is teething."
+                }
+            ]
+        },
+        {
+            "id": "dict_siit",
+            "kln": "Siit",
+            "eng": "cattle shelter; manyatta-type enclosure",
+            "phon": "Siit",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi"
+            ],
+            "plural": "Siitaek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_general"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Ilchim kipche siit",
+                    "eng": "The cattle entered the shelter"
+                }
+            ]
+        },
+        {
+            "id": "dict_sepet",
+            "kln": "Sepet",
+            "eng": "to lead cattle; to guide a herd",
+            "phon": "Se-pet",
+            "pos": "verb",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_herding"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Sepet kurta koret",
+                    "eng": "Lead the herd to pasture"
+                }
+            ]
+        },
+        {
+            "id": "dict_saiyuan",
+            "kln": "Saiyuan",
+            "eng": "very hungry, famished",
+            "phon": "sai-yu-an",
+            "pos": "adjective",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_food"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_sigwet",
+            "kln": "Sigwet",
+            "eng": "tree bark eaten during famine",
+            "phon": "sig-wet",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_plants",
+                "topic_food"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_soryet",
+            "kln": "Soryet",
+            "eng": "to fly",
+            "phon": "Sor-yet",
+            "pos": "verb",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_birds"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kipsiit soryet muting.",
+                    "eng": "The eagle flies away."
+                }
+            ]
+        },
+        {
+            "id": "dict_suitet",
+            "kln": "Suitet",
+            "eng": "go-away bird (Corythaixoides)",
+            "phon": "Sui-tet",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi"
+            ],
+            "plural": "Suitetik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_birds"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Suitet ng'et kabet.",
+                    "eng": "The go-away bird warns of danger."
+                }
+            ]
+        },
+        {
+            "id": "dict_sorit",
+            "kln": "Sorit",
+            "eng": "to dance or leap (of cranes)",
+            "phon": "So-rit",
+            "pos": "verb",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_birds"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kipkoriit sorit ng' tengil.",
+                    "eng": "The crane dances in the grassland."
+                }
+            ]
+        },
+        {
+            "id": "dict_sikirwa",
+            "kln": "Sikirwa",
+            "eng": "Animal track or spoor",
+            "phon": "Si-kir-wa",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis",
+                "Tugen"
+            ],
+            "plural": "Sikirinik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_animals",
+                "topic_hunting"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kel sikirwa ab echon.",
+                    "eng": "The spoor of wild animals."
+                }
+            ]
+        },
+        {
+            "id": "dict_secheng",
+            "kln": "Secheng",
+            "eng": "Paw print or footmark",
+            "phon": "Se-cheng",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Kipsigis"
+            ],
+            "plural": "Sechengik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_animals"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Secheng ab kiptaai.",
+                    "eng": "The lion's paw print."
+                }
+            ]
+        },
+        {
+            "id": "dict_sigisek",
+            "kln": "Sigisek",
+            "eng": "Herd scattering in panic",
+            "phon": "Si-gi-sek",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Tugen",
+                "Marakwet"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_animals"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_siget",
+            "kln": "Siget",
+            "eng": "Tree marking (animal rubbing scent glands)",
+            "phon": "Si-get",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Tugen"
+            ],
+            "plural": "Sigenik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_animals"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_soyon",
+            "kln": "Soyon",
+            "eng": "woven grass/plant material",
+            "phon": "So-yon",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis",
+                "Tugen"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_plants"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Soyon ab sanga.",
+                    "eng": "woven reed material"
+                }
+            ]
+        },
+        {
+            "id": "dict_sorong",
+            "kln": "Sorong'",
+            "eng": "twisted fibre/cordage",
+            "phon": "So-rong'",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Soronging'",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_general"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Sorong' ab koret.",
+                    "eng": "twisted rope strands"
+                }
+            ]
+        },
+        {
+            "id": "dict_siritab",
+            "kln": "Siritab",
+            "eng": "Dam; water barrier structure",
+            "phon": "Si-ri-tab",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "Marakwet",
+                "Keiyo"
+            ],
+            "plural": "Siritabin",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_agriculture",
+                "topic_water"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Siritab ne neech kimoyik.",
+                    "eng": "The dam controls the water flow."
+                }
+            ]
+        },
+        {
+            "id": "dict_semanait",
+            "kln": "Semanait",
+            "eng": "herb used in protective medicine",
+            "phon": "se-MA-nait",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Keiyo"
+            ],
+            "plural": "Semanaiyik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_plants"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Semanait aet ibok.",
+                    "eng": "Semanait is tied to the gate."
+                }
+            ]
+        },
+        {
+            "id": "dict_suman",
+            "kln": "Suman",
+            "eng": "to seal; to protect by ritual sealing",
+            "phon": "su-MAN",
+            "pos": "verb",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_general"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Suman koret.",
+                    "eng": "To seal the homestead."
+                }
+            ]
+        },
+        {
+            "id": "dict_simosim",
+            "kln": "Simosim",
+            "eng": "protective smoke; ritual smoking with protective herbs",
+            "phon": "si-mo-SIM",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_general"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Simosim aet koret.",
+                    "eng": "Protective smoke at the homestead."
+                }
+            ]
+        },
+        {
+            "id": "dict_sabet",
+            "kln": "Sabet",
+            "eng": "to protect; to guard against harm",
+            "phon": "sa-BET",
+            "pos": "verb",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_general"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Sabet siit.",
+                    "eng": "To protect a person."
+                }
+            ]
+        },
+        {
+            "id": "dict_sokotindet",
+            "kln": "Sokotindet",
+            "eng": "bride-price for foreign/inter-ethnic marriage",
+            "phon": "So-ko-tin-det",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Sokotindetik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_trade"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_salaamu",
+            "kln": "Salaamu",
+            "eng": "greeting, salutation (from Arabic/Swahili influence)",
+            "phon": "Sa-la-a-mu",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "General",
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_trade",
+                "topic_greetings"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_somiet",
+            "kln": "Somiet",
+            "eng": "inter-ethnic raid for livestock (distinguished from internal); raid-trophy",
+            "phon": "So-mi-et",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis",
+                "Sabaot"
+            ],
+            "plural": "Somietu",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_warfare"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Nandiek aran somieti ab Kwi.",
+                    "eng": "The Nandi conducted a raid against the Maasai."
+                }
+            ]
+        },
+        {
+            "id": "dict_sakwa",
+            "kln": "Sakwa",
+            "eng": "firewood, wood for burning",
+            "phon": "Sak-wa",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Sakwanik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_fuel"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kone Sakwa.",
+                    "eng": "Give me firewood."
+                }
+            ]
+        },
+        {
+            "id": "dict_sera",
+            "kln": "Sera",
+            "eng": "war cry; battle shout of the warrior",
+            "phon": "Se-ra",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_warfare",
+                "topic_communication"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Sera ab muran.",
+                    "eng": "The warrior's cry."
+                }
+            ]
+        },
+        {
+            "id": "dict_sambuet",
+            "kln": "Sambuet",
+            "eng": "fur or hide cloak (traditional warrior garment)",
+            "phon": "Sam-bu-et",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Samutuik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_ornaments",
+                "topic_clothing"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Murenet sambuet eng' yugo.",
+                    "eng": "The warrior wore a hide cloak."
+                }
+            ]
+        },
+        {
+            "id": "dict_sechei",
+            "kln": "Sechei",
+            "eng": "lower incisor tooth (removed in traditional initiation)",
+            "phon": "Se-chei",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis",
+                "Tugen"
+            ],
+            "plural": "Sesechei",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_body",
+                "topic_initiation"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Sechei ab murenet.",
+                    "eng": "The warrior's incisor."
+                }
+            ]
+        },
+        {
+            "id": "dict_susunet",
+            "kln": "Susunet",
+            "eng": "to pierce or bore (ears for ornaments)",
+            "phon": "Su-su-net",
+            "pos": "verb",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_ornaments"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Susunet kurei.",
+                    "eng": "To pierce the ear."
+                }
+            ]
+        },
+        {
+            "id": "dict_silai",
+            "kln": "Silai",
+            "eng": "shining oil or fat (used for skin gleaming)",
+            "phon": "Si-lai",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_ornaments"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Silai ab murenet.",
+                    "eng": "The warrior's oil."
+                }
+            ]
+        },
+        {
+            "id": "dict_sulit",
+            "kln": "Sulit",
+            "eng": "to adorn or decorate oneself",
+            "phon": "Su-lit",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_ornaments"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Sulit kobo.",
+                    "eng": "To adorn the body."
+                }
+            ]
+        },
+        {
+            "id": "dict_sipwe",
+            "kln": "Sipwe",
+            "eng": "corpse",
+            "phon": "si-pwe",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Sipwein",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_death"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Sipwe entung asumet.",
+                    "eng": "The corpse lay on the mat."
+                }
+            ]
+        },
+        {
+            "id": "dict_sibogey",
+            "kln": "Sibogey",
+            "eng": "grave",
+            "phon": "si-bo-gey",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Sibogeyik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_death",
+                "topic_ritual"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Sibogey ab nyinye.",
+                    "eng": "The grave of the ancestor."
+                }
+            ]
+        },
+        {
+            "id": "dict_simwonik",
+            "kln": "Simwonik",
+            "eng": "post-burial feast",
+            "phon": "sim-wo-nik",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_death",
+                "topic_food",
+                "topic_ritual"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Simwonik ne yot.",
+                    "eng": "Feast with meat."
+                }
+            ]
+        },
+        {
+            "id": "dict_simwoyen",
+            "kln": "Simwoyen",
+            "eng": "funeral lamentation song",
+            "phon": "sim-wo-yen",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi"
+            ],
+            "plural": "Simwoyenin",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_death",
+                "topic_music",
+                "topic_ritual"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Simwoyen ab sipwe.",
+                    "eng": "Song for the deceased."
+                }
+            ]
+        },
+        {
+            "id": "dict_simsek",
+            "kln": "Simsek",
+            "eng": "memorial ceremony at end of mourning",
+            "phon": "sim-sek",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Simsekik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_death",
+                "topic_ritual"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Simsek chang.",
+                    "eng": "Great memorial ceremony."
+                }
+            ]
+        },
+        {
+            "id": "dict_simwoiyot",
+            "kln": "Simwoiyot",
+            "eng": "beast slaughtered at end of mourning",
+            "phon": "sim-wo-i-yot",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_death",
+                "topic_ritual"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Simwoiyot chang.",
+                    "eng": "A great beast for the ceremony."
+                }
+            ]
+        },
+        {
+            "id": "dict_seche",
+            "kln": "Seche",
+            "eng": "to dry up",
+            "phon": "Se-che",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis",
+                "Tugen"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_water"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kipsoiyot akoseche.",
+                    "eng": "The water source dried up."
+                }
+            ]
+        },
+        {
+            "id": "dict_singiyto",
+            "kln": "Singiyto",
+            "eng": "to roast meat on a spit",
+            "phon": "Sin-giy-to",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_cooking"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Singiyto nyama ab tapkei.",
+                    "eng": "Roast meat over the fire."
+                }
+            ]
+        },
+        {
+            "id": "dict_seriat",
+            "kln": "Seriat",
+            "eng": "Bird omen; a sign from the flight or call of birds",
+            "phon": "se-ri-at",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi"
+            ],
+            "plural": "Seriatos",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_birds",
+                "topic_supernatural"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Seriat ya tai ou pap.",
+                    "eng": "The eagle's omen is unfavorable."
+                }
+            ]
+        },
+        {
+            "id": "dict_sopet",
+            "kln": "Sopet",
+            "eng": "rock or stone (landmark for navigation)",
+            "phon": "So-pet",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi"
+            ],
+            "plural": "Sopetin",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_general"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_semoi",
+            "kln": "Semoi",
+            "eng": "thorny acacia",
+            "phon": "Se-moi",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Tugen"
+            ],
+            "plural": "Semoiik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_plants",
+                "topic_fire"
+            ],
+            "cult_id": null,
+            "ex": []
         }
     ]
 }

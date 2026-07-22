@@ -1,7 +1,7 @@
 {
     "module_id": "core_dictionary_v1",
-    "version": 1.8,
-    "total_words": 65,
+    "version": 2.3,
+    "total_words": 70,
     "entries": [
         {
             "id": "dict_echek",
@@ -819,9 +819,9 @@
         {
             "id": "dict_ech",
             "kln": "Ech",
-            "eng": "Refers to beg persistently",
+            "eng": "To beg persistently",
             "phon": "Ech",
-            "pos": "noun",
+            "pos": "verb",
             "lvl": 1,
             "root_id": null,
             "dialects": [
@@ -885,7 +885,7 @@
         {
             "id": "dict_eelayyaat",
             "kln": "Eelayyaat",
-            "eng": "A term meaning cent",
+            "eng": "Cent",
             "phon": "Eelayyaat",
             "pos": "noun",
             "lvl": 1,
@@ -920,7 +920,7 @@
         {
             "id": "dict_eelayyaa",
             "kln": "Eelayyaa",
-            "eng": "A term meaning coin",
+            "eng": "Coin",
             "phon": "Eelayyaa",
             "pos": "noun",
             "lvl": 1,
@@ -955,7 +955,7 @@
         {
             "id": "dict_ebso",
             "kln": "Ebēēso",
-            "eng": "A term meaning august-september",
+            "eng": "August-September (seventh lunar month)",
             "phon": "Ebēēso",
             "pos": "noun",
             "lvl": 1,
@@ -989,9 +989,9 @@
         {
             "id": "dict_em_1",
             "kln": "Em",
-            "eng": "A term meaning assemble",
+            "eng": "Assemble",
             "phon": "Em",
-            "pos": "noun",
+            "pos": "verb",
             "lvl": 1,
             "root_id": null,
             "dialects": [
@@ -1023,9 +1023,9 @@
         {
             "id": "dict_eng_1",
             "kln": "Eng'",
-            "eng": "A term meaning at",
+            "eng": "At",
             "phon": "Eng'",
-            "pos": "noun",
+            "pos": "preposition",
             "lvl": 1,
             "root_id": null,
             "dialects": [
@@ -1058,9 +1058,9 @@
         {
             "id": "dict_ek",
             "kln": "Ek",
-            "eng": "A term meaning be",
+            "eng": "Be",
             "phon": "Ek",
-            "pos": "noun",
+            "pos": "verb",
             "lvl": 1,
             "root_id": null,
             "dialects": [
@@ -1094,9 +1094,9 @@
         {
             "id": "dict_ek_1",
             "kln": "Ek",
-            "eng": "Describes become",
+            "eng": "Become",
             "phon": "Ek",
-            "pos": "noun",
+            "pos": "verb",
             "lvl": 1,
             "root_id": null,
             "dialects": [
@@ -1129,9 +1129,9 @@
         {
             "id": "dict_ekuu",
             "kln": "Ekuu",
-            "eng": "Describes become",
+            "eng": "Become",
             "phon": "Ekuu",
-            "pos": "noun",
+            "pos": "verb",
             "lvl": 1,
             "root_id": null,
             "dialects": [
@@ -1164,9 +1164,9 @@
         {
             "id": "dict_et",
             "kln": "Eēt",
-            "eng": "Refers to become big",
+            "eng": "To become big",
             "phon": "Eēt",
-            "pos": "noun",
+            "pos": "verb",
             "lvl": 1,
             "root_id": null,
             "dialects": [
@@ -1198,9 +1198,9 @@
         {
             "id": "dict_echeen",
             "kln": "Echeen",
-            "eng": "A term meaning big",
+            "eng": "Big",
             "phon": "Echeen",
-            "pos": "noun",
+            "pos": "adjective",
             "lvl": 1,
             "root_id": null,
             "dialects": [
@@ -1233,7 +1233,7 @@
         {
             "id": "dict_etya",
             "kln": "Eētya",
-            "eng": "A term meaning bridge",
+            "eng": "Bridge",
             "phon": "Eētya",
             "pos": "noun",
             "lvl": 1,
@@ -1269,7 +1269,7 @@
         {
             "id": "dict_eetyoosya",
             "kln": "Eetyoosya",
-            "eng": "A term meaning bridges",
+            "eng": "Bridges",
             "phon": "Eetyoosya",
             "pos": "noun",
             "lvl": 1,
@@ -1305,7 +1305,7 @@
         {
             "id": "dict_eetyoosyek",
             "kln": "Eetyoosyek",
-            "eng": "A term meaning bridges",
+            "eng": "Bridges",
             "phon": "Eetyoosyek",
             "pos": "noun",
             "lvl": 1,
@@ -1341,9 +1341,9 @@
         {
             "id": "dict_eku",
             "kln": "Eku",
-            "eng": "A term meaning change",
+            "eng": "Change",
             "phon": "Eku",
-            "pos": "noun",
+            "pos": "verb",
             "lvl": 1,
             "root_id": null,
             "dialects": [
@@ -1375,9 +1375,9 @@
         {
             "id": "dict_eb",
             "kln": "Eb",
-            "eng": "A term meaning chop",
+            "eng": "To chop",
             "phon": "Eb",
-            "pos": "noun",
+            "pos": "verb",
             "lvl": 1,
             "root_id": null,
             "dialects": [
@@ -2068,6 +2068,121 @@
                 {
                     "kln": "Kagibun Ema missing.",
                     "eng": "The cool was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_eunek",
+            "kln": "Eunek",
+            "eng": "Hands / Arms",
+            "phon": "Eu-nek",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_body"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_emotinwek",
+            "kln": "Emotinwek",
+            "eng": "Lands / regions / countries",
+            "phon": "Eh-mo-tin-wek",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_geography",
+                "topic_places"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_elfu",
+            "kln": "Elfu",
+            "eng": "Thousand",
+            "phon": "El-fu",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_numbers",
+                "topic_math"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Robondet elfu agenge.",
+                    "eng": "One thousand shillings."
+                }
+            ]
+        },
+        {
+            "id": "dict_echen",
+            "kln": "Echen",
+            "eng": "big (plural of oo)",
+            "phon": "E-chen",
+            "pos": "adjective",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_general"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_enye",
+            "kln": "Enye",
+            "eng": "I (emphatic subject pronoun)",
+            "phon": "e-nye",
+            "pos": "pronoun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis",
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Enye ngaitok aeng.",
+                    "eng": "I myself spoke."
                 }
             ]
         }

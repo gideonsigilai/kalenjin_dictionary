@@ -1,7 +1,7 @@
 {
     "module_id": "core_dictionary_v1",
-    "version": 1.8,
-    "total_words": 255,
+    "version": 2.4,
+    "total_words": 286,
     "entries": [
         {
             "id": "dict_ib",
@@ -1004,7 +1004,7 @@
         {
             "id": "dict_ibin",
             "kln": "Ibin",
-            "eng": "A term meaning age-set",
+            "eng": "Age-set",
             "phon": "Ibin",
             "pos": "noun",
             "lvl": 1,
@@ -1036,7 +1036,7 @@
         {
             "id": "dict_ibinwa",
             "kln": "Ibinwa",
-            "eng": "A term meaning age-sets",
+            "eng": "Age-sets",
             "phon": "Ibinwa",
             "pos": "noun",
             "lvl": 1,
@@ -1070,7 +1070,7 @@
         {
             "id": "dict_iitiin",
             "kln": "Iitiin",
-            "eng": "Refers to an idler who goes into peoples houses",
+            "eng": "An idler who goes into peoples' houses",
             "phon": "Iitiin",
             "pos": "noun",
             "lvl": 1,
@@ -1102,9 +1102,9 @@
         {
             "id": "dict_iil",
             "kln": "Iil",
-            "eng": "Refers to annoint for service",
+            "eng": "To anoint for service",
             "phon": "Iil",
-            "pos": "noun",
+            "pos": "verb",
             "lvl": 1,
             "root_id": null,
             "dialects": [
@@ -1136,9 +1136,9 @@
         {
             "id": "dict_iiten",
             "kln": "Iiten",
-            "eng": "Refers to answer a call",
+            "eng": "To answer a call",
             "phon": "Iiten",
-            "pos": "noun",
+            "pos": "verb",
             "lvl": 1,
             "root_id": null,
             "dialects": [
@@ -1171,9 +1171,9 @@
         {
             "id": "dict_itchi",
             "kln": "Itchi",
-            "eng": "Refers to arrive or reach at",
+            "eng": "To arrive or reach at",
             "phon": "Itchi",
-            "pos": "noun",
+            "pos": "verb",
             "lvl": 1,
             "root_id": null,
             "dialects": [
@@ -1206,9 +1206,9 @@
         {
             "id": "dict_imn",
             "kln": "Imēn",
-            "eng": "Refers to become dark late in the evening",
+            "eng": "To become dark late in the evening",
             "phon": "Imēn",
-            "pos": "noun",
+            "pos": "verb",
             "lvl": 1,
             "root_id": null,
             "dialects": [
@@ -1241,9 +1241,9 @@
         {
             "id": "dict_itu",
             "kln": "Itu",
-            "eng": "Refers to become responsible",
+            "eng": "To become responsible",
             "phon": "Itu",
-            "pos": "noun",
+            "pos": "verb",
             "lvl": 1,
             "root_id": null,
             "dialects": [
@@ -1276,7 +1276,7 @@
         {
             "id": "dict_imeeneen",
             "kln": "Imeeneen",
-            "eng": "A term meaning blurred",
+            "eng": "Blurred",
             "phon": "Imeeneen",
             "pos": "noun",
             "lvl": 1,
@@ -1311,9 +1311,9 @@
         {
             "id": "dict_iitiiten",
             "kln": "Iitiiten",
-            "eng": "Refers to call out loudly",
+            "eng": "To call out loudly",
             "phon": "Iitiiten",
-            "pos": "noun",
+            "pos": "verb",
             "lvl": 1,
             "root_id": "dict_iiten",
             "dialects": [
@@ -1346,7 +1346,7 @@
         {
             "id": "dict_it_1",
             "kln": "It",
-            "eng": "A term meaning arrive",
+            "eng": "Arrival",
             "phon": "It",
             "pos": "noun",
             "lvl": 1,
@@ -1381,7 +1381,7 @@
         {
             "id": "dict_itu_1",
             "kln": "Itu",
-            "eng": "Refers to arrive at",
+            "eng": "Arrival at",
             "phon": "Itu",
             "pos": "noun",
             "lvl": 1,
@@ -1415,7 +1415,7 @@
         {
             "id": "dict_isenkeet",
             "kln": "Isenkeet",
-            "eng": "A term meaning aunt",
+            "eng": "Aunt",
             "phon": "Isenkeet",
             "pos": "noun",
             "lvl": 1,
@@ -1449,7 +1449,7 @@
         {
             "id": "dict_isenkeen",
             "kln": "Isenkeen",
-            "eng": "Refers to aunties",
+            "eng": "Aunties",
             "phon": "Isenkeen",
             "pos": "noun",
             "lvl": 1,
@@ -1483,7 +1483,7 @@
         {
             "id": "dict_isenkeenik",
             "kln": "Isenkeenik",
-            "eng": "Refers to aunties",
+            "eng": "Aunties",
             "phon": "Isenkeenik",
             "pos": "noun",
             "lvl": 1,
@@ -1517,7 +1517,7 @@
         {
             "id": "dict_itook",
             "kln": "Itook",
-            "eng": "A term meaning bed",
+            "eng": "Bed",
             "phon": "Itook",
             "pos": "noun",
             "lvl": 1,
@@ -1551,7 +1551,7 @@
         {
             "id": "dict_itookuut",
             "kln": "Itookuut",
-            "eng": "A term meaning bed",
+            "eng": "Bed",
             "phon": "Itookuut",
             "pos": "noun",
             "lvl": 1,
@@ -1585,7 +1585,7 @@
         {
             "id": "dict_itook_1",
             "kln": "Itook",
-            "eng": "A term meaning bedroom",
+            "eng": "Bedroom",
             "phon": "Itook",
             "pos": "noun",
             "lvl": 1,
@@ -1619,7 +1619,7 @@
         {
             "id": "dict_itookuut_1",
             "kln": "Itookuut",
-            "eng": "A term meaning bedroom",
+            "eng": "Bedroom",
             "phon": "Itookuut",
             "pos": "noun",
             "lvl": 1,
@@ -1653,7 +1653,7 @@
         {
             "id": "dict_il",
             "kln": "Il",
-            "eng": "A term meaning break",
+            "eng": "Break",
             "phon": "Il",
             "pos": "noun",
             "lvl": 1,
@@ -5548,7 +5548,7 @@
         {
             "id": "dict_iletneya",
             "kln": "Iletneya",
-            "eng": "the bad/dangerous thunder-god (lit. 'bad thunder')",
+            "eng": "Thunder-god; destructive divine force associated with lightning and storms",
             "phon": "Iletneya",
             "pos": "noun",
             "lvl": 2,
@@ -7632,6 +7632,717 @@
                 {
                     "kln": "Kagibun Iweit missing.",
                     "eng": "The harden was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_iyo",
+            "kln": "Iyo",
+            "eng": "Mother (term of address); mum",
+            "phon": "I-yo",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_family"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Iyo nenyu.",
+                    "eng": "My mother."
+                }
+            ]
+        },
+        {
+            "id": "dict_isagek",
+            "kln": "Isagek",
+            "eng": "spider plant, edible greens (saga)",
+            "phon": "I-sa-gek",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_plants",
+                "topic_food"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_ijumaa",
+            "kln": "Ijumaa",
+            "eng": "Friday",
+            "phon": "I-ju-maa",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_time",
+                "topic_calendar"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_ibinwek",
+            "kln": "Ibinwek",
+            "eng": "Age-sets / Generations",
+            "phon": "I-bin-wek",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_time",
+                "topic_culture"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_iten",
+            "kln": "Iten",
+            "eng": "Count it",
+            "phon": "I-ten",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_numbers",
+                "topic_math"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Iten tuga.",
+                    "eng": "Count the cattle."
+                }
+            ]
+        },
+        {
+            "id": "dict_imandan",
+            "kln": "Imandan",
+            "eng": "Honest; truthful; faithful",
+            "phon": "I-man-dan",
+            "pos": "adjective",
+            "lvl": 2,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_general"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_ibendi",
+            "kln": "Ibendi",
+            "eng": "carries; is carrying",
+            "phon": "I-ben-di",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_work"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_iebeek",
+            "kln": "Ie beek",
+            "eng": "To drink water",
+            "phon": "Ie beek",
+            "pos": "phrase",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_food"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Mache ie beek.",
+                    "eng": "I want to drink water."
+                }
+            ]
+        },
+        {
+            "id": "dict_igere",
+            "kln": "Igere",
+            "eng": "you see",
+            "phon": "I-ge-re",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_senses"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_ikas",
+            "kln": "Ikas",
+            "eng": "you hear; do you hear?",
+            "phon": "I-kas",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_senses"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Ikas?",
+                    "eng": "Do you hear?"
+                }
+            ]
+        },
+        {
+            "id": "dict_ingen",
+            "kln": "Ing'en",
+            "eng": "you know; do you know?",
+            "phon": "I-ng'en",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_mind"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Ing'en?",
+                    "eng": "Do you know?"
+                }
+            ]
+        },
+        {
+            "id": "dict_ibwat",
+            "kln": "Ibwat",
+            "eng": "you think; remember!",
+            "phon": "I-bwat",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_mind"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_itiek",
+            "kln": "Itiek",
+            "eng": "ears",
+            "phon": "I-tiek",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_body",
+                "topic_senses"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_ingung",
+            "kln": "Ing'ung'",
+            "eng": "to vomit",
+            "phon": "I-ng'ung'",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_health",
+                "topic_body"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_ibus",
+            "kln": "Ibus",
+            "eng": "to breathe, take breath",
+            "phon": "I-bus",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_health",
+                "topic_body"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_iruy",
+            "kln": "Iruy",
+            "eng": "to dream",
+            "phon": "I-ru-y",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_health",
+                "topic_body"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_ipinwek",
+            "kln": "Ipinwek",
+            "eng": "Age-sets; ruling generations",
+            "phon": "I-pin-wek",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_culture",
+                "topic_law"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_injil",
+            "kln": "Injil",
+            "eng": "the Gospel; good news",
+            "phon": "In-jil",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_religion"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_inyee",
+            "kln": "Inyee",
+            "eng": "you (singular, emphatic)",
+            "phon": "In-yee",
+            "pos": "pronoun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_icheget",
+            "kln": "Icheget",
+            "eng": "they / them",
+            "phon": "I-che-get",
+            "pos": "pronoun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Keiyo"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_icheek",
+            "kln": "Icheek",
+            "eng": "they / them",
+            "phon": "I-cheek",
+            "pos": "pronoun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_ingot_1",
+            "kln": "Ingot",
+            "eng": "if",
+            "phon": "In-got",
+            "pos": "conjunction",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_initaai",
+            "kln": "Initaai",
+            "eng": "him/her (emphatic object pronoun)",
+            "phon": "i-ni-tai",
+            "pos": "pronoun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis",
+                "Tugen"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_inyarit",
+            "kln": "Inyarit",
+            "eng": "moon",
+            "phon": "In-ya-rit",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis",
+                "Tugen"
+            ],
+            "plural": "Inyarutin",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_astronomy",
+                "topic_calendar"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Inyarit mut oigwet.",
+                    "eng": "The moon is full."
+                }
+            ]
+        },
+        {
+            "id": "dict_inyaritoigwet",
+            "kln": "Inyarit Oigwet",
+            "eng": "full moon",
+            "phon": "In-ya-rit Oi-gwet",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_astronomy",
+                "topic_calendar"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Inyarit Oigwet ou, arap kou ne orkoiyot.",
+                    "eng": "At the full moon, the prophecy of the seer comes true."
+                }
+            ]
+        },
+        {
+            "id": "dict_inyaritkipkut",
+            "kln": "Inyarit Kipkut",
+            "eng": "new moon",
+            "phon": "In-ya-rit Kip-kut",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_astronomy",
+                "topic_calendar"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_ipbin",
+            "kln": "Ipbiūn",
+            "eng": "to herd; to make move together",
+            "phon": "Ipbiūn",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_ingishon",
+            "kln": "Ingishon",
+            "eng": "Lineage / patrilineal descent group",
+            "phon": "In-gi-shon",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Ingishipin",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_culture",
+                "topic_family"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Ingishon nyo.",
+                    "eng": "Our lineage."
+                }
+            ]
+        },
+        {
+            "id": "dict_isw",
+            "kln": "Iswā",
+            "eng": "to serve mursik to guests",
+            "phon": "Is-wā",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_food",
+                "topic_drinks"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Iswā mursik kīman.",
+                    "eng": "Serve the mursik to the elder."
+                }
+            ]
+        },
+        {
+            "id": "dict_imanyit",
+            "kln": "Imanyit",
+            "eng": "labour pain, contraction",
+            "phon": "i-man-yit",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Chimanyit",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_health"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Imanyit iptagogit isumet.",
+                    "eng": "Labour pains started becoming strong."
+                }
+            ]
+        },
+        {
+            "id": "dict_ilog",
+            "kln": "Ilog",
+            "eng": "to cry, wail",
+            "phon": "i-log",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_sounds"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kipsiset iloget ko yor.",
+                    "eng": "The baby cried all night."
                 }
             ]
         }

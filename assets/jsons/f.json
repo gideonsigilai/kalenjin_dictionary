@@ -1,12 +1,12 @@
 {
     "module_id": "core_dictionary_v1",
-    "version": 1.3,
-    "total_words": 25,
+    "version": 1.8,
+    "total_words": 19,
     "entries": [
         {
             "id": "dict_fagio",
             "kln": "Fagio",
-            "eng": "Refers to broom (loan - swa)",
+            "eng": "Broom (loan - swa)",
             "phon": "Fa-gi-o",
             "pos": "noun",
             "lvl": 1,
@@ -43,47 +43,9 @@
             ]
         },
         {
-            "id": "dict_fahamu",
-            "kln": "Fahamu",
-            "eng": "Refers to understand (loan - swa)",
-            "phon": "Fa-ha-mu",
-            "pos": "verb",
-            "lvl": 2,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_filim",
-                "dict_fomu"
-            ],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_communication"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Machei Fahamu nguno.",
-                    "eng": "He wants understand (loan - swa) now."
-                },
-                {
-                    "kln": "Kigeero Fahamu amut.",
-                    "eng": "We saw understand (loan - swa) yesterday."
-                },
-                {
-                    "kln": "Miite Fahamu eng' yuto.",
-                    "eng": "There is understand (loan - swa) over there."
-                }
-            ]
-        },
-        {
             "id": "dict_faida",
             "kln": "Faida",
-            "eng": "Refers to profit / benefit (loan - swa)",
+            "eng": "Profit or benefit (loan - swa)",
             "phon": "Fai-da",
             "pos": "noun",
             "lvl": 2,
@@ -124,7 +86,7 @@
         {
             "id": "dict_faini",
             "kln": "Faini",
-            "eng": "Refers to fine / penalty (loan - eng/swa)",
+            "eng": "Fine or penalty (loan - eng/swa)",
             "phon": "Fai-ni",
             "pos": "noun",
             "lvl": 2,
@@ -163,7 +125,7 @@
         {
             "id": "dict_fail",
             "kln": "Fail",
-            "eng": "Refers to file (loan - eng)",
+            "eng": "File (loan - eng)",
             "phon": "Fai-il",
             "pos": "noun",
             "lvl": 2,
@@ -202,7 +164,7 @@
         {
             "id": "dict_famili",
             "kln": "Famili",
-            "eng": "Refers to family (loan - eng)",
+            "eng": "Family (loan - eng)",
             "phon": "Fa-mi-li",
             "pos": "noun",
             "lvl": 1,
@@ -238,86 +200,9 @@
             ]
         },
         {
-            "id": "dict_farisayo",
-            "kln": "Farisayo",
-            "eng": "Refers to pharisee (loan - biblical)",
-            "phon": "Fa-ri-sa-yo",
-            "pos": "noun",
-            "lvl": 3,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": "Farisayak",
-            "syn_ids": [
-                "dict_filim",
-                "dict_fomu"
-            ],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_religion"
-            ],
-            "cult_id": "cult_religion",
-            "ex": [
-                {
-                    "kln": "Kigeero Farisayo amut.",
-                    "eng": "We saw pharisee (loan - biblical) yesterday."
-                },
-                {
-                    "kln": "Miite Farisayo eng' yuto.",
-                    "eng": "There is pharisee (loan - biblical) over there."
-                },
-                {
-                    "kln": "Kagibun Farisayo missing.",
-                    "eng": "The pharisee (loan - biblical) was greatly needed."
-                }
-            ]
-        },
-        {
-            "id": "dict_fas",
-            "kln": "Fas",
-            "eng": "The act of pass / first (loan - eng)",
-            "phon": "Faas",
-            "pos": "verb",
-            "lvl": 1,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_filim",
-                "dict_fomu"
-            ],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_actions",
-                "topic_school"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Machei Fas nguno.",
-                    "eng": "He wants pass / first (loan - eng) now."
-                },
-                {
-                    "kln": "Kigeero Fas amut.",
-                    "eng": "We saw pass / first (loan - eng) yesterday."
-                },
-                {
-                    "kln": "Kagibun Fas missing.",
-                    "eng": "The pass / first (loan - eng) was greatly needed."
-                }
-            ]
-        },
-        {
             "id": "dict_februari",
             "kln": "Februari",
-            "eng": "Refers to february (loan - eng)",
+            "eng": "February (loan - eng)",
             "phon": "Feb-ru-a-ri",
             "pos": "noun",
             "lvl": 1,
@@ -356,7 +241,7 @@
         {
             "id": "dict_fensit",
             "kln": "Fensit",
-            "eng": "Refers to fence (loan - eng)",
+            "eng": "Fence (loan - eng)",
             "phon": "Fen-sit",
             "pos": "noun",
             "lvl": 2,
@@ -395,7 +280,7 @@
         {
             "id": "dict_fia",
             "kln": "Fia",
-            "eng": "Refers to fee / payment (loan - swa)",
+            "eng": "Fee or payment (loan - swa)",
             "phon": "Fi-a",
             "pos": "noun",
             "lvl": 2,
@@ -434,7 +319,7 @@
         {
             "id": "dict_filim",
             "kln": "Filim",
-            "eng": "Refers to film / movie (loan - eng)",
+            "eng": "Film or movie (loan - eng)",
             "phon": "Fi-lim",
             "pos": "noun",
             "lvl": 2,
@@ -472,7 +357,7 @@
         {
             "id": "dict_firimbi",
             "kln": "Firimbi",
-            "eng": "Refers to whistle (loan - swa)",
+            "eng": "Whistle (loan - swa)",
             "phon": "Fi-rim-bi",
             "pos": "noun",
             "lvl": 2,
@@ -509,47 +394,9 @@
             ]
         },
         {
-            "id": "dict_fiti",
-            "kln": "Fiti",
-            "eng": "Refers to fit / okay (loan - eng slang)",
-            "phon": "Fi-ti",
-            "pos": "adjective",
-            "lvl": 1,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_filim",
-                "dict_fomu"
-            ],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_common_phrases"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Miite Fiti eng' yuto.",
-                    "eng": "There is fit / okay (loan - eng slang) over there."
-                },
-                {
-                    "kln": "Kagibun Fiti missing.",
-                    "eng": "The fit / okay (loan - eng slang) was greatly needed."
-                },
-                {
-                    "kln": "Kigeero Fiti amut.",
-                    "eng": "We saw fit / okay (loan - eng slang) yesterday."
-                }
-            ]
-        },
-        {
             "id": "dict_fomu",
             "kln": "Fomu",
-            "eng": "Refers to form / grade (loan - eng)",
+            "eng": "Form or school grade (loan - eng)",
             "phon": "Fo-mu",
             "pos": "noun",
             "lvl": 1,
@@ -587,7 +434,7 @@
         {
             "id": "dict_foros",
             "kln": "Foros",
-            "eng": "Refers to force / police (loan - eng)",
+            "eng": "Police or security force (loan - eng)",
             "phon": "Fo-ros",
             "pos": "noun",
             "lvl": 2,
@@ -623,48 +470,9 @@
             ]
         },
         {
-            "id": "dict_fot",
-            "kln": "Fot",
-            "eng": "Refers to ford (river crossing) (loan - eng)",
-            "phon": "Fot",
-            "pos": "noun",
-            "lvl": 3,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_filim",
-                "dict_fomu"
-            ],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_places",
-                "topic_nature"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Miite Fot eng' yuto.",
-                    "eng": "There is ford (river crossing) (loan - eng) over there."
-                },
-                {
-                    "kln": "Kagibun Fot missing.",
-                    "eng": "The ford (river crossing) (loan - eng) was greatly needed."
-                },
-                {
-                    "kln": "Kigeero Fot amut.",
-                    "eng": "We saw ford (river crossing) (loan - eng) yesterday."
-                }
-            ]
-        },
-        {
             "id": "dict_foto",
             "kln": "Foto",
-            "eng": "Refers to photo / picture (loan - eng)",
+            "eng": "Photo or picture (loan - eng)",
             "phon": "Fo-to",
             "pos": "noun",
             "lvl": 1,
@@ -703,7 +511,7 @@
         {
             "id": "dict_fraide",
             "kln": "Fraide",
-            "eng": "Refers to friday (loan - eng)",
+            "eng": "Friday (loan - eng)",
             "phon": "Frai-de",
             "pos": "noun",
             "lvl": 1,
@@ -742,7 +550,7 @@
         {
             "id": "dict_frij",
             "kln": "Frij",
-            "eng": "Refers to fridge (loan - eng)",
+            "eng": "Fridge (loan - eng)",
             "phon": "Frij",
             "pos": "noun",
             "lvl": 2,
@@ -781,7 +589,7 @@
         {
             "id": "dict_fua",
             "kln": "Fua",
-            "eng": "The act of wash clothes (loan - swa)",
+            "eng": "To wash clothes (loan - swa)",
             "phon": "Fu-a",
             "pos": "verb",
             "lvl": 2,
@@ -817,50 +625,9 @@
             ]
         },
         {
-            "id": "dict_fula",
-            "kln": "Fula",
-            "eng": "Refers to full / satisfied (loan - eng slang)",
-            "phon": "Fu-la",
-            "pos": "adjective",
-            "lvl": 2,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_filim",
-                "dict_fomu"
-            ],
-            "ant_ids": [
-                "dict_mukul"
-            ],
-            "topic_ids": [
-                "topic_food",
-                "topic_states"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Miite Fula eng' yuto.",
-                    "eng": "There is full / satisfied (loan - eng slang) over there."
-                },
-                {
-                    "kln": "Kigeero Fula amut.",
-                    "eng": "We saw full / satisfied (loan - eng slang) yesterday."
-                },
-                {
-                    "kln": "Tos igoochech Fula.",
-                    "eng": "Please give us the full / satisfied (loan - eng slang)."
-                }
-            ]
-        },
-        {
             "id": "dict_fundi",
             "kln": "Fundi",
-            "eng": "Refers to technician / repairman (loan - swa)",
+            "eng": "Technician or repairman (loan - swa)",
             "phon": "Fun-di",
             "pos": "noun",
             "lvl": 1,
@@ -897,47 +664,9 @@
             ]
         },
         {
-            "id": "dict_fut",
-            "kln": "Fut",
-            "eng": "Refers to foot (measurement) (loan - eng)",
-            "phon": "Fut",
-            "pos": "noun",
-            "lvl": 3,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_filim",
-                "dict_fomu"
-            ],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_measurement"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Tos igoochech Fut.",
-                    "eng": "Please give us the foot (measurement) (loan - eng)."
-                },
-                {
-                    "kln": "Machei Fut nguno.",
-                    "eng": "He wants foot (measurement) (loan - eng) now."
-                },
-                {
-                    "kln": "Kagibun Fut missing.",
-                    "eng": "The foot (measurement) (loan - eng) was greatly needed."
-                }
-            ]
-        },
-        {
             "id": "dict_futbol",
             "kln": "Futbol",
-            "eng": "Refers to football (loan - eng)",
+            "eng": "Football (loan - eng)",
             "phon": "Fut-bol",
             "pos": "noun",
             "lvl": 1,
@@ -969,6 +698,34 @@
                 {
                     "kln": "Kigeero Futbol amut.",
                     "eng": "We saw football (loan - eng) yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_fru",
+            "kln": "Fru",
+            "eng": "sizzling sound (fat in fire, water on hot surface)",
+            "phon": "Fru",
+            "pos": "interjection",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Kipsigis",
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_sound",
+                "topic_cooking"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Fru! Lachuat ab kob.",
+                    "eng": "Sizzle! The fat is cooking."
                 }
             ]
         }

@@ -1,7 +1,7 @@
 {
     "module_id": "core_dictionary_v1",
-    "version": 1.9,
-    "total_words": 400,
+    "version": 2.6,
+    "total_words": 432,
     "entries": [
         {
             "id": "dict_baa",
@@ -147,14 +147,16 @@
             "eng": "To dig",
             "pos": "verb",
             "lvl": 1,
+            "syn_ids": [
+                "dict_pal"
+            ],
+            "ant_ids": [],
             "ex": [
                 {
                     "kln": "Bal ng'ony.",
                     "eng": "Dig the ground."
                 }
-            ],
-            "syn_ids": [],
-            "ant_ids": []
+            ]
         },
         {
             "id": "dict_balet",
@@ -177,14 +179,16 @@
             "eng": "Poor",
             "pos": "adjective",
             "lvl": 2,
+            "syn_ids": [
+                "dict_panan"
+            ],
+            "ant_ids": [],
             "ex": [
                 {
                     "kln": "Chi ne banan.",
                     "eng": "A poor person."
                 }
-            ],
-            "syn_ids": [],
-            "ant_ids": []
+            ]
         },
         {
             "id": "dict_bananat",
@@ -238,14 +242,16 @@
             "eng": "To kill / hit",
             "pos": "verb",
             "lvl": 1,
+            "syn_ids": [
+                "dict_par"
+            ],
+            "ant_ids": [],
             "ex": [
                 {
                     "kln": "Mabar teta.",
                     "eng": "Do not kill the cow."
                 }
-            ],
-            "syn_ids": [],
-            "ant_ids": []
+            ]
         },
         {
             "id": "dict_barabara",
@@ -270,14 +276,16 @@
             "eng": "Up / Above / Sky",
             "pos": "preposition",
             "lvl": 1,
+            "syn_ids": [
+                "dict_parak"
+            ],
+            "ant_ids": [],
             "ex": [
                 {
                     "kln": "Keer barak.",
                     "eng": "Look up."
                 }
-            ],
-            "syn_ids": [],
-            "ant_ids": []
+            ]
         },
         {
             "id": "dict_barnet",
@@ -442,7 +450,9 @@
                     "eng": "Give me water."
                 }
             ],
-            "syn_ids": [],
+            "syn_ids": [
+                "dict_pek"
+            ],
             "ant_ids": []
         },
         {
@@ -451,14 +461,16 @@
             "eng": "To burn",
             "pos": "verb",
             "lvl": 1,
+            "syn_ids": [
+                "dict_pel"
+            ],
+            "ant_ids": [],
             "ex": [
                 {
                     "kln": "Bel kwek.",
                     "eng": "Burn the firewood/shoes."
                 }
-            ],
-            "syn_ids": [],
-            "ant_ids": []
+            ]
         },
         {
             "id": "dict_belet",
@@ -1337,7 +1349,7 @@
         {
             "id": "dict_bakaakyi",
             "kln": "Bakaakyi",
-            "eng": "Refers to abandoned to",
+            "eng": "abandoned to",
             "phon": "Bakaakyi",
             "pos": "noun",
             "lvl": 1,
@@ -1369,7 +1381,7 @@
         {
             "id": "dict_baanee",
             "kln": "Baanee",
-            "eng": "A term meaning abduct",
+            "eng": "abduct",
             "phon": "Baanee",
             "pos": "noun",
             "lvl": 1,
@@ -1401,7 +1413,7 @@
         {
             "id": "dict_biitu",
             "kln": "Biitu",
-            "eng": "A term meaning accessible",
+            "eng": "accessible",
             "phon": "Biitu",
             "pos": "noun",
             "lvl": 1,
@@ -1435,7 +1447,7 @@
         {
             "id": "dict_bekyi",
             "kln": "Bekyi",
-            "eng": "Refers to accomodated all",
+            "eng": "accomodated all",
             "phon": "Bekyi",
             "pos": "noun",
             "lvl": 1,
@@ -1469,7 +1481,7 @@
         {
             "id": "dict_beete",
             "kln": "Beete",
-            "eng": "Refers to accompany with",
+            "eng": "accompany with",
             "phon": "Beete",
             "pos": "noun",
             "lvl": 1,
@@ -1536,7 +1548,7 @@
         {
             "id": "dict_banybaany",
             "kln": "Bany'baany'",
-            "eng": "Refers to account in details",
+            "eng": "account in details",
             "phon": "Bany'baany'",
             "pos": "noun",
             "lvl": 1,
@@ -1605,7 +1617,7 @@
         {
             "id": "dict_boontyiintt",
             "kln": "Boontāyiintēt",
-            "eng": "Refers to adopted child",
+            "eng": "adopted child",
             "phon": "Boontāyiintēt",
             "pos": "noun",
             "lvl": 1,
@@ -1640,7 +1652,7 @@
         {
             "id": "dict_baantayeek",
             "kln": "Baantayeek",
-            "eng": "Refers to adopted children",
+            "eng": "adopted children",
             "phon": "Baantayeek",
             "pos": "noun",
             "lvl": 1,
@@ -1675,7 +1687,7 @@
         {
             "id": "dict_boyiisyek",
             "kln": "Boyiisyek",
-            "eng": "Denotes adults",
+            "eng": "adults",
             "phon": "Boyiisyek",
             "pos": "noun",
             "lvl": 1,
@@ -1742,7 +1754,7 @@
         {
             "id": "dict_bireechet",
             "kln": "Bireechet",
-            "eng": "Denotes african army ant",
+            "eng": "african army ant",
             "phon": "Bireechet",
             "pos": "noun",
             "lvl": 1,
@@ -1776,7 +1788,7 @@
         {
             "id": "dict_binta",
             "kln": "Binta",
-            "eng": "A term meaning agemates",
+            "eng": "agemates",
             "phon": "Binta",
             "pos": "noun",
             "lvl": 1,
@@ -1811,7 +1823,7 @@
         {
             "id": "dict_bwa_1",
             "kln": "Bwa!",
-            "eng": "A term meaning alas!",
+            "eng": "alas!",
             "phon": "Bwa!",
             "pos": "noun",
             "lvl": 1,
@@ -1846,7 +1858,7 @@
         {
             "id": "dict_byyt",
             "kln": "Bāāyyāāt",
-            "eng": "Refers to a man",
+            "eng": "a man",
             "phon": "Bāāyyāāt",
             "pos": "noun",
             "lvl": 1,
@@ -1881,7 +1893,7 @@
         {
             "id": "dict_buuset",
             "kln": "Buuset",
-            "eng": "Denotes air vent",
+            "eng": "air vent",
             "phon": "Buuset",
             "pos": "noun",
             "lvl": 1,
@@ -1913,7 +1925,7 @@
         {
             "id": "dict_been",
             "kln": "Been",
-            "eng": "A term meaning ablaze",
+            "eng": "ablaze",
             "phon": "Been",
             "pos": "noun",
             "lvl": 1,
@@ -1948,7 +1960,7 @@
         {
             "id": "dict_brto",
             "kln": "Bōōrto",
-            "eng": "Refers to an illness",
+            "eng": "an illness",
             "phon": "Bōōrto",
             "pos": "noun",
             "lvl": 1,
@@ -1983,7 +1995,7 @@
         {
             "id": "dict_boroweet",
             "kln": "Boroweet",
-            "eng": "Denotes animal after birth",
+            "eng": "animal after birth",
             "phon": "Boroweet",
             "pos": "noun",
             "lvl": 1,
@@ -2085,7 +2097,7 @@
         {
             "id": "dict_bynk",
             "kln": "Bōōynōōk",
-            "eng": "A term meaning antelopes",
+            "eng": "antelopes",
             "phon": "Bōōynōōk",
             "pos": "noun",
             "lvl": 1,
@@ -2120,7 +2132,7 @@
         {
             "id": "dict_barakuut",
             "kln": "Barakuut",
-            "eng": "A term meaning apex",
+            "eng": "apex",
             "phon": "Barakuut",
             "pos": "noun",
             "lvl": 1,
@@ -2155,7 +2167,7 @@
         {
             "id": "dict_bananchi",
             "kln": "Bananchi",
-            "eng": "Refers to appeal, beg for something",
+            "eng": "appeal, beg for something",
             "phon": "Bananchi",
             "pos": "noun",
             "lvl": 1,
@@ -2190,7 +2202,7 @@
         {
             "id": "dict_bniis",
             "kln": "Bōniis",
-            "eng": "Refers to apply witchcraftcy",
+            "eng": "apply witchcraftcy",
             "phon": "Bōniis",
             "pos": "noun",
             "lvl": 1,
@@ -2225,7 +2237,7 @@
         {
             "id": "dict_buntee",
             "kln": "Buntee",
-            "eng": "Refers to are or is like",
+            "eng": "are or is like",
             "phon": "Buntee",
             "pos": "noun",
             "lvl": 1,
@@ -2330,7 +2342,7 @@
         {
             "id": "dict_brryt",
             "kln": "Bōrōryēēt",
-            "eng": "A term meaning army",
+            "eng": "army",
             "phon": "Bōrōryēēt",
             "pos": "noun",
             "lvl": 1,
@@ -2365,7 +2377,7 @@
         {
             "id": "dict_busaryaat",
             "kln": "Busaryaat",
-            "eng": "Refers to ash from a medicinal tree used for treating coughs",
+            "eng": "ash from a medicinal tree used for treating coughs",
             "phon": "Busaryaat",
             "pos": "noun",
             "lvl": 1,
@@ -2400,7 +2412,7 @@
         {
             "id": "dict_biitasiis",
             "kln": "Biit Asiis",
-            "eng": "Refers to ask for god's blessings",
+            "eng": "ask for god's blessings",
             "phon": "Biit Asiis",
             "pos": "noun",
             "lvl": 1,
@@ -2435,7 +2447,7 @@
         {
             "id": "dict_bakachiintet",
             "kln": "Bakachiintet",
-            "eng": "Denotes assassin",
+            "eng": "assassin",
             "phon": "Bakachiintet",
             "pos": "noun",
             "lvl": 1,
@@ -2467,7 +2479,7 @@
         {
             "id": "dict_bakeenke",
             "kln": "Bakeenke",
-            "eng": "Refers to at once",
+            "eng": "at once",
             "phon": "Bakeenke",
             "pos": "noun",
             "lvl": 1,
@@ -2502,7 +2514,7 @@
         {
             "id": "dict_braabbraab",
             "kln": "Braab braab",
-            "eng": "Refers to at the same time",
+            "eng": "at the same time",
             "phon": "Braab braab",
             "pos": "noun",
             "lvl": 1,
@@ -2537,7 +2549,7 @@
         {
             "id": "dict_buunk",
             "kln": "Buunkē",
-            "eng": "Refers to august house",
+            "eng": "august house",
             "phon": "Buunkē",
             "pos": "noun",
             "lvl": 1,
@@ -2572,7 +2584,7 @@
         {
             "id": "dict_b",
             "kln": "Bō",
-            "eng": "A term meaning awe",
+            "eng": "awe",
             "phon": "Bō",
             "pos": "noun",
             "lvl": 1,
@@ -2607,7 +2619,7 @@
         {
             "id": "dict_bawooryaat",
             "kln": "Bawooryaat",
-            "eng": "Refers to a witness",
+            "eng": "a witness",
             "phon": "Bawooryaat",
             "pos": "noun",
             "lvl": 1,
@@ -2642,7 +2654,7 @@
         {
             "id": "dict_bkeseesyaat",
             "kln": "Bkeseesyaat",
-            "eng": "A term meaning bachelor",
+            "eng": "bachelor",
             "phon": "Bkeseesyaat",
             "pos": "noun",
             "lvl": 1,
@@ -2677,7 +2689,7 @@
         {
             "id": "dict_beengiintet",
             "kln": "Beeng'iintet",
-            "eng": "Denotes back-stabber",
+            "eng": "back-stabber",
             "phon": "Beeng'iintet",
             "pos": "noun",
             "lvl": 1,
@@ -2709,7 +2721,7 @@
         {
             "id": "dict_boongootek",
             "kln": "Boong'ootek",
-            "eng": "Describes bad scent",
+            "eng": "bad scent",
             "phon": "Boong'ootek",
             "pos": "noun",
             "lvl": 1,
@@ -2778,7 +2790,7 @@
         {
             "id": "dict_beenkiit",
             "kln": "Beenkiit",
-            "eng": "A term meaning bank",
+            "eng": "bank",
             "phon": "Beenkiit",
             "pos": "noun",
             "lvl": 1,
@@ -2813,7 +2825,7 @@
         {
             "id": "dict_baatiisan",
             "kln": "Baatiisan",
-            "eng": "A term meaning baptize",
+            "eng": "baptize",
             "phon": "Baatiisan",
             "pos": "noun",
             "lvl": 1,
@@ -2848,7 +2860,7 @@
         {
             "id": "dict_baate",
             "kln": "Baate",
-            "eng": "A term meaning barely",
+            "eng": "barely",
             "phon": "Baate",
             "pos": "noun",
             "lvl": 1,
@@ -2953,7 +2965,7 @@
         {
             "id": "dict_brwt",
             "kln": "Bōrōōwēēt",
-            "eng": "Refers to bark rope",
+            "eng": "bark rope",
             "phon": "Bōrōōwēēt",
             "pos": "noun",
             "lvl": 1,
@@ -2988,7 +3000,7 @@
         {
             "id": "dict_boorysyk",
             "kln": "Booryōōsyēk",
-            "eng": "A term meaning battles",
+            "eng": "battles",
             "phon": "Booryōōsyēk",
             "pos": "noun",
             "lvl": 1,
@@ -3023,7 +3035,7 @@
         {
             "id": "dict_bul",
             "kln": "Bul",
-            "eng": "Refers to be apprenticed",
+            "eng": "be apprenticed",
             "phon": "Bul",
             "pos": "noun",
             "lvl": 1,
@@ -3058,7 +3070,7 @@
         {
             "id": "dict_biruutik",
             "kln": "Biruutik",
-            "eng": "Describes beautings",
+            "eng": "beautings",
             "phon": "Biruutik",
             "pos": "noun",
             "lvl": 1,
@@ -3090,7 +3102,7 @@
         {
             "id": "dict_bulbul",
             "kln": "Bulbul",
-            "eng": "Refers to be carved in like a bowl",
+            "eng": "be carved in like a bowl",
             "phon": "Bulbul",
             "pos": "noun",
             "lvl": 1,
@@ -3125,7 +3137,7 @@
         {
             "id": "dict_berberiit",
             "kln": "Berberiit",
-            "eng": "Refers to become foolish",
+            "eng": "become foolish",
             "phon": "Berberiit",
             "pos": "noun",
             "lvl": 1,
@@ -3160,7 +3172,7 @@
         {
             "id": "dict_baybayiit",
             "kln": "Baybayiit",
-            "eng": "Refers to be content",
+            "eng": "be content",
             "phon": "Baybayiit",
             "pos": "noun",
             "lvl": 1,
@@ -3195,7 +3207,7 @@
         {
             "id": "dict_br",
             "kln": "Bēēr",
-            "eng": "Refers to be corret",
+            "eng": "be corret",
             "phon": "Bēēr",
             "pos": "noun",
             "lvl": 1,
@@ -3230,7 +3242,7 @@
         {
             "id": "dict_bookit",
             "kln": "Bookit",
-            "eng": "Refers to be drunk",
+            "eng": "be drunk",
             "phon": "Bookit",
             "pos": "noun",
             "lvl": 1,
@@ -3265,7 +3277,7 @@
         {
             "id": "dict_banaat",
             "kln": "Banaat",
-            "eng": "Refers to been bewitch",
+            "eng": "been bewitch",
             "phon": "Banaat",
             "pos": "noun",
             "lvl": 1,
@@ -3300,7 +3312,7 @@
         {
             "id": "dict_bkeetiinik",
             "kln": "Bkeetiinik",
-            "eng": "Denotes beer brewed from honey",
+            "eng": "beer brewed from honey",
             "phon": "Bkeetiinik",
             "pos": "noun",
             "lvl": 1,
@@ -3367,7 +3379,7 @@
         {
             "id": "dict_beresponsiblefor",
             "kln": "Be responsible for",
-            "eng": "A term meaning binchi",
+            "eng": "binchi",
             "phon": "Be responsible for",
             "pos": "noun",
             "lvl": 1,
@@ -3402,7 +3414,7 @@
         {
             "id": "dict_biyaany",
             "kln": "Biyaany'",
-            "eng": "Refers to be satisfied",
+            "eng": "be satisfied",
             "phon": "Biyaany'",
             "pos": "noun",
             "lvl": 1,
@@ -3437,7 +3449,7 @@
         {
             "id": "dict_banyaat",
             "kln": "Banyaat",
-            "eng": "Refers to be stammering",
+            "eng": "be stammering",
             "phon": "Banyaat",
             "pos": "noun",
             "lvl": 1,
@@ -3507,7 +3519,7 @@
         {
             "id": "dict_bising",
             "kln": "Bising'",
-            "eng": "Refers to be temperamental",
+            "eng": "be temperamental",
             "phon": "Bising'",
             "pos": "noun",
             "lvl": 1,
@@ -3542,7 +3554,7 @@
         {
             "id": "dict_bwtrr",
             "kln": "Bwāātērēēr",
-            "eng": "Refers to bethrothe one's child",
+            "eng": "bethrothe one's child",
             "phon": "Bwāātērēēr",
             "pos": "noun",
             "lvl": 1,
@@ -3577,7 +3589,7 @@
         {
             "id": "dict_banchi",
             "kln": "Banchi",
-            "eng": "Refers to bewitch some thing into",
+            "eng": "bewitch some thing into",
             "phon": "Banchi",
             "pos": "noun",
             "lvl": 1,
@@ -3612,7 +3624,7 @@
         {
             "id": "dict_banee",
             "kln": "Banee",
-            "eng": "Refers to bewitch with",
+            "eng": "bewitch with",
             "phon": "Banee",
             "pos": "noun",
             "lvl": 1,
@@ -3682,7 +3694,7 @@
         {
             "id": "dict_benoon",
             "kln": "Benoon",
-            "eng": "A term meaning blades",
+            "eng": "blades",
             "phon": "Benoon",
             "pos": "noun",
             "lvl": 1,
@@ -3717,7 +3729,7 @@
         {
             "id": "dict_bloongnoosyek",
             "kln": "Bloong'noosyek",
-            "eng": "Refers to bleeding spear/arrow",
+            "eng": "bleeding spear/arrow",
             "phon": "Bloong'noosyek",
             "pos": "noun",
             "lvl": 1,
@@ -3752,7 +3764,7 @@
         {
             "id": "dict_bruur",
             "kln": "Bēruur",
-            "eng": "A term meaning bless",
+            "eng": "bless",
             "phon": "Bēruur",
             "pos": "noun",
             "lvl": 1,
@@ -3787,7 +3799,7 @@
         {
             "id": "dict_bisk",
             "kln": "Bisēēk",
-            "eng": "Refers to blooded milk",
+            "eng": "blooded milk",
             "phon": "Bisēēk",
             "pos": "noun",
             "lvl": 1,
@@ -3822,7 +3834,7 @@
         {
             "id": "dict_buluu",
             "kln": "Buluu",
-            "eng": "Refers to blue pass",
+            "eng": "blue pass",
             "phon": "Buluu",
             "pos": "noun",
             "lvl": 1,
@@ -3857,7 +3869,7 @@
         {
             "id": "dict_baawuuyiinik",
             "kln": "Baawuuyiin(-ik)",
-            "eng": "A term meaning boards",
+            "eng": "boards",
             "phon": "Baawuuyiin(-ik)",
             "pos": "noun",
             "lvl": 1,
@@ -3892,7 +3904,7 @@
         {
             "id": "dict_biyek",
             "kln": "Biyek",
-            "eng": "Denotes bodily waste",
+            "eng": "bodily waste",
             "phon": "Biyek",
             "pos": "noun",
             "lvl": 1,
@@ -3924,7 +3936,7 @@
         {
             "id": "dict_buutk",
             "kln": "Buutēēk",
-            "eng": "Refers to body hair",
+            "eng": "body hair",
             "phon": "Buutēēk",
             "pos": "noun",
             "lvl": 1,
@@ -3959,7 +3971,7 @@
         {
             "id": "dict_buuseesen",
             "kln": "Buuseesen",
-            "eng": "A term meaning boiling",
+            "eng": "boiling",
             "phon": "Buuseesen",
             "pos": "noun",
             "lvl": 1,
@@ -3994,7 +4006,7 @@
         {
             "id": "dict_bookiin",
             "kln": "Bookiin",
-            "eng": "Refers to book person",
+            "eng": "book person",
             "phon": "Bookiin",
             "pos": "noun",
             "lvl": 1,
@@ -4029,7 +4041,7 @@
         {
             "id": "dict_bsn",
             "kln": "Bēsēēn",
-            "eng": "A term meaning borrow",
+            "eng": "borrow",
             "phon": "Bēsēēn",
             "pos": "noun",
             "lvl": 1,
@@ -4064,7 +4076,7 @@
         {
             "id": "dict_bsnt",
             "kln": "Bēsēntē",
-            "eng": "Refers to borrow out",
+            "eng": "borrow out",
             "phon": "Bēsēntē",
             "pos": "noun",
             "lvl": 1,
@@ -4099,7 +4111,7 @@
         {
             "id": "dict_bottomofawoman",
             "kln": "Bottom of a woman",
-            "eng": "A term meaning letuuk",
+            "eng": "letuuk",
             "phon": "Bottom of a woman",
             "pos": "noun",
             "lvl": 1,
@@ -4134,7 +4146,7 @@
         {
             "id": "dict_bry",
             "kln": "Bāāryā",
-            "eng": "A term meaning bout",
+            "eng": "bout",
             "phon": "Bāāryā",
             "pos": "noun",
             "lvl": 1,
@@ -4204,7 +4216,7 @@
         {
             "id": "dict_borboreen",
             "kln": "Borboreen",
-            "eng": "A term meaning breakables",
+            "eng": "breakables",
             "phon": "Borboreen",
             "pos": "noun",
             "lvl": 1,
@@ -4239,7 +4251,7 @@
         {
             "id": "dict_betech",
             "kln": "Betech",
-            "eng": "Refers to break a small piece off",
+            "eng": "break a small piece off",
             "phon": "Betech",
             "pos": "noun",
             "lvl": 1,
@@ -4274,7 +4286,7 @@
         {
             "id": "dict_buutul",
             "kln": "Buutul",
-            "eng": "Refers to break off a piece of something",
+            "eng": "break off a piece of something",
             "phon": "Buutul",
             "pos": "noun",
             "lvl": 1,
@@ -4379,7 +4391,7 @@
         {
             "id": "dict_bongu",
             "kln": "Bong'u",
-            "eng": "Refers to breath out bad scent",
+            "eng": "breath out bad scent",
             "phon": "Bong'u",
             "pos": "noun",
             "lvl": 1,
@@ -4414,7 +4426,7 @@
         {
             "id": "dict_bru",
             "kln": "Bāru",
-            "eng": "Refers to bring loot from raid",
+            "eng": "bring loot from raid",
             "phon": "Bāru",
             "pos": "noun",
             "lvl": 1,
@@ -4484,7 +4496,7 @@
         {
             "id": "dict_buruk",
             "kln": "Buruk",
-            "eng": "Refers to bull or ox whose horns are upright and pointing forwards",
+            "eng": "bull or ox whose horns are upright and pointing forwards",
             "phon": "Buruk",
             "pos": "noun",
             "lvl": 1,
@@ -4519,7 +4531,7 @@
         {
             "id": "dict_biisk",
             "kln": "Biisēēk",
-            "eng": "Refers to business acruement",
+            "eng": "business acruement",
             "phon": "Biisēēk",
             "pos": "noun",
             "lvl": 1,
@@ -4554,7 +4566,7 @@
         {
             "id": "dict_bariik",
             "kln": "Bariik",
-            "eng": "Denotes butchers",
+            "eng": "butchers",
             "phon": "Bariik",
             "pos": "noun",
             "lvl": 1,
@@ -4586,7 +4598,7 @@
         {
             "id": "dict_baraasa",
             "kln": "Baraasa",
-            "eng": "A term meaning cabinet",
+            "eng": "cabinet",
             "phon": "Baraasa",
             "pos": "noun",
             "lvl": 1,
@@ -4621,7 +4633,7 @@
         {
             "id": "dict_buur",
             "kln": "Buur",
-            "eng": "Refers to call a jury",
+            "eng": "call a jury",
             "phon": "Buur",
             "pos": "noun",
             "lvl": 1,
@@ -4656,7 +4668,7 @@
         {
             "id": "dict_bwaat",
             "kln": "Bwaat",
-            "eng": "Refers to call to memory",
+            "eng": "call to memory",
             "phon": "Bwaat",
             "pos": "noun",
             "lvl": 1,
@@ -4691,7 +4703,7 @@
         {
             "id": "dict_bchuuwoosyek",
             "kln": "Bchuuwoosyek",
-            "eng": "Refers to canes",
+            "eng": "canes",
             "phon": "Bchuuwoosyek",
             "pos": "noun",
             "lvl": 1,
@@ -4761,7 +4773,7 @@
         {
             "id": "dict_boomboowoonik",
             "kln": "Boomboowoonik",
-            "eng": "Describes canyons",
+            "eng": "canyons",
             "phon": "Boomboowoonik",
             "pos": "noun",
             "lvl": 1,
@@ -4793,7 +4805,7 @@
         {
             "id": "dict_beelchiin",
             "kln": "Beelchiin",
-            "eng": "Refers to capabable of being put together",
+            "eng": "capabable of being put together",
             "phon": "Beelchiin",
             "pos": "noun",
             "lvl": 1,
@@ -4828,7 +4840,7 @@
         {
             "id": "dict_bnto",
             "kln": "Bēēnto",
-            "eng": "A term meaning carcas",
+            "eng": "carcas",
             "phon": "Bēēnto",
             "pos": "noun",
             "lvl": 1,
@@ -4863,7 +4875,7 @@
         {
             "id": "dict_bny",
             "kln": "Bēēny'",
-            "eng": "A term meaning carcase",
+            "eng": "carcase",
             "phon": "Bēēny'",
             "pos": "noun",
             "lvl": 1,
@@ -4898,7 +4910,7 @@
         {
             "id": "dict_beenyto",
             "kln": "Beeny'to",
-            "eng": "A term meaning carcass",
+            "eng": "carcass",
             "phon": "Beeny'to",
             "pos": "noun",
             "lvl": 1,
@@ -5038,7 +5050,7 @@
         {
             "id": "dict_bookis",
             "kln": "Bookis",
-            "eng": "A term meaning carton",
+            "eng": "carton",
             "phon": "Bookis",
             "pos": "noun",
             "lvl": 1,
@@ -5073,7 +5085,7 @@
         {
             "id": "dict_barbaryaat",
             "kln": "Barbaryaat",
-            "eng": "Refers to casting lot",
+            "eng": "casting lot",
             "phon": "Barbaryaat",
             "pos": "noun",
             "lvl": 1,
@@ -5143,7 +5155,7 @@
         {
             "id": "dict_biikaabtuch",
             "kln": "Biikaab tuch",
-            "eng": "Refers to cattle keepers",
+            "eng": "cattle keepers",
             "phon": "Biikaab tuch",
             "pos": "noun",
             "lvl": 1,
@@ -5178,7 +5190,7 @@
         {
             "id": "dict_burukeen",
             "kln": "Burukeen",
-            "eng": "Refers to cattle with pointed horns",
+            "eng": "cattle with pointed horns",
             "phon": "Burukeen",
             "pos": "noun",
             "lvl": 1,
@@ -5213,7 +5225,7 @@
         {
             "id": "dict_belkeech",
             "kln": "Belkeech",
-            "eng": "Refers to cause an uproar",
+            "eng": "cause an uproar",
             "phon": "Belkeech",
             "pos": "noun",
             "lvl": 1,
@@ -5248,7 +5260,7 @@
         {
             "id": "dict_banaan",
             "kln": "Banaan",
-            "eng": "Refers to cause poverty to",
+            "eng": "cause poverty to",
             "phon": "Banaan",
             "pos": "noun",
             "lvl": 1,
@@ -5283,7 +5295,7 @@
         {
             "id": "dict_biir",
             "kln": "Biir",
-            "eng": "Refers to cause someone to sneeze",
+            "eng": "cause someone to sneeze",
             "phon": "Biir",
             "pos": "noun",
             "lvl": 1,
@@ -5318,7 +5330,7 @@
         {
             "id": "dict_buurbuur",
             "kln": "Buurbuur",
-            "eng": "Refers to cause to run at a loss",
+            "eng": "cause to run at a loss",
             "phon": "Buurbuur",
             "pos": "noun",
             "lvl": 1,
@@ -5353,7 +5365,7 @@
         {
             "id": "dict_barooy",
             "kln": "Barooy",
-            "eng": "Refers to chew cud",
+            "eng": "chew cud",
             "phon": "Barooy",
             "pos": "noun",
             "lvl": 1,
@@ -5388,7 +5400,7 @@
         {
             "id": "dict_bnaaykuutik",
             "kln": "Bnaaykuutik",
-            "eng": "Denotes children mouth sores",
+            "eng": "children mouth sores",
             "phon": "Bnaaykuutik",
             "pos": "noun",
             "lvl": 1,
@@ -5455,7 +5467,7 @@
         {
             "id": "dict_batbaateen",
             "kln": "Batbaateen",
-            "eng": "Refers to chipped off pieces of wood",
+            "eng": "chipped off pieces of wood",
             "phon": "Batbaateen",
             "pos": "noun",
             "lvl": 1,
@@ -5525,7 +5537,7 @@
         {
             "id": "dict_biik",
             "kln": "Biik",
-            "eng": "Denotes citizens",
+            "eng": "citizens",
             "phon": "Biik",
             "pos": "noun",
             "lvl": 1,
@@ -5627,7 +5639,7 @@
         {
             "id": "dict_baakitiny",
             "kln": "Baakitiny'",
-            "eng": "A term meaning colleague",
+            "eng": "colleague",
             "phon": "Baakitiny'",
             "pos": "noun",
             "lvl": 1,
@@ -5662,7 +5674,7 @@
         {
             "id": "dict_birchi",
             "kln": "Birchi",
-            "eng": "A term meaning colour",
+            "eng": "colour",
             "phon": "Birchi",
             "pos": "noun",
             "lvl": 1,
@@ -5697,7 +5709,7 @@
         {
             "id": "dict_bunuu",
             "kln": "Bunuu",
-            "eng": "Refers to come out or through",
+            "eng": "come out or through",
             "phon": "Bunuu",
             "pos": "noun",
             "lvl": 1,
@@ -5732,7 +5744,7 @@
         {
             "id": "dict_bunu",
             "kln": "Bunu",
-            "eng": "Refers to come through",
+            "eng": "come through",
             "phon": "Bunu",
             "pos": "noun",
             "lvl": 1,
@@ -5767,7 +5779,7 @@
         {
             "id": "dict_bawoor",
             "kln": "Bawoor",
-            "eng": "Refers to account for",
+            "eng": "account for",
             "phon": "Bawoor",
             "pos": "noun",
             "lvl": 1,
@@ -5801,7 +5813,7 @@
         {
             "id": "dict_byy",
             "kln": "Bāāyyāā",
-            "eng": "Refers to and elder",
+            "eng": "and elder",
             "phon": "Bāāyyāā",
             "pos": "noun",
             "lvl": 1,
@@ -5835,7 +5847,7 @@
         {
             "id": "dict_baraasta",
             "kln": "Baraasta",
-            "eng": "A term meaning announce",
+            "eng": "announce",
             "phon": "Baraasta",
             "pos": "noun",
             "lvl": 1,
@@ -5871,7 +5883,7 @@
         {
             "id": "dict_baraaste",
             "kln": "Baraaste",
-            "eng": "A term meaning announce",
+            "eng": "announce",
             "phon": "Baraaste",
             "pos": "noun",
             "lvl": 1,
@@ -5907,7 +5919,7 @@
         {
             "id": "dict_blootook",
             "kln": "Blootook",
-            "eng": "A term meaning axes",
+            "eng": "axes",
             "phon": "Blootook",
             "pos": "noun",
             "lvl": 1,
@@ -5942,7 +5954,7 @@
         {
             "id": "dict_biiteet",
             "kln": "Biiteet",
-            "eng": "A term meaning behaviour",
+            "eng": "behaviour",
             "phon": "Biiteet",
             "pos": "noun",
             "lvl": 1,
@@ -5977,7 +5989,7 @@
         {
             "id": "dict_bookitiinik",
             "kln": "Bookitiinik",
-            "eng": "Describes alcoholics",
+            "eng": "alcoholics",
             "phon": "Bookitiinik",
             "pos": "noun",
             "lvl": 1,
@@ -6011,7 +6023,7 @@
         {
             "id": "dict_bookityoot",
             "kln": "Bookityoot",
-            "eng": "A term meaning alcoholic",
+            "eng": "alcoholic",
             "phon": "Bookityoot",
             "pos": "noun",
             "lvl": 1,
@@ -6046,7 +6058,7 @@
         {
             "id": "dict_binwaakik",
             "kln": "Binwaakik",
-            "eng": "Describes age-sets or regiments",
+            "eng": "age-sets or regiments",
             "phon": "Binwaakik",
             "pos": "noun",
             "lvl": 1,
@@ -6080,7 +6092,7 @@
         {
             "id": "dict_binwek",
             "kln": "Binwek",
-            "eng": "Describes age-sets or regiments",
+            "eng": "age-sets or regiments",
             "phon": "Binwek",
             "pos": "noun",
             "lvl": 1,
@@ -6182,7 +6194,7 @@
         {
             "id": "dict_bry_1",
             "kln": "Bāāryā",
-            "eng": "Refers to a fight",
+            "eng": "a fight",
             "phon": "Bāāryā",
             "pos": "noun",
             "lvl": 1,
@@ -6216,7 +6228,7 @@
         {
             "id": "dict_bryt",
             "kln": "Bāāryēēt",
-            "eng": "Refers to a fight",
+            "eng": "a fight",
             "phon": "Bāāryēēt",
             "pos": "noun",
             "lvl": 1,
@@ -6250,7 +6262,7 @@
         {
             "id": "dict_buun",
             "kln": "Buun",
-            "eng": "Describes adversaries",
+            "eng": "adversaries",
             "phon": "Buun",
             "pos": "noun",
             "lvl": 1,
@@ -6284,7 +6296,7 @@
         {
             "id": "dict_buunik",
             "kln": "Buunik",
-            "eng": "Describes adversaries",
+            "eng": "adversaries",
             "phon": "Buunik",
             "pos": "noun",
             "lvl": 1,
@@ -6318,7 +6330,7 @@
         {
             "id": "dict_buuny",
             "kln": "Buunyāā",
-            "eng": "A term meaning adversary",
+            "eng": "adversary",
             "phon": "Buunyāā",
             "pos": "noun",
             "lvl": 1,
@@ -6352,7 +6364,7 @@
         {
             "id": "dict_bis",
             "kln": "Bis",
-            "eng": "A term meaning add",
+            "eng": "add",
             "phon": "Bis",
             "pos": "noun",
             "lvl": 1,
@@ -6387,7 +6399,7 @@
         {
             "id": "dict_bas_1",
             "kln": "Bas",
-            "eng": "A term meaning accumulate",
+            "eng": "accumulate",
             "phon": "Bas",
             "pos": "noun",
             "lvl": 1,
@@ -6423,7 +6435,7 @@
         {
             "id": "dict_bayiisyoonik",
             "kln": "Bayiisyoonik",
-            "eng": "A term meaning accomplishments",
+            "eng": "accomplishments",
             "phon": "Bayiisyoonik",
             "pos": "noun",
             "lvl": 1,
@@ -6457,7 +6469,7 @@
         {
             "id": "dict_biro",
             "kln": "Biro",
-            "eng": "Refers to a beating",
+            "eng": "a beating",
             "phon": "Biro",
             "pos": "noun",
             "lvl": 1,
@@ -6491,7 +6503,7 @@
         {
             "id": "dict_biruut",
             "kln": "Biruut",
-            "eng": "Refers to a beating",
+            "eng": "a beating",
             "phon": "Biruut",
             "pos": "noun",
             "lvl": 1,
@@ -6525,7 +6537,7 @@
         {
             "id": "dict_bakaach",
             "kln": "Bakaach",
-            "eng": "A term meaning abandon",
+            "eng": "abandon",
             "phon": "Bakaach",
             "pos": "noun",
             "lvl": 1,
@@ -6562,7 +6574,7 @@
         {
             "id": "dict_bakaakta",
             "kln": "Bakaakta",
-            "eng": "A term meaning abandon",
+            "eng": "abandon",
             "phon": "Bakaakta",
             "pos": "noun",
             "lvl": 1,
@@ -6599,7 +6611,7 @@
         {
             "id": "dict_b_1",
             "kln": "Bō",
-            "eng": "Refers to amazement",
+            "eng": "amazement",
             "phon": "Bō",
             "pos": "noun",
             "lvl": 1,
@@ -6633,7 +6645,7 @@
         {
             "id": "dict_bookyi",
             "kln": "Bookyi",
-            "eng": "A term meaning ambush",
+            "eng": "ambush",
             "phon": "Bookyi",
             "pos": "noun",
             "lvl": 1,
@@ -6668,7 +6680,7 @@
         {
             "id": "dict_bwt",
             "kln": "Bwāāt",
-            "eng": "Refers to amiotic fluid",
+            "eng": "amiotic fluid",
             "phon": "Bwāāt",
             "pos": "noun",
             "lvl": 1,
@@ -6702,7 +6714,7 @@
         {
             "id": "dict_bwtiik",
             "kln": "Bwāātiik",
-            "eng": "Refers to amiotic fluid",
+            "eng": "amiotic fluid",
             "phon": "Bwāātiik",
             "pos": "noun",
             "lvl": 1,
@@ -6736,7 +6748,7 @@
         {
             "id": "dict_binta_1",
             "kln": "Binta",
-            "eng": "Refers to an age-group",
+            "eng": "an age-group",
             "phon": "Binta",
             "pos": "noun",
             "lvl": 1,
@@ -6770,7 +6782,7 @@
         {
             "id": "dict_buunyoonateet_1",
             "kln": "Buunyoonateet",
-            "eng": "Denotes animosity",
+            "eng": "animosity",
             "phon": "Buunyoonateet",
             "pos": "noun",
             "lvl": 1,
@@ -6804,7 +6816,7 @@
         {
             "id": "dict_braasta",
             "kln": "Braasta",
-            "eng": "A term meaning anthrax",
+            "eng": "anthrax",
             "phon": "Braasta",
             "pos": "noun",
             "lvl": 1,
@@ -6840,7 +6852,7 @@
         {
             "id": "dict_buraas",
             "kln": "Buraas",
-            "eng": "A term meaning anthrax",
+            "eng": "anthrax",
             "phon": "Buraas",
             "pos": "noun",
             "lvl": 1,
@@ -6876,7 +6888,7 @@
         {
             "id": "dict_buraaswa",
             "kln": "Buraaswa",
-            "eng": "A term meaning anthrax",
+            "eng": "anthrax",
             "phon": "Buraaswa",
             "pos": "noun",
             "lvl": 1,
@@ -6912,7 +6924,7 @@
         {
             "id": "dict_bwa_2",
             "kln": "Bwa",
-            "eng": "A term meaning arrive",
+            "eng": "arrive",
             "phon": "Bwa",
             "pos": "noun",
             "lvl": 1,
@@ -6947,7 +6959,7 @@
         {
             "id": "dict_bchaabeet",
             "kln": "Bchaabeet",
-            "eng": "A term meaning arrow",
+            "eng": "arrow",
             "phon": "Bchaabeet",
             "pos": "noun",
             "lvl": 1,
@@ -6982,7 +6994,7 @@
         {
             "id": "dict_bchaabook",
             "kln": "Bchaabook",
-            "eng": "A term meaning arrows",
+            "eng": "arrows",
             "phon": "Bchaabook",
             "pos": "noun",
             "lvl": 1,
@@ -7018,7 +7030,7 @@
         {
             "id": "dict_bnoongneet_1",
             "kln": "Bnoong'neet",
-            "eng": "Refers to arrow used for bleeding",
+            "eng": "arrow used for bleeding",
             "phon": "Bnoong'neet",
             "pos": "noun",
             "lvl": 1,
@@ -7050,7 +7062,7 @@
         {
             "id": "dict_bakaakan_1",
             "kln": "Bakaakan",
-            "eng": "Refers to a solitude",
+            "eng": "a solitude",
             "phon": "Bakaakan",
             "pos": "noun",
             "lvl": 1,
@@ -7084,7 +7096,7 @@
         {
             "id": "dict_biitu_1",
             "kln": "Biitu",
-            "eng": "A term meaning available",
+            "eng": "available",
             "phon": "Biitu",
             "pos": "noun",
             "lvl": 1,
@@ -7118,7 +7130,7 @@
         {
             "id": "dict_biitunaat",
             "kln": "Biitunaat",
-            "eng": "A term meaning available",
+            "eng": "available",
             "phon": "Biitunaat",
             "pos": "noun",
             "lvl": 1,
@@ -7152,7 +7164,7 @@
         {
             "id": "dict_bataay",
             "kln": "Bataay",
-            "eng": "A term meaning back",
+            "eng": "back",
             "phon": "Bataay",
             "pos": "noun",
             "lvl": 1,
@@ -7188,7 +7200,7 @@
         {
             "id": "dict_batayta",
             "kln": "Batayta",
-            "eng": "A term meaning back",
+            "eng": "back",
             "phon": "Batayta",
             "pos": "noun",
             "lvl": 1,
@@ -7329,7 +7341,7 @@
         {
             "id": "dict_bs",
             "kln": "Bōōs",
-            "eng": "A term meaning baldness",
+            "eng": "baldness",
             "phon": "Bōōs",
             "pos": "noun",
             "lvl": 1,
@@ -7363,7 +7375,7 @@
         {
             "id": "dict_bsto",
             "kln": "Bōōsto",
-            "eng": "A term meaning baldness",
+            "eng": "baldness",
             "phon": "Bōōsto",
             "pos": "noun",
             "lvl": 1,
@@ -7397,7 +7409,7 @@
         {
             "id": "dict_bchuray",
             "kln": "Bchuray",
-            "eng": "A term meaning bare",
+            "eng": "bare",
             "phon": "Bchuray",
             "pos": "noun",
             "lvl": 1,
@@ -7432,7 +7444,7 @@
         {
             "id": "dict_bchuraat",
             "kln": "Bchuraat",
-            "eng": "A term meaning bare",
+            "eng": "bare",
             "phon": "Bchuraat",
             "pos": "noun",
             "lvl": 1,
@@ -7467,7 +7479,7 @@
         {
             "id": "dict_baakuniit",
             "kln": "Baakuniit",
-            "eng": "A term meaning basin",
+            "eng": "basin",
             "phon": "Baakuniit",
             "pos": "noun",
             "lvl": 1,
@@ -7501,7 +7513,7 @@
         {
             "id": "dict_brrysya_1",
             "kln": "Bōrōryōōsya",
-            "eng": "A term meaning battalions",
+            "eng": "battalions",
             "phon": "Bōrōryōōsya",
             "pos": "noun",
             "lvl": 1,
@@ -7535,7 +7547,7 @@
         {
             "id": "dict_brrysyk",
             "kln": "Bōrōryōōsyēk",
-            "eng": "A term meaning battalions",
+            "eng": "battalions",
             "phon": "Bōrōryōōsyēk",
             "pos": "noun",
             "lvl": 1,
@@ -7569,7 +7581,7 @@
         {
             "id": "dict_bryt_1",
             "kln": "Bāāryēēt",
-            "eng": "A term meaning battle",
+            "eng": "battle",
             "phon": "Bāāryēēt",
             "pos": "noun",
             "lvl": 1,
@@ -7603,7 +7615,7 @@
         {
             "id": "dict_booryt",
             "kln": "Booryēēt",
-            "eng": "A term meaning battle",
+            "eng": "battle",
             "phon": "Booryēēt",
             "pos": "noun",
             "lvl": 1,
@@ -7637,7 +7649,7 @@
         {
             "id": "dict_baambaanik",
             "kln": "Baambaanik",
-            "eng": "Describes beams",
+            "eng": "beams",
             "phon": "Baambaanik",
             "pos": "noun",
             "lvl": 1,
@@ -7671,7 +7683,7 @@
         {
             "id": "dict_buuswooken",
             "kln": "Buuswooken",
-            "eng": "Refers to be foolish",
+            "eng": "be foolish",
             "phon": "Buuswooken",
             "pos": "noun",
             "lvl": 1,
@@ -7705,7 +7717,7 @@
         {
             "id": "dict_booy",
             "kln": "Booy",
-            "eng": "Refers to belong to",
+            "eng": "belong to",
             "phon": "Booy",
             "pos": "noun",
             "lvl": 1,
@@ -7740,7 +7752,7 @@
         {
             "id": "dict_booyiit",
             "kln": "Booyiit",
-            "eng": "Refers to belong to",
+            "eng": "belong to",
             "phon": "Booyiit",
             "pos": "noun",
             "lvl": 1,
@@ -7775,7 +7787,7 @@
         {
             "id": "dict_baarte",
             "kln": "Baarte",
-            "eng": "Refers to be seen",
+            "eng": "be seen",
             "phon": "Baarte",
             "pos": "noun",
             "lvl": 1,
@@ -7809,7 +7821,7 @@
         {
             "id": "dict_ban_1",
             "kln": "Ban",
-            "eng": "A term meaning bewitch",
+            "eng": "bewitch",
             "phon": "Ban",
             "pos": "noun",
             "lvl": 1,
@@ -7843,7 +7855,7 @@
         {
             "id": "dict_bniis_1",
             "kln": "Bōniis",
-            "eng": "A term meaning bewitch",
+            "eng": "bewitch",
             "phon": "Bōniis",
             "pos": "noun",
             "lvl": 1,
@@ -7877,7 +7889,7 @@
         {
             "id": "dict_booskiniit",
             "kln": "Booskiniit",
-            "eng": "A term meaning bicycle",
+            "eng": "bicycle",
             "phon": "Booskiniit",
             "pos": "noun",
             "lvl": 1,
@@ -7912,7 +7924,7 @@
         {
             "id": "dict_bnaamkeyiit",
             "kln": "Bnaamkeyiit",
-            "eng": "A term meaning blackjack",
+            "eng": "blackjack",
             "phon": "Bnaamkeyiit",
             "pos": "noun",
             "lvl": 1,
@@ -7946,7 +7958,7 @@
         {
             "id": "dict_bchuuse",
             "kln": "Bchuuse",
-            "eng": "Refers to black snake that lives in caves",
+            "eng": "black snake that lives in caves",
             "phon": "Bchuuse",
             "pos": "noun",
             "lvl": 1,
@@ -7980,7 +7992,7 @@
         {
             "id": "dict_bchuust",
             "kln": "Bchuusēēt",
-            "eng": "Refers to black snake that lives in caves",
+            "eng": "black snake that lives in caves",
             "phon": "Bchuusēēt",
             "pos": "noun",
             "lvl": 1,
@@ -8082,7 +8094,7 @@
         {
             "id": "dict_been_1",
             "kln": "Been",
-            "eng": "A term meaning bleed",
+            "eng": "bleed",
             "phon": "Been",
             "pos": "noun",
             "lvl": 1,
@@ -8117,7 +8129,7 @@
         {
             "id": "dict_brur",
             "kln": "Bērur",
-            "eng": "A term meaning blessing",
+            "eng": "blessing",
             "phon": "Bērur",
             "pos": "noun",
             "lvl": 1,
@@ -8153,7 +8165,7 @@
         {
             "id": "dict_brurto",
             "kln": "Bērurto",
-            "eng": "A term meaning blessing",
+            "eng": "blessing",
             "phon": "Bērurto",
             "pos": "noun",
             "lvl": 1,
@@ -8223,7 +8235,7 @@
         {
             "id": "dict_bkoraatyaat",
             "kln": "Bkoraatyaat",
-            "eng": "Refers to blind person",
+            "eng": "blind person",
             "phon": "Bkoraatyaat",
             "pos": "noun",
             "lvl": 1,
@@ -8257,7 +8269,7 @@
         {
             "id": "dict_baawuuyaa",
             "kln": "Baawuuyaa",
-            "eng": "A term meaning board",
+            "eng": "board",
             "phon": "Baawuuyaa",
             "pos": "noun",
             "lvl": 1,
@@ -8291,7 +8303,7 @@
         {
             "id": "dict_baawuuyaat",
             "kln": "Baawuuyaat",
-            "eng": "A term meaning board",
+            "eng": "board",
             "phon": "Baawuuyaat",
             "pos": "noun",
             "lvl": 1,
@@ -8325,7 +8337,7 @@
         {
             "id": "dict_boorwek",
             "kln": "Boorwek",
-            "eng": "Refers to body",
+            "eng": "body",
             "phon": "Boorwek",
             "pos": "noun",
             "lvl": 1,
@@ -8362,7 +8374,7 @@
         {
             "id": "dict_br_1",
             "kln": "Bōōr",
-            "eng": "Refers to body",
+            "eng": "body",
             "phon": "Bōōr",
             "pos": "noun",
             "lvl": 1,
@@ -8399,7 +8411,7 @@
         {
             "id": "dict_brto_1",
             "kln": "Bōōrto",
-            "eng": "Refers to body",
+            "eng": "body",
             "phon": "Bōōrto",
             "pos": "noun",
             "lvl": 1,
@@ -8436,7 +8448,7 @@
         {
             "id": "dict_boo",
             "kln": "Boo",
-            "eng": "A term meaning boil",
+            "eng": "boil",
             "phon": "Boo",
             "pos": "noun",
             "lvl": 1,
@@ -8473,7 +8485,7 @@
         {
             "id": "dict_bsekeryeet",
             "kln": "Bsekeryeet",
-            "eng": "A term meaning book",
+            "eng": "book",
             "phon": "Bsekeryeet",
             "pos": "noun",
             "lvl": 1,
@@ -8509,7 +8521,7 @@
         {
             "id": "dict_bukoyit",
             "kln": "Bukoyit",
-            "eng": "A term meaning book",
+            "eng": "book",
             "phon": "Bukoyit",
             "pos": "noun",
             "lvl": 1,
@@ -8545,7 +8557,7 @@
         {
             "id": "dict_buku",
             "kln": "Buku",
-            "eng": "A term meaning book",
+            "eng": "book",
             "phon": "Buku",
             "pos": "noun",
             "lvl": 1,
@@ -8581,7 +8593,7 @@
         {
             "id": "dict_bukuut",
             "kln": "Bukuut",
-            "eng": "A term meaning book",
+            "eng": "book",
             "phon": "Bukuut",
             "pos": "noun",
             "lvl": 1,
@@ -8617,7 +8629,7 @@
         {
             "id": "dict_bsekerook",
             "kln": "Bsekerook",
-            "eng": "Denotes books",
+            "eng": "books",
             "phon": "Bsekerook",
             "pos": "noun",
             "lvl": 1,
@@ -8653,7 +8665,7 @@
         {
             "id": "dict_bukuusya",
             "kln": "Bukuusya",
-            "eng": "Denotes books",
+            "eng": "books",
             "phon": "Bukuusya",
             "pos": "noun",
             "lvl": 1,
@@ -8689,7 +8701,7 @@
         {
             "id": "dict_bukuusyek",
             "kln": "Bukuusyek",
-            "eng": "Denotes books",
+            "eng": "books",
             "phon": "Bukuusyek",
             "pos": "noun",
             "lvl": 1,
@@ -8725,7 +8737,7 @@
         {
             "id": "dict_boraniin",
             "kln": "Boraniin",
-            "eng": "Refers to borana person",
+            "eng": "borana person",
             "phon": "Boraniin",
             "pos": "noun",
             "lvl": 1,
@@ -8759,7 +8771,7 @@
         {
             "id": "dict_boraniintet",
             "kln": "Boraniintet",
-            "eng": "Refers to borana person",
+            "eng": "borana person",
             "phon": "Boraniintet",
             "pos": "noun",
             "lvl": 1,
@@ -8898,7 +8910,7 @@
         {
             "id": "dict_bookis_1",
             "kln": "Bookis",
-            "eng": "A term meaning box",
+            "eng": "box",
             "phon": "Bookis",
             "pos": "noun",
             "lvl": 1,
@@ -8933,7 +8945,7 @@
         {
             "id": "dict_bkisiitbkisiit",
             "kln": "Bōkisiit,bōōkisiit",
-            "eng": "A term meaning box",
+            "eng": "box",
             "phon": "Bōkisiit,bōōkisiit",
             "pos": "noun",
             "lvl": 1,
@@ -8968,7 +8980,7 @@
         {
             "id": "dict_bookisiisya",
             "kln": "Bookisiisya",
-            "eng": "A term meaning boxes",
+            "eng": "boxes",
             "phon": "Bookisiisya",
             "pos": "noun",
             "lvl": 1,
@@ -9002,7 +9014,7 @@
         {
             "id": "dict_bookisiisye",
             "kln": "Bookisiisye",
-            "eng": "A term meaning boxes",
+            "eng": "boxes",
             "phon": "Bookisiisye",
             "pos": "noun",
             "lvl": 1,
@@ -9036,7 +9048,7 @@
         {
             "id": "dict_busbus",
             "kln": "Busbus",
-            "eng": "A term meaning brittle",
+            "eng": "brittle",
             "phon": "Busbus",
             "pos": "noun",
             "lvl": 1,
@@ -9072,7 +9084,7 @@
         {
             "id": "dict_baach",
             "kln": "Baach",
-            "eng": "A term meaning bruise",
+            "eng": "bruise",
             "phon": "Baach",
             "pos": "noun",
             "lvl": 1,
@@ -9106,7 +9118,7 @@
         {
             "id": "dict_bukaa",
             "kln": "Bukaa",
-            "eng": "A term meaning bubbles",
+            "eng": "bubbles",
             "phon": "Bukaa",
             "pos": "noun",
             "lvl": 1,
@@ -9141,7 +9153,7 @@
         {
             "id": "dict_bukaan",
             "kln": "Bukaan",
-            "eng": "A term meaning bubbles",
+            "eng": "bubbles",
             "phon": "Bukaan",
             "pos": "noun",
             "lvl": 1,
@@ -9176,7 +9188,7 @@
         {
             "id": "dict_bukaanta",
             "kln": "Bukaanta",
-            "eng": "A term meaning bubbles",
+            "eng": "bubbles",
             "phon": "Bukaanta",
             "pos": "noun",
             "lvl": 1,
@@ -9211,7 +9223,7 @@
         {
             "id": "dict_beel",
             "kln": "Beel",
-            "eng": "A term meaning burn",
+            "eng": "burn",
             "phon": "Beel",
             "pos": "noun",
             "lvl": 1,
@@ -9247,7 +9259,7 @@
         {
             "id": "dict_booyneet",
             "kln": "Booyneet",
-            "eng": "A term meaning bushbuck",
+            "eng": "bushbuck",
             "phon": "Booyneet",
             "pos": "noun",
             "lvl": 1,
@@ -9281,7 +9293,7 @@
         {
             "id": "dict_byna",
             "kln": "Bōōyna",
-            "eng": "A term meaning bushbuck",
+            "eng": "bushbuck",
             "phon": "Bōōyna",
             "pos": "noun",
             "lvl": 1,
@@ -9383,7 +9395,7 @@
         {
             "id": "dict_baka",
             "kln": "Baka",
-            "eng": "A term meaning cat",
+            "eng": "cat",
             "phon": "Baka",
             "pos": "noun",
             "lvl": 1,
@@ -9420,7 +9432,7 @@
         {
             "id": "dict_bakeet",
             "kln": "Bakeet",
-            "eng": "A term meaning cat",
+            "eng": "cat",
             "phon": "Bakeet",
             "pos": "noun",
             "lvl": 1,
@@ -9457,7 +9469,7 @@
         {
             "id": "dict_busi",
             "kln": "Busi",
-            "eng": "A term meaning cat",
+            "eng": "cat",
             "phon": "Busi",
             "pos": "noun",
             "lvl": 1,
@@ -9494,7 +9506,7 @@
         {
             "id": "dict_busiit",
             "kln": "Busiit",
-            "eng": "A term meaning cat",
+            "eng": "cat",
             "phon": "Busiit",
             "pos": "noun",
             "lvl": 1,
@@ -9531,7 +9543,7 @@
         {
             "id": "dict_bakn",
             "kln": "Bakēēn",
-            "eng": "A term meaning cats",
+            "eng": "cats",
             "phon": "Bakēēn",
             "pos": "noun",
             "lvl": 1,
@@ -9568,7 +9580,7 @@
         {
             "id": "dict_bakook",
             "kln": "Bakook",
-            "eng": "A term meaning cats",
+            "eng": "cats",
             "phon": "Bakook",
             "pos": "noun",
             "lvl": 1,
@@ -9605,7 +9617,7 @@
         {
             "id": "dict_bakooy",
             "kln": "Bakooy",
-            "eng": "A term meaning cats",
+            "eng": "cats",
             "phon": "Bakooy",
             "pos": "noun",
             "lvl": 1,
@@ -9642,7 +9654,7 @@
         {
             "id": "dict_busiinik",
             "kln": "Busiinik",
-            "eng": "A term meaning cats",
+            "eng": "cats",
             "phon": "Busiinik",
             "pos": "noun",
             "lvl": 1,
@@ -9679,7 +9691,7 @@
         {
             "id": "dict_busiisy",
             "kln": "Busiisyā",
-            "eng": "A term meaning cats",
+            "eng": "cats",
             "phon": "Busiisyā",
             "pos": "noun",
             "lvl": 1,
@@ -9716,7 +9728,7 @@
         {
             "id": "dict_burwoosyek",
             "kln": "Burwoosyek",
-            "eng": "Refers to cattle disease",
+            "eng": "cattle disease",
             "phon": "Burwoosyek",
             "pos": "noun",
             "lvl": 1,
@@ -9752,7 +9764,7 @@
         {
             "id": "dict_bii_1",
             "kln": "Bii",
-            "eng": "Refers to cattle enclosure",
+            "eng": "cattle enclosure",
             "phon": "Bii",
             "pos": "noun",
             "lvl": 1,
@@ -9787,7 +9799,7 @@
         {
             "id": "dict_biiwuusya",
             "kln": "Biiwuusya",
-            "eng": "Refers to cattle enclosure",
+            "eng": "cattle enclosure",
             "phon": "Biiwuusya",
             "pos": "noun",
             "lvl": 1,
@@ -9822,7 +9834,7 @@
         {
             "id": "dict_biiwuut",
             "kln": "Biiwuut",
-            "eng": "Refers to cattle enclosure",
+            "eng": "cattle enclosure",
             "phon": "Biiwuut",
             "pos": "noun",
             "lvl": 1,
@@ -9857,7 +9869,7 @@
         {
             "id": "dict_biiwuusyek",
             "kln": "Biiwuusyek",
-            "eng": "Refers to cattle enclosures",
+            "eng": "cattle enclosures",
             "phon": "Biiwuusyek",
             "pos": "noun",
             "lvl": 1,
@@ -9892,7 +9904,7 @@
         {
             "id": "dict_biiywek",
             "kln": "Biiywek",
-            "eng": "Refers to cattle enclosures",
+            "eng": "cattle enclosures",
             "phon": "Biiywek",
             "pos": "noun",
             "lvl": 1,
@@ -9927,7 +9939,7 @@
         {
             "id": "dict_berbeer",
             "kln": "Berbeer",
-            "eng": "A term meaning cheat",
+            "eng": "cheat",
             "phon": "Berbeer",
             "pos": "noun",
             "lvl": 1,
@@ -9962,7 +9974,7 @@
         {
             "id": "dict_baybay",
             "kln": "Baybay",
-            "eng": "A term meaning cheerful",
+            "eng": "cheerful",
             "phon": "Baybay",
             "pos": "noun",
             "lvl": 1,
@@ -9996,7 +10008,7 @@
         {
             "id": "dict_baaraab",
             "kln": "Baaraab",
-            "eng": "Denotes chill",
+            "eng": "chill",
             "phon": "Baaraab",
             "pos": "noun",
             "lvl": 1,
@@ -10030,7 +10042,7 @@
         {
             "id": "dict_bilibiliinek",
             "kln": "Bilibiliinek",
-            "eng": "Describes chillies",
+            "eng": "chillies",
             "phon": "Bilibiliinek",
             "pos": "noun",
             "lvl": 1,
@@ -10064,7 +10076,7 @@
         {
             "id": "dict_biliibiliik",
             "kln": "Biliibiliik",
-            "eng": "Describes chillies",
+            "eng": "chillies",
             "phon": "Biliibiliik",
             "pos": "noun",
             "lvl": 1,
@@ -10098,7 +10110,7 @@
         {
             "id": "dict_bayiisyoonik_1",
             "kln": "Bayiisyoonik",
-            "eng": "Denotes chores",
+            "eng": "chores",
             "phon": "Bayiisyoonik",
             "pos": "noun",
             "lvl": 1,
@@ -10133,7 +10145,7 @@
         {
             "id": "dict_buntook",
             "kln": "Buntook",
-            "eng": "A term meaning claws",
+            "eng": "claws",
             "phon": "Buntook",
             "pos": "noun",
             "lvl": 1,
@@ -10167,7 +10179,7 @@
         {
             "id": "dict_buntooy",
             "kln": "Buntooy",
-            "eng": "A term meaning claws",
+            "eng": "claws",
             "phon": "Buntooy",
             "pos": "noun",
             "lvl": 1,
@@ -10201,7 +10213,7 @@
         {
             "id": "dict_boolteet",
             "kln": "Boolteet",
-            "eng": "A term meaning cloud",
+            "eng": "cloud",
             "phon": "Boolteet",
             "pos": "noun",
             "lvl": 1,
@@ -10236,7 +10248,7 @@
         {
             "id": "dict_boolta",
             "kln": "Boolta",
-            "eng": "A term meaning cloud",
+            "eng": "cloud",
             "phon": "Boolta",
             "pos": "noun",
             "lvl": 1,
@@ -10271,7 +10283,7 @@
         {
             "id": "dict_boonta",
             "kln": "Boonta",
-            "eng": "A term meaning cloud",
+            "eng": "cloud",
             "phon": "Boonta",
             "pos": "noun",
             "lvl": 1,
@@ -10306,7 +10318,7 @@
         {
             "id": "dict_boolik",
             "kln": "Boolik",
-            "eng": "Refers to clouds",
+            "eng": "clouds",
             "phon": "Boolik",
             "pos": "noun",
             "lvl": 1,
@@ -10341,7 +10353,7 @@
         {
             "id": "dict_bool",
             "kln": "Bool",
-            "eng": "Refers to clouds",
+            "eng": "clouds",
             "phon": "Bool",
             "pos": "noun",
             "lvl": 1,
@@ -10376,7 +10388,7 @@
         {
             "id": "dict_boonteet",
             "kln": "Boonteet",
-            "eng": "Refers to clouds",
+            "eng": "clouds",
             "phon": "Boonteet",
             "pos": "noun",
             "lvl": 1,
@@ -10411,7 +10423,7 @@
         {
             "id": "dict_biiwuut_1",
             "kln": "Biiwuut",
-            "eng": "Describes colon",
+            "eng": "colon",
             "phon": "Biiwuut",
             "pos": "noun",
             "lvl": 1,
@@ -10446,7 +10458,7 @@
         {
             "id": "dict_bwa_3",
             "kln": "Bwa",
-            "eng": "A term meaning come",
+            "eng": "come",
             "phon": "Bwa",
             "pos": "noun",
             "lvl": 1,
@@ -10480,7 +10492,7 @@
         {
             "id": "dict_burn",
             "kln": "Burēn",
-            "eng": "Refers to be lazy",
+            "eng": "be lazy",
             "phon": "Burēn",
             "pos": "noun",
             "lvl": 1,
@@ -10515,7 +10527,7 @@
         {
             "id": "dict_btaman",
             "kln": "Btaman",
-            "eng": "A term meaning always",
+            "eng": "always",
             "phon": "Btaman",
             "pos": "noun",
             "lvl": 1,
@@ -10549,7 +10561,7 @@
         {
             "id": "dict_busuy",
             "kln": "Busuy",
-            "eng": "Describes bedbugs",
+            "eng": "bedbugs",
             "phon": "Busuy",
             "pos": "noun",
             "lvl": 1,
@@ -10584,7 +10596,7 @@
         {
             "id": "dict_busuyiik",
             "kln": "Busuyiik",
-            "eng": "Describes bedbugs",
+            "eng": "bedbugs",
             "phon": "Busuyiik",
             "pos": "noun",
             "lvl": 1,
@@ -10619,7 +10631,7 @@
         {
             "id": "dict_baraayint",
             "kln": "Baraayintā",
-            "eng": "A term meaning broadness",
+            "eng": "broadness",
             "phon": "Baraayintā",
             "pos": "noun",
             "lvl": 1,
@@ -10654,7 +10666,7 @@
         {
             "id": "dict_bchaayeet",
             "kln": "Bchaayeet",
-            "eng": "A term meaning cane",
+            "eng": "cane",
             "phon": "Bchaayeet",
             "pos": "noun",
             "lvl": 1,
@@ -10691,7 +10703,7 @@
         {
             "id": "dict_baarkaan",
             "kln": "Baarkaan",
-            "eng": "A term meaning betray",
+            "eng": "betray",
             "phon": "Baarkaan",
             "pos": "noun",
             "lvl": 1,
@@ -10726,7 +10738,7 @@
         {
             "id": "dict_buryoongt",
             "kln": "Buryoong'tē",
-            "eng": "Refers to chase away",
+            "eng": "chase away",
             "phon": "Buryoong'tē",
             "pos": "noun",
             "lvl": 1,
@@ -11967,6 +11979,754 @@
                 {
                     "kln": "Kagibun Birirwo missing.",
                     "eng": "The herb was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_bandet",
+            "kln": "Bandet",
+            "eng": "maize plant, cob of maize",
+            "phon": "Ban-det",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Bandek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_farming",
+                "topic_food"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_beek",
+            "kln": "Beek",
+            "eng": "water",
+            "phon": "Beek",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_water",
+                "topic_nature"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kone beek.",
+                    "eng": "Give me water."
+                }
+            ]
+        },
+        {
+            "id": "dict_bogol",
+            "kln": "Bogol",
+            "eng": "Hundred",
+            "phon": "Bo-gol",
+            "pos": "numeral",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis",
+                "General"
+            ],
+            "plural": "Bogolik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_numbers",
+                "topic_math"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Bik bogol.",
+                    "eng": "A hundred people."
+                }
+            ]
+        },
+        {
+            "id": "dict_bogolik",
+            "kln": "Bogolik",
+            "eng": "Hundreds",
+            "phon": "Bo-go-lik",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_numbers",
+                "topic_math"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_bogolaktaman",
+            "kln": "Bogol ak taman",
+            "eng": "One hundred and ten",
+            "phon": "Bo-gol ak ta-man",
+            "pos": "numeral",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_numbers",
+                "topic_math"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_boiboi",
+            "kln": "Boiboi",
+            "eng": "To be glad; to rejoice",
+            "phon": "Boi-boi",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_general"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Aboiboi mising.",
+                    "eng": "I am very glad."
+                }
+            ]
+        },
+        {
+            "id": "dict_boma",
+            "kln": "Boma",
+            "eng": "Kraal / Fenced enclosure",
+            "phon": "Bo-ma",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_building",
+                "topic_animals"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_bendi",
+            "kln": "Bendi",
+            "eng": "let us go / go (plural)",
+            "phon": "Ben-di",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_movement"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Bendi gaa.",
+                    "eng": "Let's go home."
+                }
+            ]
+        },
+        {
+            "id": "dict_bendo",
+            "kln": "Bendo",
+            "eng": "going / the act of going",
+            "phon": "Ben-do",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_movement"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_buti",
+            "kln": "Buti",
+            "eng": "is cutting; harvests",
+            "phon": "Bu-ti",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_farming",
+                "topic_work"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_bwatet",
+            "kln": "Bwatet",
+            "eng": "a thought; remembrance",
+            "phon": "Bwa-tet",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Bwatosiek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_mind"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_bany",
+            "kln": "Bany",
+            "eng": "Go bad; rot; spoil",
+            "phon": "Baany",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kabany amitwogik.",
+                    "eng": "The food has gone bad."
+                }
+            ]
+        },
+        {
+            "id": "dict_banyet",
+            "kln": "Banyet",
+            "eng": "Rot; spoilage; rottenness",
+            "phon": "Ba-nyet",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_belyot",
+            "kln": "Belyot",
+            "eng": "Elephant",
+            "phon": "Be-lyot",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Belyonik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_animals"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Belyot ne o.",
+                    "eng": "A big elephant."
+                }
+            ]
+        },
+        {
+            "id": "dict_beyot",
+            "kln": "Beyot",
+            "eng": "Hide; skin",
+            "phon": "Be-yot",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Beyisiek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_animals",
+                "topic_tools"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_bibilia",
+            "kln": "Bibilia",
+            "eng": "the Bible",
+            "phon": "Bi-bi-li-a",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_religion"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_berkeet",
+            "kln": "Berkeet",
+            "eng": "Blessing; act of blessing",
+            "phon": "Ber-keet",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_culture"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_berur",
+            "kln": "Berur",
+            "eng": "To bless; to sanctify",
+            "phon": "Be-rur",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_culture"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_boiywot",
+            "kln": "Boiywot",
+            "eng": "Old man, respected elder",
+            "phon": "Boi-y-wot",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Kipsigis"
+            ],
+            "plural": "Boiisiek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_culture",
+                "topic_family"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_biashara",
+            "kln": "Biashara",
+            "eng": "business, trade",
+            "phon": "Bi-a-sha-ra",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_commerce"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_bei",
+            "kln": "Bei",
+            "eng": "price, cost",
+            "phon": "Bei",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_commerce"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Ne bei ne?",
+                    "eng": "What is the price?"
+                }
+            ]
+        },
+        {
+            "id": "dict_barakab",
+            "kln": "Barak ab",
+            "eng": "on top of; above (of something)",
+            "phon": "Ba-rak ab",
+            "pos": "preposition",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_direction"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Barak ab meza.",
+                    "eng": "On top of the table."
+                }
+            ]
+        },
+        {
+            "id": "dict_boik",
+            "kln": "Boik",
+            "eng": "you are (present copula, 2nd plural)",
+            "phon": "bo-ik",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_bilibil",
+            "kln": "Bilibil",
+            "eng": "quiver or tremble (continuous fine movement)",
+            "phon": "Bi-li-bil",
+            "pos": "adverb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_movement",
+                "topic_emotions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Bilibil - boisyek ab sechei.",
+                    "eng": "The water rippled continuously."
+                }
+            ]
+        },
+        {
+            "id": "dict_bam",
+            "kln": "Bam",
+            "eng": "loud solid impact sound (door slam, collision)",
+            "phon": "Bam",
+            "pos": "interjection",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_sound"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Bam! Kekul ab manyoru.",
+                    "eng": "Bang! The door slammed shut."
+                }
+            ]
+        },
+        {
+            "id": "dict_bin",
+            "kln": "Ībin",
+            "eng": "to carry for (someone); applicative of carry",
+            "phon": "Ībin",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_bisutin",
+            "kln": "Bisutin",
+            "eng": "to split for (someone); applicative of split",
+            "phon": "Bisutin",
+            "pos": "verb",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "Kipsigis",
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_general"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_bisik",
+            "kln": "Ēbisik",
+            "eng": "calabash for storing fermented milk",
+            "phon": "Ē-bi-sik",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Ēbisikeet",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_food",
+                "topic_drinks",
+                "topic_storage",
+                "topic_containers"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Ēbisik ē kiprech.",
+                    "eng": "The mursik calabash is full."
+                }
+            ]
+        },
+        {
+            "id": "dict_bkiet",
+            "kln": "Bōkiet",
+            "eng": "aromatic herbs added to mursik",
+            "phon": "Bō-kiet",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": "Bōkitīn",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_plants",
+                "topic_food",
+                "topic_drinks"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_bituk",
+            "kln": "Ēbituk",
+            "eng": "calabash that is properly cured and ready for storing mursik",
+            "phon": "Ē-bi-tuk",
+            "pos": "adjective",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_containers",
+                "topic_food",
+                "topic_drinks"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_beeng",
+            "kln": "Beeng",
+            "eng": "to dig or deepen a waterhole",
+            "phon": "Beeng",
+            "pos": "verb",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis",
+                "Tugen"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_water"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Beeng abit koret",
+                    "eng": "Dig out the waterhole"
+                }
+            ]
+        },
+        {
+            "id": "dict_belit",
+            "kln": "Belit",
+            "eng": "beads (worn ornament for status and beauty)",
+            "phon": "Be-lit",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi"
+            ],
+            "plural": "Belim",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_ornaments"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Chemiyot belit eng' yugo.",
+                    "eng": "The girl wore beads."
                 }
             ]
         }

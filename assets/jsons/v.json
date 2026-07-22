@@ -1,158 +1,12 @@
 {
     "module_id": "core_dictionary_v1",
-    "version": 1.2,
-    "total_words": 20,
+    "version": 1.6,
+    "total_words": 8,
     "entries": [
-        {
-            "id": "dict_valu",
-            "kln": "Valu",
-            "eng": "A term meaning value",
-            "phon": "Va-lu",
-            "pos": "noun",
-            "lvl": 2,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_money"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Tos igoochech Valu.",
-                    "eng": "Please give us the value."
-                },
-                {
-                    "kln": "Kigeero Valu amut.",
-                    "eng": "We saw value yesterday."
-                },
-                {
-                    "kln": "Kagibun Valu missing.",
-                    "eng": "The value was greatly needed."
-                }
-            ]
-        },
-        {
-            "id": "dict_van",
-            "kln": "Van",
-            "eng": "Refers to van (vehicle)",
-            "phon": "Van",
-            "pos": "noun",
-            "lvl": 1,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": "Vans",
-            "syn_ids": [
-                "dict_gari"
-            ],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_transport"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Tos igoochech Van.",
-                    "eng": "Please give us the van (vehicle)."
-                },
-                {
-                    "kln": "Miite Van eng' yuto.",
-                    "eng": "There is van (vehicle) over there."
-                },
-                {
-                    "kln": "Machei Van nguno.",
-                    "eng": "He wants van (vehicle) now."
-                }
-            ]
-        },
-        {
-            "id": "dict_vesi",
-            "kln": "Vesi",
-            "eng": "Refers to verse (bible)",
-            "phon": "Ve-si",
-            "pos": "noun",
-            "lvl": 2,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": "Vesis",
-            "syn_ids": [
-                "dict_van"
-            ],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_religion"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Machei Vesi nguno.",
-                    "eng": "He wants verse (bible) now."
-                },
-                {
-                    "kln": "Kigeero Vesi amut.",
-                    "eng": "We saw verse (bible) yesterday."
-                },
-                {
-                    "kln": "Tos igoochech Vesi.",
-                    "eng": "Please give us the verse (bible)."
-                }
-            ]
-        },
-        {
-            "id": "dict_vesti",
-            "kln": "Vesti",
-            "eng": "A term meaning vest",
-            "phon": "Ves-ti",
-            "pos": "noun",
-            "lvl": 1,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": "Vestis",
-            "syn_ids": [
-                "dict_valu"
-            ],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_clothing"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Miite Vesti eng' yuto.",
-                    "eng": "There is vest over there."
-                },
-                {
-                    "kln": "Machei Vesti nguno.",
-                    "eng": "He wants vest now."
-                },
-                {
-                    "kln": "Tos igoochech Vesti.",
-                    "eng": "Please give us the vest."
-                }
-            ]
-        },
         {
             "id": "dict_video",
             "kln": "Video",
-            "eng": "A term meaning video",
+            "eng": "Video",
             "phon": "Vi-de-o",
             "pos": "noun",
             "lvl": 1,
@@ -189,85 +43,9 @@
             ]
         },
         {
-            "id": "dict_vijiko",
-            "kln": "Vijiko",
-            "eng": "Refers to spoons (swahili loan)",
-            "phon": "Vi-ji-ko",
-            "pos": "noun",
-            "lvl": 2,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_vunja",
-                "dict_vitu"
-            ],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_kitchen"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Machei Vijiko nguno.",
-                    "eng": "He wants spoons (swahili loan) now."
-                },
-                {
-                    "kln": "Kigeero Vijiko amut.",
-                    "eng": "We saw spoons (swahili loan) yesterday."
-                },
-                {
-                    "kln": "Tos igoochech Vijiko.",
-                    "eng": "Please give us the spoons (swahili loan)."
-                }
-            ]
-        },
-        {
-            "id": "dict_vile",
-            "kln": "Vile",
-            "eng": "Refers to how / the way (sheng)",
-            "phon": "Vi-le",
-            "pos": "adverb",
-            "lvl": 2,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_vijiko",
-                "dict_van"
-            ],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_common_phrases"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Kagibun Vile missing.",
-                    "eng": "The how / the way (sheng) was greatly needed."
-                },
-                {
-                    "kln": "Miite Vile eng' yuto.",
-                    "eng": "There is how / the way (sheng) over there."
-                },
-                {
-                    "kln": "Kigeero Vile amut.",
-                    "eng": "We saw how / the way (sheng) yesterday."
-                }
-            ]
-        },
-        {
             "id": "dict_vim",
             "kln": "Vim",
-            "eng": "Refers to scouring powder (brand)",
+            "eng": "Scouring powder",
             "phon": "Vim",
             "pos": "noun",
             "lvl": 2,
@@ -303,47 +81,9 @@
             ]
         },
         {
-            "id": "dict_vip",
-            "kln": "Vip",
-            "eng": "Refers to vip (very important person)",
-            "phon": "Vi-p",
-            "pos": "noun",
-            "lvl": 2,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_vile",
-                "dict_vijiko"
-            ],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_people"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Kagibun Vip missing.",
-                    "eng": "The vip (very important person) was greatly needed."
-                },
-                {
-                    "kln": "Miite Vip eng' yuto.",
-                    "eng": "There is vip (very important person) over there."
-                },
-                {
-                    "kln": "Machei Vip nguno.",
-                    "eng": "He wants vip (very important person) now."
-                }
-            ]
-        },
-        {
             "id": "dict_virusi",
             "kln": "Virusi",
-            "eng": "A term meaning virus",
+            "eng": "Virus",
             "phon": "Vi-ru-si",
             "pos": "noun",
             "lvl": 2,
@@ -381,7 +121,7 @@
         {
             "id": "dict_visa",
             "kln": "Visa",
-            "eng": "A term meaning visa",
+            "eng": "Visa",
             "phon": "Vi-sa",
             "pos": "noun",
             "lvl": 2,
@@ -417,47 +157,9 @@
             ]
         },
         {
-            "id": "dict_vitu",
-            "kln": "Vitu",
-            "eng": "Refers to things (swahili loan)",
-            "phon": "Vi-tu",
-            "pos": "noun",
-            "lvl": 2,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_vile",
-                "dict_vunja"
-            ],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_objects"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Kigeero Vitu amut.",
-                    "eng": "We saw things (swahili loan) yesterday."
-                },
-                {
-                    "kln": "Tos igoochech Vitu.",
-                    "eng": "Please give us the things (swahili loan)."
-                },
-                {
-                    "kln": "Kagibun Vitu missing.",
-                    "eng": "The things (swahili loan) was greatly needed."
-                }
-            ]
-        },
-        {
             "id": "dict_viwalo",
             "kln": "Viwalo",
-            "eng": "Refers to clothes (sheng)",
+            "eng": "Clothes",
             "phon": "Vi-wa-lo",
             "pos": "noun",
             "lvl": 3,
@@ -495,7 +197,7 @@
         {
             "id": "dict_vokali",
             "kln": "Vokali",
-            "eng": "A term meaning vowel",
+            "eng": "Vowel",
             "phon": "Vo-ka-li",
             "pos": "noun",
             "lvl": 2,
@@ -533,7 +235,7 @@
         {
             "id": "dict_volium",
             "kln": "Volium",
-            "eng": "A term meaning volume",
+            "eng": "Volume",
             "phon": "Vo-li-um",
             "pos": "noun",
             "lvl": 2,
@@ -572,7 +274,7 @@
         {
             "id": "dict_voti",
             "kln": "Voti",
-            "eng": "A term meaning vote",
+            "eng": "Vote",
             "phon": "Vo-ti",
             "pos": "noun",
             "lvl": 1,
@@ -604,159 +306,6 @@
                 {
                     "kln": "Miite Voti eng' yuto.",
                     "eng": "There is vote over there."
-                }
-            ]
-        },
-        {
-            "id": "dict_vuka",
-            "kln": "Vuka",
-            "eng": "Refers to cross (swahili loan)",
-            "phon": "Vu-ka",
-            "pos": "verb",
-            "lvl": 2,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_vile",
-                "dict_vunja"
-            ],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_movement"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Kigeero Vuka amut.",
-                    "eng": "We saw cross (swahili loan) yesterday."
-                },
-                {
-                    "kln": "Tos igoochech Vuka.",
-                    "eng": "Please give us the cross (swahili loan)."
-                },
-                {
-                    "kln": "Machei Vuka nguno.",
-                    "eng": "He wants cross (swahili loan) now."
-                }
-            ]
-        },
-        {
-            "id": "dict_vumilia",
-            "kln": "Vumilia",
-            "eng": "Refers to persevere (swahili loan)",
-            "phon": "Vu-mi-li-a",
-            "pos": "verb",
-            "lvl": 2,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_vile",
-                "dict_vunja"
-            ],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_actions",
-                "topic_virtues"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Kagibun Vumilia missing.",
-                    "eng": "The persevere (swahili loan) was greatly needed."
-                },
-                {
-                    "kln": "Miite Vumilia eng' yuto.",
-                    "eng": "There is persevere (swahili loan) over there."
-                },
-                {
-                    "kln": "Tos igoochech Vumilia.",
-                    "eng": "Please give us the persevere (swahili loan)."
-                }
-            ]
-        },
-        {
-            "id": "dict_vuna",
-            "kln": "Vuna",
-            "eng": "Refers to harvest (swahili loan)",
-            "phon": "Vu-na",
-            "pos": "verb",
-            "lvl": 2,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_vile",
-                "dict_vunja"
-            ],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_farm"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Kagibun Vuna missing.",
-                    "eng": "The harvest (swahili loan) was greatly needed."
-                },
-                {
-                    "kln": "Miite Vuna eng' yuto.",
-                    "eng": "There is harvest (swahili loan) over there."
-                },
-                {
-                    "kln": "Machei Vuna nguno.",
-                    "eng": "He wants harvest (swahili loan) now."
-                }
-            ]
-        },
-        {
-            "id": "dict_vunja",
-            "kln": "Vunja",
-            "eng": "Refers to break (swahili loan)",
-            "phon": "Vun-ja",
-            "pos": "verb",
-            "lvl": 2,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_vile",
-                "dict_vitu"
-            ],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_actions"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Tos igoochech Vunja.",
-                    "eng": "Please give us the break (swahili loan)."
-                },
-                {
-                    "kln": "Machei Vunja nguno.",
-                    "eng": "He wants break (swahili loan) now."
-                },
-                {
-                    "kln": "Kigeero Vunja amut.",
-                    "eng": "We saw break (swahili loan) yesterday."
                 }
             ]
         }

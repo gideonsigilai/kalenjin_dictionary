@@ -1,12 +1,12 @@
 {
     "module_id": "core_dictionary_v1",
-    "version": 1.4,
-    "total_words": 28,
+    "version": 2.0,
+    "total_words": 31,
     "entries": [
         {
             "id": "dict_jagi",
             "kln": "Jagi",
-            "eng": "Refers to jug (loan - eng)",
+            "eng": "Jug",
             "phon": "Ja-gi",
             "pos": "noun",
             "lvl": 1,
@@ -44,7 +44,7 @@
         {
             "id": "dict_jaji",
             "kln": "Jaji",
-            "eng": "Refers to judge (loan - eng)",
+            "eng": "Judge",
             "phon": "Ja-ji",
             "pos": "noun",
             "lvl": 2,
@@ -82,7 +82,7 @@
         {
             "id": "dict_jak",
             "kln": "Jak",
-            "eng": "Refers to car jack (loan - eng)",
+            "eng": "Car jack",
             "phon": "Jak",
             "pos": "noun",
             "lvl": 2,
@@ -94,8 +94,9 @@
             ],
             "plural": "Jaks",
             "syn_ids": [
-                "dict_juisi",
-                "dict_jini"
+                "dict_jek",
+                "dict_jini",
+                "dict_juisi"
             ],
             "ant_ids": [],
             "topic_ids": [
@@ -121,7 +122,7 @@
         {
             "id": "dict_jaket",
             "kln": "Jaket",
-            "eng": "Describes jacket (loan - eng)",
+            "eng": "Jacket",
             "phon": "Ja-ket",
             "pos": "noun",
             "lvl": 1,
@@ -159,7 +160,7 @@
         {
             "id": "dict_jam",
             "kln": "Jam",
-            "eng": "Refers to jam (food or traffic) (loan - eng)",
+            "eng": "Jam (food or traffic)",
             "phon": "Jam",
             "pos": "noun",
             "lvl": 1,
@@ -198,7 +199,7 @@
         {
             "id": "dict_jambazi",
             "kln": "Jambazi",
-            "eng": "Refers to thug / gangster (loan - swa)",
+            "eng": "Thug or gangster",
             "phon": "Jam-ba-zi",
             "pos": "noun",
             "lvl": 2,
@@ -237,7 +238,7 @@
         {
             "id": "dict_jamhuri",
             "kln": "Jamhuri",
-            "eng": "Refers to republic / holiday (loan - swa)",
+            "eng": "Republic or holiday",
             "phon": "Jam-hu-ri",
             "pos": "noun",
             "lvl": 2,
@@ -276,7 +277,7 @@
         {
             "id": "dict_januari",
             "kln": "Januari",
-            "eng": "Refers to january (loan - eng)",
+            "eng": "January",
             "phon": "Ja-nu-a-ri",
             "pos": "noun",
             "lvl": 1,
@@ -315,7 +316,7 @@
         {
             "id": "dict_jaribu",
             "kln": "Jaribu",
-            "eng": "Refers to try / attempt (loan - swa)",
+            "eng": "To try or attempt",
             "phon": "Ja-ri-bu",
             "pos": "verb",
             "lvl": 1,
@@ -353,7 +354,7 @@
         {
             "id": "dict_jek",
             "kln": "Jek",
-            "eng": "Denotes jack (tool) (loan - eng)",
+            "eng": "Jack (tool)",
             "phon": "Jek",
             "pos": "noun",
             "lvl": 2,
@@ -365,8 +366,9 @@
             ],
             "plural": "Jeks",
             "syn_ids": [
-                "dict_juisi",
-                "dict_jini"
+                "dict_jak",
+                "dict_jini",
+                "dict_juisi"
             ],
             "ant_ids": [],
             "topic_ids": [
@@ -391,7 +393,7 @@
         {
             "id": "dict_jela",
             "kln": "Jela",
-            "eng": "Refers to jail / prison (loan - eng)",
+            "eng": "Jail or prison",
             "phon": "Je-la",
             "pos": "noun",
             "lvl": 1,
@@ -430,7 +432,7 @@
         {
             "id": "dict_jembe",
             "kln": "Jembe",
-            "eng": "Refers to hoe (loan - swa)",
+            "eng": "Hoe",
             "phon": "Jem-be",
             "pos": "noun",
             "lvl": 1,
@@ -469,7 +471,7 @@
         {
             "id": "dict_jenereta",
             "kln": "Jenereta",
-            "eng": "Refers to generator (loan - eng)",
+            "eng": "Generator",
             "phon": "Je-ne-re-ta",
             "pos": "noun",
             "lvl": 2,
@@ -508,7 +510,7 @@
         {
             "id": "dict_jeri",
             "kln": "Jeri",
-            "eng": "Refers to jerrycan (loan - eng)",
+            "eng": "Jerrycan",
             "phon": "Je-ri",
             "pos": "noun",
             "lvl": 1,
@@ -547,7 +549,7 @@
         {
             "id": "dict_jesu",
             "kln": "Jesu",
-            "eng": "Refers to jesus (loan - biblical)",
+            "eng": "Jesus",
             "phon": "Je-su",
             "pos": "noun",
             "lvl": 1,
@@ -585,7 +587,7 @@
         {
             "id": "dict_jibu",
             "kln": "Jibu",
-            "eng": "Refers to answer / reply (loan - swa)",
+            "eng": "To answer or reply",
             "phon": "Ji-bu",
             "pos": "verb",
             "lvl": 1,
@@ -623,7 +625,7 @@
         {
             "id": "dict_jiko",
             "kln": "Jiko",
-            "eng": "Refers to kitchen / stove (loan - swa)",
+            "eng": "Kitchen or stove",
             "phon": "Ji-ko",
             "pos": "noun",
             "lvl": 1,
@@ -662,7 +664,7 @@
         {
             "id": "dict_jina",
             "kln": "Jina",
-            "eng": "Refers to name (loan - swa)",
+            "eng": "Name",
             "phon": "Ji-na",
             "pos": "noun",
             "lvl": 1,
@@ -700,7 +702,7 @@
         {
             "id": "dict_jini",
             "kln": "Jini",
-            "eng": "Refers to spirit / demon (loan - swa)",
+            "eng": "Spirit or demon",
             "phon": "Ji-ni",
             "pos": "noun",
             "lvl": 2,
@@ -738,7 +740,7 @@
         {
             "id": "dict_jip",
             "kln": "Jip",
-            "eng": "Refers to jeep (loan - eng)",
+            "eng": "Jeep",
             "phon": "Jip",
             "pos": "noun",
             "lvl": 2,
@@ -776,7 +778,7 @@
         {
             "id": "dict_jirani",
             "kln": "Jirani",
-            "eng": "Refers to neighbor (loan - swa)",
+            "eng": "Neighbor",
             "phon": "Ji-ra-ni",
             "pos": "noun",
             "lvl": 1,
@@ -813,48 +815,9 @@
             ]
         },
         {
-            "id": "dict_jo",
-            "kln": "Jo",
-            "eng": "Refers to yo! / man (slang)",
-            "phon": "Jo",
-            "pos": "interjection",
-            "lvl": 1,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_jini",
-                "dict_jaji"
-            ],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_greetings",
-                "topic_slang"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Kagibun Jo missing.",
-                    "eng": "The yo! / man (slang) was greatly needed."
-                },
-                {
-                    "kln": "Tos igoochech Jo.",
-                    "eng": "Please give us the yo! / man (slang)."
-                },
-                {
-                    "kln": "Miite Jo eng' yuto.",
-                    "eng": "There is yo! / man (slang) over there."
-                }
-            ]
-        },
-        {
             "id": "dict_job",
             "kln": "Job",
-            "eng": "Refers to job (loan - eng)",
+            "eng": "Job",
             "phon": "Job",
             "pos": "noun",
             "lvl": 1,
@@ -890,47 +853,9 @@
             ]
         },
         {
-            "id": "dict_jok",
-            "kln": "Jok",
-            "eng": "Refers to joke (loan - eng)",
-            "phon": "Jok",
-            "pos": "noun",
-            "lvl": 2,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": "Joks",
-            "syn_ids": [
-                "dict_juisi",
-                "dict_jini"
-            ],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_communication"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Miite Jok eng' yuto.",
-                    "eng": "There is joke (loan - eng) over there."
-                },
-                {
-                    "kln": "Kigeero Jok amut.",
-                    "eng": "We saw joke (loan - eng) yesterday."
-                },
-                {
-                    "kln": "Tos igoochech Jok.",
-                    "eng": "Please give us the joke (loan - eng)."
-                }
-            ]
-        },
-        {
             "id": "dict_juisi",
             "kln": "Juisi",
-            "eng": "Refers to juice (loan - eng)",
+            "eng": "Juice",
             "phon": "Jui-si",
             "pos": "noun",
             "lvl": 1,
@@ -969,7 +894,7 @@
         {
             "id": "dict_julai",
             "kln": "Julai",
-            "eng": "Refers to july (loan - eng)",
+            "eng": "July",
             "phon": "Ju-lai",
             "pos": "noun",
             "lvl": 1,
@@ -1008,7 +933,7 @@
         {
             "id": "dict_jumamosi",
             "kln": "Jumamosi",
-            "eng": "Refers to saturday (loan - swa)",
+            "eng": "Saturday",
             "phon": "Ju-ma-mo-si",
             "pos": "noun",
             "lvl": 1,
@@ -1047,7 +972,7 @@
         {
             "id": "dict_juni",
             "kln": "Juni",
-            "eng": "Refers to june (loan - eng)",
+            "eng": "June",
             "phon": "Ju-ni",
             "pos": "noun",
             "lvl": 1,
@@ -1080,6 +1005,121 @@
                 {
                     "kln": "Kigeero Juni amut.",
                     "eng": "We saw june (loan - eng) yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_jumatatu",
+            "kln": "Jumatatu",
+            "eng": "Monday",
+            "phon": "Ju-ma-ta-tu",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_time",
+                "topic_calendar"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_jumanne",
+            "kln": "Jumanne",
+            "eng": "Tuesday",
+            "phon": "Ju-ma-nne",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_time",
+                "topic_calendar"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_jumatano",
+            "kln": "Jumatano",
+            "eng": "Wednesday",
+            "phon": "Ju-ma-ta-no",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_time",
+                "topic_calendar"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_jumapili",
+            "kln": "Jumapili",
+            "eng": "Sunday",
+            "phon": "Ju-ma-pi-li",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_time",
+                "topic_calendar"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_jaluo",
+            "kln": "Jaluo",
+            "eng": "Luo (ethnic group)",
+            "phon": "Ja-lu-o",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Kipsigis",
+                "Nandi"
+            ],
+            "plural": "Jaluon",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_culture"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Jaluon koinye ab aram.",
+                    "eng": "The Luo live by the lake."
                 }
             ]
         }

@@ -1,12 +1,12 @@
 {
     "module_id": "core_dictionary_v1",
-    "version": 2.5,
-    "total_words": 155,
+    "version": 3.2,
+    "total_words": 178,
     "entries": [
         {
             "id": "dict_o",
             "kln": "O",
-            "eng": "Refers to big / large",
+            "eng": "big / large",
             "phon": "Oh",
             "pos": "adjective",
             "lvl": 1,
@@ -42,7 +42,7 @@
         {
             "id": "dict_oba",
             "kln": "Oba",
-            "eng": "Refers to go (plural command)",
+            "eng": "go (plural command)",
             "phon": "O-ba",
             "pos": "verb",
             "lvl": 1,
@@ -81,7 +81,7 @@
         {
             "id": "dict_obo",
             "kln": "Obo",
-            "eng": "Refers to of (plural possessive)",
+            "eng": "of (plural possessive)",
             "phon": "O-bo",
             "pos": "pronoun",
             "lvl": 1,
@@ -118,7 +118,7 @@
         {
             "id": "dict_obwa",
             "kln": "Obwa",
-            "eng": "Refers to come (plural command)",
+            "eng": "come (plural command)",
             "phon": "Ob-wa",
             "pos": "verb",
             "lvl": 1,
@@ -158,7 +158,7 @@
         {
             "id": "dict_och",
             "kln": "Och",
-            "eng": "A term meaning push",
+            "eng": "push",
             "phon": "Och",
             "pos": "verb",
             "lvl": 2,
@@ -196,9 +196,9 @@
         {
             "id": "dict_oeng",
             "kln": "Oeng'",
-            "eng": "A term meaning two",
+            "eng": "two",
             "phon": "O-eng",
-            "pos": "number",
+            "pos": "numeral",
             "lvl": 1,
             "root_id": null,
             "dialects": [
@@ -232,7 +232,7 @@
         {
             "id": "dict_ofis",
             "kln": "Ofis",
-            "eng": "Refers to office (loan - eng)",
+            "eng": "office (loan - eng)",
             "phon": "O-fis",
             "pos": "noun",
             "lvl": 1,
@@ -271,7 +271,7 @@
         {
             "id": "dict_oga",
             "kln": "Oga",
-            "eng": "Refers to give (plural)",
+            "eng": "give (plural)",
             "phon": "O-ga",
             "pos": "verb",
             "lvl": 1,
@@ -308,7 +308,7 @@
         {
             "id": "dict_ogei",
             "kln": "Ogei",
-            "eng": "Refers to harvest (plural command)",
+            "eng": "harvest (plural command)",
             "phon": "O-gei",
             "pos": "verb",
             "lvl": 1,
@@ -346,7 +346,7 @@
         {
             "id": "dict_ogo",
             "kln": "Ogo",
-            "eng": "Refers to give (plural command)",
+            "eng": "give (plural command)",
             "phon": "O-go",
             "pos": "verb",
             "lvl": 1,
@@ -383,7 +383,7 @@
         {
             "id": "dict_ogu",
             "kln": "Ogu",
-            "eng": "Refers to become (plural)",
+            "eng": "become (plural)",
             "phon": "O-gu",
             "pos": "verb",
             "lvl": 2,
@@ -420,7 +420,7 @@
         {
             "id": "dict_oi",
             "kln": "Oi",
-            "eng": "Refers to yes (response)",
+            "eng": "yes (response)",
             "phon": "Oi",
             "pos": "interjection",
             "lvl": 1,
@@ -459,7 +459,7 @@
         {
             "id": "dict_oii",
             "kln": "Oii",
-            "eng": "Refers to yes (emphasis)",
+            "eng": "yes (emphasis)",
             "phon": "Oi-i",
             "pos": "interjection",
             "lvl": 1,
@@ -496,7 +496,7 @@
         {
             "id": "dict_oin",
             "kln": "Oin",
-            "eng": "Refers to ram (variant)",
+            "eng": "ram (variant)",
             "phon": "O-in",
             "pos": "noun",
             "lvl": 2,
@@ -533,7 +533,7 @@
         {
             "id": "dict_oindet",
             "kln": "Oindet",
-            "eng": "Denotes tracker / spy",
+            "eng": "tracker / spy",
             "phon": "O-in-det",
             "pos": "noun",
             "lvl": 2,
@@ -568,7 +568,7 @@
         {
             "id": "dict_okwek",
             "kln": "Okwek",
-            "eng": "Denotes you (plural)",
+            "eng": "you (plural)",
             "phon": "Ok-wek",
             "pos": "pronoun",
             "lvl": 1,
@@ -606,7 +606,7 @@
         {
             "id": "dict_ole",
             "kln": "Ole",
-            "eng": "Refers to where / the place",
+            "eng": "where / the place",
             "phon": "O-le",
             "pos": "noun",
             "lvl": 1,
@@ -644,7 +644,7 @@
         {
             "id": "dict_olen",
             "kln": "Olen",
-            "eng": "Refers to say (plural)",
+            "eng": "say (plural)",
             "phon": "O-len",
             "pos": "verb",
             "lvl": 2,
@@ -681,7 +681,7 @@
         {
             "id": "dict_oli",
             "kln": "Oli",
-            "eng": "Refers to there (distant/specific)",
+            "eng": "there (distant/specific)",
             "phon": "O-li",
             "pos": "adverb",
             "lvl": 1,
@@ -721,7 +721,7 @@
         {
             "id": "dict_olo",
             "kln": "Olo",
-            "eng": "Refers to where (variant of ole)",
+            "eng": "where (variant of ole)",
             "phon": "O-lo",
             "pos": "noun",
             "lvl": 2,
@@ -758,7 +758,7 @@
         {
             "id": "dict_olto",
             "kln": "Olto",
-            "eng": "Refers to place / location",
+            "eng": "place / location",
             "phon": "Ol-to",
             "pos": "noun",
             "lvl": 1,
@@ -795,7 +795,7 @@
         {
             "id": "dict_om",
             "kln": "Om",
-            "eng": "Refers to eat (plural command)",
+            "eng": "eat (plural command)",
             "phon": "Om",
             "pos": "verb",
             "lvl": 1,
@@ -833,7 +833,7 @@
         {
             "id": "dict_omi",
             "kln": "Omi",
-            "eng": "Refers to are present (plural)",
+            "eng": "are present (plural)",
             "phon": "O-mi",
             "pos": "verb",
             "lvl": 1,
@@ -872,7 +872,7 @@
         {
             "id": "dict_onde",
             "kln": "Onde",
-            "eng": "A term meaning chase",
+            "eng": "chase",
             "phon": "On-de",
             "pos": "verb",
             "lvl": 1,
@@ -910,7 +910,7 @@
         {
             "id": "dict_ong",
             "kln": "Ong",
-            "eng": "Refers to get away / move",
+            "eng": "get away / move",
             "phon": "Ong",
             "pos": "verb",
             "lvl": 1,
@@ -947,7 +947,7 @@
         {
             "id": "dict_onge",
             "kln": "Onge",
-            "eng": "Refers to decrease (plural)",
+            "eng": "decrease (plural)",
             "phon": "O-nge",
             "pos": "verb",
             "lvl": 1,
@@ -985,7 +985,7 @@
         {
             "id": "dict_ongo",
             "kln": "Ong'o",
-            "eng": "Refers to which ones?",
+            "eng": "which ones?",
             "phon": "O-ngo",
             "pos": "pronoun",
             "lvl": 1,
@@ -1023,7 +1023,7 @@
         {
             "id": "dict_ono",
             "kln": "Ono",
-            "eng": "Refers to chase / drive away",
+            "eng": "chase / drive away",
             "phon": "O-no",
             "pos": "verb",
             "lvl": 1,
@@ -1060,7 +1060,7 @@
         {
             "id": "dict_oon",
             "kln": "Oon",
-            "eng": "Refers to chase away",
+            "eng": "chase away",
             "phon": "O-on",
             "pos": "verb",
             "lvl": 2,
@@ -1099,7 +1099,7 @@
         {
             "id": "dict_op",
             "kln": "Op",
-            "eng": "Refers to rotten (plural)",
+            "eng": "rotten (plural)",
             "phon": "Op",
             "pos": "adjective",
             "lvl": 1,
@@ -1136,7 +1136,7 @@
         {
             "id": "dict_or",
             "kln": "Or",
-            "eng": "Refers to path / clan (indefinite)",
+            "eng": "path / clan (indefinite)",
             "phon": "Or",
             "pos": "noun",
             "lvl": 1,
@@ -1174,7 +1174,7 @@
         {
             "id": "dict_ore_dist",
             "kln": "Ore",
-            "eng": "Refers to there (distant)",
+            "eng": "there (distant)",
             "phon": "O-re",
             "pos": "adverb",
             "lvl": 1,
@@ -1214,7 +1214,7 @@
         {
             "id": "dict_oret",
             "kln": "Oret",
-            "eng": "Denotes the road / path / clan lineage",
+            "eng": "the road / path / clan lineage",
             "phon": "O-ret",
             "pos": "noun",
             "lvl": 1,
@@ -1252,7 +1252,7 @@
         {
             "id": "dict_orgo",
             "kln": "Orgo",
-            "eng": "Refers to medicine man (short form)",
+            "eng": "medicine man (short form)",
             "phon": "Or-go",
             "pos": "noun",
             "lvl": 2,
@@ -1290,7 +1290,7 @@
         {
             "id": "dict_orit",
             "kln": "Orit",
-            "eng": "A term meaning inside",
+            "eng": "inside",
             "phon": "O-rit",
             "pos": "adverb",
             "lvl": 1,
@@ -1329,7 +1329,7 @@
         {
             "id": "dict_orkoiyot",
             "kln": "Orkoiyot",
-            "eng": "Refers to prophet / leader / seer",
+            "eng": "prophet / leader / seer",
             "phon": "Or-koi-yot",
             "pos": "noun",
             "lvl": 2,
@@ -1367,7 +1367,7 @@
         {
             "id": "dict_oro",
             "kln": "Oro",
-            "eng": "Refers to which road?",
+            "eng": "which road?",
             "phon": "O-ro",
             "pos": "noun",
             "lvl": 1,
@@ -1405,7 +1405,7 @@
         {
             "id": "dict_os",
             "kln": "Os",
-            "eng": "Refers to push (variant)",
+            "eng": "push (variant)",
             "phon": "Os",
             "pos": "verb",
             "lvl": 1,
@@ -1444,7 +1444,7 @@
         {
             "id": "dict_osiek",
             "kln": "Osiek",
-            "eng": "Refers to old men (plural)",
+            "eng": "old men (plural)",
             "phon": "O-si-ek",
             "pos": "noun",
             "lvl": 1,
@@ -1484,7 +1484,7 @@
         {
             "id": "dict_osnet",
             "kln": "Osnet",
-            "eng": "A term for marriage / wedding (dialect)",
+            "eng": "marriage / wedding (dialect)",
             "phon": "Os-net",
             "pos": "noun",
             "lvl": 3,
@@ -1522,7 +1522,7 @@
         {
             "id": "dict_osor",
             "kln": "Osor",
-            "eng": "Refers to save / rescue",
+            "eng": "save / rescue",
             "phon": "O-sor",
             "pos": "verb",
             "lvl": 1,
@@ -1559,7 +1559,7 @@
         {
             "id": "dict_osot",
             "kln": "Osot",
-            "eng": "Refers to relative (in-law)",
+            "eng": "relative (in-law)",
             "phon": "Osot",
             "pos": "noun",
             "lvl": 2,
@@ -1596,7 +1596,7 @@
         {
             "id": "dict_oti",
             "kln": "Oti",
-            "eng": "Refers to small (plural)",
+            "eng": "small (plural)",
             "phon": "O-ti",
             "pos": "adjective",
             "lvl": 2,
@@ -1635,7 +1635,7 @@
         {
             "id": "dict_otu",
             "kln": "Otu",
-            "eng": "Refers to grow (plural)",
+            "eng": "grow (plural)",
             "phon": "O-tu",
             "pos": "verb",
             "lvl": 1,
@@ -1673,7 +1673,7 @@
         {
             "id": "dict_oun",
             "kln": "Oun",
-            "eng": "Refers to wash (plural command)",
+            "eng": "wash (plural command)",
             "phon": "O-un",
             "pos": "verb",
             "lvl": 1,
@@ -1711,7 +1711,7 @@
         {
             "id": "dict_owol",
             "kln": "Owol",
-            "eng": "Refers to answer (plural)",
+            "eng": "answer (plural)",
             "phon": "O-wol",
             "pos": "verb",
             "lvl": 1,
@@ -1748,7 +1748,7 @@
         {
             "id": "dict_oyai",
             "kln": "Oyai",
-            "eng": "Refers to do (plural command)",
+            "eng": "do (plural command)",
             "phon": "O-yai",
             "pos": "verb",
             "lvl": 1,
@@ -1785,7 +1785,7 @@
         {
             "id": "dict_obat",
             "kln": "Obat",
-            "eng": "Refers to cultivate (plural)",
+            "eng": "cultivate (plural)",
             "phon": "O-bat",
             "pos": "verb",
             "lvl": 1,
@@ -1822,7 +1822,7 @@
         {
             "id": "dict_ochok",
             "kln": "Ochok",
-            "eng": "Refers to hurry (plural)",
+            "eng": "hurry (plural)",
             "phon": "O-chok",
             "pos": "verb",
             "lvl": 1,
@@ -1859,7 +1859,7 @@
         {
             "id": "dict_ogere",
             "kln": "Ogere",
-            "eng": "Refers to see (plural)",
+            "eng": "see (plural)",
             "phon": "O-ge-re",
             "pos": "verb",
             "lvl": 1,
@@ -1896,7 +1896,7 @@
         {
             "id": "dict_ogur",
             "kln": "Ogur",
-            "eng": "Refers to call (plural)",
+            "eng": "call (plural)",
             "phon": "O-gur",
             "pos": "verb",
             "lvl": 1,
@@ -1933,7 +1933,7 @@
         {
             "id": "dict_oib",
             "kln": "Oib",
-            "eng": "Refers to carry (plural)",
+            "eng": "carry (plural)",
             "phon": "O-ib",
             "pos": "verb",
             "lvl": 1,
@@ -1970,7 +1970,7 @@
         {
             "id": "dict_oil",
             "kln": "Oil",
-            "eng": "Refers to anoint (plural)",
+            "eng": "anoint (plural)",
             "phon": "O-il",
             "pos": "verb",
             "lvl": 1,
@@ -2008,7 +2008,7 @@
         {
             "id": "dict_oim",
             "kln": "Oim",
-            "eng": "Refers to refuse (plural)",
+            "eng": "refuse (plural)",
             "phon": "O-im",
             "pos": "verb",
             "lvl": 1,
@@ -2047,7 +2047,7 @@
         {
             "id": "dict_oit",
             "kln": "Oit",
-            "eng": "Refers to arrive (plural)",
+            "eng": "arrive (plural)",
             "phon": "O-it",
             "pos": "verb",
             "lvl": 1,
@@ -2084,7 +2084,7 @@
         {
             "id": "dict_okany",
             "kln": "Okany",
-            "eng": "Refers to wait (plural)",
+            "eng": "wait (plural)",
             "phon": "O-kany",
             "pos": "verb",
             "lvl": 1,
@@ -2121,7 +2121,7 @@
         {
             "id": "dict_okas",
             "kln": "Okas",
-            "eng": "Refers to listen (plural)",
+            "eng": "listen (plural)",
             "phon": "O-kas",
             "pos": "verb",
             "lvl": 1,
@@ -2159,7 +2159,7 @@
         {
             "id": "dict_okei",
             "kln": "Okei",
-            "eng": "Refers to milk (plural)",
+            "eng": "milk (plural)",
             "phon": "O-kei",
             "pos": "verb",
             "lvl": 1,
@@ -2197,7 +2197,7 @@
         {
             "id": "dict_oker",
             "kln": "Oker",
-            "eng": "Refers to close (plural)",
+            "eng": "close (plural)",
             "phon": "O-ker",
             "pos": "verb",
             "lvl": 1,
@@ -2236,7 +2236,7 @@
         {
             "id": "dict_oki",
             "kln": "Oki",
-            "eng": "Refers to catch (plural)",
+            "eng": "catch (plural)",
             "phon": "O-ki",
             "pos": "verb",
             "lvl": 1,
@@ -2273,7 +2273,7 @@
         {
             "id": "dict_oko",
             "kln": "Oko",
-            "eng": "Refers to give (plural)",
+            "eng": "give (plural)",
             "phon": "O-ko",
             "pos": "verb",
             "lvl": 1,
@@ -2310,7 +2310,7 @@
         {
             "id": "dict_okol",
             "kln": "Okol",
-            "eng": "Refers to plant (plural)",
+            "eng": "plant (plural)",
             "phon": "O-kol",
             "pos": "verb",
             "lvl": 1,
@@ -2347,7 +2347,7 @@
         {
             "id": "dict_okon",
             "kln": "Okon",
-            "eng": "Refers to give (plural)",
+            "eng": "give (plural)",
             "phon": "O-kon",
             "pos": "verb",
             "lvl": 1,
@@ -2384,7 +2384,7 @@
         {
             "id": "dict_okony",
             "kln": "Okony",
-            "eng": "Refers to keep / protect (plural)",
+            "eng": "keep / protect (plural)",
             "phon": "O-kony",
             "pos": "verb",
             "lvl": 1,
@@ -2421,7 +2421,7 @@
         {
             "id": "dict_okot",
             "kln": "Okot",
-            "eng": "Refers to even if",
+            "eng": "even if",
             "phon": "O-kot",
             "pos": "conjunction",
             "lvl": 1,
@@ -2458,7 +2458,7 @@
         {
             "id": "dict_okwer",
             "kln": "Okwer",
-            "eng": "Refers to hit (plural)",
+            "eng": "hit (plural)",
             "phon": "O-kwer",
             "pos": "verb",
             "lvl": 1,
@@ -2496,7 +2496,7 @@
         {
             "id": "dict_okwong",
             "kln": "Okwong",
-            "eng": "Refers to surprise (plural)",
+            "eng": "surprise (plural)",
             "phon": "O-kwong",
             "pos": "verb",
             "lvl": 1,
@@ -2533,7 +2533,7 @@
         {
             "id": "dict_olabat",
             "kln": "Olabat",
-            "eng": "Refers to run (plural)",
+            "eng": "run (plural)",
             "phon": "O-la-bat",
             "pos": "verb",
             "lvl": 1,
@@ -2573,7 +2573,7 @@
         {
             "id": "dict_olach",
             "kln": "Olach",
-            "eng": "Refers to forgive (plural)",
+            "eng": "forgive (plural)",
             "phon": "O-lach",
             "pos": "verb",
             "lvl": 1,
@@ -2611,7 +2611,7 @@
         {
             "id": "dict_olal",
             "kln": "Olal",
-            "eng": "Refers to show (plural)",
+            "eng": "show (plural)",
             "phon": "O-lal",
             "pos": "verb",
             "lvl": 1,
@@ -2648,7 +2648,7 @@
         {
             "id": "dict_olany",
             "kln": "Olany",
-            "eng": "Refers to climg (plural)",
+            "eng": "To climb (plural form)",
             "phon": "O-lany",
             "pos": "verb",
             "lvl": 1,
@@ -2685,7 +2685,7 @@
         {
             "id": "dict_olim",
             "kln": "Olim",
-            "eng": "Refers to hear (plural) / visit",
+            "eng": "hear (plural) / visit",
             "phon": "O-lim",
             "pos": "verb",
             "lvl": 1,
@@ -2722,7 +2722,7 @@
         {
             "id": "dict_olu",
             "kln": "Olu",
-            "eng": "Refers to shine (plural)",
+            "eng": "shine (plural)",
             "phon": "O-lu",
             "pos": "verb",
             "lvl": 1,
@@ -2759,7 +2759,7 @@
         {
             "id": "dict_oluch",
             "kln": "Oluch",
-            "eng": "Refers to hide (plural)",
+            "eng": "hide (plural)",
             "phon": "O-luch",
             "pos": "verb",
             "lvl": 1,
@@ -2796,7 +2796,7 @@
         {
             "id": "dict_oluk",
             "kln": "Oluk",
-            "eng": "Refers to swallow (plural)",
+            "eng": "swallow (plural)",
             "phon": "O-luk",
             "pos": "verb",
             "lvl": 1,
@@ -2834,7 +2834,7 @@
         {
             "id": "dict_olul",
             "kln": "Olul",
-            "eng": "Refers to fall (plural)",
+            "eng": "fall (plural)",
             "phon": "O-lul",
             "pos": "verb",
             "lvl": 1,
@@ -2871,7 +2871,7 @@
         {
             "id": "dict_olut",
             "kln": "Olut",
-            "eng": "Refers to uproot (plural)",
+            "eng": "uproot (plural)",
             "phon": "O-lut",
             "pos": "verb",
             "lvl": 1,
@@ -2909,7 +2909,7 @@
         {
             "id": "dict_omach",
             "kln": "Omach",
-            "eng": "Refers to want (plural)",
+            "eng": "want (plural)",
             "phon": "O-mach",
             "pos": "verb",
             "lvl": 1,
@@ -2947,7 +2947,7 @@
         {
             "id": "dict_ome",
             "kln": "Ome",
-            "eng": "Refers to dry (plural)",
+            "eng": "dry (plural)",
             "phon": "O-me",
             "pos": "adjective",
             "lvl": 1,
@@ -2984,7 +2984,7 @@
         {
             "id": "dict_omeny",
             "kln": "Omeny",
-            "eng": "Refers to live / dwell (plural)",
+            "eng": "live / dwell (plural)",
             "phon": "O-meny",
             "pos": "verb",
             "lvl": 1,
@@ -3021,7 +3021,7 @@
         {
             "id": "dict_omut",
             "kln": "Omut",
-            "eng": "Refers to bring (plural)",
+            "eng": "bring (plural)",
             "phon": "O-mut",
             "pos": "verb",
             "lvl": 1,
@@ -3059,7 +3059,7 @@
         {
             "id": "dict_omwa",
             "kln": "Omwa",
-            "eng": "Refers to tell (plural)",
+            "eng": "tell (plural)",
             "phon": "O-mwa",
             "pos": "verb",
             "lvl": 1,
@@ -3096,7 +3096,7 @@
         {
             "id": "dict_omwat",
             "kln": "Omwat",
-            "eng": "Refers to circumcise (plural)",
+            "eng": "circumcise (plural)",
             "phon": "O-mwat",
             "pos": "verb",
             "lvl": 1,
@@ -3134,7 +3134,7 @@
         {
             "id": "dict_onai",
             "kln": "Onai",
-            "eng": "Refers to know (plural)",
+            "eng": "know (plural)",
             "phon": "O-nai",
             "pos": "verb",
             "lvl": 1,
@@ -3171,7 +3171,7 @@
         {
             "id": "dict_onam",
             "kln": "Onam",
-            "eng": "Refers to catch / hold (plural)",
+            "eng": "catch / hold (plural)",
             "phon": "O-nam",
             "pos": "verb",
             "lvl": 1,
@@ -3210,7 +3210,7 @@
         {
             "id": "dict_onget",
             "kln": "Ong'et",
-            "eng": "A term for arise / wake up (plural)",
+            "eng": "arise / wake up (plural)",
             "phon": "O-nget",
             "pos": "verb",
             "lvl": 1,
@@ -3249,7 +3249,7 @@
         {
             "id": "dict_onyo",
             "kln": "Onyo",
-            "eng": "Refers to come (plural)",
+            "eng": "come (plural)",
             "phon": "O-nyo",
             "pos": "verb",
             "lvl": 1,
@@ -3288,7 +3288,7 @@
         {
             "id": "dict_onyor",
             "kln": "Onyor",
-            "eng": "Refers to find (plural)",
+            "eng": "find (plural)",
             "phon": "O-nyor",
             "pos": "verb",
             "lvl": 1,
@@ -3325,7 +3325,7 @@
         {
             "id": "dict_opar",
             "kln": "Opar",
-            "eng": "Refers to kill (plural)",
+            "eng": "kill (plural)",
             "phon": "O-par",
             "pos": "verb",
             "lvl": 1,
@@ -3363,7 +3363,7 @@
         {
             "id": "dict_opir",
             "kln": "Opir",
-            "eng": "Refers to beat (plural)",
+            "eng": "beat (plural)",
             "phon": "O-pir",
             "pos": "verb",
             "lvl": 1,
@@ -3400,7 +3400,7 @@
         {
             "id": "dict_opit",
             "kln": "Opit",
-            "eng": "Refers to grow / raise (plural)",
+            "eng": "grow / raise (plural)",
             "phon": "O-pit",
             "pos": "verb",
             "lvl": 1,
@@ -3438,7 +3438,7 @@
         {
             "id": "dict_ori",
             "kln": "Ori",
-            "eng": "Refers to break (plural)",
+            "eng": "break (plural)",
             "phon": "O-ri",
             "pos": "verb",
             "lvl": 1,
@@ -3476,7 +3476,7 @@
         {
             "id": "dict_oru",
             "kln": "Oru",
-            "eng": "Refers to sleep (plural)",
+            "eng": "sleep (plural)",
             "phon": "O-ru",
             "pos": "verb",
             "lvl": 1,
@@ -3516,7 +3516,7 @@
         {
             "id": "dict_orup",
             "kln": "Orup",
-            "eng": "Refers to join / pile (plural)",
+            "eng": "join / pile (plural)",
             "phon": "O-rup",
             "pos": "verb",
             "lvl": 1,
@@ -3553,7 +3553,7 @@
         {
             "id": "dict_osa",
             "kln": "Osa",
-            "eng": "Refers to pray / beseech (plural)",
+            "eng": "pray / beseech (plural)",
             "phon": "O-sa",
             "pos": "verb",
             "lvl": 1,
@@ -3591,7 +3591,7 @@
         {
             "id": "dict_osir",
             "kln": "Osir",
-            "eng": "Refers to pass / write (plural)",
+            "eng": "pass / write (plural)",
             "phon": "O-sir",
             "pos": "verb",
             "lvl": 1,
@@ -3629,7 +3629,7 @@
         {
             "id": "dict_osom",
             "kln": "Osom",
-            "eng": "Refers to read / learn (plural)",
+            "eng": "read / learn (plural)",
             "phon": "O-som",
             "pos": "verb",
             "lvl": 1,
@@ -3667,7 +3667,7 @@
         {
             "id": "dict_otes",
             "kln": "Otes",
-            "eng": "Refers to add / increase (plural)",
+            "eng": "add / increase (plural)",
             "phon": "O-tes",
             "pos": "verb",
             "lvl": 1,
@@ -3705,7 +3705,7 @@
         {
             "id": "dict_otil",
             "kln": "Otil",
-            "eng": "Refers to cut (plural)",
+            "eng": "cut (plural)",
             "phon": "O-til",
             "pos": "verb",
             "lvl": 1,
@@ -3742,7 +3742,7 @@
         {
             "id": "dict_otore",
             "kln": "Otore",
-            "eng": "Refers to help (plural)",
+            "eng": "help (plural)",
             "phon": "O-tore",
             "pos": "verb",
             "lvl": 1,
@@ -3779,7 +3779,7 @@
         {
             "id": "dict_ochey",
             "kln": "Ochey",
-            "eng": "A term meaning amazing",
+            "eng": "amazing",
             "phon": "Ochey",
             "pos": "noun",
             "lvl": 1,
@@ -3814,7 +3814,7 @@
         {
             "id": "dict_ooya",
             "kln": "Ooya",
-            "eng": "Refers to arbitrate a dispute",
+            "eng": "arbitrate a dispute",
             "phon": "Ooya",
             "pos": "noun",
             "lvl": 1,
@@ -3881,7 +3881,7 @@
         {
             "id": "dict_ooncheet",
             "kln": "Ooncheet",
-            "eng": "A term for calamity",
+            "eng": "calamity",
             "phon": "Ooncheet",
             "pos": "noun",
             "lvl": 1,
@@ -3916,7 +3916,7 @@
         {
             "id": "dict_olbulit",
             "kln": "Olbulit",
-            "eng": "Refers to camping site for warriors",
+            "eng": "camping site for warriors",
             "phon": "Olbulit",
             "pos": "noun",
             "lvl": 1,
@@ -3951,7 +3951,7 @@
         {
             "id": "dict_ooreet",
             "kln": "Ooreet",
-            "eng": "Describes clan",
+            "eng": "clan",
             "phon": "Ooreet",
             "pos": "noun",
             "lvl": 1,
@@ -3983,7 +3983,7 @@
         {
             "id": "dict_os_1",
             "kln": "Oōs",
-            "eng": "A term meaning abort",
+            "eng": "abort",
             "phon": "Oōs",
             "pos": "noun",
             "lvl": 1,
@@ -4018,7 +4018,7 @@
         {
             "id": "dict_otwaakintet",
             "kln": "Otwaakintet",
-            "eng": "A term for assistant",
+            "eng": "assistant",
             "phon": "Otwaakintet",
             "pos": "noun",
             "lvl": 1,
@@ -4199,7 +4199,7 @@
             "kln": "Oeng",
             "eng": "Two",
             "phon": "Oeng",
-            "pos": "number",
+            "pos": "numeral",
             "lvl": 1,
             "root_id": null,
             "dialects": [
@@ -5412,6 +5412,568 @@
                     "eng": "The dark brown was greatly needed."
                 }
             ]
+        },
+        {
+            "id": "dict_ortinwek",
+            "kln": "Ortinwek",
+            "eng": "Clans; lineages",
+            "phon": "Or-tin-wek",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_family",
+                "topic_culture"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_ok",
+            "kln": "Ok",
+            "eng": "to drink",
+            "phon": "Ok",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_water",
+                "topic_food"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Ok beek.",
+                    "eng": "Drink water."
+                }
+            ]
+        },
+        {
+            "id": "dict_ook",
+            "kln": "Ook",
+            "eng": "to drink",
+            "phon": "Ook",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_water",
+                "topic_food"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_oktoba",
+            "kln": "Oktoba",
+            "eng": "October",
+            "phon": "Ok-to-ba",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_time",
+                "topic_calendar"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_ongwan",
+            "kln": "Ong'wan",
+            "eng": "Four",
+            "phon": "Ong'-wan",
+            "pos": "numeral",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_numbers",
+                "topic_math"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_orgoiyot",
+            "kln": "Orgoiyot",
+            "eng": "Prophet; seer; diviner",
+            "phon": "Or-goi-yot",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Kipsigis"
+            ],
+            "plural": "Orgoiik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_culture",
+                "topic_religion"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Orgoiyot ne ng'ore.",
+                    "eng": "A prophet who foretells."
+                }
+            ]
+        },
+        {
+            "id": "dict_orkoiik",
+            "kln": "Orkoiik",
+            "eng": "Prophets; diviners",
+            "phon": "Or-koi-ik",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_culture",
+                "topic_religion"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_orkoik",
+            "kln": "Orkoik",
+            "eng": "Prophet-leaders; ritual authorities",
+            "phon": "Or-koik",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_culture",
+                "topic_law"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_oiik",
+            "kln": "Oiik",
+            "eng": "spirits of the dead; ancestral spirits",
+            "phon": "O-iik",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_religion",
+                "topic_culture"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Oiik che bo kaa.",
+                    "eng": "The spirits of the family."
+                }
+            ]
+        },
+        {
+            "id": "dict_oik",
+            "kln": "Oik",
+            "eng": "Spirits of the dead, ancestral spirits",
+            "phon": "O-ik",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_culture"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_oros",
+            "kln": "Oros",
+            "eng": "only, merely (exclusive focus particle)",
+            "phon": "o-ros",
+            "pos": "particle",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Oros kiit tugul.",
+                    "eng": "Only the child came."
+                }
+            ]
+        },
+        {
+            "id": "dict_oony",
+            "kln": "Oony",
+            "eng": "which (relative interrogative marker)",
+            "phon": "oo-ny",
+            "pos": "pronoun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_grammar"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_omenyo",
+            "kln": "Omenyo",
+            "eng": "omen / sign (bad or good)",
+            "phon": "O-men-yo",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Omenyok",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_astronomy",
+                "topic_supernatural",
+                "topic_folklore"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kipchogong' omenyo ou pap.",
+                    "eng": "The shooting star is a bad omen."
+                }
+            ]
+        },
+        {
+            "id": "dict_olakwet",
+            "kln": "Olakwet",
+            "eng": "many (used for multiple stars)",
+            "phon": "O-la-kwet",
+            "pos": "adjective",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_astronomy",
+                "topic_descriptors"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_oltet",
+            "kln": "Ol'tet",
+            "eng": "exchange; barter (balanced swap)",
+            "phon": "Ol-tet",
+            "pos": "verb",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_trade",
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Ol'tet nyarkwong kipkond ab boit.",
+                    "eng": "He bartered a hoe for grain."
+                }
+            ]
+        },
+        {
+            "id": "dict_oborut",
+            "kln": "Oborut",
+            "eng": "negotiator of bride-wealth; go-between",
+            "phon": "O-bo-rut",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Oborutik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_wedding"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Oborut ab tuinoot koito.",
+                    "eng": "The go-between arranges bride-wealth."
+                }
+            ]
+        },
+        {
+            "id": "dict_oop",
+            "kln": "Oop",
+            "eng": "All; whole; entire",
+            "phon": "Oop",
+            "pos": "adjective",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_quantity"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Oop kipisiryat",
+                    "eng": "All youths"
+                }
+            ]
+        },
+        {
+            "id": "dict_orkoyot",
+            "kln": "Orkoyot",
+            "eng": "Prophet-leader / Seer",
+            "phon": "Or-ko-yot",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Orkoyotin",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_culture",
+                "topic_leadership"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Orkoyot ab bororiet.",
+                    "eng": "The seer/prophet of the clan."
+                }
+            ]
+        },
+        {
+            "id": "dict_osio",
+            "kln": "Osio",
+            "eng": "first bath (newborn)",
+            "phon": "o-si-o",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_ritual"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kipsiset osio kobo amun.",
+                    "eng": "The baby's first bath was done with herbs."
+                }
+            ]
+        },
+        {
+            "id": "dict_olotumek",
+            "kln": "Olotumek",
+            "eng": "One who has killed an enemy in battle",
+            "phon": "O-lo-tu-mek",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_warfare",
+                "topic_culture"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Olotumek kimisai.",
+                    "eng": "He is honored as one who killed an enemy."
+                }
+            ]
+        },
+        {
+            "id": "dict_orkoiet",
+            "kln": "Orkoiet",
+            "eng": "red ochre (used for warrior body painting)",
+            "phon": "Or-koiet",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis",
+                "Marakwet"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_ornaments"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Murenet orkoiet eng' yugo.",
+                    "eng": "The warrior wore red ochre."
+                }
+            ]
+        },
+        {
+            "id": "dict_olambo",
+            "kln": "Olambo",
+            "eng": "children; offspring as collective heirs of parental estate",
+            "phon": "o-lam-bo",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_general"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Olambo alim kipumet ab baba.",
+                    "eng": "The children inherit their father's cattle."
+                }
+            ]
+        },
+        {
+            "id": "dict_osoit",
+            "kln": "Osoit",
+            "eng": "wild honey from forest bees",
+            "phon": "O-soit",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_food"
+            ],
+            "cult_id": null,
+            "ex": []
         }
     ]
 }

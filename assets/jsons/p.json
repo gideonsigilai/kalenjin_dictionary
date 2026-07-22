@@ -1,12 +1,12 @@
 {
     "module_id": "core_dictionary_v1",
-    "version": 2.5,
-    "total_words": 171,
+    "version": 3.3,
+    "total_words": 188,
     "entries": [
         {
             "id": "dict_pach",
             "kln": "Pach",
-            "eng": "Refers to divide / split / share",
+            "eng": "To divide, split, or share",
             "phon": "Pach",
             "pos": "verb",
             "lvl": 2,
@@ -45,7 +45,7 @@
         {
             "id": "dict_padut",
             "kln": "Padut",
-            "eng": "Refers to footpath (dialect)",
+            "eng": "Footpath (dialect)",
             "phon": "Pa-dut",
             "pos": "noun",
             "lvl": 2,
@@ -82,7 +82,7 @@
         {
             "id": "dict_pagach",
             "kln": "Pagach",
-            "eng": "Refers to leave / abandon",
+            "eng": "To leave or abandon",
             "phon": "Pa-gach",
             "pos": "verb",
             "lvl": 2,
@@ -119,7 +119,7 @@
         {
             "id": "dict_paka",
             "kln": "Paka",
-            "eng": "A term meaning cat",
+            "eng": "Cat",
             "phon": "Pa-ka",
             "pos": "noun",
             "lvl": 1,
@@ -156,7 +156,7 @@
         {
             "id": "dict_pakach",
             "kln": "Pakach",
-            "eng": "Refers to leave behind",
+            "eng": "To leave behind",
             "phon": "Pa-kach",
             "pos": "verb",
             "lvl": 2,
@@ -193,7 +193,7 @@
         {
             "id": "dict_pal",
             "kln": "Pal",
-            "eng": "Refers to dig / excavate",
+            "eng": "To dig or excavate",
             "phon": "Pal",
             "pos": "verb",
             "lvl": 1,
@@ -204,8 +204,9 @@
             ],
             "plural": null,
             "syn_ids": [
-                "dict_par",
-                "dict_pakach"
+                "dict_bal",
+                "dict_pakach",
+                "dict_par"
             ],
             "ant_ids": [],
             "topic_ids": [
@@ -231,7 +232,7 @@
         {
             "id": "dict_pan",
             "kln": "Pan",
-            "eng": "The act of bewitch",
+            "eng": "To bewitch",
             "phon": "Pan",
             "pos": "verb",
             "lvl": 2,
@@ -267,7 +268,7 @@
         {
             "id": "dict_panga",
             "kln": "Panga",
-            "eng": "A term meaning machete",
+            "eng": "Machete",
             "phon": "Pan-ga",
             "pos": "noun",
             "lvl": 1,
@@ -305,7 +306,7 @@
         {
             "id": "dict_pany",
             "kln": "Pany",
-            "eng": "Refers to meat (variant)",
+            "eng": "Meat (variant)",
             "phon": "Pany",
             "pos": "noun",
             "lvl": 1,
@@ -342,7 +343,7 @@
         {
             "id": "dict_par",
             "kln": "Par",
-            "eng": "The act of kill / to hit hard",
+            "eng": "To kill or hit hard",
             "phon": "Par",
             "pos": "verb",
             "lvl": 1,
@@ -353,8 +354,9 @@
             ],
             "plural": null,
             "syn_ids": [
-                "dict_pyu",
-                "dict_pagach"
+                "dict_bar",
+                "dict_pagach",
+                "dict_pyu"
             ],
             "ant_ids": [
                 "dict_sobe"
@@ -382,7 +384,7 @@
         {
             "id": "dict_para",
             "kln": "Para",
-            "eng": "Refers to wide / broad",
+            "eng": "Wide or broad",
             "phon": "Pa-ra",
             "pos": "adjective",
             "lvl": 2,
@@ -417,89 +419,9 @@
             ]
         },
         {
-            "id": "dict_pas",
-            "kln": "Pas",
-            "eng": "Refers to pass (exam / go through)",
-            "phon": "Pas",
-            "pos": "verb",
-            "lvl": 1,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_par",
-                "dict_pakach"
-            ],
-            "ant_ids": [
-                "dict_bel"
-            ],
-            "topic_ids": [
-                "topic_actions",
-                "topic_school"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Miite Pas eng' yuto.",
-                    "eng": "There is pass (exam / go through) over there."
-                },
-                {
-                    "kln": "Machei Pas nguno.",
-                    "eng": "He wants pass (exam / go through) now."
-                },
-                {
-                    "kln": "Kigeero Pas amut.",
-                    "eng": "We saw pass (exam / go through) yesterday."
-                }
-            ]
-        },
-        {
-            "id": "dict_pata",
-            "kln": "Pata",
-            "eng": "Refers to hinge / joint",
-            "phon": "Pa-ta",
-            "pos": "noun",
-            "lvl": 2,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": "Patas",
-            "syn_ids": [
-                "dict_par",
-                "dict_pakach"
-            ],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_tools",
-                "topic_body"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Kagibun Pata missing.",
-                    "eng": "The hinge / joint was greatly needed."
-                },
-                {
-                    "kln": "Machei Pata nguno.",
-                    "eng": "He wants hinge / joint now."
-                },
-                {
-                    "kln": "Tos igoochech Pata.",
-                    "eng": "Please give us the hinge / joint."
-                }
-            ]
-        },
-        {
             "id": "dict_patet",
             "kln": "Patet",
-            "eng": "Denotes back (body)",
+            "eng": "Back (body)",
             "phon": "Pa-tet",
             "pos": "noun",
             "lvl": 1,
@@ -533,7 +455,7 @@
         {
             "id": "dict_pe",
             "kln": "Pe",
-            "eng": "Refers to go (variant)",
+            "eng": "To go (variant)",
             "phon": "Pe",
             "pos": "verb",
             "lvl": 1,
@@ -572,7 +494,7 @@
         {
             "id": "dict_pek",
             "kln": "Pek",
-            "eng": "Describes water (dialect)",
+            "eng": "Water (dialect)",
             "phon": "Pek",
             "pos": "noun",
             "lvl": 1,
@@ -609,7 +531,7 @@
         {
             "id": "dict_pel",
             "kln": "Pel",
-            "eng": "Refers to burn (variant)",
+            "eng": "To burn (variant)",
             "phon": "Pel",
             "pos": "verb",
             "lvl": 1,
@@ -620,8 +542,9 @@
             ],
             "plural": null,
             "syn_ids": [
-                "dict_pakach",
-                "dict_pagach"
+                "dict_bel",
+                "dict_pagach",
+                "dict_pakach"
             ],
             "ant_ids": [],
             "topic_ids": [
@@ -647,7 +570,7 @@
         {
             "id": "dict_pele",
             "kln": "Pele",
-            "eng": "Refers to elephant (variant)",
+            "eng": "Elephant (variant)",
             "phon": "Pe-le",
             "pos": "noun",
             "lvl": 1,
@@ -684,7 +607,7 @@
         {
             "id": "dict_penda",
             "kln": "Penda",
-            "eng": "Refers to meat (dialect)",
+            "eng": "Meat (dialect)",
             "phon": "Pen-da",
             "pos": "noun",
             "lvl": 1,
@@ -721,7 +644,7 @@
         {
             "id": "dict_pendat",
             "kln": "Pendat",
-            "eng": "A term meaning vest",
+            "eng": "Vest",
             "phon": "Pen-dat",
             "pos": "noun",
             "lvl": 1,
@@ -759,7 +682,7 @@
         {
             "id": "dict_pesa",
             "kln": "Pesa",
-            "eng": "A term meaning money",
+            "eng": "Money",
             "phon": "Pe-sa",
             "pos": "noun",
             "lvl": 1,
@@ -797,7 +720,7 @@
         {
             "id": "dict_pet",
             "kln": "Pet",
-            "eng": "Refers to day (variant)",
+            "eng": "Day (variant)",
             "phon": "Pet",
             "pos": "noun",
             "lvl": 1,
@@ -836,7 +759,7 @@
         {
             "id": "dict_pi",
             "kln": "Pi",
-            "eng": "Refers to satisfy (hunger)",
+            "eng": "To satisfy (hunger)",
             "phon": "Pi",
             "pos": "verb",
             "lvl": 1,
@@ -874,7 +797,7 @@
         {
             "id": "dict_picha",
             "kln": "Picha",
-            "eng": "Refers to picture / photo",
+            "eng": "Picture or photo",
             "phon": "Pi-cha",
             "pos": "noun",
             "lvl": 1,
@@ -912,7 +835,7 @@
         {
             "id": "dict_pik",
             "kln": "Pik",
-            "eng": "Describes people (variant)",
+            "eng": "People (variant)",
             "phon": "Pik",
             "pos": "noun",
             "lvl": 1,
@@ -948,7 +871,7 @@
         {
             "id": "dict_pil",
             "kln": "Pil",
-            "eng": "Refers to spear (variant)",
+            "eng": "Spear (variant)",
             "phon": "Pil",
             "pos": "noun",
             "lvl": 2,
@@ -985,7 +908,7 @@
         {
             "id": "dict_pili",
             "kln": "Pili",
-            "eng": "A term meaning pepper",
+            "eng": "Pepper",
             "phon": "Pi-li",
             "pos": "noun",
             "lvl": 1,
@@ -1023,7 +946,7 @@
         {
             "id": "dict_pip",
             "kln": "Pip",
-            "eng": "Refers to shake off",
+            "eng": "To shake off",
             "phon": "Pip",
             "pos": "verb",
             "lvl": 2,
@@ -1060,7 +983,7 @@
         {
             "id": "dict_pir",
             "kln": "Pir",
-            "eng": "Refers to beat / strike",
+            "eng": "To beat or strike",
             "phon": "Pir",
             "pos": "verb",
             "lvl": 1,
@@ -1097,7 +1020,7 @@
         {
             "id": "dict_pirtit",
             "kln": "Pirtit",
-            "eng": "Refers to bark (tree)",
+            "eng": "Bark (tree)",
             "phon": "Pir-tit",
             "pos": "noun",
             "lvl": 2,
@@ -1135,7 +1058,7 @@
         {
             "id": "dict_pish",
             "kln": "Pish",
-            "eng": "A term meaning sprinkle",
+            "eng": "To sprinkle",
             "phon": "Pish",
             "pos": "verb",
             "lvl": 2,
@@ -1172,7 +1095,7 @@
         {
             "id": "dict_pit",
             "kln": "Pit",
-            "eng": "Refers to grow / sprout",
+            "eng": "To grow or sprout",
             "phon": "Pit",
             "pos": "verb",
             "lvl": 1,
@@ -1210,7 +1133,7 @@
         {
             "id": "dict_piy",
             "kln": "Piy",
-            "eng": "Refers to satisfy / full",
+            "eng": "To satisfy or become full",
             "phon": "Piy",
             "pos": "verb",
             "lvl": 1,
@@ -1250,7 +1173,7 @@
         {
             "id": "dict_po",
             "kln": "Po",
-            "eng": "Refers to of (variant)",
+            "eng": "Of (variant)",
             "phon": "Po",
             "pos": "preposition",
             "lvl": 1,
@@ -1287,7 +1210,7 @@
         {
             "id": "dict_poi",
             "kln": "Poi",
-            "eng": "Refers to work (variant)",
+            "eng": "To work (variant)",
             "phon": "Poi",
             "pos": "verb",
             "lvl": 1,
@@ -1324,7 +1247,7 @@
         {
             "id": "dict_pol",
             "kln": "Pol",
-            "eng": "Refers to quarrel / noise",
+            "eng": "To quarrel or make noise",
             "phon": "Pol",
             "pos": "verb",
             "lvl": 2,
@@ -1363,7 +1286,7 @@
         {
             "id": "dict_polisi",
             "kln": "Polisi",
-            "eng": "A term meaning police",
+            "eng": "Police",
             "phon": "Po-li-si",
             "pos": "noun",
             "lvl": 1,
@@ -1401,7 +1324,7 @@
         {
             "id": "dict_pon",
             "kln": "Pon",
-            "eng": "Refers to bewitch (verb)",
+            "eng": "To bewitch (verb)",
             "phon": "Pon",
             "pos": "verb",
             "lvl": 2,
@@ -1438,7 +1361,7 @@
         {
             "id": "dict_ponindet",
             "kln": "Ponindet",
-            "eng": "Denotes witch / wizard",
+            "eng": "Witch or wizard",
             "phon": "Po-nin-det",
             "pos": "noun",
             "lvl": 2,
@@ -1474,7 +1397,7 @@
         {
             "id": "dict_por",
             "kln": "Por",
-            "eng": "Refers to body (variant)",
+            "eng": "Body (variant)",
             "phon": "Por",
             "pos": "noun",
             "lvl": 1,
@@ -1511,7 +1434,7 @@
         {
             "id": "dict_poror",
             "kln": "Poror",
-            "eng": "Refers to tribe / clan (variant)",
+            "eng": "Tribe or clan (variant)",
             "phon": "Po-ror",
             "pos": "noun",
             "lvl": 1,
@@ -1549,7 +1472,7 @@
         {
             "id": "dict_posta",
             "kln": "Posta",
-            "eng": "Refers to post office",
+            "eng": "Post office",
             "phon": "Pos-ta",
             "pos": "noun",
             "lvl": 1,
@@ -1587,7 +1510,7 @@
         {
             "id": "dict_pun",
             "kln": "Pun",
-            "eng": "Refers to enemy (variant)",
+            "eng": "Enemy (variant)",
             "phon": "Pun",
             "pos": "noun",
             "lvl": 2,
@@ -1626,7 +1549,7 @@
         {
             "id": "dict_pur",
             "kln": "Pur",
-            "eng": "Refers to rotten (variant)",
+            "eng": "Rotten (variant)",
             "phon": "Pur",
             "pos": "adjective",
             "lvl": 2,
@@ -1663,7 +1586,7 @@
         {
             "id": "dict_pus",
             "kln": "Pus",
-            "eng": "Refers to flour (variant)",
+            "eng": "Flour (variant)",
             "phon": "Pus",
             "pos": "noun",
             "lvl": 1,
@@ -1700,7 +1623,7 @@
         {
             "id": "dict_put",
             "kln": "Put",
-            "eng": "Refers to fall (variant)",
+            "eng": "To fall (variant)",
             "phon": "Put",
             "pos": "verb",
             "lvl": 2,
@@ -1737,7 +1660,7 @@
         {
             "id": "dict_pwene",
             "kln": "Pwene",
-            "eng": "Refers to breath / lungs",
+            "eng": "Breath or lungs",
             "phon": "Pwe-ne",
             "pos": "noun",
             "lvl": 2,
@@ -1774,7 +1697,7 @@
         {
             "id": "dict_pwa",
             "kln": "Pwa",
-            "eng": "Refers to come (variant)",
+            "eng": "To come (variant)",
             "phon": "Pwa",
             "pos": "verb",
             "lvl": 1,
@@ -1813,7 +1736,7 @@
         {
             "id": "dict_pyat",
             "kln": "Pyat",
-            "eng": "Refers to separate / different",
+            "eng": "Separate or different",
             "phon": "Pyat",
             "pos": "adjective",
             "lvl": 2,
@@ -1850,7 +1773,7 @@
         {
             "id": "dict_pa",
             "kln": "Pa",
-            "eng": "Refers to father (variant)",
+            "eng": "Father (variant)",
             "phon": "Pa",
             "pos": "noun",
             "lvl": 1,
@@ -1889,7 +1812,7 @@
         {
             "id": "dict_pag",
             "kln": "Pag",
-            "eng": "A term meaning leave",
+            "eng": "To leave",
             "phon": "Pag",
             "pos": "verb",
             "lvl": 2,
@@ -1926,7 +1849,7 @@
         {
             "id": "dict_pai",
             "kln": "Pai",
-            "eng": "A term meaning feed",
+            "eng": "To feed",
             "phon": "Pai",
             "pos": "verb",
             "lvl": 1,
@@ -1963,7 +1886,7 @@
         {
             "id": "dict_pak",
             "kln": "Pak",
-            "eng": "A term meaning leave",
+            "eng": "To leave",
             "phon": "Pak",
             "pos": "verb",
             "lvl": 2,
@@ -2000,7 +1923,7 @@
         {
             "id": "dict_parak",
             "kln": "Parak",
-            "eng": "Refers to up / high / above",
+            "eng": "Up, high, or above",
             "phon": "Pa-rak",
             "pos": "adverb",
             "lvl": 1,
@@ -2011,6 +1934,7 @@
             ],
             "plural": null,
             "syn_ids": [
+                "dict_barak",
                 "dict_poi",
                 "dict_posta"
             ],
@@ -2039,7 +1963,7 @@
         {
             "id": "dict_pay",
             "kln": "Pay",
-            "eng": "Refers to feed (variant)",
+            "eng": "To feed (variant)",
             "phon": "Pay",
             "pos": "verb",
             "lvl": 2,
@@ -2076,7 +2000,7 @@
         {
             "id": "dict_pen",
             "kln": "Pen",
-            "eng": "Refers to press / squeeze (variant)",
+            "eng": "To press or squeeze (variant)",
             "phon": "Pen",
             "pos": "verb",
             "lvl": 2,
@@ -2113,7 +2037,7 @@
         {
             "id": "dict_per",
             "kln": "Per",
-            "eng": "Refers to red (variant)",
+            "eng": "Red (variant)",
             "phon": "Per",
             "pos": "adjective",
             "lvl": 2,
@@ -2150,7 +2074,7 @@
         {
             "id": "dict_pes",
             "kln": "Pes",
-            "eng": "Refers to money (loan)",
+            "eng": "Money (loan)",
             "phon": "Pes",
             "pos": "noun",
             "lvl": 1,
@@ -2188,7 +2112,7 @@
         {
             "id": "dict_pich",
             "kln": "Pich",
-            "eng": "Refers to people (variant)",
+            "eng": "People (variant)",
             "phon": "Pich",
             "pos": "noun",
             "lvl": 1,
@@ -2225,7 +2149,7 @@
         {
             "id": "dict_pik_v2",
             "kln": "Pik",
-            "eng": "Denotes people (variant)",
+            "eng": "People (variant)",
             "phon": "Pik",
             "pos": "noun",
             "lvl": 1,
@@ -2261,7 +2185,7 @@
         {
             "id": "dict_pis",
             "kln": "Pis",
-            "eng": "A term meaning sprinkle",
+            "eng": "To sprinkle",
             "phon": "Pis",
             "pos": "verb",
             "lvl": 2,
@@ -2298,7 +2222,7 @@
         {
             "id": "dict_pos",
             "kln": "Pos",
-            "eng": "Refers to flour (variant)",
+            "eng": "Flour (variant)",
             "phon": "Pos",
             "pos": "noun",
             "lvl": 2,
@@ -2335,7 +2259,7 @@
         {
             "id": "dict_pot",
             "kln": "Pot",
-            "eng": "Refers to lost (variant)",
+            "eng": "Lost (variant)",
             "phon": "Pot",
             "pos": "adjective",
             "lvl": 2,
@@ -2372,7 +2296,7 @@
         {
             "id": "dict_pwen",
             "kln": "Pwen",
-            "eng": "A term meaning breath",
+            "eng": "Breath",
             "phon": "Pwen",
             "pos": "noun",
             "lvl": 1,
@@ -2409,7 +2333,7 @@
         {
             "id": "dict_pye",
             "kln": "Pye",
-            "eng": "Refers to satisfied (human)",
+            "eng": "Satisfied (human)",
             "phon": "Pye",
             "pos": "verb",
             "lvl": 1,
@@ -2446,7 +2370,7 @@
         {
             "id": "dict_pyo",
             "kln": "Pyo",
-            "eng": "A term meaning old",
+            "eng": "Old",
             "phon": "Pyo",
             "pos": "adjective",
             "lvl": 1,
@@ -2485,7 +2409,7 @@
         {
             "id": "dict_pyong",
             "kln": "Pyong",
-            "eng": "Refers to wet (variant)",
+            "eng": "Wet (variant)",
             "phon": "Pyong",
             "pos": "adjective",
             "lvl": 2,
@@ -2524,7 +2448,7 @@
         {
             "id": "dict_pyot",
             "kln": "Pyot",
-            "eng": "Refers to sweat (noun)",
+            "eng": "Sweat (noun)",
             "phon": "Pyot",
             "pos": "noun",
             "lvl": 1,
@@ -2561,7 +2485,7 @@
         {
             "id": "dict_pyu",
             "kln": "Pyu",
-            "eng": "Refers to hard / difficult",
+            "eng": "Hard or difficult",
             "phon": "Pyu",
             "pos": "adjective",
             "lvl": 1,
@@ -2600,7 +2524,7 @@
         {
             "id": "dict_pyuk",
             "kln": "Pyuk",
-            "eng": "A term meaning escape",
+            "eng": "To escape",
             "phon": "Pyuk",
             "pos": "verb",
             "lvl": 2,
@@ -2637,7 +2561,7 @@
         {
             "id": "dict_pyun",
             "kln": "Pyun",
-            "eng": "A term meaning enemy",
+            "eng": "Enemy",
             "phon": "Pyun",
             "pos": "noun",
             "lvl": 1,
@@ -2677,7 +2601,7 @@
         {
             "id": "dict_pyut",
             "kln": "Pyut",
-            "eng": "A term meaning clean",
+            "eng": "To clean",
             "phon": "Pyut",
             "pos": "verb",
             "lvl": 2,
@@ -2716,7 +2640,7 @@
         {
             "id": "dict_pyuu",
             "kln": "Pyuu",
-            "eng": "A term meaning smoke",
+            "eng": "Smoke",
             "phon": "Pyuu",
             "pos": "noun",
             "lvl": 1,
@@ -3169,7 +3093,9 @@
                 "Nandi"
             ],
             "plural": "Ponon",
-            "syn_ids": [],
+            "syn_ids": [
+                "dict_banan"
+            ],
             "ant_ids": [],
             "topic_ids": [
                 "topic_community"
@@ -3416,36 +3342,6 @@
                 {
                     "kln": "Kagibun Pesendo missing.",
                     "eng": "The debt was greatly needed."
-                }
-            ]
-        },
-        {
-            "id": "dict_pokol",
-            "kln": "Pokol",
-            "eng": "Hundred",
-            "phon": "Pokol",
-            "pos": "number",
-            "lvl": 1,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "Nandi"
-            ],
-            "plural": "Pokolaiik",
-            "syn_ids": [],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_math"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Miite Pokol eng' yuto.",
-                    "eng": "There is hundred over there."
-                },
-                {
-                    "kln": "Kagibun Pokol missing.",
-                    "eng": "The hundred was greatly needed."
                 }
             ]
         },
@@ -5597,6 +5493,517 @@
                 {
                     "kln": "Kagibun Pukaandet missing.",
                     "eng": "The froth was greatly needed."
+                }
+            ]
+        },
+        {
+            "id": "dict_pandet",
+            "kln": "Pandet",
+            "eng": "flower",
+            "phon": "Pan-det",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Kipsigis",
+                "Nandi"
+            ],
+            "plural": "Pandek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_plants"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_pilipili",
+            "kln": "Pilipili",
+            "eng": "Pepper, chilli",
+            "phon": "Pi-li-pi-li",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_food"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_pesait",
+            "kln": "Pesait",
+            "eng": "money, cash (a single note or coin)",
+            "phon": "Pe-sa-it",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "General"
+            ],
+            "plural": "Pesaisiek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_commerce"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_poindo",
+            "kln": "Poindo",
+            "eng": "Thank you",
+            "phon": "Poi-ndo",
+            "pos": "interjection",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_greetings"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Poindo sana!",
+                    "eng": "Thank you very much!"
+                }
+            ]
+        },
+        {
+            "id": "dict_poyiet",
+            "kln": "Poyiet",
+            "eng": "suitor; man seeking a bride",
+            "phon": "Po-yi-et",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Poyiek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_wedding"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Poyiet ab koito okony.",
+                    "eng": "The suitor brings bride-wealth."
+                }
+            ]
+        },
+        {
+            "id": "dict_puru",
+            "kln": "Puru",
+            "eng": "sharp crack (of wood burning or twig snapping)",
+            "phon": "Pu-ru",
+            "pos": "interjection",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_sound",
+                "topic_fire"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Puru! Chepkutwek ab majendo.",
+                    "eng": "Crack! A piece of firewood exploded in the fire."
+                }
+            ]
+        },
+        {
+            "id": "dict_phiri",
+            "kln": "Phiri",
+            "eng": "rushing wind sound (air movement, gust)",
+            "phon": "Phi-ri",
+            "pos": "interjection",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_sound",
+                "topic_weather"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Phiri! Suget ab weeng.",
+                    "eng": "Whoosh! The wind is blowing hard."
+                }
+            ]
+        },
+        {
+            "id": "dict_pipi",
+            "kln": "Pipi",
+            "eng": "squeaking or high-pitched crying (infant, small animal)",
+            "phon": "Pi-pi",
+            "pos": "interjection",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_sound",
+                "topic_emotions"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Pipi pipi - lakwet ab.",
+                    "eng": "Wah wah - the baby is crying."
+                }
+            ]
+        },
+        {
+            "id": "dict_poroporo",
+            "kln": "Poroporo",
+            "eng": "pounding or heavy continuous thumping",
+            "phon": "Po-ro-po-ro",
+            "pos": "adverb",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_sound",
+                "topic_work"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Poroporo - muuma ab mesha.",
+                    "eng": "Thump thump - she is pounding grain."
+                }
+            ]
+        },
+        {
+            "id": "dict_poiroi",
+            "kln": "Poiroi",
+            "eng": "jump or leap suddenly (abrupt upward movement)",
+            "phon": "Poi-roi",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Kipsigis",
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_movement"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Poiroi - lakwet ab.",
+                    "eng": "The child jumped up."
+                }
+            ]
+        },
+        {
+            "id": "dict_pitpitpit",
+            "kln": "Pitpitpit",
+            "eng": "fast tapping or drumming sound",
+            "phon": "Pit-pit-pit",
+            "pos": "adverb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_sound",
+                "topic_music"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Pitpitpit - keng'etiet ab.",
+                    "eng": "Tap tap tap - the drum is playing."
+                }
+            ]
+        },
+        {
+            "id": "dict_poiyn",
+            "kln": "Poiyūn",
+            "eng": "to bend; to make bend",
+            "phon": "Poiyūn",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_pletin",
+            "kln": "Pāletin",
+            "eng": "to read for (someone); applicative",
+            "phon": "Pāletin",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions",
+                "topic_education"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_poyot",
+            "kln": "Poyot",
+            "eng": "Rich man / wealthy person",
+            "phon": "Po-yot",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Poyik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_culture",
+                "topic_wealth"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Poyot amun kamet maang.",
+                    "eng": "The rich man has many cattle."
+                }
+            ]
+        },
+        {
+            "id": "dict_piyoyo",
+            "kln": "Piyoyo",
+            "eng": "pastoral boy; young herder",
+            "phon": "Pi-yo-yo",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi"
+            ],
+            "plural": "Piyoyoik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_people"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Piyoyo om kurta",
+                    "eng": "The herder tends the cattle"
+                }
+            ]
+        },
+        {
+            "id": "dict_pech",
+            "kln": "Pech",
+            "eng": "Leopard's silent gait",
+            "phon": "Pech",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Kipsigis",
+                "Tugen"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_animals",
+                "topic_hunting"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_porr",
+            "kln": "Porr",
+            "eng": "shield; rounded ox-hide shield",
+            "phon": "Por",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Porrik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_weapons",
+                "topic_warfare"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Porr ab Nandi.",
+                    "eng": "A Nandi shield."
+                },
+                {
+                    "kln": "Kochui ab porr.",
+                    "eng": "He threw the shield."
+                }
+            ]
+        },
+        {
+            "id": "dict_putini",
+            "kln": "Putini",
+            "eng": "to anoint or rub (body oiling for adornment)",
+            "phon": "Pu-ti-ni",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_ornaments"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Putini kobo silai.",
+                    "eng": "To anoint the body with oil."
+                }
+            ]
+        },
+        {
+            "id": "dict_puisai",
+            "kln": "Puisai",
+            "eng": "to oil or anoint the skin (for shine and beauty)",
+            "phon": "Pui-sai",
+            "pos": "verb",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_ornaments"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Puisai kobo silai.",
+                    "eng": "To anoint the body with oil."
+                }
+            ]
+        },
+        {
+            "id": "dict_piyek",
+            "kln": "Piyek",
+            "eng": "rain-calling ceremony",
+            "phon": "Pi-yek",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis",
+                "Tugen"
+            ],
+            "plural": "Piyekin",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_ritual"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Piyek eng' akachemoosyet muokat.",
+                    "eng": "They performed the rain-calling ceremony in drought."
                 }
             ]
         }

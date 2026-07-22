@@ -1,12 +1,12 @@
 {
     "module_id": "core_dictionary_v1",
-    "version": 2.6,
-    "total_words": 219,
+    "version": 3.4,
+    "total_words": 248,
     "entries": [
         {
             "id": "dict_ra",
             "kln": "Ra",
-            "eng": "A term meaning today",
+            "eng": "today",
             "phon": "Ra",
             "pos": "adverb",
             "lvl": 1,
@@ -45,7 +45,7 @@
         {
             "id": "dict_rabinik",
             "kln": "Rabinik",
-            "eng": "Denotes money",
+            "eng": "money",
             "phon": "Ra-bi-nik",
             "pos": "noun",
             "lvl": 1,
@@ -82,7 +82,7 @@
         {
             "id": "dict_rabis",
             "kln": "Rabis",
-            "eng": "Refers to rubbish / trash (loan - eng)",
+            "eng": "rubbish / trash (loan - eng)",
             "phon": "Ra-bis",
             "pos": "noun",
             "lvl": 2,
@@ -120,7 +120,7 @@
         {
             "id": "dict_rangi",
             "kln": "Rangi",
-            "eng": "Refers to paint / color (loan - swa)",
+            "eng": "paint / color (loan - swa)",
             "phon": "Ran-gi",
             "pos": "noun",
             "lvl": 2,
@@ -159,7 +159,7 @@
         {
             "id": "dict_rani",
             "kln": "Rani",
-            "eng": "Refers to today (emphatic)",
+            "eng": "today (emphatic)",
             "phon": "Ra-ni",
             "pos": "adverb",
             "lvl": 1,
@@ -196,7 +196,7 @@
         {
             "id": "dict_rap",
             "kln": "Rap",
-            "eng": "The act of cover / wrap",
+            "eng": "cover / wrap",
             "phon": "Rap",
             "pos": "verb",
             "lvl": 2,
@@ -230,7 +230,7 @@
         {
             "id": "dict_rara",
             "kln": "Rara",
-            "eng": "Refers to trim / prune",
+            "eng": "trim / prune",
             "phon": "Ra-ra",
             "pos": "verb",
             "lvl": 2,
@@ -268,7 +268,7 @@
         {
             "id": "dict_rat",
             "kln": "Rat",
-            "eng": "Refers to tie / bind / fasten",
+            "eng": "tie / bind / fasten",
             "phon": "Rat",
             "pos": "verb",
             "lvl": 1,
@@ -307,7 +307,7 @@
         {
             "id": "dict_ratet",
             "kln": "Ratet",
-            "eng": "Describes wedding / marriage / binding",
+            "eng": "wedding / marriage / binding",
             "phon": "Ra-tet",
             "pos": "noun",
             "lvl": 1,
@@ -345,7 +345,7 @@
         {
             "id": "dict_re",
             "kln": "Re",
-            "eng": "Refers to river (variant)",
+            "eng": "river (variant)",
             "phon": "Re",
             "pos": "noun",
             "lvl": 1,
@@ -383,7 +383,7 @@
         {
             "id": "dict_rech",
             "kln": "Rech",
-            "eng": "Refers to fish (plural)",
+            "eng": "fish (plural)",
             "phon": "Rech",
             "pos": "noun",
             "lvl": 1,
@@ -421,7 +421,7 @@
         {
             "id": "dict_rechet",
             "kln": "Rechet",
-            "eng": "Denotes fish (singular)",
+            "eng": "fish (singular)",
             "phon": "Re-chet",
             "pos": "noun",
             "lvl": 2,
@@ -458,7 +458,7 @@
         {
             "id": "dict_redio",
             "kln": "Redio",
-            "eng": "Refers to radio (loan - eng)",
+            "eng": "radio (loan - eng)",
             "phon": "Re-di-o",
             "pos": "noun",
             "lvl": 1,
@@ -496,7 +496,7 @@
         {
             "id": "dict_rem",
             "kln": "Rem",
-            "eng": "The act of spear / stab / pain",
+            "eng": "spear / stab / pain",
             "phon": "Rem",
             "pos": "verb",
             "lvl": 2,
@@ -534,7 +534,7 @@
         {
             "id": "dict_rep",
             "kln": "Rep",
-            "eng": "The act of seize / grab",
+            "eng": "seize / grab",
             "phon": "Rep",
             "pos": "verb",
             "lvl": 2,
@@ -571,7 +571,7 @@
         {
             "id": "dict_rib",
             "kln": "Rib",
-            "eng": "Refers to guard / protect",
+            "eng": "guard / protect",
             "phon": "Rib",
             "pos": "verb",
             "lvl": 1,
@@ -609,7 +609,7 @@
         {
             "id": "dict_ribindet",
             "kln": "Ribindet",
-            "eng": "Describes watchman / guardian",
+            "eng": "watchman / guardian",
             "phon": "Ri-bin-det",
             "pos": "noun",
             "lvl": 2,
@@ -644,49 +644,9 @@
             ]
         },
         {
-            "id": "dict_rich",
-            "kln": "Rich",
-            "eng": "Refers to rich (loan)",
-            "phon": "Rich",
-            "pos": "adjective",
-            "lvl": 1,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_redio",
-                "dict_re"
-            ],
-            "ant_ids": [
-                "dict_banan"
-            ],
-            "topic_ids": [
-                "topic_money"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Kagibun Rich missing.",
-                    "eng": "The rich (loan) was greatly needed."
-                },
-                {
-                    "kln": "Kigeero Rich amut.",
-                    "eng": "We saw rich (loan) yesterday."
-                },
-                {
-                    "kln": "Tos igoochech Rich.",
-                    "eng": "Please give us the rich (loan)."
-                }
-            ]
-        },
-        {
             "id": "dict_rid",
             "kln": "Rid",
-            "eng": "A term meaning tighten",
+            "eng": "tighten",
             "phon": "Rid",
             "pos": "verb",
             "lvl": 2,
@@ -724,7 +684,7 @@
         {
             "id": "dict_rik",
             "kln": "Rik",
-            "eng": "Describes go down / descend",
+            "eng": "go down / descend",
             "phon": "Rik",
             "pos": "verb",
             "lvl": 2,
@@ -763,7 +723,7 @@
         {
             "id": "dict_ring",
             "kln": "Ring",
-            "eng": "Refers to run (variant)",
+            "eng": "run (variant)",
             "phon": "Ring",
             "pos": "verb",
             "lvl": 1,
@@ -802,7 +762,7 @@
         {
             "id": "dict_ringat",
             "kln": "Ring'at",
-            "eng": "Refers to ring (finger) (loan)",
+            "eng": "ring (finger) (loan)",
             "phon": "Ring-at",
             "pos": "noun",
             "lvl": 1,
@@ -840,7 +800,7 @@
         {
             "id": "dict_rip",
             "kln": "Rip",
-            "eng": "Refers to guard / watch (variant)",
+            "eng": "guard / watch (variant)",
             "phon": "Rip",
             "pos": "verb",
             "lvl": 1,
@@ -877,7 +837,7 @@
         {
             "id": "dict_rir",
             "kln": "Rir",
-            "eng": "Refers to cry / weep",
+            "eng": "cry / weep",
             "phon": "Rir",
             "pos": "verb",
             "lvl": 1,
@@ -917,7 +877,7 @@
         {
             "id": "dict_rire",
             "kln": "Rire",
-            "eng": "Refers to crying / sorrow",
+            "eng": "crying / sorrow",
             "phon": "Ri-re",
             "pos": "noun",
             "lvl": 2,
@@ -954,7 +914,7 @@
         {
             "id": "dict_rirei",
             "kln": "Rirei",
-            "eng": "Refers to is crying",
+            "eng": "To cry; crying",
             "phon": "Ri-rei",
             "pos": "verb",
             "lvl": 1,
@@ -991,7 +951,7 @@
         {
             "id": "dict_rit",
             "kln": "Rit",
-            "eng": "Refers to go down (variant)",
+            "eng": "go down (variant)",
             "phon": "Rit",
             "pos": "verb",
             "lvl": 2,
@@ -1030,7 +990,7 @@
         {
             "id": "dict_ro",
             "kln": "Ro",
-            "eng": "Refers to ripen (variant)",
+            "eng": "ripen (variant)",
             "phon": "Ro",
             "pos": "verb",
             "lvl": 2,
@@ -1067,7 +1027,7 @@
         {
             "id": "dict_rob",
             "kln": "Rob",
-            "eng": "Refers to rain (verb/noun)",
+            "eng": "rain (verb/noun)",
             "phon": "Rob",
             "pos": "noun",
             "lvl": 1,
@@ -1106,7 +1066,7 @@
         {
             "id": "dict_rogor",
             "kln": "Rogor",
-            "eng": "A term meaning plough",
+            "eng": "plough",
             "phon": "Ro-gor",
             "pos": "noun",
             "lvl": 2,
@@ -1144,7 +1104,7 @@
         {
             "id": "dict_rok",
             "kln": "Rok",
-            "eng": "Refers to tie (variant)",
+            "eng": "tie (variant)",
             "phon": "Rok",
             "pos": "verb",
             "lvl": 2,
@@ -1183,7 +1143,7 @@
         {
             "id": "dict_rop",
             "kln": "Rop",
-            "eng": "Refers to rain (variant)",
+            "eng": "rain (variant)",
             "phon": "Rop",
             "pos": "noun",
             "lvl": 1,
@@ -1220,7 +1180,7 @@
         {
             "id": "dict_ropta",
             "kln": "Ropta",
-            "eng": "Refers to the rain",
+            "eng": "Rain",
             "phon": "Rop-ta",
             "pos": "noun",
             "lvl": 1,
@@ -1257,7 +1217,7 @@
         {
             "id": "dict_ror",
             "kln": "Ror",
-            "eng": "A term meaning laugh",
+            "eng": "laugh",
             "phon": "Ror",
             "pos": "verb",
             "lvl": 1,
@@ -1297,7 +1257,7 @@
         {
             "id": "dict_rori",
             "kln": "Rori",
-            "eng": "A term meaning laughing",
+            "eng": "laughing",
             "phon": "Ro-ri",
             "pos": "verb",
             "lvl": 2,
@@ -1336,7 +1296,7 @@
         {
             "id": "dict_rot",
             "kln": "Rot",
-            "eng": "Refers to flow / leak / drip",
+            "eng": "flow / leak / drip",
             "phon": "Rot",
             "pos": "verb",
             "lvl": 2,
@@ -1374,7 +1334,7 @@
         {
             "id": "dict_roto",
             "kln": "Roto",
-            "eng": "Refers to safari / journey",
+            "eng": "safari / journey",
             "phon": "Ro-to",
             "pos": "noun",
             "lvl": 2,
@@ -1411,7 +1371,7 @@
         {
             "id": "dict_rotwet",
             "kln": "Rotwet",
-            "eng": "Refers to knife",
+            "eng": "knife",
             "phon": "Rot-wet",
             "pos": "noun",
             "lvl": 1,
@@ -1449,7 +1409,7 @@
         {
             "id": "dict_ru",
             "kln": "Ru",
-            "eng": "A term meaning sleep",
+            "eng": "sleep",
             "phon": "Ru",
             "pos": "verb",
             "lvl": 1,
@@ -1489,7 +1449,7 @@
         {
             "id": "dict_rub",
             "kln": "Rub",
-            "eng": "Refers to hunger (verb) / starve",
+            "eng": "hunger (verb) / starve",
             "phon": "Rub",
             "pos": "verb",
             "lvl": 2,
@@ -1528,7 +1488,7 @@
         {
             "id": "dict_rubet",
             "kln": "Rubet",
-            "eng": "Describes hunger / famine",
+            "eng": "hunger / famine",
             "phon": "Ru-bet",
             "pos": "noun",
             "lvl": 2,
@@ -1568,7 +1528,7 @@
         {
             "id": "dict_ruk",
             "kln": "Ruk",
-            "eng": "Refers to mix / stir",
+            "eng": "mix / stir",
             "phon": "Ruk",
             "pos": "verb",
             "lvl": 2,
@@ -1605,7 +1565,7 @@
         {
             "id": "dict_rum",
             "kln": "Rum",
-            "eng": "Refers to spear / stab / kill (ritual)",
+            "eng": "spear / stab / kill (ritual)",
             "phon": "Rum",
             "pos": "verb",
             "lvl": 2,
@@ -1643,7 +1603,7 @@
         {
             "id": "dict_rumba",
             "kln": "Rumba",
-            "eng": "Refers to dance style (loan)",
+            "eng": "dance style (loan)",
             "phon": "Rum-ba",
             "pos": "noun",
             "lvl": 2,
@@ -1682,7 +1642,7 @@
         {
             "id": "dict_run",
             "kln": "Run",
-            "eng": "Refers to fold (variant)",
+            "eng": "fold (variant)",
             "phon": "Run",
             "pos": "verb",
             "lvl": 2,
@@ -1719,7 +1679,7 @@
         {
             "id": "dict_rungut",
             "kln": "Rungut",
-            "eng": "Refers to club / rungu",
+            "eng": "club / rungu",
             "phon": "Run-gut",
             "pos": "noun",
             "lvl": 1,
@@ -1756,7 +1716,7 @@
         {
             "id": "dict_rur",
             "kln": "Rur",
-            "eng": "Refers to ripen / become ripe",
+            "eng": "ripen / become ripe",
             "phon": "Rur",
             "pos": "verb",
             "lvl": 2,
@@ -1794,7 +1754,7 @@
         {
             "id": "dict_rut",
             "kln": "Rut",
-            "eng": "Refers to visit (variant)",
+            "eng": "visit (variant)",
             "phon": "Rut",
             "pos": "verb",
             "lvl": 2,
@@ -1831,7 +1791,7 @@
         {
             "id": "dict_ruto",
             "kln": "Ruto",
-            "eng": "The act of travel / safari",
+            "eng": "travel / safari",
             "phon": "Ru-to",
             "pos": "verb",
             "lvl": 2,
@@ -1868,7 +1828,7 @@
         {
             "id": "dict_rwagan",
             "kln": "Rwagan",
-            "eng": "Refers to youth / young men",
+            "eng": "youth / young men",
             "phon": "Rwa-gan",
             "pos": "noun",
             "lvl": 2,
@@ -1907,7 +1867,7 @@
         {
             "id": "dict_rwai",
             "kln": "Rwai",
-            "eng": "Refers to shine / brighten",
+            "eng": "shine / brighten",
             "phon": "Rwai",
             "pos": "verb",
             "lvl": 2,
@@ -1946,7 +1906,7 @@
         {
             "id": "dict_rwar",
             "kln": "Rwar",
-            "eng": "Refers to prune / trim (trees)",
+            "eng": "prune / trim (trees)",
             "phon": "Rwar",
             "pos": "verb",
             "lvl": 3,
@@ -1983,7 +1943,7 @@
         {
             "id": "dict_rwat",
             "kln": "Rwat",
-            "eng": "A term meaning dream",
+            "eng": "dream",
             "phon": "Rwat",
             "pos": "verb",
             "lvl": 3,
@@ -2020,7 +1980,7 @@
         {
             "id": "dict_rwo",
             "kln": "Rwo",
-            "eng": "Refers to command / rule",
+            "eng": "command / rule",
             "phon": "Rwo",
             "pos": "verb",
             "lvl": 2,
@@ -2057,7 +2017,7 @@
         {
             "id": "dict_rwone",
             "kln": "Rwone",
-            "eng": "Refers to sleeps (plural/continuous)",
+            "eng": "sleeps (plural/continuous)",
             "phon": "Rwo-ne",
             "pos": "verb",
             "lvl": 2,
@@ -2094,7 +2054,7 @@
         {
             "id": "dict_rai",
             "kln": "Rai",
-            "eng": "Refers to crawl (variant)",
+            "eng": "crawl (variant)",
             "phon": "Rai",
             "pos": "verb",
             "lvl": 2,
@@ -2131,7 +2091,7 @@
         {
             "id": "dict_ram",
             "kln": "Ram",
-            "eng": "Refers to harm / hurt (variant)",
+            "eng": "harm / hurt (variant)",
             "phon": "Ram",
             "pos": "verb",
             "lvl": 2,
@@ -2168,7 +2128,7 @@
         {
             "id": "dict_ran",
             "kln": "Ran",
-            "eng": "Refers to prevent (variant)",
+            "eng": "prevent (variant)",
             "phon": "Ran",
             "pos": "verb",
             "lvl": 2,
@@ -2205,7 +2165,7 @@
         {
             "id": "dict_ratia",
             "kln": "Ratia",
-            "eng": "Refers to sausage / mutura",
+            "eng": "sausage / mutura",
             "phon": "Ra-tia",
             "pos": "noun",
             "lvl": 2,
@@ -2242,7 +2202,7 @@
         {
             "id": "dict_reb",
             "kln": "Reb",
-            "eng": "Refers to snatch / grab",
+            "eng": "snatch / grab",
             "phon": "Reb",
             "pos": "verb",
             "lvl": 2,
@@ -2279,7 +2239,7 @@
         {
             "id": "dict_reg",
             "kln": "Reg",
-            "eng": "Refers to descend (variant)",
+            "eng": "descend (variant)",
             "phon": "Reg",
             "pos": "verb",
             "lvl": 2,
@@ -2318,7 +2278,7 @@
         {
             "id": "dict_rek",
             "kln": "Rek",
-            "eng": "A term for intestines (variant)",
+            "eng": "intestines (variant)",
             "phon": "Rek",
             "pos": "noun",
             "lvl": 1,
@@ -2356,7 +2316,7 @@
         {
             "id": "dict_ren",
             "kln": "Ren",
-            "eng": "Refers to cheat (variant)",
+            "eng": "cheat (variant)",
             "phon": "Ren",
             "pos": "verb",
             "lvl": 2,
@@ -2393,7 +2353,7 @@
         {
             "id": "dict_ret",
             "kln": "Ret",
-            "eng": "Refers to beat (variant)",
+            "eng": "beat (variant)",
             "phon": "Ret",
             "pos": "verb",
             "lvl": 2,
@@ -2430,7 +2390,7 @@
         {
             "id": "dict_ri",
             "kln": "Ri",
-            "eng": "Refers to see (variant)",
+            "eng": "see (variant)",
             "phon": "Ri",
             "pos": "verb",
             "lvl": 2,
@@ -2467,7 +2427,7 @@
         {
             "id": "dict_rig",
             "kln": "Rig",
-            "eng": "Refers to bend / curve (variant)",
+            "eng": "bend / curve (variant)",
             "phon": "Rig",
             "pos": "verb",
             "lvl": 2,
@@ -2504,7 +2464,7 @@
         {
             "id": "dict_rik_v2",
             "kln": "Rik",
-            "eng": "A term for go down / descend",
+            "eng": "go down / descend",
             "phon": "Rik",
             "pos": "verb",
             "lvl": 2,
@@ -2543,7 +2503,7 @@
         {
             "id": "dict_rim",
             "kln": "Rim",
-            "eng": "Refers to pierce (variant)",
+            "eng": "pierce (variant)",
             "phon": "Rim",
             "pos": "verb",
             "lvl": 2,
@@ -6947,7 +6907,6 @@
             "pos": "verb",
             "lvl": 2,
             "root_id": null,
-            "is_loan": true,
             "dialects": [
                 "Nandi"
             ],
@@ -7520,6 +7479,706 @@
                     "eng": "The suck was greatly needed."
                 }
             ]
+        },
+        {
+            "id": "dict_rabtai",
+            "kln": "Rabtai",
+            "eng": "sweet potato",
+            "phon": "Rab-tai",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Rabtaik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_plants",
+                "topic_food"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kaam rabtai.",
+                    "eng": "I ate sweet potato."
+                }
+            ]
+        },
+        {
+            "id": "dict_rongoriik",
+            "kln": "Rongoriik",
+            "eng": "Porridge, gruel",
+            "phon": "Ron-go-riik",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_food"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Ee rongoriik.",
+                    "eng": "Drink porridge."
+                }
+            ]
+        },
+        {
+            "id": "dict_rabuinik",
+            "kln": "Rabuinik",
+            "eng": "potatoes",
+            "phon": "Ra-bui-nik",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_farming",
+                "topic_food"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_ripindet",
+            "kln": "Ripindet",
+            "eng": "Herder / shepherd",
+            "phon": "Ri-pin-det",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": "Ripik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_farm",
+                "topic_work"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_raini",
+            "kln": "Raini",
+            "eng": "Today (this very day)",
+            "phon": "Ra-i-ni",
+            "pos": "adverb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Kipsigis",
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_time"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_robei",
+            "kln": "Robei",
+            "eng": "Half of it / a portion",
+            "phon": "Ro-bei",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_numbers",
+                "topic_math"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_ratil",
+            "kln": "Ratil",
+            "eng": "A measure / pound",
+            "phon": "Ra-til",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_numbers",
+                "topic_measurement"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_ratchi",
+            "kln": "Ratchi",
+            "eng": "tie for (someone)",
+            "phon": "Rat-chi",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_work"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_rio",
+            "kln": "Rio",
+            "eng": "To be hungry",
+            "phon": "Ri-o",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_food",
+                "topic_body"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Ario mising.",
+                    "eng": "I am very hungry."
+                }
+            ]
+        },
+        {
+            "id": "dict_ruoret",
+            "kln": "Ruoret",
+            "eng": "a dream",
+            "phon": "Ruo-ret",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "Ruotosiek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_mind"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_ribet",
+            "kln": "Ribet",
+            "eng": "Guarding; keeping; observance",
+            "phon": "Ri-bet",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_ruet",
+            "kln": "Ruet",
+            "eng": "sleep (the state of sleeping)",
+            "phon": "Ru-et",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_health",
+                "topic_body"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_ruuywet",
+            "kln": "Ruuywet",
+            "eng": "dream",
+            "phon": "Ruu-y-wet",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Ruuywek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_health",
+                "topic_body"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_roho",
+            "kln": "Roho",
+            "eng": "spirit; the Holy Spirit",
+            "phon": "Ro-ho",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "is_loan": true,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_religion"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Roho ne tilil.",
+                    "eng": "The Holy Spirit."
+                }
+            ]
+        },
+        {
+            "id": "dict_rutet",
+            "kln": "Rutet",
+            "eng": "Birth; act of being born",
+            "phon": "Ru-tet",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_culture",
+                "topic_family"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_rue",
+            "kln": "Rue",
+            "eng": "To sleep; to dream",
+            "phon": "Ru-e",
+            "pos": "verb",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_culture"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_rabisiek",
+            "kln": "Rabisiek",
+            "eng": "money",
+            "phon": "Ra-bi-siek",
+            "pos": "noun",
+            "lvl": 1,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Rabisiek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_commerce"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Mami rabisiek.",
+                    "eng": "There is no money."
+                }
+            ]
+        },
+        {
+            "id": "dict_ruekomie",
+            "kln": "Rue komie",
+            "eng": "Sleep well / goodnight",
+            "phon": "Ru-e ko-mie",
+            "pos": "phrase",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_greetings"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Rue komie, werit.",
+                    "eng": "Sleep well, boy."
+                }
+            ]
+        },
+        {
+            "id": "dict_ratetabkiptagwotai",
+            "kln": "Ratet ab Kiptagwotai",
+            "eng": "wedding journey; bridal procession",
+            "phon": "Ra-tet ab Kip-tag-wo-tai",
+            "pos": "phrase",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_wedding",
+                "topic_travel"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Ratet ab Kiptagwotai okony eng'.",
+                    "eng": "The wedding procession travels to the groom's home."
+                }
+            ]
+        },
+        {
+            "id": "dict_ruru",
+            "kln": "Ruru",
+            "eng": "low rumbling sound (distant thunder, heavy machinery)",
+            "phon": "Ru-ru",
+            "pos": "interjection",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Keiyo"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_sound",
+                "topic_weather"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Ruru ruru - mulyai ab erianta.",
+                    "eng": "Rumble rumble - thunder is far away."
+                }
+            ]
+        },
+        {
+            "id": "dict_ratin",
+            "kln": "Ratin",
+            "eng": "to hit with; to strike with",
+            "phon": "Ratin",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_ropet",
+            "kln": "Ropet",
+            "eng": "Scraper; tool for scraping hide",
+            "phon": "ro-pet",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Ropiyiot",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_tools"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_roriot",
+            "kln": "Roriot",
+            "eng": "Leather strap; strip of hide for tying",
+            "phon": "ro-ri-ot",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "Rorioyiot",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_general"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_rogon",
+            "kln": "Rogon",
+            "eng": "sitting mat (thicker, more rigid)",
+            "phon": "Ro-gon",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis",
+                "Tugen"
+            ],
+            "plural": "Rogonik",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_household"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Rogon a simek.",
+                    "eng": "strong woven mat"
+                }
+            ]
+        },
+        {
+            "id": "dict_romeiy",
+            "kln": "Romeiy",
+            "eng": "To shoot an arrow",
+            "phon": "Ro-mei-y",
+            "pos": "verb",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_weapons",
+                "topic_hunting"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Kipturii a romeiy kipcut.",
+                    "eng": "The archer shoots an arrow."
+                }
+            ]
+        },
+        {
+            "id": "dict_riwo",
+            "kln": "Riwo",
+            "eng": "migration",
+            "phon": "Ri-wo",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis",
+                "Tugen"
+            ],
+            "plural": "Riwoin",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_movement"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Riwoin iyot muokat.",
+                    "eng": "Migration occurred during drought."
+                }
+            ]
+        },
+        {
+            "id": "dict_romet",
+            "kln": "Romet",
+            "eng": "Entrails; animal intestines examined in divination",
+            "phon": "ro-met",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "General"
+            ],
+            "plural": "Romitosiek",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_animals",
+                "topic_supernatural"
+            ],
+            "cult_id": null,
+            "ex": [
+                {
+                    "kln": "Romet ya nyani ne rorisiek.",
+                    "eng": "The goat's entrails reveal signs."
+                }
+            ]
+        },
+        {
+            "id": "dict_ruot",
+            "kln": "Ruot",
+            "eng": "lion's roar",
+            "phon": "Ruo-ot",
+            "pos": "noun",
+            "lvl": 2,
+            "root_id": null,
+            "dialects": [
+                "General",
+                "Nandi"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_animals"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_roget",
+            "kln": "Roget",
+            "eng": "to track animal by following trail",
+            "phon": "Ro-get",
+            "pos": "verb",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_animals"
+            ],
+            "cult_id": null,
+            "ex": []
+        },
+        {
+            "id": "dict_rotiet",
+            "kln": "Rotiet",
+            "eng": "leopard's low growl (warning sound)",
+            "phon": "Ro-tiet",
+            "pos": "noun",
+            "lvl": 3,
+            "root_id": null,
+            "dialects": [
+                "Nandi",
+                "Kipsigis",
+                "Sabaot"
+            ],
+            "plural": null,
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_animals"
+            ],
+            "cult_id": null,
+            "ex": []
         }
     ]
 }
