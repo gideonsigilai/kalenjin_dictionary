@@ -1,7 +1,7 @@
 {
     "module_id": "core_dictionary_v1",
-    "version": 3.6,
-    "total_words": 667,
+    "version": 3.7,
+    "total_words": 673,
     "entries": [
         {
             "id": "dict_ma",
@@ -21557,6 +21557,159 @@
                 {
                     "kln": "Morotia nyama.",
                     "eng": "Very salty meat."
+                }
+            ]
+        },
+        {
+            "id": "dict_mogombe",
+            "kln": "Mogombe",
+            "eng": "hoe (farming tool)",
+            "phon": "Mo-gom-be",
+            "pos": "noun",
+            "lvl": 2,
+            "dialects": [
+                "General",
+                "Tugen"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_tools",
+                "topic_agriculture"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Mogombe ab mogombe.",
+                    "eng": "A hoe of iron."
+                }
+            ]
+        },
+        {
+            "id": "dict_mwanikabitik",
+            "kln": "Mwanikabitik",
+            "eng": "beaded earring for married women",
+            "phon": "Mwan-i-ka-bi-tik",
+            "pos": "noun",
+            "lvl": 2,
+            "dialects": [
+                "General",
+                "Tugen"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_culture",
+                "topic_clothing"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Mwanikabitik ab mochae.",
+                    "eng": "An earring for a woman."
+                }
+            ]
+        },
+        {
+            "id": "dict_musereita",
+            "kln": "Musereita",
+            "eng": "door (made from muserech tree)",
+            "phon": "Mu-se-rei-ta",
+            "pos": "noun",
+            "lvl": 2,
+            "dialects": [
+                "General"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_household"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Musereita ab muserech.",
+                    "eng": "A door made from wood."
+                }
+            ]
+        },
+        {
+            "id": "dict_muruon",
+            "kln": "Muruon",
+            "eng": "Brown",
+            "phon": "Mu-ru-on",
+            "pos": "adjective",
+            "lvl": 2,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_description"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Muruon terait",
+                    "eng": "Brown earth"
+                }
+            ]
+        },
+        {
+            "id": "dict_mulgul",
+            "kln": "Mulgul",
+            "eng": "January (month name)",
+            "phon": "Mul-gul",
+            "pos": "noun",
+            "lvl": 1,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_time",
+                "topic_agriculture"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Mulgul kipkuei kipkolel.",
+                    "eng": "In January the cattle are thin."
+                }
+            ]
+        },
+        {
+            "id": "dict_morurutik",
+            "kln": "Morurutik",
+            "eng": "Age-set graduation ceremony",
+            "phon": "Mo-ru-ru-tik",
+            "pos": "noun",
+            "lvl": 2,
+            "dialects": [
+                "General",
+                "Nandi"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_ritual",
+                "topic_culture"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Morurutik ab murenik.",
+                    "eng": "The graduation ceremony of initiates."
                 }
             ]
         }

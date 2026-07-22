@@ -1,7 +1,7 @@
 {
     "module_id": "core_dictionary_v1",
-    "version": 2.8,
-    "total_words": 408,
+    "version": 2.9,
+    "total_words": 414,
     "entries": [
         {
             "id": "dict_baa",
@@ -12288,6 +12288,159 @@
                 {
                     "kln": "Chemiyot belit eng' yugo.",
                     "eng": "The girl wore beads."
+                }
+            ]
+        },
+        {
+            "id": "dict_bugandit",
+            "kln": "Bugandit",
+            "eng": "lyre-like stringed instrument",
+            "phon": "Bu-gan-dit",
+            "pos": "noun",
+            "lvl": 2,
+            "dialects": [
+                "General"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_music"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Bugandit ne ng'alak.",
+                    "eng": "An instrument for making music."
+                }
+            ]
+        },
+        {
+            "id": "dict_burkandit",
+            "kln": "Burkandit",
+            "eng": "home-made guitar or stringed lyre",
+            "phon": "Bur-kan-dit",
+            "pos": "noun",
+            "lvl": 2,
+            "dialects": [
+                "General",
+                "Sabaot"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_music"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Burkandit ne musiso.",
+                    "eng": "A hand-made musical instrument."
+                }
+            ]
+        },
+        {
+            "id": "dict_betut",
+            "kln": "Betut",
+            "eng": "Good",
+            "phon": "Be-tut",
+            "pos": "adjective",
+            "lvl": 1,
+            "dialects": [
+                "General"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_description",
+                "topic_general"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Betut nemie",
+                    "eng": "Have a good day"
+                }
+            ]
+        },
+        {
+            "id": "dict_boinyek",
+            "kln": "Boinyek",
+            "eng": "Strong, mighty",
+            "phon": "Boi-nye-k",
+            "pos": "adjective",
+            "lvl": 2,
+            "dialects": [
+                "Kipsigis",
+                "Nandi"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_description",
+                "topic_body"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Boinyek kipwonai",
+                    "eng": "A strong person"
+                }
+            ]
+        },
+        {
+            "id": "dict_buch",
+            "kln": "Buch",
+            "eng": "zero (number)",
+            "phon": "Buch",
+            "pos": "numeral",
+            "lvl": 1,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_numbers"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Buch kipoi kipkuei.",
+                    "eng": "There are zero goats."
+                }
+            ]
+        },
+        {
+            "id": "dict_bureet",
+            "kln": "Bureet",
+            "eng": "September (month name), cold season begins",
+            "phon": "Bu-reet",
+            "pos": "noun",
+            "lvl": 1,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_time",
+                "topic_weather"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Bureet kipsiit koyu koroto.",
+                    "eng": "In September the cold season begins."
                 }
             ]
         }

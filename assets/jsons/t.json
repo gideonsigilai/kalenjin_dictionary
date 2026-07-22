@@ -1,7 +1,7 @@
 {
     "module_id": "core_dictionary_v1",
-    "version": 3.5,
-    "total_words": 650,
+    "version": 3.6,
+    "total_words": 652,
     "entries": [
         {
             "id": "dict_ta",
@@ -21103,6 +21103,56 @@
             ],
             "cult_id": null,
             "ex": []
+        },
+        {
+            "id": "dict_tubei",
+            "kln": "Tubei",
+            "eng": "wooden food bowl",
+            "phon": "Tu-bei",
+            "pos": "noun",
+            "lvl": 2,
+            "dialects": [
+                "General",
+                "Tugen"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_tools",
+                "topic_household"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Tubei ab asis.",
+                    "eng": "A bowl of food."
+                }
+            ]
+        },
+        {
+            "id": "dict_toronyek",
+            "kln": "Toronyek",
+            "eng": "Sharp, pointed",
+            "phon": "To-ro-nye-k",
+            "pos": "adjective",
+            "lvl": 2,
+            "dialects": [
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_description"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Toronyek kirengit",
+                    "eng": "A sharp stick"
+                }
+            ]
         }
     ]
 }

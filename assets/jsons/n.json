@@ -1,7 +1,7 @@
 {
     "module_id": "core_dictionary_v1",
-    "version": 3.7,
-    "total_words": 482,
+    "version": 3.8,
+    "total_words": 486,
     "entries": [
         {
             "id": "dict_nai",
@@ -15254,6 +15254,109 @@
                 {
                     "kln": "Orkoiyot ne ng'ore ketinde.",
                     "eng": "The seer foretells the future."
+                }
+            ]
+        },
+        {
+            "id": "dict_ngolatet",
+            "kln": "Ngolatet",
+            "eng": "Stubborn, big-headed",
+            "phon": "Ngo-lat-et",
+            "pos": "adjective",
+            "lvl": 2,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_description",
+                "topic_emotions"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kipwonai ngolatet",
+                    "eng": "A stubborn person"
+                }
+            ]
+        },
+        {
+            "id": "dict_neoo2",
+            "kln": "Neoo",
+            "eng": "Big, large",
+            "phon": "Ne-oo",
+            "pos": "adjective",
+            "lvl": 1,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_description"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Neoo kaa",
+                    "eng": "A big house"
+                }
+            ]
+        },
+        {
+            "id": "dict_ngatyaato",
+            "kln": "Ng'atyaato",
+            "eng": "February (month name)",
+            "phon": "Ng'a-tya-a-to",
+            "pos": "noun",
+            "lvl": 1,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_time",
+                "topic_weather"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Ng'atyaato kipsiit ko pata.",
+                    "eng": "In February it is still dry season."
+                }
+            ]
+        },
+        {
+            "id": "dict_ngeiyeet",
+            "kln": "Ng'eiyeet",
+            "eng": "July (month name)",
+            "phon": "Ng'e-i-yeet",
+            "pos": "noun",
+            "lvl": 1,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_time",
+                "topic_agriculture"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Ng'eiyeet kipkuei kipsuet.",
+                    "eng": "In July harvest begins."
                 }
             ]
         }

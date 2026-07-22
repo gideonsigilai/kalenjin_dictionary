@@ -1,7 +1,7 @@
 {
     "module_id": "core_dictionary_v1",
-    "version": 2.5,
-    "total_words": 286,
+    "version": 2.6,
+    "total_words": 288,
     "entries": [
         {
             "id": "dict_ib",
@@ -8343,6 +8343,59 @@
                 {
                     "kln": "Kipsiset iloget ko yor.",
                     "eng": "The baby cried all night."
+                }
+            ]
+        },
+        {
+            "id": "dict_iluu",
+            "kln": "Iluu",
+            "eng": "Sunny, bright",
+            "phon": "I-luu",
+            "pos": "adjective",
+            "lvl": 1,
+            "dialects": [
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_description",
+                "topic_weather"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Chebunyei iluu",
+                    "eng": "A bright day"
+                }
+            ]
+        },
+        {
+            "id": "dict_iwootkuut",
+            "kln": "Iwootkuut",
+            "eng": "April (month name), beginning of green season",
+            "phon": "I-woot-kuut",
+            "pos": "noun",
+            "lvl": 2,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_time",
+                "topic_agriculture",
+                "topic_weather"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Iwootkuut ng'om kipkinyai ramta.",
+                    "eng": "In April cattle drink much water as grass grows."
                 }
             ]
         }

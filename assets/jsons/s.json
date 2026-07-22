@@ -1,7 +1,7 @@
 {
     "module_id": "core_dictionary_v1",
-    "version": 3.6,
-    "total_words": 654,
+    "version": 3.7,
+    "total_words": 661,
     "entries": [
         {
             "id": "dict_sa",
@@ -20216,6 +20216,185 @@
             ],
             "cult_id": null,
             "ex": []
+        },
+        {
+            "id": "dict_sonoek",
+            "kln": "Sonoek",
+            "eng": "beaded necklace worn by boys and men",
+            "phon": "So-no-ek",
+            "pos": "noun",
+            "lvl": 2,
+            "dialects": [
+                "General"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_culture",
+                "topic_clothing"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Sonoek ab pik.",
+                    "eng": "A necklace for a boy."
+                }
+            ]
+        },
+        {
+            "id": "dict_soniok",
+            "kln": "Soniok",
+            "eng": "beaded necklace for women and girls",
+            "phon": "So-ni-ok",
+            "pos": "noun",
+            "lvl": 2,
+            "dialects": [
+                "Pokot"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_culture",
+                "topic_clothing"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Soniok ab chep.",
+                    "eng": "A necklace for a girl."
+                }
+            ]
+        },
+        {
+            "id": "dict_samo",
+            "kln": "Samo",
+            "eng": "Many-colored, variegated",
+            "phon": "Sa-mo",
+            "pos": "adjective",
+            "lvl": 2,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_description"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Samo kipkaki",
+                    "eng": "A many-colored pattern"
+                }
+            ]
+        },
+        {
+            "id": "dict_somog",
+            "kln": "Somog",
+            "eng": "three (number)",
+            "phon": "So-mog",
+            "pos": "numeral",
+            "lvl": 1,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_numbers"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Somog kipoi kipkuei.",
+                    "eng": "There are three goats."
+                }
+            ]
+        },
+        {
+            "id": "dict_sogool",
+            "kln": "Sogool",
+            "eng": "nine (number)",
+            "phon": "So-gool",
+            "pos": "numeral",
+            "lvl": 1,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_numbers"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Sogool kipoi kipkinyai.",
+                    "eng": "Nine goats are drinking water."
+                }
+            ]
+        },
+        {
+            "id": "dict_seta",
+            "kln": "Seta",
+            "eng": "Pleiades (star cluster)",
+            "phon": "Se-ta",
+            "pos": "noun",
+            "lvl": 2,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_astronomy",
+                "topic_agriculture",
+                "topic_time"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Seta kipyoot koyu kiptaamo.",
+                    "eng": "The Pleiades appear when planting season comes."
+                }
+            ]
+        },
+        {
+            "id": "dict_seremet",
+            "kln": "Seremet",
+            "eng": "Water gourd, drinking vessel",
+            "phon": "Se-re-met",
+            "pos": "noun",
+            "lvl": 2,
+            "dialects": [
+                "General"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_water",
+                "topic_household"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Seremet ne pek.",
+                    "eng": "The gourd holds water."
+                }
+            ]
         }
     ]
 }

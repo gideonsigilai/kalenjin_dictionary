@@ -1,7 +1,7 @@
 {
     "module_id": "core_dictionary_v1",
-    "version": 2.5,
-    "total_words": 27,
+    "version": 2.6,
+    "total_words": 28,
     "entries": [
         {
             "id": "dict_galon",
@@ -910,6 +910,31 @@
             ],
             "cult_id": null,
             "ex": []
+        },
+        {
+            "id": "dict_gedit",
+            "kln": "Gedit",
+            "eng": "wooden handle or haft",
+            "phon": "Ge-dit",
+            "pos": "noun",
+            "lvl": 2,
+            "dialects": [
+                "General",
+                "Tugen"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_tools"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Gedit ab mogombe.",
+                    "eng": "The handle of a hoe."
+                }
+            ]
         }
     ]
 }

@@ -1,7 +1,7 @@
 {
     "module_id": "core_dictionary_v1",
-    "version": 3.5,
-    "total_words": 297,
+    "version": 3.6,
+    "total_words": 299,
     "entries": [
         {
             "id": "dict_achamin",
@@ -9300,6 +9300,58 @@
                 {
                     "kln": "Arap Kiplagat",
                     "eng": "Son of Kiplagat"
+                }
+            ]
+        },
+        {
+            "id": "dict_angwan2",
+            "kln": "Angwan",
+            "eng": "four (number)",
+            "phon": "Ang-wan",
+            "pos": "numeral",
+            "lvl": 1,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_numbers"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Angwan kipkuei kipkinyai.",
+                    "eng": "Four cattle are drinking."
+                }
+            ]
+        },
+        {
+            "id": "dict_aiyai",
+            "kln": "Aiyai",
+            "eng": "Finger millet (eleusine)",
+            "phon": "Ai-ya-i",
+            "pos": "noun",
+            "lvl": 2,
+            "dialects": [
+                "General"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_agriculture",
+                "topic_plants",
+                "topic_food"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Aiyai ne kapto ab age.",
+                    "eng": "Finger millet is the food of ancestors."
                 }
             ]
         }
