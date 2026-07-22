@@ -1,7 +1,7 @@
 {
     "module_id": "core_dictionary_v1",
-    "version": 3.7,
-    "total_words": 2296,
+    "version": 3.8,
+    "total_words": 2377,
     "entries": [
         {
             "id": "dict_kaa",
@@ -67070,6 +67070,2136 @@
                 {
                     "kln": "Akipsegesyut siil.",
                     "eng": "I gossiped about things."
+                }
+            ]
+        },
+        {
+            "id": "dict_kilibom",
+            "kln": "Kilibom",
+            "eng": "White mulberry (wild fruit tree)",
+            "phon": "Ki-li-bom",
+            "pos": "noun",
+            "lvl": 2,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_plants",
+                "topic_food"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kilibom ab ng'eyo en kibirikak.",
+                    "eng": "Mulberry fruit is sweet for children."
+                }
+            ]
+        },
+        {
+            "id": "dict_kamut",
+            "kln": "Kamut",
+            "eng": "Grain sorghum (traditional crop variety)",
+            "phon": "Ka-mut",
+            "pos": "noun",
+            "lvl": 2,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_plants",
+                "topic_agriculture"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kamut nen roriot ab kipiyo.",
+                    "eng": "Sorghum is the traditional grain crop."
+                }
+            ]
+        },
+        {
+            "id": "dict_komem",
+            "kln": "Komem",
+            "eng": "Finger millet (traditional staple crop)",
+            "phon": "Ko-mem",
+            "pos": "noun",
+            "lvl": 1,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_plants",
+                "topic_agriculture"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Komem en roriot en Kalenjin.",
+                    "eng": "Finger millet is the Kalenjin staple crop."
+                }
+            ]
+        },
+        {
+            "id": "dict_kipchep",
+            "kln": "Kipchep",
+            "eng": "Willow branches (for weaving and thatching)",
+            "phon": "Kip-chep",
+            "pos": "noun",
+            "lvl": 2,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_plants",
+                "topic_household"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kipchep en soget ab aruek.",
+                    "eng": "Willow branches are used for weaving."
+                }
+            ]
+        },
+        {
+            "id": "dict_kipweit",
+            "kln": "Kipweit",
+            "eng": "Eucalyptus tree (highland timber tree)",
+            "phon": "Kip-weit",
+            "pos": "noun",
+            "lvl": 2,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_plants",
+                "topic_agriculture"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kipweit nen sibta ab aruek.",
+                    "eng": "Eucalyptus is valued for timber."
+                }
+            ]
+        },
+        {
+            "id": "dict_kipkomit",
+            "kln": "Kipkomit",
+            "eng": "Medicinal herb (ritual cleansing plant)",
+            "phon": "Kip-ko-mit",
+            "pos": "noun",
+            "lvl": 3,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_plants",
+                "topic_ritual"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kipkomit en putin ab aret.",
+                    "eng": "This herb is used for ritual purification."
+                }
+            ]
+        },
+        {
+            "id": "dict_kibukoi",
+            "kln": "Kibukoi",
+            "eng": "Rock hyrax (small highland mammal)",
+            "phon": "Ki-bu-koi",
+            "pos": "noun",
+            "lvl": 2,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_animals",
+                "topic_wildlife"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kibukoi en kipeng' ab gara.",
+                    "eng": "The rock hyrax lives on mountain outcrops."
+                }
+            ]
+        },
+        {
+            "id": "dict_kipkisibuon",
+            "kln": "Kipkisibuon",
+            "eng": "East African hedgehog (insectivorous mammal)",
+            "phon": "Kip-ki-si-bu-on",
+            "pos": "noun",
+            "lvl": 3,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_animals",
+                "topic_wildlife"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kipkisibuon nen robet ab kibirik.",
+                    "eng": "The hedgehog hunts insects and grubs."
+                }
+            ]
+        },
+        {
+            "id": "dict_kipkisuwe",
+            "kln": "Kipkisuwe",
+            "eng": "Crested porcupine (spined mammal)",
+            "phon": "Kip-ki-su-we",
+            "pos": "noun",
+            "lvl": 2,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_animals",
+                "topic_wildlife"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kipkisuwe en kipeng' ab tugul.",
+                    "eng": "The porcupine is nocturnal with protective spines."
+                }
+            ]
+        },
+        {
+            "id": "dict_kipkoinyang",
+            "kln": "Kipkoinyang'",
+            "eng": "Aardvark (burrowing mammal)",
+            "phon": "Kip-koi-nyang'",
+            "pos": "noun",
+            "lvl": 3,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_animals",
+                "topic_wildlife"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kipkoinyang' en robet ab chipu.",
+                    "eng": "The aardvark digs extensive burrows."
+                }
+            ]
+        },
+        {
+            "id": "dict_kipkiliton",
+            "kln": "Kipkiliton",
+            "eng": "Ground pangolin (scaly mammal)",
+            "phon": "Kip-ki-li-ton",
+            "pos": "noun",
+            "lvl": 3,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_animals",
+                "topic_wildlife"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kipkiliton en kibisiet ab kipiyon.",
+                    "eng": "The pangolin is covered with protective scales."
+                }
+            ]
+        },
+        {
+            "id": "dict_kipkibisiek",
+            "kln": "Kipkibisiek",
+            "eng": "Northern bushbaby or galago (nocturnal primate)",
+            "phon": "Kip-ki-bi-siek",
+            "pos": "noun",
+            "lvl": 3,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_animals",
+                "topic_wildlife"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kipkibisiek nen kibisiet ab tukul.",
+                    "eng": "The bushbaby makes distinctive night calls."
+                }
+            ]
+        },
+        {
+            "id": "dict_kipchepait",
+            "kln": "Kipchepait",
+            "eng": "Spring hare (jumping nocturnal mammal)",
+            "phon": "Kip-chep-ait",
+            "pos": "noun",
+            "lvl": 2,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_animals",
+                "topic_wildlife"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kipchepait nen chirpoot ab moiyoi.",
+                    "eng": "The spring hare hops on strong hind legs."
+                }
+            ]
+        },
+        {
+            "id": "dict_kipmonik",
+            "kln": "Kipmonik",
+            "eng": "African hunting dog or wild dog (pack predator)",
+            "phon": "Kip-mo-nik",
+            "pos": "noun",
+            "lvl": 2,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_animals",
+                "topic_wildlife"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kipmonik en robet ab matuek.",
+                    "eng": "Hunting dogs hunt in cooperative packs."
+                }
+            ]
+        },
+        {
+            "id": "dict_kipkinyanget",
+            "kln": "Kipkinyang'et",
+            "eng": "Serval cat (spotted predator)",
+            "phon": "Kip-ki-nyang'-et",
+            "pos": "noun",
+            "lvl": 2,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_animals",
+                "topic_wildlife"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kipkinyang'et en arwanik ab chebyook.",
+                    "eng": "The serval hunts small game animals."
+                }
+            ]
+        },
+        {
+            "id": "dict_kippoiyot",
+            "kln": "Kippoiyot",
+            "eng": "African civet (nocturnal carnivore)",
+            "phon": "Kip-poi-yot",
+            "pos": "noun",
+            "lvl": 3,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_animals",
+                "topic_wildlife"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kippoiyot en robet ab kibirik.",
+                    "eng": "The civet hunts during nighttime hours."
+                }
+            ]
+        },
+        {
+            "id": "dict_kiptilek",
+            "kln": "Kiptilek",
+            "eng": "Small-spotted genet (small carnivore)",
+            "phon": "Kip-ti-lek",
+            "pos": "noun",
+            "lvl": 3,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_animals",
+                "topic_wildlife"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kiptilek en arwanik ab koiyoi.",
+                    "eng": "The genet is a small spotted predator."
+                }
+            ]
+        },
+        {
+            "id": "dict_kipkitangi",
+            "kln": "Kipkitang'i",
+            "eng": "Anthrax (livestock disease in cattle)",
+            "phon": "Kip-ki-tang'-i",
+            "pos": "noun",
+            "lvl": 3,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_animals",
+                "topic_health"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kipkitang'i en teet ab siigunik.",
+                    "eng": "Anthrax is a fatal cattle disease."
+                }
+            ]
+        },
+        {
+            "id": "dict_kipgurgur",
+            "kln": "Kipgurgur",
+            "eng": "Cattle with red-and-white pied coloration",
+            "phon": "Kip-gur-gur",
+            "pos": "adjective",
+            "lvl": 2,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_animals",
+                "topic_culture"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Ng'ombe en kipgurgur en kiptaiyat.",
+                    "eng": "The pied cattle is considered beautiful."
+                }
+            ]
+        },
+        {
+            "id": "dict_kipmarun",
+            "kln": "Kipmarun",
+            "eng": "Cattle with white-faced red coloration pattern",
+            "phon": "Kip-ma-run",
+            "pos": "adjective",
+            "lvl": 2,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_animals",
+                "topic_culture"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kipmarun en sigu en rogos.",
+                    "eng": "The white-faced animal is highly valued."
+                }
+            ]
+        },
+        {
+            "id": "dict_kipkoyengai",
+            "kln": "Kipkoyengai",
+            "eng": "Red-billed hornbill (large bird species)",
+            "phon": "Kip-koy-en-gai",
+            "pos": "noun",
+            "lvl": 2,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_birds",
+                "topic_wildlife"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kipkoyengai nen chirpoot ab ketabwek.",
+                    "eng": "The hornbill makes loud distinctive calls."
+                }
+            ]
+        },
+        {
+            "id": "dict_kipcheptugoi",
+            "kln": "Kipcheptugoi",
+            "eng": "Carmine bee-eater (colorful insectivorous bird)",
+            "phon": "Kip-chep-tu-goi",
+            "pos": "noun",
+            "lvl": 3,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_birds",
+                "topic_wildlife"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kipcheptugoi en robet ab roa.",
+                    "eng": "The bee-eater hunts insects in flight."
+                }
+            ]
+        },
+        {
+            "id": "dict_kipkibisiet",
+            "kln": "Kipkibisiet",
+            "eng": "Bronze sunbird (iridescent nectar-feeding bird)",
+            "phon": "Kip-ki-bi-siet",
+            "pos": "noun",
+            "lvl": 3,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_birds",
+                "topic_wildlife"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kipkibisiet en arwanik ab posunik.",
+                    "eng": "The sunbird has iridescent plumage."
+                }
+            ]
+        },
+        {
+            "id": "dict_kipkipoi",
+            "kln": "Kipkipoi",
+            "eng": "Village weaver (nest-building bird)",
+            "phon": "Kip-ki-poi",
+            "pos": "noun",
+            "lvl": 2,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_birds",
+                "topic_wildlife"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kipkipoi en sipuet ab nyongit.",
+                    "eng": "The weaver builds intricate hanging nests."
+                }
+            ]
+        },
+        {
+            "id": "dict_kipsebet",
+            "kln": "Kipsebet",
+            "eng": "Starling (gregarious songbird)",
+            "phon": "Kip-se-bet",
+            "pos": "noun",
+            "lvl": 1,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_birds",
+                "topic_wildlife"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kipsebet nen chirpoot ab kirotik.",
+                    "eng": "Starlings call in large flocks."
+                }
+            ]
+        },
+        {
+            "id": "dict_kipkoyinik",
+            "kln": "Kipkoyinik",
+            "eng": "Bare-headed barbet (bird of good omen)",
+            "phon": "Kip-koy-i-nik",
+            "pos": "noun",
+            "lvl": 3,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_birds",
+                "topic_ritual"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kipkoyinik en kibirion ab tugel.",
+                    "eng": "Seeing the barbet brings good fortune."
+                }
+            ]
+        },
+        {
+            "id": "dict_kipsekyaai",
+            "kln": "Kipsekyaai",
+            "eng": "Lilac-breasted roller (bird of bad omen)",
+            "phon": "Kip-se-kya-ai",
+            "pos": "noun",
+            "lvl": 3,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_birds",
+                "topic_ritual"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kipsekyaai en puot ab rua.",
+                    "eng": "Seeing the roller signals potential danger."
+                }
+            ]
+        },
+        {
+            "id": "dict_kesaam",
+            "kln": "Kesaam",
+            "eng": "To sweep",
+            "phon": "Ke-saam",
+            "pos": "verb",
+            "lvl": 1,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_household",
+                "topic_actions"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kesaam manyis ab tumanit.",
+                    "eng": "Sweep the dirt from the compound."
+                }
+            ]
+        },
+        {
+            "id": "dict_kepiir",
+            "kln": "Kepiir",
+            "eng": "To smear (walls with cow dung)",
+            "phon": "Ke-piir",
+            "pos": "verb",
+            "lvl": 2,
+            "dialects": [
+                "Nandi",
+                "Kipsigis",
+                "Keiyo"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_household",
+                "topic_actions"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kepiir kapkeitun ab motua.",
+                    "eng": "Smear the walls with mud and dung."
+                }
+            ]
+        },
+        {
+            "id": "dict_keror",
+            "kln": "Keror",
+            "eng": "To fetch water",
+            "phon": "Ke-ror",
+            "pos": "verb",
+            "lvl": 1,
+            "dialects": [
+                "General",
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_household",
+                "topic_water",
+                "topic_actions"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Keror suet kumanyis.",
+                    "eng": "Fetch water from the well."
+                }
+            ]
+        },
+        {
+            "id": "dict_kesem",
+            "kln": "Kesem",
+            "eng": "To stoke fire",
+            "phon": "Ke-sem",
+            "pos": "verb",
+            "lvl": 1,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_household",
+                "topic_actions"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kesem mariek kumanyis.",
+                    "eng": "Stoke the fire in the house."
+                }
+            ]
+        },
+        {
+            "id": "dict_kepkech",
+            "kln": "Kepkech",
+            "eng": "To roof/thatch",
+            "phon": "Kep-kech",
+            "pos": "verb",
+            "lvl": 2,
+            "dialects": [
+                "Nandi",
+                "Kipsigis",
+                "Marakwet"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_household",
+                "topic_actions"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kepkech tumany ab siritab.",
+                    "eng": "Thatch the house with grass."
+                }
+            ]
+        },
+        {
+            "id": "dict_kerung",
+            "kln": "Kerung",
+            "eng": "To repair fence",
+            "phon": "Ke-rung",
+            "pos": "verb",
+            "lvl": 2,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_household",
+                "topic_actions"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kerung cherut ab manyis.",
+                    "eng": "Repair the fence around the settlement."
+                }
+            ]
+        },
+        {
+            "id": "dict_ketiek",
+            "kln": "Ketiek",
+            "eng": "To breastfeed",
+            "phon": "Ke-tiek",
+            "pos": "verb",
+            "lvl": 1,
+            "dialects": [
+                "Nandi",
+                "Kipsigis",
+                "General"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_family",
+                "topic_actions",
+                "topic_children"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Ketiek chepkeny ab mising.",
+                    "eng": "Breastfeed the child with great care."
+                }
+            ]
+        },
+        {
+            "id": "dict_ketulit",
+            "kln": "Ketulit",
+            "eng": "To wean a child",
+            "phon": "Ke-tu-lit",
+            "pos": "verb",
+            "lvl": 2,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_family",
+                "topic_actions",
+                "topic_children"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Ketulit chepkeny ap siita.",
+                    "eng": "Wean the child at two years."
+                }
+            ]
+        },
+        {
+            "id": "dict_kechepset",
+            "kln": "Kechepset",
+            "eng": "To name a child",
+            "phon": "Ke-chep-set",
+            "pos": "verb",
+            "lvl": 1,
+            "dialects": [
+                "Nandi",
+                "Kipsigis",
+                "General"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_family",
+                "topic_ritual",
+                "topic_actions"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kechepset chepkeny kumanyis.",
+                    "eng": "Name the child in the family ceremony."
+                }
+            ]
+        },
+        {
+            "id": "dict_kekuwet",
+            "kln": "Kekuwet",
+            "eng": "To carry (child) on the back",
+            "phon": "Ke-ku-wet",
+            "pos": "verb",
+            "lvl": 1,
+            "dialects": [
+                "Nandi",
+                "Kipsigis",
+                "General"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_family",
+                "topic_actions",
+                "topic_children"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kekuwet chepkeny kumanyis.",
+                    "eng": "Carry the child on the back when working."
+                }
+            ]
+        },
+        {
+            "id": "dict_kecham",
+            "kln": "Kecham",
+            "eng": "To barter/exchange",
+            "phon": "Ke-cham",
+            "pos": "verb",
+            "lvl": 2,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_trade",
+                "topic_actions"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kecham siita ab malilingan.",
+                    "eng": "Barter grain for cattle."
+                }
+            ]
+        },
+        {
+            "id": "dict_kemanyeit",
+            "kln": "Kemanyeit",
+            "eng": "To buy cattle",
+            "phon": "Ke-man-yeit",
+            "pos": "verb",
+            "lvl": 2,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_trade",
+                "topic_animals",
+                "topic_actions"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kemanyeit siita kumanyisek.",
+                    "eng": "Buy cattle with bride wealth."
+                }
+            ]
+        },
+        {
+            "id": "dict_ketayim",
+            "kln": "Ketayim",
+            "eng": "To take a loan",
+            "phon": "Ke-tay-im",
+            "pos": "verb",
+            "lvl": 2,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_trade",
+                "topic_actions",
+                "topic_law"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Ketayim somyet ab kipkoimet.",
+                    "eng": "Take a loan from a relative."
+                }
+            ]
+        },
+        {
+            "id": "dict_keplong",
+            "kln": "Keplong",
+            "eng": "To repay debt",
+            "phon": "Ke-plong",
+            "pos": "verb",
+            "lvl": 2,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_trade",
+                "topic_actions",
+                "topic_law"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Keplong somyet kumanyis.",
+                    "eng": "Repay the debt soon."
+                }
+            ]
+        },
+        {
+            "id": "dict_kechiek",
+            "kln": "Kechiek",
+            "eng": "To raid",
+            "phon": "Ke-chiek",
+            "pos": "verb",
+            "lvl": 2,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_conflict",
+                "topic_actions"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kechiek siitaab ab cherut engab.",
+                    "eng": "Raid cattle from the enemy clan."
+                }
+            ]
+        },
+        {
+            "id": "dict_kesobuch",
+            "kln": "Kesobuch",
+            "eng": "To ambush",
+            "phon": "Ke-so-buch",
+            "pos": "verb",
+            "lvl": 3,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_conflict",
+                "topic_actions"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kesobuch jeboisyek kumanyis.",
+                    "eng": "Ambush the warriors at the path."
+                }
+            ]
+        },
+        {
+            "id": "dict_kechep",
+            "kln": "Kechep",
+            "eng": "To capture/seize",
+            "phon": "Ke-chep",
+            "pos": "verb",
+            "lvl": 2,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_conflict",
+                "topic_actions"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kechep siitaab ab malingon.",
+                    "eng": "Capture cattle from the other side."
+                }
+            ]
+        },
+        {
+            "id": "dict_kelelit",
+            "kln": "Kelelit",
+            "eng": "To flee/escape",
+            "phon": "Ke-le-lit",
+            "pos": "verb",
+            "lvl": 2,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_conflict",
+                "topic_movement",
+                "topic_actions"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kelelit poremet kumanyis.",
+                    "eng": "Flee from the danger swiftly."
+                }
+            ]
+        },
+        {
+            "id": "dict_kechali",
+            "kln": "Kechali",
+            "eng": "To return from raid",
+            "phon": "Ke-cha-li",
+            "pos": "verb",
+            "lvl": 3,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_conflict",
+                "topic_movement",
+                "topic_actions"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kechali jeboisyek ab muai.",
+                    "eng": "Return from the raid at evening."
+                }
+            ]
+        },
+        {
+            "id": "dict_kesikta",
+            "kln": "Kesikta",
+            "eng": "To transplant (seedlings)",
+            "phon": "Ke-sik-ta",
+            "pos": "verb",
+            "lvl": 2,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_agriculture",
+                "topic_actions"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kesikta siitaab kumanyis ab motua.",
+                    "eng": "Transplant seedlings in the garden."
+                }
+            ]
+        },
+        {
+            "id": "dict_keporng",
+            "kln": "Keporng",
+            "eng": "To stake (beans)",
+            "phon": "Ke-porng",
+            "pos": "verb",
+            "lvl": 2,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_agriculture",
+                "topic_actions"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Keporng sukaabek ab kamei.",
+                    "eng": "Stake the beans with wooden poles."
+                }
+            ]
+        },
+        {
+            "id": "dict_kerotik",
+            "kln": "Kerotik",
+            "eng": "To irrigate",
+            "phon": "Ke-ro-tik",
+            "pos": "verb",
+            "lvl": 2,
+            "dialects": [
+                "Nandi",
+                "Kipsigis",
+                "Marakwet"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_agriculture",
+                "topic_water",
+                "topic_actions"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kerotik siitaab ab suetab.",
+                    "eng": "Irrigate the fields with water channels."
+                }
+            ]
+        },
+        {
+            "id": "dict_ketiit",
+            "kln": "Ketiit",
+            "eng": "To fumigate grain store",
+            "phon": "Ke-tiit",
+            "pos": "verb",
+            "lvl": 3,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_agriculture",
+                "topic_actions"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Ketiit sosotet ab manyis.",
+                    "eng": "Fumigate the grain store with smoke."
+                }
+            ]
+        },
+        {
+            "id": "dict_kemuut",
+            "kln": "Kemuut",
+            "eng": "To divine/consult oracle",
+            "phon": "Ke-muut",
+            "pos": "verb",
+            "lvl": 3,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_religion",
+                "topic_ritual",
+                "topic_actions"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kemuut orariek kumanyis.",
+                    "eng": "Consult the oracle about the matter."
+                }
+            ]
+        },
+        {
+            "id": "dict_kechur",
+            "kln": "Kechur",
+            "eng": "To sacrifice",
+            "phon": "Ke-chur",
+            "pos": "verb",
+            "lvl": 2,
+            "dialects": [
+                "Nandi",
+                "Kipsigis",
+                "General"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_religion",
+                "topic_ritual",
+                "topic_actions"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kechur kipkoyet ab Asis.",
+                    "eng": "Sacrifice a goat to the creator."
+                }
+            ]
+        },
+        {
+            "id": "dict_kechisit",
+            "kln": "Kechisit",
+            "eng": "To appease spirit",
+            "phon": "Ke-chi-sit",
+            "pos": "verb",
+            "lvl": 3,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_religion",
+                "topic_ritual",
+                "topic_actions"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kechisit kiptelakab kumanyis.",
+                    "eng": "Appease the ancestor spirit with offerings."
+                }
+            ]
+        },
+        {
+            "id": "dict_keromon",
+            "kln": "Keromon",
+            "eng": "To perform rain ceremony",
+            "phon": "Ke-ro-mon",
+            "pos": "verb",
+            "lvl": 3,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_religion",
+                "topic_ritual",
+                "topic_weather",
+                "topic_actions"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Keromon orkoiyotab kumanyis.",
+                    "eng": "Perform the rain ceremony with the ritual leader."
+                }
+            ]
+        },
+        {
+            "id": "dict_kipkoyet_ab_ab",
+            "kln": "Kipkoyet ab ab",
+            "eng": "Paternal aunt's child (cross-cousin)",
+            "phon": "Kip-ko-yet ab ab",
+            "pos": "noun",
+            "lvl": 2,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_family",
+                "topic_kinship"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kipkoyet ab abab kumanyis ab chimyet.",
+                    "eng": "The paternal aunt's child is my cousin."
+                }
+            ]
+        },
+        {
+            "id": "dict_kipkomet_ab_ab",
+            "kln": "Kipkomet ab ab",
+            "eng": "Maternal uncle's child (cross-cousin)",
+            "phon": "Kip-ko-met ab ab",
+            "pos": "noun",
+            "lvl": 2,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_family",
+                "topic_kinship"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kipkomet ab abab asitab kumanyis.",
+                    "eng": "My maternal uncle's child is my playmate."
+                }
+            ]
+        },
+        {
+            "id": "dict_kipyowet",
+            "kln": "Kipyowet",
+            "eng": "Step-parent",
+            "phon": "Kip-yo-wet",
+            "pos": "noun",
+            "lvl": 2,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_family",
+                "topic_kinship"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kipyowet kumanyis asitam talim.",
+                    "eng": "My step-parent raised me well."
+                }
+            ]
+        },
+        {
+            "id": "dict_kipkootit",
+            "kln": "Kipkootit",
+            "eng": "Orphan",
+            "phon": "Kip-koo-tit",
+            "pos": "noun",
+            "lvl": 1,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_family",
+                "topic_kinship"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kipkootit asitam tatil kumanyisek.",
+                    "eng": "The orphan was cared for by relatives."
+                }
+            ]
+        },
+        {
+            "id": "dict_kiptalakwet",
+            "kln": "Kiptalakwet",
+            "eng": "Blacksmith",
+            "phon": "Kip-ta-lak-wet",
+            "pos": "noun",
+            "lvl": 2,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_jobs",
+                "topic_culture"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kiptalakwet atumet poremet kumanyis.",
+                    "eng": "The blacksmith works with great skill."
+                }
+            ]
+        },
+        {
+            "id": "dict_kipkemboit",
+            "kln": "Kipkemboit",
+            "eng": "Potter",
+            "phon": "Kip-kem-boit",
+            "pos": "noun",
+            "lvl": 3,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_jobs",
+                "topic_culture"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kipkemboit chepchiit ab motua kumanyis.",
+                    "eng": "The potter shapes clay vessels skillfully."
+                }
+            ]
+        },
+        {
+            "id": "dict_kipbunwet",
+            "kln": "Kipbunwet",
+            "eng": "Healer/medicine person",
+            "phon": "Kip-bun-wet",
+            "pos": "noun",
+            "lvl": 2,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_jobs",
+                "topic_health",
+                "topic_culture"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kipbunwet asitab talit kumanyis ab mekeryo.",
+                    "eng": "The healer knows the healing plants well."
+                }
+            ]
+        },
+        {
+            "id": "dict_kiprorwet",
+            "kln": "Kiprorwet",
+            "eng": "Rainmaker",
+            "phon": "Kip-ror-wet",
+            "pos": "noun",
+            "lvl": 3,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_jobs",
+                "topic_religion",
+                "topic_ritual"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kiprorwet kerar ab romoni kumanyis.",
+                    "eng": "The rainmaker performs the rain ritual."
+                }
+            ]
+        },
+        {
+            "id": "dict_kipkoek",
+            "kln": "Kipkoek",
+            "eng": "Infant/baby",
+            "phon": "Kip-ko-ek",
+            "pos": "noun",
+            "lvl": 1,
+            "dialects": [
+                "Nandi",
+                "Kipsigis",
+                "General"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_family",
+                "topic_children"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kipkoek kumanyis asitab talim.",
+                    "eng": "The infant was cared for by the family."
+                }
+            ]
+        },
+        {
+            "id": "dict_kipkesiit",
+            "kln": "Kipkesiit",
+            "eng": "Toddler/small child",
+            "phon": "Kip-ke-siit",
+            "pos": "noun",
+            "lvl": 1,
+            "dialects": [
+                "Nandi",
+                "Kipsigis",
+                "General"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_family",
+                "topic_children"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kipkesiit kumanyis orboiyet.",
+                    "eng": "The toddler runs around playfully."
+                }
+            ]
+        },
+        {
+            "id": "dict_kipkeny",
+            "kln": "Kipkeny",
+            "eng": "Child",
+            "phon": "Kip-ke-ny",
+            "pos": "noun",
+            "lvl": 1,
+            "dialects": [
+                "Nandi",
+                "Kipsigis",
+                "General"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_family",
+                "topic_children"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kipkeny kumanyis asitab semet.",
+                    "eng": "The child goes to school."
+                }
+            ]
+        },
+        {
+            "id": "dict_kipkornyon",
+            "kln": "Kipkornyon",
+            "eng": "Young man/warrior age",
+            "phon": "Kip-kor-nyon",
+            "pos": "noun",
+            "lvl": 1,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_family",
+                "topic_culture"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kipkornyon kumanyis jeboisyet.",
+                    "eng": "The young warrior guards the settlement."
+                }
+            ]
+        },
+        {
+            "id": "dict_kiteyit",
+            "kln": "Kiteyit",
+            "eng": "Thirsty",
+            "phon": "Ki-tey-it",
+            "pos": "adjective",
+            "lvl": 1,
+            "dialects": [
+                "Nandi",
+                "Kipsigis",
+                "General"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_emotions",
+                "topic_description"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kiteyit kumanyis ab keror suet.",
+                    "eng": "I am thirsty and need to fetch water."
+                }
+            ]
+        },
+        {
+            "id": "dict_kirambul",
+            "kln": "Kirambul",
+            "eng": "Sleepy",
+            "phon": "Ki-ram-bul",
+            "pos": "adjective",
+            "lvl": 1,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_emotions",
+                "topic_description"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kirambul kumanyis ab muai.",
+                    "eng": "I am sleepy at evening."
+                }
+            ]
+        },
+        {
+            "id": "dict_kipbil",
+            "kln": "Kipbil",
+            "eng": "Healthy",
+            "phon": "Kip-bil",
+            "pos": "adjective",
+            "lvl": 1,
+            "dialects": [
+                "Nandi",
+                "Kipsigis",
+                "General"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_health",
+                "topic_description"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kipbil kumanyis poremet.",
+                    "eng": "I am healthy and strong."
+                }
+            ]
+        },
+        {
+            "id": "dict_kitab",
+            "kln": "Kitab",
+            "eng": "Tall",
+            "phon": "Ki-tab",
+            "pos": "adjective",
+            "lvl": 1,
+            "dialects": [
+                "Nandi",
+                "Kipsigis",
+                "General"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_description"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kitab kumanyis ab kipkornyon.",
+                    "eng": "I am tall like a warrior."
+                }
+            ]
+        },
+        {
+            "id": "dict_kisiita",
+            "kln": "Kisiita",
+            "eng": "Short",
+            "phon": "Ki-siit-a",
+            "pos": "adjective",
+            "lvl": 1,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_description"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kisiita kumanyis ab kipkoek.",
+                    "eng": "I am short like a child."
+                }
+            ]
+        },
+        {
+            "id": "dict_kibelit",
+            "kln": "Kibelit",
+            "eng": "Fat",
+            "phon": "Ki-be-lit",
+            "pos": "adjective",
+            "lvl": 1,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_description"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kibelit kipkoyet kumanyis.",
+                    "eng": "The cow is fat and healthy."
+                }
+            ]
+        },
+        {
+            "id": "dict_kinyek",
+            "kln": "Kinyek",
+            "eng": "Thin/slim",
+            "phon": "Ki-nyek",
+            "pos": "adjective",
+            "lvl": 1,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_description"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kinyek kumanyis ab kibir.",
+                    "eng": "I am thin because I am hungry."
+                }
+            ]
+        },
+        {
+            "id": "dict_kiwel",
+            "kln": "Kiwel",
+            "eng": "Wide",
+            "phon": "Ki-wel",
+            "pos": "adjective",
+            "lvl": 1,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_description"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kiwel tumany kumanyis.",
+                    "eng": "The house is wide inside."
+                }
+            ]
+        },
+        {
+            "id": "dict_kirwot",
+            "kln": "Kirwot",
+            "eng": "Narrow",
+            "phon": "Ki-rwot",
+            "pos": "adjective",
+            "lvl": 1,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_description"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kirwot tugul ab muai.",
+                    "eng": "The path is narrow at evening."
+                }
+            ]
+        },
+        {
+            "id": "dict_kirendet",
+            "kln": "Kirendet",
+            "eng": "Deep",
+            "phon": "Ki-ren-det",
+            "pos": "adjective",
+            "lvl": 1,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_description"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kirendet suet kumanyis.",
+                    "eng": "The well is deep."
+                }
+            ]
+        },
+        {
+            "id": "dict_kibulul",
+            "kln": "Kibulul",
+            "eng": "Shallow",
+            "phon": "Ki-bu-lul",
+            "pos": "adjective",
+            "lvl": 1,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_description"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kibulul tugul ab muai.",
+                    "eng": "The river is shallow in dry season."
+                }
+            ]
+        },
+        {
+            "id": "dict_kikotet",
+            "kln": "Kikotet",
+            "eng": "Cloudy",
+            "phon": "Ki-ko-tet",
+            "pos": "adjective",
+            "lvl": 1,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_weather",
+                "topic_description"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kikotet itya kumanyis.",
+                    "eng": "The sky is cloudy today."
+                }
+            ]
+        },
+        {
+            "id": "dict_kibirik",
+            "kln": "Kibirik",
+            "eng": "Misty/foggy",
+            "phon": "Ki-bi-rik",
+            "pos": "adjective",
+            "lvl": 1,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_weather",
+                "topic_description"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kibirik itya ab porini.",
+                    "eng": "The morning is misty and cold."
+                }
+            ]
+        },
+        {
+            "id": "dict_kiturnik",
+            "kln": "Kiturnik",
+            "eng": "Windy",
+            "phon": "Ki-tur-nik",
+            "pos": "adjective",
+            "lvl": 1,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_weather",
+                "topic_description"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kiturnik itya kumanyis.",
+                    "eng": "The weather is windy today."
+                }
+            ]
+        },
+        {
+            "id": "dict_kipororet",
+            "kln": "Kipororet",
+            "eng": "Calm/peaceful",
+            "phon": "Ki-po-ro-ret",
+            "pos": "adjective",
+            "lvl": 1,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_weather",
+                "topic_description"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kipororet itya kumanyis.",
+                    "eng": "The day is calm and peaceful."
                 }
             ]
         }

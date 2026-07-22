@@ -1,7 +1,7 @@
 {
     "module_id": "core_dictionary_v1",
-    "version": 2.2,
-    "total_words": 24,
+    "version": 2.3,
+    "total_words": 26,
     "entries": [
         {
             "id": "dict_jagi",
@@ -856,6 +856,56 @@
                 {
                     "kln": "Jaluon koinye ab aram.",
                     "eng": "The Luo live by the lake."
+                }
+            ]
+        },
+        {
+            "id": "dict_jagal",
+            "kln": "Jagal",
+            "eng": "To cut / slash",
+            "phon": "Ja-gal",
+            "pos": "verb",
+            "lvl": 2,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Jagal koiyot.",
+                    "eng": "Cut the tree."
+                }
+            ]
+        },
+        {
+            "id": "dict_jariondet",
+            "kln": "Jariondet",
+            "eng": "Calabash / gourd",
+            "phon": "Ja-ri-on-det",
+            "pos": "noun",
+            "lvl": 2,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_household",
+                "topic_food"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Jariondet ab chego.",
+                    "eng": "Gourd for milk."
                 }
             ]
         }

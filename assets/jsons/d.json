@@ -1,7 +1,7 @@
 {
     "module_id": "core_dictionary_v1",
-    "version": 2.1,
-    "total_words": 14,
+    "version": 2.2,
+    "total_words": 30,
     "entries": [
         {
             "id": "dict_dagit",
@@ -525,6 +525,405 @@
             ],
             "cult_id": null,
             "ex": []
+        },
+        {
+            "id": "dict_daab",
+            "kln": "Daab",
+            "eng": "War/battle/conflict",
+            "phon": "Daab",
+            "pos": "noun",
+            "lvl": 2,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_conflict"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Daab ne kuyu en.",
+                    "eng": "War was terrible then."
+                }
+            ]
+        },
+        {
+            "id": "dict_darany",
+            "kln": "Darany",
+            "eng": "Morning/dawn",
+            "phon": "Da-ra-ny",
+            "pos": "noun",
+            "lvl": 1,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_time"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Darany ndo.",
+                    "eng": "In the morning."
+                }
+            ]
+        },
+        {
+            "id": "dict_deet",
+            "kln": "Deet",
+            "eng": "To run/flee quickly",
+            "phon": "Deet",
+            "pos": "verb",
+            "lvl": 1,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_movement",
+                "topic_actions"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Deet kabuk.",
+                    "eng": "Run quickly!"
+                }
+            ]
+        },
+        {
+            "id": "dict_deket",
+            "kln": "Deket",
+            "eng": "To fear/be afraid",
+            "phon": "De-ket",
+            "pos": "verb",
+            "lvl": 2,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_emotions"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Deket sikou.",
+                    "eng": "Don't be afraid."
+                }
+            ]
+        },
+        {
+            "id": "dict_deng",
+            "kln": "Deng",
+            "eng": "To be hard/firm/solid",
+            "phon": "Deng",
+            "pos": "adjective",
+            "lvl": 2,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_description"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Roc ne deng.",
+                    "eng": "The rock is hard."
+                }
+            ]
+        },
+        {
+            "id": "dict_diit",
+            "kln": "Diit",
+            "eng": "Small/tiny/little",
+            "phon": "Dii-it",
+            "pos": "adjective",
+            "lvl": 1,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_description"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kipkemboi diit.",
+                    "eng": "Kipkemboi is small."
+                }
+            ]
+        },
+        {
+            "id": "dict_diket",
+            "kln": "Diket",
+            "eng": "To tie/bind/fasten",
+            "phon": "Di-ket",
+            "pos": "verb",
+            "lvl": 2,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Diket sigwet.",
+                    "eng": "Tie it well."
+                }
+            ]
+        },
+        {
+            "id": "dict_dimiet",
+            "kln": "Dimiet",
+            "eng": "To hide/conceal/cover",
+            "phon": "Di-mi-et",
+            "pos": "verb",
+            "lvl": 2,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Dimiet sigwet.",
+                    "eng": "Hide yourself carefully."
+                }
+            ]
+        },
+        {
+            "id": "dict_dobeet",
+            "kln": "Dobeet",
+            "eng": "To bend/stoop/crouch",
+            "phon": "Do-beet",
+            "pos": "verb",
+            "lvl": 2,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions",
+                "topic_movement"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Dobeet sigwet.",
+                    "eng": "Bend down carefully."
+                }
+            ]
+        },
+        {
+            "id": "dict_doinet",
+            "kln": "Doinet",
+            "eng": "To fall/drop/descend",
+            "phon": "Do-i-net",
+            "pos": "verb",
+            "lvl": 2,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_movement"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Imbil doinet.",
+                    "eng": "The child fell down."
+                }
+            ]
+        },
+        {
+            "id": "dict_doito",
+            "kln": "Doito",
+            "eng": "Leg/thigh/lower limb",
+            "phon": "Do-i-to",
+            "pos": "noun",
+            "lvl": 1,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_body"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Doito ache.",
+                    "eng": "My leg hurts."
+                }
+            ]
+        },
+        {
+            "id": "dict_doyot",
+            "kln": "Doyot",
+            "eng": "To press/squeeze/compress",
+            "phon": "Do-yot",
+            "pos": "verb",
+            "lvl": 2,
+            "dialects": [
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Doyot sigwet.",
+                    "eng": "Press it firmly."
+                }
+            ]
+        },
+        {
+            "id": "dict_duek",
+            "kln": "Duek",
+            "eng": "Mud/clay/soft earth",
+            "phon": "Due-k",
+            "pos": "noun",
+            "lvl": 1,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_geography",
+                "topic_water"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Duek ab rua.",
+                    "eng": "Mud from water."
+                }
+            ]
+        },
+        {
+            "id": "dict_dugul",
+            "kln": "Dugul",
+            "eng": "Granary/storage bin/container",
+            "phon": "Du-gul",
+            "pos": "noun",
+            "lvl": 2,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_agriculture",
+                "topic_household"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Dugul ab sorghum.",
+                    "eng": "Granary of sorghum."
+                }
+            ]
+        },
+        {
+            "id": "dict_duma",
+            "kln": "Duma",
+            "eng": "To think/ponder/contemplate",
+            "phon": "Du-ma",
+            "pos": "verb",
+            "lvl": 2,
+            "dialects": [
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Duma sigwet.",
+                    "eng": "Think well."
+                }
+            ]
+        },
+        {
+            "id": "dict_dikit",
+            "kln": "Dikit",
+            "eng": "To point/indicate/show",
+            "phon": "Di-kit",
+            "pos": "verb",
+            "lvl": 2,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Dikit siyu.",
+                    "eng": "Point to it."
+                }
+            ]
         }
     ]
 }

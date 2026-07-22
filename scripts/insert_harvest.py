@@ -7,7 +7,7 @@ import json, glob, os, re, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 JSON_DIR = os.path.join(ROOT, 'assets', 'jsons')
-OUTPUT_FILE = r'C:\Users\Gidi\AppData\Local\Temp\claude\D--MyProjects-kalenjin-dic-backend\00aca1bd-5ced-4d4c-ad9e-345240ab2127\tasks\w5t6ymv32.output'
+OUTPUT_FILE = r'C:\Users\Gidi\AppData\Local\Temp\claude\D--MyProjects-kalenjin-dic-backend\00aca1bd-5ced-4d4c-ad9e-345240ab2127\tasks\wl90tq0yb.output'
 
 KEY_ORDER = ['id','kln','other_spellings','eng','phon','pos','lvl','root_id','is_loan',
              'dialects','plural','syn_ids','ant_ids','topic_ids','cult_id','ex','needs_review']

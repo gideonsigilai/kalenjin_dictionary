@@ -1,7 +1,7 @@
 {
     "module_id": "core_dictionary_v1",
-    "version": 2.7,
-    "total_words": 646,
+    "version": 2.8,
+    "total_words": 648,
     "entries": [
         {
             "id": "dict_chaktaet",
@@ -20156,6 +20156,58 @@
                 {
                     "kln": "Cherub ab age taek.",
                     "eng": "The communal field of the people."
+                }
+            ]
+        },
+        {
+            "id": "dict_chepsiruny",
+            "kln": "Chepsiruny",
+            "eng": "East African basil (medicinal herb)",
+            "phon": "Chep-si-ru-ny",
+            "pos": "noun",
+            "lvl": 3,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_plants",
+                "topic_health"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Chepsiruny en teet ab rua.",
+                    "eng": "Basil is used as traditional medicine."
+                }
+            ]
+        },
+        {
+            "id": "dict_chepkibiyai",
+            "kln": "Chepkibiyai",
+            "eng": "Ginger (medicinal rhizome)",
+            "phon": "Chep-ki-bi-yai",
+            "pos": "noun",
+            "lvl": 2,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_plants",
+                "topic_health"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Chepkibiyai en teet ab tugul.",
+                    "eng": "Ginger is used for stomach ailments."
                 }
             ]
         }

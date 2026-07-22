@@ -1,7 +1,7 @@
 {
     "module_id": "core_dictionary_v1",
-    "version": 2.0,
-    "total_words": 15,
+    "version": 2.1,
+    "total_words": 27,
     "entries": [
         {
             "id": "dict_faida",
@@ -572,6 +572,305 @@
                 {
                     "kln": "Fru! Lachuat ab kob.",
                     "eng": "Sizzle! The fat is cooking."
+                }
+            ]
+        },
+        {
+            "id": "dict_faatein",
+            "kln": "Faatein",
+            "eng": "To boil/cook/heat",
+            "phon": "Faa-tein",
+            "pos": "verb",
+            "lvl": 1,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_food",
+                "topic_cooking"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Faatein ugali.",
+                    "eng": "Cook the ugali."
+                }
+            ]
+        },
+        {
+            "id": "dict_faru",
+            "kln": "Faru",
+            "eng": "Dust/powder/fine particles",
+            "phon": "Fa-ru",
+            "pos": "noun",
+            "lvl": 1,
+            "dialects": [
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_weather",
+                "topic_description"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Faru en kabuk.",
+                    "eng": "It's very dusty."
+                }
+            ]
+        },
+        {
+            "id": "dict_feeket",
+            "kln": "Feeket",
+            "eng": "To poke/pierce/prod",
+            "phon": "Fee-ket",
+            "pos": "verb",
+            "lvl": 2,
+            "dialects": [
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Feeket sigwet.",
+                    "eng": "Poke it gently."
+                }
+            ]
+        },
+        {
+            "id": "dict_fek",
+            "kln": "Fek",
+            "eng": "To push/shove/thrust",
+            "phon": "Fek",
+            "pos": "verb",
+            "lvl": 2,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions",
+                "topic_movement"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Fek kabuk.",
+                    "eng": "Push hard!"
+                }
+            ]
+        },
+        {
+            "id": "dict_fiit",
+            "kln": "Fiit",
+            "eng": "Ash/powder/residue",
+            "phon": "Fii-it",
+            "pos": "noun",
+            "lvl": 1,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_description",
+                "topic_cooking"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Fiit ab mugul.",
+                    "eng": "Ash from the fire."
+                }
+            ]
+        },
+        {
+            "id": "dict_fiyo",
+            "kln": "Fiyo",
+            "eng": "To disappear/vanish/fade",
+            "phon": "Fi-yo",
+            "pos": "verb",
+            "lvl": 2,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions",
+                "topic_movement"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Fiyo tugul.",
+                    "eng": "It disappeared suddenly."
+                }
+            ]
+        },
+        {
+            "id": "dict_foet",
+            "kln": "Foet",
+            "eng": "To blow/breathe/puff",
+            "phon": "Fo-et",
+            "pos": "verb",
+            "lvl": 2,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_weather",
+                "topic_actions"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Foet cherik.",
+                    "eng": "The wind blows."
+                }
+            ]
+        },
+        {
+            "id": "dict_foliet",
+            "kln": "Foliet",
+            "eng": "To turn/flip/overturn",
+            "phon": "Fo-li-et",
+            "pos": "verb",
+            "lvl": 2,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_movement",
+                "topic_actions"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Foliet sigwet.",
+                    "eng": "Turn it over gently."
+                }
+            ]
+        },
+        {
+            "id": "dict_froet",
+            "kln": "Froet",
+            "eng": "To gather/collect/harvest",
+            "phon": "Fro-et",
+            "pos": "verb",
+            "lvl": 2,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_agriculture",
+                "topic_actions"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Froet sorghum.",
+                    "eng": "Gather the sorghum."
+                }
+            ]
+        },
+        {
+            "id": "dict_fuch",
+            "kln": "Fuch",
+            "eng": "To squeeze/crush/press",
+            "phon": "Fuch",
+            "pos": "verb",
+            "lvl": 2,
+            "dialects": [
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Fuch sigwet.",
+                    "eng": "Crush it firmly."
+                }
+            ]
+        },
+        {
+            "id": "dict_funet",
+            "kln": "Funet",
+            "eng": "To cry/weep/wail",
+            "phon": "Fu-net",
+            "pos": "verb",
+            "lvl": 1,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_emotions"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Funet ak.",
+                    "eng": "Don't cry."
+                }
+            ]
+        },
+        {
+            "id": "dict_fweet",
+            "kln": "Fweet",
+            "eng": "To split/crack/break",
+            "phon": "Fwe-et",
+            "pos": "verb",
+            "lvl": 2,
+            "dialects": [
+                "Kalenjin"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Fweet koondo.",
+                    "eng": "Split the wood."
                 }
             ]
         }

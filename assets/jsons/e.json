@@ -1,7 +1,7 @@
 {
     "module_id": "core_dictionary_v1",
-    "version": 2.4,
-    "total_words": 70,
+    "version": 2.5,
+    "total_words": 102,
     "entries": [
         {
             "id": "dict_echek",
@@ -2183,6 +2183,813 @@
                 {
                     "kln": "Enye ngaitok aeng.",
                     "eng": "I myself spoke."
+                }
+            ]
+        },
+        {
+            "id": "dict_embaren",
+            "kln": "Embaren",
+            "eng": "To build / construct",
+            "phon": "Em-ba-ren",
+            "pos": "verb",
+            "lvl": 2,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions",
+                "topic_agriculture"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Embaren kainet nyo.",
+                    "eng": "Build our house."
+                }
+            ]
+        },
+        {
+            "id": "dict_emboiyik",
+            "kln": "Emboiyik",
+            "eng": "Darkness / night",
+            "phon": "Em-boi-yik",
+            "pos": "noun",
+            "lvl": 2,
+            "dialects": [
+                "General"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_description",
+                "topic_weather"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Emboiyik ng'ala.",
+                    "eng": "It is dark now."
+                }
+            ]
+        },
+        {
+            "id": "dict_emchei",
+            "kln": "Emchei",
+            "eng": "To want, desire",
+            "phon": "Em-chei",
+            "pos": "verb",
+            "lvl": 1,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_emotions",
+                "topic_actions"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Mache emchei roob.",
+                    "eng": "He wants food."
+                }
+            ]
+        },
+        {
+            "id": "dict_endet",
+            "kln": "Endet",
+            "eng": "Place / area / land",
+            "phon": "En-det",
+            "pos": "noun",
+            "lvl": 2,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_places",
+                "topic_geography"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Endet ne myee.",
+                    "eng": "A good place."
+                }
+            ]
+        },
+        {
+            "id": "dict_engit",
+            "kln": "Engit",
+            "eng": "Narrow / confined",
+            "phon": "Eng-it",
+            "pos": "adjective",
+            "lvl": 2,
+            "dialects": [
+                "General"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_description"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Kainet engit.",
+                    "eng": "The house is narrow."
+                }
+            ]
+        },
+        {
+            "id": "dict_enyet",
+            "kln": "Enyet",
+            "eng": "To herd / pasture animals",
+            "phon": "En-yet",
+            "pos": "verb",
+            "lvl": 2,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_animals",
+                "topic_agriculture"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Enyet marak.",
+                    "eng": "Herd the cattle."
+                }
+            ]
+        },
+        {
+            "id": "dict_enyotwet",
+            "kln": "Enyotwet",
+            "eng": "Year (solar cycle)",
+            "phon": "En-yo-twet",
+            "pos": "noun",
+            "lvl": 1,
+            "dialects": [
+                "General"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_time",
+                "topic_calendar"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Enyotwet chang.",
+                    "eng": "Many years."
+                }
+            ]
+        },
+        {
+            "id": "dict_epokonet",
+            "kln": "Epokonet",
+            "eng": "Yesterday",
+            "phon": "Eh-po-ko-net",
+            "pos": "adverb",
+            "lvl": 1,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_time"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Epokonet kagoito.",
+                    "eng": "I came yesterday."
+                }
+            ]
+        },
+        {
+            "id": "dict_erosiek",
+            "kln": "Erosiek",
+            "eng": "To rest / relax",
+            "phon": "Er-o-siek",
+            "pos": "verb",
+            "lvl": 2,
+            "dialects": [
+                "General"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions",
+                "topic_health"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Erosiek kura.",
+                    "eng": "Rest a moment."
+                }
+            ]
+        },
+        {
+            "id": "dict_esabetet",
+            "kln": "Esabetet",
+            "eng": "To gather / assemble",
+            "phon": "Es-a-be-tet",
+            "pos": "verb",
+            "lvl": 2,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions",
+                "topic_culture"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Esabetet mutaik.",
+                    "eng": "Gather together."
+                }
+            ]
+        },
+        {
+            "id": "dict_esot",
+            "kln": "Esot",
+            "eng": "To cook (food)",
+            "phon": "Es-ot",
+            "pos": "verb",
+            "lvl": 1,
+            "dialects": [
+                "General"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions",
+                "topic_food"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Esot roob.",
+                    "eng": "Cook food."
+                }
+            ]
+        },
+        {
+            "id": "dict_etaita",
+            "kln": "Etaita",
+            "eng": "Father (respectful form)",
+            "phon": "Eh-ta-i-ta",
+            "pos": "noun",
+            "lvl": 1,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_family",
+                "topic_kinship"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Etaita ab kaimet.",
+                    "eng": "My father of the home."
+                }
+            ]
+        },
+        {
+            "id": "dict_etaito",
+            "kln": "Etaito",
+            "eng": "Manyatta (elder's settlement)",
+            "phon": "Eh-ta-i-to",
+            "pos": "noun",
+            "lvl": 2,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_places",
+                "topic_culture"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Etaito ab boiyot.",
+                    "eng": "The manyatta of the elders."
+                }
+            ]
+        },
+        {
+            "id": "dict_eterik",
+            "kln": "Eterik",
+            "eng": "To run away / escape",
+            "phon": "Eh-ter-ik",
+            "pos": "verb",
+            "lvl": 2,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions",
+                "topic_movement"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Eterik ng'imet.",
+                    "eng": "Run to safety."
+                }
+            ]
+        },
+        {
+            "id": "dict_etenyonyo",
+            "kln": "Etenyonyo",
+            "eng": "To weep / lament",
+            "phon": "Eh-ten-yon-yo",
+            "pos": "verb",
+            "lvl": 2,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_emotions",
+                "topic_ritual"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Etenyonyo ab tu.",
+                    "eng": "Weep for the deceased."
+                }
+            ]
+        },
+        {
+            "id": "dict_etoek",
+            "kln": "Etoek",
+            "eng": "To fall / collapse",
+            "phon": "Eh-to-ek",
+            "pos": "verb",
+            "lvl": 1,
+            "dialects": [
+                "General"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions",
+                "topic_movement"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Etoek koiyot.",
+                    "eng": "The tree fell."
+                }
+            ]
+        },
+        {
+            "id": "dict_etuleleit",
+            "kln": "Etuleleit",
+            "eng": "Weakness / frailty",
+            "phon": "Eh-tu-le-leit",
+            "pos": "noun",
+            "lvl": 2,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_health",
+                "topic_description"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Etuleleit che chang.",
+                    "eng": "Much weakness."
+                }
+            ]
+        },
+        {
+            "id": "dict_eun",
+            "kln": "Eun",
+            "eng": "To hold / grasp",
+            "phon": "Eh-wun",
+            "pos": "verb",
+            "lvl": 1,
+            "dialects": [
+                "General"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Eun ng'uni.",
+                    "eng": "Hold it now."
+                }
+            ]
+        },
+        {
+            "id": "dict_eutumet",
+            "kln": "Eutumet",
+            "eng": "Wealth / riches",
+            "phon": "Eh-wut-u-met",
+            "pos": "noun",
+            "lvl": 2,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_general",
+                "topic_culture"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Eutumet ne chang.",
+                    "eng": "Much wealth."
+                }
+            ]
+        },
+        {
+            "id": "dict_enyonyo",
+            "kln": "Enyonyo",
+            "eng": "Medicine / charm",
+            "phon": "En-yon-yo",
+            "pos": "noun",
+            "lvl": 2,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_health",
+                "topic_religion"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Enyonyo ab tu.",
+                    "eng": "Medicine of the people."
+                }
+            ]
+        },
+        {
+            "id": "dict_embogeit",
+            "kln": "Embogeit",
+            "eng": "To dance",
+            "phon": "Em-bo-geit",
+            "pos": "verb",
+            "lvl": 1,
+            "dialects": [
+                "General"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions",
+                "topic_culture"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Embogeit koiyot.",
+                    "eng": "Let us dance."
+                }
+            ]
+        },
+        {
+            "id": "dict_embonet",
+            "kln": "Embonet",
+            "eng": "Belly / stomach",
+            "phon": "Em-bo-net",
+            "pos": "noun",
+            "lvl": 1,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_body"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Embonet ne taatai.",
+                    "eng": "The belly is full."
+                }
+            ]
+        },
+        {
+            "id": "dict_emkeket",
+            "kln": "Emkeket",
+            "eng": "To hide / conceal",
+            "phon": "Em-kek-et",
+            "pos": "verb",
+            "lvl": 2,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Emkeket ng'imet.",
+                    "eng": "Hide carefully."
+                }
+            ]
+        },
+        {
+            "id": "dict_emutet",
+            "kln": "Emutet",
+            "eng": "To bury / inter",
+            "phon": "Em-u-tet",
+            "pos": "verb",
+            "lvl": 2,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions",
+                "topic_death",
+                "topic_ritual"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Emutet tu.",
+                    "eng": "Bury the dead."
+                }
+            ]
+        },
+        {
+            "id": "dict_enoet",
+            "kln": "Enoet",
+            "eng": "To enter / go in",
+            "phon": "En-o-et",
+            "pos": "verb",
+            "lvl": 1,
+            "dialects": [
+                "General"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions",
+                "topic_movement"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Enoet kainet.",
+                    "eng": "Enter the house."
+                }
+            ]
+        },
+        {
+            "id": "dict_epoigoch",
+            "kln": "Epoigoch",
+            "eng": "To steal / rob",
+            "phon": "Eh-poi-goch",
+            "pos": "verb",
+            "lvl": 2,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions",
+                "topic_conflict"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Epoigoch komoriik.",
+                    "eng": "Steal cattle."
+                }
+            ]
+        },
+        {
+            "id": "dict_epoyot",
+            "kln": "Epoyot",
+            "eng": "To spoil / ruin",
+            "phon": "Eh-po-yot",
+            "pos": "verb",
+            "lvl": 2,
+            "dialects": [
+                "General"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Epoyot kimyet.",
+                    "eng": "Spoil the food."
+                }
+            ]
+        },
+        {
+            "id": "dict_erenchi",
+            "kln": "Erenchi",
+            "eng": "Spear",
+            "phon": "Er-en-chi",
+            "pos": "noun",
+            "lvl": 1,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_tools",
+                "topic_conflict",
+                "topic_culture"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Erenchi ab murenet.",
+                    "eng": "Spear of the warrior."
+                }
+            ]
+        },
+        {
+            "id": "dict_esiit",
+            "kln": "Esiit",
+            "eng": "To sit / dwell",
+            "phon": "Es-i-it",
+            "pos": "verb",
+            "lvl": 1,
+            "dialects": [
+                "General"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Esiit kainet.",
+                    "eng": "Sit in the house."
+                }
+            ]
+        },
+        {
+            "id": "dict_etamwa",
+            "kln": "Etamwa",
+            "eng": "To shine / illuminate",
+            "phon": "Eh-tam-wa",
+            "pos": "verb",
+            "lvl": 2,
+            "dialects": [
+                "Nandi"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_description",
+                "topic_weather"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Etamwa simsim.",
+                    "eng": "The sun shines."
+                }
+            ]
+        },
+        {
+            "id": "dict_eteret",
+            "kln": "Eteret",
+            "eng": "To follow / pursue",
+            "phon": "Eh-ter-et",
+            "pos": "verb",
+            "lvl": 1,
+            "dialects": [
+                "General"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_actions",
+                "topic_movement"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Eteret murenet.",
+                    "eng": "Follow the man."
+                }
+            ]
+        },
+        {
+            "id": "dict_engaet",
+            "kln": "Eng'aet",
+            "eng": "Wild lantana (thorny shrub for boma fencing)",
+            "phon": "Eng'-aet",
+            "pos": "noun",
+            "lvl": 2,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_plants",
+                "topic_agriculture"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Eng'aet en toltik ab boma.",
+                    "eng": "Lantana thorns are used for enclosure."
                 }
             ]
         }

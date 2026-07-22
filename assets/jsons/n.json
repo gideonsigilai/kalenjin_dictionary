@@ -1,7 +1,7 @@
 {
     "module_id": "core_dictionary_v1",
-    "version": 3.8,
-    "total_words": 486,
+    "version": 3.9,
+    "total_words": 487,
     "entries": [
         {
             "id": "dict_nai",
@@ -15357,6 +15357,32 @@
                 {
                     "kln": "Ng'eiyeet kipkuei kipsuet.",
                     "eng": "In July harvest begins."
+                }
+            ]
+        },
+        {
+            "id": "dict_ngaet_arwai",
+            "kln": "Ng'aet arwai",
+            "eng": "Castor bean plant (medicinal oil plant)",
+            "phon": "Ng'-aet ar-wai",
+            "pos": "noun",
+            "lvl": 2,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_plants",
+                "topic_health"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Ng'aet arwai en teet ab siigik.",
+                    "eng": "Castor oil is used for skin treatment."
                 }
             ]
         }

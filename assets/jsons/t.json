@@ -1,7 +1,7 @@
 {
     "module_id": "core_dictionary_v1",
-    "version": 3.7,
-    "total_words": 653,
+    "version": 3.8,
+    "total_words": 654,
     "entries": [
         {
             "id": "dict_ta",
@@ -21178,6 +21178,32 @@
                 {
                     "kln": "Atarutet ilak ingik.",
                     "eng": "I counted the cattle."
+                }
+            ]
+        },
+        {
+            "id": "dict_tepet",
+            "kln": "Tepet",
+            "eng": "Black-eyed pea or cowpea (traditional variety)",
+            "phon": "Te-pet",
+            "pos": "noun",
+            "lvl": 2,
+            "dialects": [
+                "Nandi",
+                "Kipsigis"
+            ],
+            "plural": "",
+            "syn_ids": [],
+            "ant_ids": [],
+            "topic_ids": [
+                "topic_plants",
+                "topic_food"
+            ],
+            "cult_id": "",
+            "ex": [
+                {
+                    "kln": "Tepet nen eng'enai ab nyomisiek.",
+                    "eng": "Cowpea is served in ceremonial meals."
                 }
             ]
         }
