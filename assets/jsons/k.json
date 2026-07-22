@@ -1,24 +1,28 @@
 {
     "module_id": "core_dictionary_v1",
-    "version": 3.3,
-    "total_words": 2139,
+    "version": 3.4,
+    "total_words": 2138,
     "entries": [
         {
             "id": "dict_kaa",
             "kln": "Kaa",
-            "eng": "Home / Homestead",
+            "other_spellings": [
+                "Gaa"
+            ],
+            "eng": "Home; homestead",
             "phon": "Gaa",
             "pos": "noun",
             "lvl": 1,
             "root_id": null,
             "is_loan": false,
             "dialects": [
-                "General"
+                "General",
+                "Kipsigis",
+                "Nandi"
             ],
             "plural": "Gaan",
             "syn_ids": [
-                "dict_koot",
-                "dict_gaa"
+                "dict_koot"
             ],
             "ant_ids": [
                 "dict_sang"
@@ -744,18 +748,21 @@
         {
             "id": "dict_kei",
             "kln": "Kei",
-            "eng": "To milk / To harvest",
+            "other_spellings": [
+                "Gei"
+            ],
+            "eng": "To harvest; to milk",
             "phon": "Kei",
             "pos": "verb",
             "lvl": 2,
             "root_id": null,
             "dialects": [
-                "General"
+                "General",
+                "Kipsigis",
+                "Nandi"
             ],
             "plural": null,
-            "syn_ids": [
-                "dict_gei"
-            ],
+            "syn_ids": [],
             "ant_ids": [
                 "dict_kol"
             ],
@@ -1478,7 +1485,7 @@
             ],
             "plural": "Kirwogik",
             "syn_ids": [
-                "dict_gogo"
+                "dict_kogo"
             ],
             "ant_ids": [],
             "topic_ids": [
@@ -1713,7 +1720,7 @@
             "phon": "Ko-bot",
             "pos": "verb",
             "lvl": 2,
-            "root_id": "dict_bot",
+            "root_id": "dict_pot",
             "dialects": [
                 "General"
             ],
@@ -1734,18 +1741,21 @@
         {
             "id": "dict_kogo",
             "kln": "Kogo",
+            "other_spellings": [
+                "Gogo"
+            ],
             "eng": "Grandmother",
             "phon": "Ko-go",
             "pos": "noun",
             "lvl": 1,
             "root_id": null,
             "dialects": [
-                "General"
+                "General",
+                "Kipsigis",
+                "Nandi"
             ],
             "plural": "Kogon",
-            "syn_ids": [
-                "dict_gogo"
-            ],
+            "syn_ids": [],
             "ant_ids": [
                 "dict_kugo"
             ],
@@ -2581,13 +2591,18 @@
         {
             "id": "dict_kwan",
             "kln": "Kwan",
+            "other_spellings": [
+                "Gwan"
+            ],
             "eng": "Father",
             "phon": "Kwan",
             "pos": "noun",
             "lvl": 1,
             "root_id": null,
             "dialects": [
-                "General"
+                "General",
+                "Kipsigis",
+                "Nandi"
             ],
             "plural": "Gwanik",
             "syn_ids": [
@@ -2708,7 +2723,7 @@
             ],
             "plural": null,
             "syn_ids": [
-                "dict_bir"
+                "dict_pir"
             ],
             "ant_ids": [],
             "topic_ids": [
@@ -23685,40 +23700,6 @@
             ]
         },
         {
-            "id": "dict_kari",
-            "kln": "Kari",
-            "eng": "A term meaning car",
-            "phon": "Kari",
-            "pos": "noun",
-            "lvl": 1,
-            "root_id": null,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_kariit"
-            ],
-            "ant_ids": [],
-            "topic_ids": [],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Kigeero Kari amut.",
-                    "eng": "We saw car yesterday."
-                },
-                {
-                    "kln": "Tos igoochech Kari.",
-                    "eng": "Please give us the car."
-                },
-                {
-                    "kln": "Miite Kari eng' yuto.",
-                    "eng": "There is car over there."
-                }
-            ]
-        },
-        {
             "id": "dict_kariit",
             "kln": "Kariit",
             "eng": "A term meaning car",
@@ -23732,7 +23713,7 @@
             ],
             "plural": null,
             "syn_ids": [
-                "dict_kari"
+                "dict_gari"
             ],
             "ant_ids": [],
             "topic_ids": [],

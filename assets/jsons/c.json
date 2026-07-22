@@ -1,7 +1,7 @@
 {
     "module_id": "core_dictionary_v1",
-    "version": 2.5,
-    "total_words": 634,
+    "version": 2.6,
+    "total_words": 633,
     "entries": [
         {
             "id": "dict_chaktaet",
@@ -6439,10 +6439,10 @@
             ],
             "plural": null,
             "syn_ids": [
-                "dict_baka",
                 "dict_bakeet",
                 "dict_busi",
-                "dict_busiit"
+                "dict_busiit",
+                "dict_paka"
             ],
             "ant_ids": [],
             "topic_ids": [],
@@ -16919,36 +16919,6 @@
                 {
                     "kln": "Kagibun Choo missing.",
                     "eng": "The come was greatly needed."
-                }
-            ]
-        },
-        {
-            "id": "dict_chumatatu",
-            "kln": "Chumatatu",
-            "eng": "Monday",
-            "phon": "Chumatatu",
-            "pos": "noun",
-            "lvl": 2,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "Keiyo"
-            ],
-            "plural": null,
-            "syn_ids": [],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_general"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Miite Chumatatu eng' yuto.",
-                    "eng": "There is monday over there."
-                },
-                {
-                    "kln": "Kagibun Chumatatu missing.",
-                    "eng": "The monday was greatly needed."
                 }
             ]
         },

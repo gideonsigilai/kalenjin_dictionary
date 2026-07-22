@@ -1,0 +1,37 @@
+{
+  "merges": [
+    {"primary_id":"dict_pal","variant_ids":["dict_bal"],"other_spellings":["Bal"],"merged_eng":"To dig or excavate","merged_dialects":["Nandi","Kipsigis"],"confirmed":true},
+    {"primary_id":"dict_panan","variant_ids":["dict_banan"],"other_spellings":["Banan"],"merged_eng":"Poor","merged_dialects":["Nandi","Kipsigis"],"confirmed":true},
+    {"primary_id":"dict_par","variant_ids":["dict_bar"],"other_spellings":["Bar"],"merged_eng":"To kill or hit hard","merged_dialects":["Nandi","Kipsigis"],"confirmed":true},
+    {"primary_id":"dict_parak","variant_ids":["dict_barak"],"other_spellings":["Barak"],"merged_eng":"Up, high, or above","merged_dialects":["Nandi","Kipsigis"],"confirmed":true},
+    {"primary_id":"dict_pek","variant_ids":["dict_bek"],"other_spellings":["Bek"],"merged_eng":"Water","merged_dialects":["Nandi","Kipsigis"],"confirmed":true},
+    {"primary_id":"dict_pel","variant_ids":["dict_bel"],"other_spellings":["Bel"],"merged_eng":"To burn","merged_dialects":["Nandi","Kipsigis"],"confirmed":true},
+    {"primary_id":"dict_penda","variant_ids":["dict_benda"],"other_spellings":["Benda"],"merged_eng":"Meat","merged_dialects":["Nandi","Kipsigis"],"confirmed":true},
+    {"primary_id":"dict_petut","variant_ids":["dict_betut"],"other_spellings":["Betut"],"merged_eng":"Day","merged_dialects":["Nandi","Kipsigis"],"confirmed":true},
+    {"primary_id":"dict_pik","variant_ids":["dict_bik"],"other_spellings":["Bik"],"merged_eng":"People","merged_dialects":["Nandi","Kipsigis"],"confirmed":true},
+    {"primary_id":"dict_pir","variant_ids":["dict_bir"],"other_spellings":["Bir"],"merged_eng":"To beat or strike","merged_dialects":["Nandi","Kipsigis"],"confirmed":true},
+    {"primary_id":"dict_pit","variant_ids":["dict_bit"],"other_spellings":["Bit"],"merged_eng":"To pierce or sprout","merged_dialects":["Nandi","Kipsigis"],"confirmed":true},
+    {"primary_id":"dict_poiyot","variant_ids":["dict_boiyot"],"other_spellings":["Boiyot"],"merged_eng":"Old man; elder","merged_dialects":["General","Nandi","Kipsigis"],"confirmed":true},
+    {"primary_id":"dict_pol","variant_ids":["dict_bol"],"other_spellings":["Bol"],"merged_eng":"To quarrel or make noise","merged_dialects":["Nandi","Kipsigis"],"confirmed":true},
+    {"primary_id":"dict_por","variant_ids":["dict_bor"],"other_spellings":["Bor"],"merged_eng":"Body","merged_dialects":["Nandi","Kipsigis"],"confirmed":true},
+    {"primary_id":"dict_poriot","variant_ids":["dict_boriot"],"other_spellings":["Boriot"],"merged_eng":"War, fight, battle","merged_dialects":["Nandi"],"confirmed":true},
+    {"primary_id":"dict_pot","variant_ids":["dict_bot"],"other_spellings":["Bot"],"merged_eng":"To get lost or be lost","merged_dialects":["Nandi","Kipsigis"],"confirmed":true},
+    {"primary_id":"dict_puch","variant_ids":["dict_buch"],"other_spellings":["Buch"],"merged_eng":"Empty, naked, free","merged_dialects":["Nandi"],"confirmed":true},
+    {"primary_id":"dict_punu","variant_ids":["dict_bunu"],"other_spellings":["Bunu"],"merged_eng":"To come from or come through","merged_dialects":["Nandi","Kipsigis"],"confirmed":true},
+    {"primary_id":"dict_punyot","variant_ids":["dict_bunyot"],"other_spellings":["Bunyot"],"merged_eng":"Enemy","merged_dialects":["Nandi"],"confirmed":true},
+    {"primary_id":"dict_buruk","variant_ids":["dict_puruk"],"other_spellings":["Puruk"],"merged_eng":"Bull, ox, or cow with horns pointing forward and upright","merged_dialects":["Nandi","Kipsigis"],"confirmed":true},
+    {"primary_id":"dict_pwa","variant_ids":["dict_bwa"],"other_spellings":["Bwa"],"merged_eng":"To come (imperative or infinitive)","merged_dialects":["Nandi","Kipsigis"],"confirmed":true},
+    {"primary_id":"dict_paka","variant_ids":["dict_baka"],"other_spellings":["Baka"],"merged_eng":"Cat","merged_dialects":["Nandi","Kipsigis"],"confirmed":true},
+    {"primary_id":"dict_poriet","variant_ids":["dict_boriet"],"other_spellings":["Boriet"],"merged_eng":"War; battle","merged_dialects":["General","Nandi"],"confirmed":true},
+    {"primary_id":"dict_kwan","variant_ids":["dict_gwan"],"other_spellings":["Gwan"],"merged_eng":"Father","merged_dialects":["General","Nandi","Kipsigis"],"confirmed":true},
+    {"primary_id":"dict_jumatatu","variant_ids":["dict_chumatatu"],"other_spellings":["Chumatatu"],"merged_eng":"Monday","merged_dialects":["General","Keiyo"],"confirmed":true},
+    {"primary_id":"dict_kaa","variant_ids":["dict_gaa"],"other_spellings":["Gaa"],"merged_eng":"Home; homestead","merged_dialects":["General","Nandi","Kipsigis"],"confirmed":true},
+    {"primary_id":"dict_gari","variant_ids":["dict_kari"],"other_spellings":["Kari"],"merged_eng":"Car; vehicle","merged_dialects":["Nandi","Kipsigis"],"confirmed":true},
+    {"primary_id":"dict_kei","variant_ids":["dict_gei"],"other_spellings":["Gei"],"merged_eng":"To harvest; to milk","merged_dialects":["General","Nandi","Kipsigis"],"confirmed":true},
+    {"primary_id":"dict_kogo","variant_ids":["dict_gogo"],"other_spellings":["Gogo"],"merged_eng":"Grandmother","merged_dialects":["General","Nandi","Kipsigis"],"confirmed":true}
+  ],
+  "skipped": [
+    {"primary_id":"dict_ban","variant_ids":["dict_pan"],"other_spellings":["Pan"],"merged_eng":"Charm (also known as hypnotize or bewitch)","merged_dialects":["Nandi","Kipsigis"],"confirmed":false,"skip_reason":"Ban (charm/noun) and Pan (to bewitch/verb) have different parts of speech and meanings."},
+    {"primary_id":"dict_bamongo","variant_ids":["dict_pamongo"],"other_spellings":["Pamongo"],"merged_eng":"Respectful address by son to his father","merged_dialects":["Kipsigis"],"confirmed":false,"skip_reason":"Different meanings: Bamongo=respectful address to father, Pamongo=father-in-law"}
+  ]
+}

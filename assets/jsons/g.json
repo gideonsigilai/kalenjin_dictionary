@@ -1,47 +1,8 @@
 {
     "module_id": "core_dictionary_v1",
-    "version": 2.3,
-    "total_words": 38,
+    "version": 2.4,
+    "total_words": 34,
     "entries": [
-        {
-            "id": "dict_gaa",
-            "kln": "Gaa",
-            "eng": "Home; homestead (variant of kaa)",
-            "phon": "Gaa",
-            "pos": "noun",
-            "lvl": 1,
-            "root_id": "dict_kaa",
-            "is_loan": false,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": "Gaan",
-            "syn_ids": [
-                "dict_gwan",
-                "dict_goi"
-            ],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_home",
-                "topic_family"
-            ],
-            "cult_id": "cult_gaa",
-            "ex": [
-                {
-                    "kln": "Tos igoochech Gaa.",
-                    "eng": "Please give us the home / homestead (variant of kaa)."
-                },
-                {
-                    "kln": "Machei Gaa nguno.",
-                    "eng": "He wants home / homestead (variant of kaa) now."
-                },
-                {
-                    "kln": "Kagibun Gaa missing.",
-                    "eng": "The home / homestead (variant of kaa) was greatly needed."
-                }
-            ]
-        },
         {
             "id": "dict_galon",
             "kln": "Galon",
@@ -161,6 +122,9 @@
         {
             "id": "dict_gari",
             "kln": "Gari",
+            "other_spellings": [
+                "Kari"
+            ],
             "eng": "Car; vehicle",
             "phon": "Ga-ri",
             "pos": "noun",
@@ -168,13 +132,13 @@
             "root_id": null,
             "is_loan": true,
             "dialects": [
-                "Nandi",
-                "Kipsigis"
+                "Kipsigis",
+                "Nandi"
             ],
             "plural": "Garis",
             "syn_ids": [
-                "dict_gasi",
-                "dict_gan"
+                "dict_gan",
+                "dict_gasi"
             ],
             "ant_ids": [],
             "topic_ids": [
@@ -388,46 +352,6 @@
             ]
         },
         {
-            "id": "dict_gei",
-            "kln": "Gei",
-            "eng": "To harvest (variant of kei)",
-            "phon": "Gei",
-            "pos": "verb",
-            "lvl": 2,
-            "root_id": "dict_kei",
-            "is_loan": false,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_gwan",
-                "dict_goi"
-            ],
-            "ant_ids": [
-                "dict_kol"
-            ],
-            "topic_ids": [
-                "topic_farm"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Machei Gei nguno.",
-                    "eng": "He wants harvest (variant of kei) now."
-                },
-                {
-                    "kln": "Tos igoochech Gei.",
-                    "eng": "Please give us the harvest (variant of kei)."
-                },
-                {
-                    "kln": "Miite Gei eng' yuto.",
-                    "eng": "There is harvest (variant of kei) over there."
-                }
-            ]
-        },
-        {
             "id": "dict_gere",
             "kln": "Gere",
             "eng": "Garage",
@@ -619,44 +543,6 @@
             ]
         },
         {
-            "id": "dict_gogo",
-            "kln": "Gogo",
-            "eng": "Grandmother (variant of kogo)",
-            "phon": "Go-go",
-            "pos": "noun",
-            "lvl": 1,
-            "root_id": "dict_kogo",
-            "is_loan": false,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": "Gogon",
-            "syn_ids": [
-                "dict_gasi",
-                "dict_gan"
-            ],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_family"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Tos igoochech Gogo.",
-                    "eng": "Please give us the grandmother (variant of kogo)."
-                },
-                {
-                    "kln": "Kagibun Gogo missing.",
-                    "eng": "The grandmother (variant of kogo) was greatly needed."
-                },
-                {
-                    "kln": "Kigeero Gogo amut.",
-                    "eng": "We saw grandmother (variant of kogo) yesterday."
-                }
-            ]
-        },
-        {
             "id": "dict_goi",
             "kln": "Goi",
             "eng": "Until (variant of agoi)",
@@ -671,8 +557,8 @@
             ],
             "plural": null,
             "syn_ids": [
-                "dict_gogo",
-                "dict_gasi"
+                "dict_gasi",
+                "dict_kogo"
             ],
             "ant_ids": [],
             "topic_ids": [
@@ -709,8 +595,8 @@
             ],
             "plural": null,
             "syn_ids": [
-                "dict_gogo",
-                "dict_gasi"
+                "dict_gasi",
+                "dict_kogo"
             ],
             "ant_ids": [],
             "topic_ids": [
@@ -748,8 +634,8 @@
             ],
             "plural": "Gonas",
             "syn_ids": [
-                "dict_gogo",
-                "dict_gasi"
+                "dict_gasi",
+                "dict_kogo"
             ],
             "ant_ids": [],
             "topic_ids": [
@@ -786,8 +672,8 @@
             ],
             "plural": null,
             "syn_ids": [
-                "dict_gogo",
-                "dict_gasi"
+                "dict_gasi",
+                "dict_kogo"
             ],
             "ant_ids": [],
             "topic_ids": [
@@ -824,8 +710,8 @@
             ],
             "plural": null,
             "syn_ids": [
-                "dict_gogo",
-                "dict_gasi"
+                "dict_gasi",
+                "dict_kogo"
             ],
             "ant_ids": [
                 "dict_b"
@@ -864,8 +750,8 @@
             ],
             "plural": null,
             "syn_ids": [
-                "dict_gogo",
-                "dict_gasi"
+                "dict_gasi",
+                "dict_kogo"
             ],
             "ant_ids": [],
             "topic_ids": [
@@ -902,8 +788,8 @@
             ],
             "plural": "Gotis",
             "syn_ids": [
-                "dict_gogo",
-                "dict_gasi"
+                "dict_gasi",
+                "dict_kogo"
             ],
             "ant_ids": [],
             "topic_ids": [
@@ -940,8 +826,8 @@
             ],
             "plural": "Grams",
             "syn_ids": [
-                "dict_gogo",
-                "dict_gasi"
+                "dict_gasi",
+                "dict_kogo"
             ],
             "ant_ids": [],
             "topic_ids": [
@@ -978,8 +864,8 @@
             ],
             "plural": "Gunis",
             "syn_ids": [
-                "dict_gogo",
-                "dict_gasi"
+                "dict_gasi",
+                "dict_kogo"
             ],
             "ant_ids": [],
             "topic_ids": [
@@ -1003,46 +889,6 @@
             ]
         },
         {
-            "id": "dict_gwan",
-            "kln": "Gwan",
-            "eng": "Father (variant of kwan)",
-            "phon": "Gwan",
-            "pos": "noun",
-            "lvl": 1,
-            "root_id": "dict_kwan",
-            "is_loan": false,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": "Gwanik",
-            "syn_ids": [
-                "dict_gogo",
-                "dict_gasi"
-            ],
-            "ant_ids": [
-                "dict_kamet"
-            ],
-            "topic_ids": [
-                "topic_family"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Machei Gwan nguno.",
-                    "eng": "He wants father (variant of kwan) now."
-                },
-                {
-                    "kln": "Kagibun Gwan missing.",
-                    "eng": "The father (variant of kwan) was greatly needed."
-                },
-                {
-                    "kln": "Miite Gwan eng' yuto.",
-                    "eng": "There is father (variant of kwan) over there."
-                }
-            ]
-        },
-        {
             "id": "dict_gweti",
             "kln": "Gweti",
             "eng": "Shoes (variant of kweti)",
@@ -1057,8 +903,8 @@
             ],
             "plural": "Gwetik",
             "syn_ids": [
-                "dict_gogo",
-                "dict_gasi"
+                "dict_gasi",
+                "dict_kogo"
             ],
             "ant_ids": [],
             "topic_ids": [

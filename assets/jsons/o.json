@@ -1,6 +1,6 @@
 {
     "module_id": "core_dictionary_v1",
-    "version": 3.2,
+    "version": 3.3,
     "total_words": 178,
     "entries": [
         {
@@ -1448,7 +1448,7 @@
             "phon": "O-si-ek",
             "pos": "noun",
             "lvl": 1,
-            "root_id": "dict_boiyot",
+            "root_id": "dict_poiyot",
             "dialects": [
                 "Nandi",
                 "Kipsigis"
@@ -3329,7 +3329,7 @@
             "phon": "O-par",
             "pos": "verb",
             "lvl": 1,
-            "root_id": "dict_bar",
+            "root_id": "dict_par",
             "dialects": [
                 "Nandi",
                 "Kipsigis"
@@ -3367,7 +3367,7 @@
             "phon": "O-pir",
             "pos": "verb",
             "lvl": 1,
-            "root_id": "dict_bir",
+            "root_id": "dict_pir",
             "dialects": [
                 "Nandi",
                 "Kipsigis"

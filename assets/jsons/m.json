@@ -1,6 +1,6 @@
 {
     "module_id": "core_dictionary_v1",
-    "version": 3.4,
+    "version": 3.5,
     "total_words": 670,
     "entries": [
         {
@@ -87,7 +87,7 @@
             "phon": "Ma-bwa",
             "pos": "verb",
             "lvl": 1,
-            "root_id": "dict_bwa",
+            "root_id": "dict_pwa",
             "dialects": [
                 "Nandi",
                 "Kipsigis"
@@ -1112,7 +1112,7 @@
             "phon": "Mas",
             "pos": "verb",
             "lvl": 1,
-            "root_id": "dict_bir",
+            "root_id": "dict_pir",
             "dialects": [
                 "Nandi",
                 "Kipsigis"

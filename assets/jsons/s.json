@@ -1,6 +1,6 @@
 {
     "module_id": "core_dictionary_v1",
-    "version": 3.4,
+    "version": 3.5,
     "total_words": 660,
     "entries": [
         {
@@ -3040,13 +3040,13 @@
             "phon": "Swa",
             "pos": "verb",
             "lvl": 2,
-            "root_id": "dict_buch",
+            "root_id": "dict_puch",
             "dialects": [
                 "General"
             ],
             "plural": null,
             "syn_ids": [
-                "dict_buch"
+                "dict_puch"
             ],
             "ant_ids": [],
             "topic_ids": [

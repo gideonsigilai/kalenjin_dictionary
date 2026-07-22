@@ -1,7 +1,7 @@
 {
     "module_id": "core_dictionary_v1",
-    "version": 2.6,
-    "total_words": 432,
+    "version": 2.7,
+    "total_words": 410,
     "entries": [
         {
             "id": "dict_baa",
@@ -142,23 +142,6 @@
             "ant_ids": []
         },
         {
-            "id": "dict_bal",
-            "kln": "Bal",
-            "eng": "To dig",
-            "pos": "verb",
-            "lvl": 1,
-            "syn_ids": [
-                "dict_pal"
-            ],
-            "ant_ids": [],
-            "ex": [
-                {
-                    "kln": "Bal ng'ony.",
-                    "eng": "Dig the ground."
-                }
-            ]
-        },
-        {
             "id": "dict_balet",
             "kln": "Balet",
             "eng": "Digging",
@@ -172,23 +155,6 @@
             ],
             "syn_ids": [],
             "ant_ids": []
-        },
-        {
-            "id": "dict_banan",
-            "kln": "Banan",
-            "eng": "Poor",
-            "pos": "adjective",
-            "lvl": 2,
-            "syn_ids": [
-                "dict_panan"
-            ],
-            "ant_ids": [],
-            "ex": [
-                {
-                    "kln": "Chi ne banan.",
-                    "eng": "A poor person."
-                }
-            ]
         },
         {
             "id": "dict_bananat",
@@ -237,23 +203,6 @@
             "ant_ids": []
         },
         {
-            "id": "dict_bar",
-            "kln": "Bar",
-            "eng": "To kill / hit",
-            "pos": "verb",
-            "lvl": 1,
-            "syn_ids": [
-                "dict_par"
-            ],
-            "ant_ids": [],
-            "ex": [
-                {
-                    "kln": "Mabar teta.",
-                    "eng": "Do not kill the cow."
-                }
-            ]
-        },
-        {
             "id": "dict_barabara",
             "kln": "Barabara",
             "eng": "Road",
@@ -269,23 +218,6 @@
                 }
             ],
             "ant_ids": []
-        },
-        {
-            "id": "dict_barak",
-            "kln": "Barak",
-            "eng": "Up / Above / Sky",
-            "pos": "preposition",
-            "lvl": 1,
-            "syn_ids": [
-                "dict_parak"
-            ],
-            "ant_ids": [],
-            "ex": [
-                {
-                    "kln": "Keer barak.",
-                    "eng": "Look up."
-                }
-            ]
         },
         {
             "id": "dict_barnet",
@@ -439,40 +371,6 @@
             "ant_ids": []
         },
         {
-            "id": "dict_bek",
-            "kln": "Bek",
-            "eng": "Water",
-            "pos": "noun",
-            "lvl": 1,
-            "ex": [
-                {
-                    "kln": "Kone bek.",
-                    "eng": "Give me water."
-                }
-            ],
-            "syn_ids": [
-                "dict_pek"
-            ],
-            "ant_ids": []
-        },
-        {
-            "id": "dict_bel",
-            "kln": "Bel",
-            "eng": "To burn",
-            "pos": "verb",
-            "lvl": 1,
-            "syn_ids": [
-                "dict_pel"
-            ],
-            "ant_ids": [],
-            "ex": [
-                {
-                    "kln": "Bel kwek.",
-                    "eng": "Burn the firewood/shoes."
-                }
-            ]
-        },
-        {
             "id": "dict_belet",
             "kln": "Belet",
             "eng": "Burning",
@@ -504,29 +402,13 @@
             "ant_ids": []
         },
         {
-            "id": "dict_benda",
-            "kln": "Benda",
-            "eng": "Meat",
-            "pos": "noun",
-            "lvl": 1,
-            "plural": "Banyek",
-            "ex": [
-                {
-                    "kln": "Am benda.",
-                    "eng": "Eat meat."
-                }
-            ],
-            "syn_ids": [],
-            "ant_ids": []
-        },
-        {
             "id": "dict_beny",
             "kln": "Beny",
             "eng": "Meat (Variant)",
             "pos": "noun",
             "lvl": 1,
             "syn_ids": [
-                "dict_benda"
+                "dict_penda"
             ],
             "ex": [
                 {
@@ -612,21 +494,6 @@
             "ant_ids": []
         },
         {
-            "id": "dict_betut",
-            "kln": "Betut",
-            "eng": "Day",
-            "pos": "noun",
-            "lvl": 1,
-            "ex": [
-                {
-                    "kln": "Betuni.",
-                    "eng": "Today."
-                }
-            ],
-            "syn_ids": [],
-            "ant_ids": []
-        },
-        {
             "id": "dict_bi",
             "kln": "Bi",
             "eng": "To rot (Variant)",
@@ -666,21 +533,6 @@
                 {
                     "kln": "Kabiit bandek.",
                     "eng": "The maize has sprouted."
-                }
-            ],
-            "syn_ids": [],
-            "ant_ids": []
-        },
-        {
-            "id": "dict_bik",
-            "kln": "Bik",
-            "eng": "People",
-            "pos": "noun",
-            "lvl": 1,
-            "ex": [
-                {
-                    "kln": "Konyo bik.",
-                    "eng": "People came."
                 }
             ],
             "syn_ids": [],
@@ -732,21 +584,6 @@
             "ant_ids": []
         },
         {
-            "id": "dict_bir",
-            "kln": "Bir",
-            "eng": "To beat / hit",
-            "pos": "verb",
-            "lvl": 1,
-            "ex": [
-                {
-                    "kln": "Mabir lakwet.",
-                    "eng": "Do not beat the child."
-                }
-            ],
-            "syn_ids": [],
-            "ant_ids": []
-        },
-        {
             "id": "dict_biret",
             "kln": "Biret",
             "eng": "Beating",
@@ -771,21 +608,6 @@
                 {
                     "kln": "Teta ne birir.",
                     "eng": "Red cow."
-                }
-            ],
-            "syn_ids": [],
-            "ant_ids": []
-        },
-        {
-            "id": "dict_bit",
-            "kln": "Bit",
-            "eng": "To pierce / sprout",
-            "pos": "verb",
-            "lvl": 1,
-            "ex": [
-                {
-                    "kln": "Bit ng'ony.",
-                    "eng": "Pierced the ground/Sprout."
                 }
             ],
             "syn_ids": [],
@@ -882,21 +704,6 @@
             "ant_ids": []
         },
         {
-            "id": "dict_boiyot",
-            "kln": "Boiyot",
-            "eng": "Old man / Elder",
-            "pos": "noun",
-            "lvl": 1,
-            "ex": [
-                {
-                    "kln": "Boiyot ne oo.",
-                    "eng": "Big elder."
-                }
-            ],
-            "syn_ids": [],
-            "ant_ids": []
-        },
-        {
             "id": "dict_bok",
             "kln": "Bok",
             "eng": "To bark",
@@ -906,21 +713,6 @@
                 {
                     "kln": "Kabok siking.",
                     "eng": "The dog barked."
-                }
-            ],
-            "syn_ids": [],
-            "ant_ids": []
-        },
-        {
-            "id": "dict_bol",
-            "kln": "Bol",
-            "eng": "To quarrel / rot",
-            "pos": "verb",
-            "lvl": 1,
-            "ex": [
-                {
-                    "kln": "Mabol chi.",
-                    "eng": "Do not quarrel with anyone."
                 }
             ],
             "syn_ids": [],
@@ -951,36 +743,6 @@
                 {
                     "kln": "Bombo ne oo.",
                     "eng": "Big bomb."
-                }
-            ],
-            "syn_ids": [],
-            "ant_ids": []
-        },
-        {
-            "id": "dict_bor",
-            "kln": "Bor",
-            "eng": "Body",
-            "pos": "noun",
-            "lvl": 1,
-            "ex": [
-                {
-                    "kln": "Bor ne tilyil.",
-                    "eng": "Clean body."
-                }
-            ],
-            "syn_ids": [],
-            "ant_ids": []
-        },
-        {
-            "id": "dict_boriot",
-            "kln": "Boriot",
-            "eng": "Battle / Fight",
-            "pos": "noun",
-            "lvl": 2,
-            "ex": [
-                {
-                    "kln": "Kicham boriot.",
-                    "eng": "They loved battle."
                 }
             ],
             "syn_ids": [],
@@ -1032,21 +794,6 @@
             "ant_ids": []
         },
         {
-            "id": "dict_bot",
-            "kln": "Bot",
-            "eng": "To get lost",
-            "pos": "verb",
-            "lvl": 1,
-            "ex": [
-                {
-                    "kln": "Kabot lakwet.",
-                    "eng": "The child got lost."
-                }
-            ],
-            "syn_ids": [],
-            "ant_ids": []
-        },
-        {
             "id": "dict_bota",
             "kln": "Bota",
             "eng": "Bottle",
@@ -1086,21 +833,6 @@
                 {
                     "kln": "Kageer bu.",
                     "eng": "I saw a puff adder."
-                }
-            ],
-            "syn_ids": [],
-            "ant_ids": []
-        },
-        {
-            "id": "dict_buch",
-            "kln": "Buch",
-            "eng": "Free / Empty / Just",
-            "pos": "adjective",
-            "lvl": 1,
-            "ex": [
-                {
-                    "kln": "Koot ne buch.",
-                    "eng": "Empty house."
                 }
             ],
             "syn_ids": [],
@@ -1161,21 +893,6 @@
                 {
                     "kln": "Bunet ne tenden.",
                     "eng": "Narrow passage."
-                }
-            ],
-            "syn_ids": [],
-            "ant_ids": []
-        },
-        {
-            "id": "dict_bunyot",
-            "kln": "Bunyot",
-            "eng": "Enemy",
-            "pos": "noun",
-            "lvl": 2,
-            "ex": [
-                {
-                    "kln": "Bunyot ne ya.",
-                    "eng": "Bad enemy."
                 }
             ],
             "syn_ids": [],
@@ -1251,21 +968,6 @@
                 {
                     "kln": "Butet ab ka.",
                     "eng": "Harvest of the home."
-                }
-            ],
-            "syn_ids": [],
-            "ant_ids": []
-        },
-        {
-            "id": "dict_bwa",
-            "kln": "Bwa",
-            "eng": "Come (Imperative)",
-            "pos": "verb",
-            "lvl": 1,
-            "ex": [
-                {
-                    "kln": "Bwa yu.",
-                    "eng": "Come here."
                 }
             ],
             "syn_ids": [],
@@ -2136,7 +1838,7 @@
             "phon": "Barakuut",
             "pos": "noun",
             "lvl": 1,
-            "root_id": "dict_barak",
+            "root_id": "dict_parak",
             "dialects": [
                 "Nandi",
                 "Kipsigis"
@@ -2171,7 +1873,7 @@
             "phon": "Bananchi",
             "pos": "noun",
             "lvl": 1,
-            "root_id": "dict_banan",
+            "root_id": "dict_panan",
             "dialects": [
                 "Nandi",
                 "Kipsigis"
@@ -4496,19 +4198,22 @@
         {
             "id": "dict_buruk",
             "kln": "Buruk",
-            "eng": "bull or ox whose horns are upright and pointing forwards",
+            "other_spellings": [
+                "Puruk"
+            ],
+            "eng": "Bull, ox, or cow with horns pointing forward and upright",
             "phon": "Buruk",
             "pos": "noun",
             "lvl": 1,
             "root_id": null,
             "dialects": [
-                "Nandi",
-                "Kipsigis"
+                "Kipsigis",
+                "Nandi"
             ],
             "plural": null,
             "syn_ids": [
-                "dict_binta_1",
-                "dict_biitasiis"
+                "dict_biitasiis",
+                "dict_binta_1"
             ],
             "ant_ids": [],
             "topic_ids": [],
@@ -5713,7 +5418,7 @@
             "phon": "Bunuu",
             "pos": "noun",
             "lvl": 1,
-            "root_id": "dict_bunu",
+            "root_id": "dict_punu",
             "dialects": [
                 "Nandi",
                 "Kipsigis"
@@ -5738,41 +5443,6 @@
                 {
                     "kln": "Miite Bunuu eng' yuto.",
                     "eng": "There is come out or through over there."
-                }
-            ]
-        },
-        {
-            "id": "dict_bunu",
-            "kln": "Bunu",
-            "eng": "come through",
-            "phon": "Bunu",
-            "pos": "noun",
-            "lvl": 1,
-            "root_id": null,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_berberiit",
-                "dict_buutul"
-            ],
-            "ant_ids": [],
-            "topic_ids": [],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Tos igoochech Bunu.",
-                    "eng": "Please give us the come through."
-                },
-                {
-                    "kln": "Kigeero Bunu amut.",
-                    "eng": "We saw come through yesterday."
-                },
-                {
-                    "kln": "Machei Bunu nguno.",
-                    "eng": "He wants come through now."
                 }
             ]
         },
@@ -9393,43 +9063,6 @@
             ]
         },
         {
-            "id": "dict_baka",
-            "kln": "Baka",
-            "eng": "cat",
-            "phon": "Baka",
-            "pos": "noun",
-            "lvl": 1,
-            "root_id": null,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_bakeet",
-                "dict_busi",
-                "dict_busiit",
-                "dict_cheebokibtankus"
-            ],
-            "ant_ids": [],
-            "topic_ids": [],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Kigeero Baka amut.",
-                    "eng": "We saw cat yesterday."
-                },
-                {
-                    "kln": "Machei Baka nguno.",
-                    "eng": "He wants cat now."
-                },
-                {
-                    "kln": "Kagibun Baka missing.",
-                    "eng": "The cat was greatly needed."
-                }
-            ]
-        },
-        {
             "id": "dict_bakeet",
             "kln": "Bakeet",
             "eng": "cat",
@@ -9443,10 +9076,10 @@
             ],
             "plural": null,
             "syn_ids": [
-                "dict_baka",
                 "dict_busi",
                 "dict_busiit",
-                "dict_cheebokibtankus"
+                "dict_cheebokibtankus",
+                "dict_paka"
             ],
             "ant_ids": [],
             "topic_ids": [],
@@ -9480,10 +9113,10 @@
             ],
             "plural": null,
             "syn_ids": [
-                "dict_baka",
                 "dict_bakeet",
                 "dict_busiit",
-                "dict_cheebokibtankus"
+                "dict_cheebokibtankus",
+                "dict_paka"
             ],
             "ant_ids": [],
             "topic_ids": [],
@@ -9517,10 +9150,10 @@
             ],
             "plural": null,
             "syn_ids": [
-                "dict_baka",
                 "dict_bakeet",
                 "dict_busi",
-                "dict_cheebokibtankus"
+                "dict_cheebokibtankus",
+                "dict_paka"
             ],
             "ant_ids": [],
             "topic_ids": [],
@@ -10777,7 +10410,7 @@
             "phon": "Be-tu-siek",
             "pos": "noun",
             "lvl": 1,
-            "root_id": "dict_betut",
+            "root_id": "dict_petut",
             "dialects": [
                 "General"
             ],
@@ -10818,31 +10451,6 @@
                 {
                     "kln": "Boisiek ab kokwet.",
                     "eng": "The elders of the council."
-                }
-            ]
-        },
-        {
-            "id": "dict_boriet",
-            "kln": "Boriet",
-            "eng": "War / Battle",
-            "phon": "Bo-riet",
-            "pos": "noun",
-            "lvl": 2,
-            "root_id": null,
-            "dialects": [
-                "General"
-            ],
-            "plural": null,
-            "syn_ids": [],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_conflict"
-            ],
-            "cult_id": "cult_warfare",
-            "ex": [
-                {
-                    "kln": "Konyo boriet.",
-                    "eng": "War has come."
                 }
             ]
         },

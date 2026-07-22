@@ -1,7 +1,7 @@
 {
     "module_id": "core_dictionary_v1",
-    "version": 3.3,
-    "total_words": 188,
+    "version": 3.4,
+    "total_words": 187,
     "entries": [
         {
             "id": "dict_pach",
@@ -119,6 +119,9 @@
         {
             "id": "dict_paka",
             "kln": "Paka",
+            "other_spellings": [
+                "Baka"
+            ],
             "eng": "Cat",
             "phon": "Pa-ka",
             "pos": "noun",
@@ -126,8 +129,8 @@
             "root_id": null,
             "is_loan": true,
             "dialects": [
-                "Nandi",
-                "Kipsigis"
+                "Kipsigis",
+                "Nandi"
             ],
             "plural": "Pakas",
             "syn_ids": [
@@ -193,18 +196,20 @@
         {
             "id": "dict_pal",
             "kln": "Pal",
+            "other_spellings": [
+                "Bal"
+            ],
             "eng": "To dig or excavate",
             "phon": "Pal",
             "pos": "verb",
             "lvl": 1,
             "root_id": null,
             "dialects": [
-                "Nandi",
-                "Kipsigis"
+                "Kipsigis",
+                "Nandi"
             ],
             "plural": null,
             "syn_ids": [
-                "dict_bal",
                 "dict_pakach",
                 "dict_par"
             ],
@@ -343,18 +348,20 @@
         {
             "id": "dict_par",
             "kln": "Par",
+            "other_spellings": [
+                "Bar"
+            ],
             "eng": "To kill or hit hard",
             "phon": "Par",
             "pos": "verb",
             "lvl": 1,
             "root_id": null,
             "dialects": [
-                "Nandi",
-                "Kipsigis"
+                "Kipsigis",
+                "Nandi"
             ],
             "plural": null,
             "syn_ids": [
-                "dict_bar",
                 "dict_pagach",
                 "dict_pyu"
             ],
@@ -494,19 +501,20 @@
         {
             "id": "dict_pek",
             "kln": "Pek",
-            "eng": "Water (dialect)",
+            "other_spellings": [
+                "Bek"
+            ],
+            "eng": "Water",
             "phon": "Pek",
             "pos": "noun",
             "lvl": 1,
-            "root_id": "dict_bek",
+            "root_id": "dict_pek",
             "dialects": [
-                "Nandi",
-                "Kipsigis"
+                "Kipsigis",
+                "Nandi"
             ],
             "plural": null,
-            "syn_ids": [
-                "dict_bek"
-            ],
+            "syn_ids": [],
             "ant_ids": [],
             "topic_ids": [
                 "topic_nature",
@@ -531,18 +539,20 @@
         {
             "id": "dict_pel",
             "kln": "Pel",
-            "eng": "To burn (variant)",
+            "other_spellings": [
+                "Bel"
+            ],
+            "eng": "To burn",
             "phon": "Pel",
             "pos": "verb",
             "lvl": 1,
-            "root_id": "dict_bel",
+            "root_id": "dict_pel",
             "dialects": [
-                "Nandi",
-                "Kipsigis"
+                "Kipsigis",
+                "Nandi"
             ],
             "plural": null,
             "syn_ids": [
-                "dict_bel",
                 "dict_pagach",
                 "dict_pakach"
             ],
@@ -607,19 +617,22 @@
         {
             "id": "dict_penda",
             "kln": "Penda",
-            "eng": "Meat (dialect)",
+            "other_spellings": [
+                "Benda"
+            ],
+            "eng": "Meat",
             "phon": "Pen-da",
             "pos": "noun",
             "lvl": 1,
             "root_id": "dict_beny",
             "dialects": [
-                "Nandi",
-                "Kipsigis"
+                "Kipsigis",
+                "Nandi"
             ],
             "plural": "Pendik",
             "syn_ids": [
-                "dict_pel",
-                "dict_pakach"
+                "dict_pakach",
+                "dict_pel"
             ],
             "ant_ids": [],
             "topic_ids": [
@@ -724,7 +737,7 @@
             "phon": "Pet",
             "pos": "noun",
             "lvl": 1,
-            "root_id": "dict_betut",
+            "root_id": "dict_petut",
             "dialects": [
                 "Nandi",
                 "Kipsigis"
@@ -835,14 +848,17 @@
         {
             "id": "dict_pik",
             "kln": "Pik",
-            "eng": "People (variant)",
+            "other_spellings": [
+                "Bik"
+            ],
+            "eng": "People",
             "phon": "Pik",
             "pos": "noun",
             "lvl": 1,
-            "root_id": "dict_bik",
+            "root_id": "dict_pik",
             "dialects": [
-                "Nandi",
-                "Kipsigis"
+                "Kipsigis",
+                "Nandi"
             ],
             "plural": "Pik",
             "syn_ids": [
@@ -983,19 +999,22 @@
         {
             "id": "dict_pir",
             "kln": "Pir",
+            "other_spellings": [
+                "Bir"
+            ],
             "eng": "To beat or strike",
             "phon": "Pir",
             "pos": "verb",
             "lvl": 1,
             "root_id": null,
             "dialects": [
-                "Nandi",
-                "Kipsigis"
+                "Kipsigis",
+                "Nandi"
             ],
             "plural": null,
             "syn_ids": [
-                "dict_pel",
-                "dict_pakach"
+                "dict_pakach",
+                "dict_pel"
             ],
             "ant_ids": [],
             "topic_ids": [
@@ -1095,19 +1114,22 @@
         {
             "id": "dict_pit",
             "kln": "Pit",
-            "eng": "To grow or sprout",
+            "other_spellings": [
+                "Bit"
+            ],
+            "eng": "To pierce or sprout",
             "phon": "Pit",
             "pos": "verb",
             "lvl": 1,
             "root_id": null,
             "dialects": [
-                "Nandi",
-                "Kipsigis"
+                "Kipsigis",
+                "Nandi"
             ],
             "plural": null,
             "syn_ids": [
-                "dict_pel",
-                "dict_pakach"
+                "dict_pakach",
+                "dict_pel"
             ],
             "ant_ids": [],
             "topic_ids": [
@@ -1247,19 +1269,22 @@
         {
             "id": "dict_pol",
             "kln": "Pol",
+            "other_spellings": [
+                "Bol"
+            ],
             "eng": "To quarrel or make noise",
             "phon": "Pol",
             "pos": "verb",
             "lvl": 2,
             "root_id": null,
             "dialects": [
-                "Nandi",
-                "Kipsigis"
+                "Kipsigis",
+                "Nandi"
             ],
             "plural": null,
             "syn_ids": [
-                "dict_poi",
-                "dict_pel"
+                "dict_pel",
+                "dict_poi"
             ],
             "ant_ids": [
                 "dict_kaimet"
@@ -1397,19 +1422,22 @@
         {
             "id": "dict_por",
             "kln": "Por",
-            "eng": "Body (variant)",
+            "other_spellings": [
+                "Bor"
+            ],
+            "eng": "Body",
             "phon": "Por",
             "pos": "noun",
             "lvl": 1,
-            "root_id": "dict_bor",
+            "root_id": "dict_por",
             "dialects": [
-                "Nandi",
-                "Kipsigis"
+                "Kipsigis",
+                "Nandi"
             ],
             "plural": "Porwet",
             "syn_ids": [
-                "dict_poi",
-                "dict_pel"
+                "dict_pel",
+                "dict_poi"
             ],
             "ant_ids": [],
             "topic_ids": [
@@ -1697,14 +1725,17 @@
         {
             "id": "dict_pwa",
             "kln": "Pwa",
-            "eng": "To come (variant)",
+            "other_spellings": [
+                "Bwa"
+            ],
+            "eng": "To come (imperative or infinitive)",
             "phon": "Pwa",
             "pos": "verb",
             "lvl": 1,
-            "root_id": "dict_bwa",
+            "root_id": "dict_pwa",
             "dialects": [
-                "Nandi",
-                "Kipsigis"
+                "Kipsigis",
+                "Nandi"
             ],
             "plural": null,
             "syn_ids": [
@@ -1923,18 +1954,20 @@
         {
             "id": "dict_parak",
             "kln": "Parak",
+            "other_spellings": [
+                "Barak"
+            ],
             "eng": "Up, high, or above",
             "phon": "Pa-rak",
             "pos": "adverb",
             "lvl": 1,
             "root_id": "dict_para",
             "dialects": [
-                "Nandi",
-                "Kipsigis"
+                "Kipsigis",
+                "Nandi"
             ],
             "plural": null,
             "syn_ids": [
-                "dict_barak",
                 "dict_poi",
                 "dict_posta"
             ],
@@ -2153,7 +2186,7 @@
             "phon": "Pik",
             "pos": "noun",
             "lvl": 1,
-            "root_id": "dict_bik",
+            "root_id": "dict_pik",
             "dialects": [
                 "Nandi",
                 "Kipsigis"
@@ -2259,14 +2292,17 @@
         {
             "id": "dict_pot",
             "kln": "Pot",
-            "eng": "Lost (variant)",
+            "other_spellings": [
+                "Bot"
+            ],
+            "eng": "To get lost or be lost",
             "phon": "Pot",
             "pos": "adjective",
             "lvl": 2,
             "root_id": "dict_bet",
             "dialects": [
-                "Nandi",
-                "Kipsigis"
+                "Kipsigis",
+                "Nandi"
             ],
             "plural": null,
             "syn_ids": [
@@ -3026,6 +3062,9 @@
         {
             "id": "dict_punyot",
             "kln": "Punyot",
+            "other_spellings": [
+                "Bunyot"
+            ],
             "eng": "Enemy",
             "phon": "Punyot",
             "pos": "noun",
@@ -3084,18 +3123,20 @@
         {
             "id": "dict_panan",
             "kln": "Panan",
-            "eng": "Poor person",
+            "other_spellings": [
+                "Banan"
+            ],
+            "eng": "Poor",
             "phon": "Panan",
             "pos": "noun",
             "lvl": 2,
             "root_id": null,
             "dialects": [
+                "Kipsigis",
                 "Nandi"
             ],
             "plural": "Ponon",
-            "syn_ids": [
-                "dict_banan"
-            ],
+            "syn_ids": [],
             "ant_ids": [],
             "topic_ids": [
                 "topic_community"
@@ -3203,7 +3244,10 @@
         {
             "id": "dict_puch",
             "kln": "Puch",
-            "eng": "Empty, naked",
+            "other_spellings": [
+                "Buch"
+            ],
+            "eng": "Empty, naked, free",
             "phon": "Puch",
             "pos": "adjective",
             "lvl": 1,
@@ -3407,12 +3451,16 @@
         {
             "id": "dict_poriet",
             "kln": "Poriet",
-            "eng": "War, battle",
+            "other_spellings": [
+                "Boriet"
+            ],
+            "eng": "War; battle",
             "phon": "Poriet",
             "pos": "noun",
             "lvl": 1,
             "root_id": null,
             "dialects": [
+                "General",
                 "Nandi"
             ],
             "plural": "Poriosiek",
@@ -3523,7 +3571,10 @@
         {
             "id": "dict_poriot",
             "kln": "Poriot",
-            "eng": "war, fight, battle",
+            "other_spellings": [
+                "Boriot"
+            ],
+            "eng": "War, fight, battle",
             "phon": "Poriot",
             "pos": "noun",
             "lvl": 1,
@@ -4512,13 +4563,18 @@
         {
             "id": "dict_poiyot",
             "kln": "Poiyot",
+            "other_spellings": [
+                "Boiyot"
+            ],
             "eng": "Old man; elder",
             "phon": "Poiyot",
             "pos": "noun",
             "lvl": 1,
             "root_id": null,
             "dialects": [
-                "General"
+                "General",
+                "Kipsigis",
+                "Nandi"
             ],
             "plural": "Poiisiek",
             "syn_ids": [],
@@ -4832,12 +4888,16 @@
         {
             "id": "dict_petut",
             "kln": "Petut",
-            "eng": "day (daytime, later morning to afternoon)",
+            "other_spellings": [
+                "Betut"
+            ],
+            "eng": "Day",
             "phon": "Petut",
             "pos": "noun",
             "lvl": 1,
             "root_id": null,
             "dialects": [
+                "Kipsigis",
                 "Nandi"
             ],
             "plural": null,
@@ -5035,12 +5095,16 @@
         {
             "id": "dict_punu",
             "kln": "Punu",
-            "eng": "To come from",
+            "other_spellings": [
+                "Bunu"
+            ],
+            "eng": "To come from or come through",
             "phon": "Punu",
             "pos": "verb",
             "lvl": 1,
             "root_id": null,
             "dialects": [
+                "Kipsigis",
                 "Nandi"
             ],
             "plural": null,
@@ -5174,35 +5238,6 @@
                 {
                     "kln": "Kagibun Pirirmet missing.",
                     "eng": "The white cow with a brown head was greatly needed."
-                }
-            ]
-        },
-        {
-            "id": "dict_puruk",
-            "kln": "Puruk",
-            "eng": "cow with horns pointing forward",
-            "phon": "Puruk",
-            "pos": "noun",
-            "lvl": 1,
-            "root_id": null,
-            "dialects": [
-                "Nandi"
-            ],
-            "plural": null,
-            "syn_ids": [],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_animals"
-            ],
-            "cult_id": "cult_cattle",
-            "ex": [
-                {
-                    "kln": "Miite Puruk eng' yuto.",
-                    "eng": "There is cow with horns pointing forward over there."
-                },
-                {
-                    "kln": "Kagibun Puruk missing.",
-                    "eng": "The cow with horns pointing forward was greatly needed."
                 }
             ]
         },
