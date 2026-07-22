@@ -1,7 +1,7 @@
 {
     "module_id": "core_dictionary_v1",
-    "version": 2.7,
-    "total_words": 19,
+    "version": 2.8,
+    "total_words": 13,
     "entries": [
         {
             "id": "dict_zaburi",
@@ -156,46 +156,6 @@
             ]
         },
         {
-            "id": "dict_zamani",
-            "kln": "Zamani",
-            "eng": "Long ago; ancient times",
-            "phon": "Za-ma-ni",
-            "pos": "adverb",
-            "lvl": 1,
-            "root_id": "dict_zama",
-            "is_loan": true,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_zaituni",
-                "dict_zabibu"
-            ],
-            "ant_ids": [
-                "dict_enguni"
-            ],
-            "topic_ids": [
-                "topic_time"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Kagibun Zamani missing.",
-                    "eng": "The long ago / ancient times was greatly needed."
-                },
-                {
-                    "kln": "Miite Zamani eng' yuto.",
-                    "eng": "There is long ago / ancient times over there."
-                },
-                {
-                    "kln": "Tos igoochech Zamani.",
-                    "eng": "Please give us the long ago / ancient times."
-                }
-            ]
-        },
-        {
             "id": "dict_zambarau",
             "kln": "Zambarau",
             "eng": "Plum",
@@ -231,159 +191,6 @@
                 {
                     "kln": "Machei Zambarau nguno.",
                     "eng": "He wants plum (loan - swa) now."
-                }
-            ]
-        },
-        {
-            "id": "dict_zamu",
-            "kln": "Zamu",
-            "eng": "Turn; shift",
-            "phon": "Za-mu",
-            "pos": "noun",
-            "lvl": 2,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_zangu",
-                "dict_zirai"
-            ],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_time",
-                "topic_work"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Machei Zamu nguno.",
-                    "eng": "He wants turn / shift (loan - swa) now."
-                },
-                {
-                    "kln": "Kigeero Zamu amut.",
-                    "eng": "We saw turn / shift (loan - swa) yesterday."
-                },
-                {
-                    "kln": "Tos igoochech Zamu.",
-                    "eng": "Please give us the turn / shift (loan - swa)."
-                }
-            ]
-        },
-        {
-            "id": "dict_zana",
-            "kln": "Zana",
-            "eng": "Tool; equipment",
-            "phon": "Za-na",
-            "pos": "noun",
-            "lvl": 2,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_zangu",
-                "dict_zirai"
-            ],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_tools"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Machei Zana nguno.",
-                    "eng": "He wants tool / equipment (loan - swa) now."
-                },
-                {
-                    "kln": "Kigeero Zana amut.",
-                    "eng": "We saw tool / equipment (loan - swa) yesterday."
-                },
-                {
-                    "kln": "Kagibun Zana missing.",
-                    "eng": "The tool / equipment (loan - swa) was greatly needed."
-                }
-            ]
-        },
-        {
-            "id": "dict_zawadi",
-            "kln": "Zawadi",
-            "eng": "Gift; present",
-            "phon": "Za-wa-di",
-            "pos": "noun",
-            "lvl": 1,
-            "root_id": "dict_zawa",
-            "is_loan": true,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": "Zawadis",
-            "syn_ids": [
-                "dict_zambarau",
-                "dict_zahanati"
-            ],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_celebration"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Kigeero Zawadi amut.",
-                    "eng": "We saw gift / present yesterday."
-                },
-                {
-                    "kln": "Machei Zawadi nguno.",
-                    "eng": "He wants gift / present now."
-                },
-                {
-                    "kln": "Kagibun Zawadi missing.",
-                    "eng": "The gift / present was greatly needed."
-                }
-            ]
-        },
-        {
-            "id": "dict_zebi",
-            "kln": "Zebi",
-            "eng": "Zebra",
-            "phon": "Ze-bi",
-            "pos": "noun",
-            "lvl": 2,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_zambarau",
-                "dict_zahanati"
-            ],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_animals"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Machei Zebi nguno.",
-                    "eng": "He wants zebra (slang) now."
-                },
-                {
-                    "kln": "Kagibun Zebi missing.",
-                    "eng": "The zebra (slang) was greatly needed."
-                },
-                {
-                    "kln": "Kigeero Zebi amut.",
-                    "eng": "We saw zebra (slang) yesterday."
                 }
             ]
         },
@@ -498,45 +305,6 @@
                 {
                     "kln": "Miite Ziwa eng' yuto.",
                     "eng": "There is lake / pond (loan - swa) over there."
-                }
-            ]
-        },
-        {
-            "id": "dict_zizi",
-            "kln": "Zizi",
-            "eng": "Stable; pen",
-            "phon": "Zi-zi",
-            "pos": "noun",
-            "lvl": 2,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_zangu",
-                "dict_zirai"
-            ],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_places",
-                "topic_farming"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Kagibun Zizi missing.",
-                    "eng": "The stable / pen (loan - swa) was greatly needed."
-                },
-                {
-                    "kln": "Miite Zizi eng' yuto.",
-                    "eng": "There is stable / pen (loan - swa) over there."
-                },
-                {
-                    "kln": "Kigeero Zizi amut.",
-                    "eng": "We saw stable / pen (loan - swa) yesterday."
                 }
             ]
         },

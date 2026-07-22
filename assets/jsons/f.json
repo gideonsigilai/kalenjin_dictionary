@@ -1,47 +1,8 @@
 {
     "module_id": "core_dictionary_v1",
-    "version": 1.9,
-    "total_words": 19,
+    "version": 2.0,
+    "total_words": 15,
     "entries": [
-        {
-            "id": "dict_fagio",
-            "kln": "Fagio",
-            "eng": "Broom (loan - swa)",
-            "phon": "Fa-gi-o",
-            "pos": "noun",
-            "lvl": 1,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": "Fagionik",
-            "syn_ids": [
-                "dict_filim",
-                "dict_fomu"
-            ],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_household",
-                "topic_cleaning"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Tos igoochech Fagio.",
-                    "eng": "Please give us the broom (loan - swa)."
-                },
-                {
-                    "kln": "Miite Fagio eng' yuto.",
-                    "eng": "There is broom (loan - swa) over there."
-                },
-                {
-                    "kln": "Machei Fagio nguno.",
-                    "eng": "He wants broom (loan - swa) now."
-                }
-            ]
-        },
         {
             "id": "dict_faida",
             "kln": "Faida",
@@ -158,44 +119,6 @@
                 {
                     "kln": "Miite Fail eng' yuto.",
                     "eng": "There is file (loan - eng) over there."
-                }
-            ]
-        },
-        {
-            "id": "dict_famili",
-            "kln": "Famili",
-            "eng": "Family (loan - eng)",
-            "phon": "Fa-mi-li",
-            "pos": "noun",
-            "lvl": 1,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": "Familis",
-            "syn_ids": [
-                "dict_filim",
-                "dict_fomu"
-            ],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_family"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Miite Famili eng' yuto.",
-                    "eng": "There is family (loan - eng) over there."
-                },
-                {
-                    "kln": "Kigeero Famili amut.",
-                    "eng": "We saw family (loan - eng) yesterday."
-                },
-                {
-                    "kln": "Machei Famili nguno.",
-                    "eng": "He wants family (loan - eng) now."
                 }
             ]
         },
@@ -509,45 +432,6 @@
             ]
         },
         {
-            "id": "dict_fraide",
-            "kln": "Fraide",
-            "eng": "Friday (loan - eng)",
-            "phon": "Frai-de",
-            "pos": "noun",
-            "lvl": 1,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_filim",
-                "dict_fomu"
-            ],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_time",
-                "topic_calendar"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Machei Fraide nguno.",
-                    "eng": "He wants friday (loan - eng) now."
-                },
-                {
-                    "kln": "Kigeero Fraide amut.",
-                    "eng": "We saw friday (loan - eng) yesterday."
-                },
-                {
-                    "kln": "Tos igoochech Fraide.",
-                    "eng": "Please give us the friday (loan - eng)."
-                }
-            ]
-        },
-        {
             "id": "dict_frij",
             "kln": "Frij",
             "eng": "Fridge (loan - eng)",
@@ -583,44 +467,6 @@
                 {
                     "kln": "Kigeero Frij amut.",
                     "eng": "We saw fridge (loan - eng) yesterday."
-                }
-            ]
-        },
-        {
-            "id": "dict_fua",
-            "kln": "Fua",
-            "eng": "To wash clothes (loan - swa)",
-            "phon": "Fu-a",
-            "pos": "verb",
-            "lvl": 2,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_filim",
-                "dict_fomu"
-            ],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_chores"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Kigeero Fua amut.",
-                    "eng": "We saw wash clothes (loan - swa) yesterday."
-                },
-                {
-                    "kln": "Miite Fua eng' yuto.",
-                    "eng": "There is wash clothes (loan - swa) over there."
-                },
-                {
-                    "kln": "Tos igoochech Fua.",
-                    "eng": "Please give us the wash clothes (loan - swa)."
                 }
             ]
         },

@@ -1,7 +1,7 @@
 {
     "module_id": "core_dictionary_v1",
-    "version": 2.1,
-    "total_words": 31,
+    "version": 2.2,
+    "total_words": 24,
     "entries": [
         {
             "id": "dict_jagi",
@@ -197,45 +197,6 @@
             ]
         },
         {
-            "id": "dict_jambazi",
-            "kln": "Jambazi",
-            "eng": "Thug or gangster",
-            "phon": "Jam-ba-zi",
-            "pos": "noun",
-            "lvl": 2,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": "Jambazis",
-            "syn_ids": [
-                "dict_juisi",
-                "dict_jini"
-            ],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_law",
-                "topic_crime"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Tos igoochech Jambazi.",
-                    "eng": "Please give us the thug / gangster (loan - swa)."
-                },
-                {
-                    "kln": "Machei Jambazi nguno.",
-                    "eng": "He wants thug / gangster (loan - swa) now."
-                },
-                {
-                    "kln": "Miite Jambazi eng' yuto.",
-                    "eng": "There is thug / gangster (loan - swa) over there."
-                }
-            ]
-        },
-        {
             "id": "dict_jamhuri",
             "kln": "Jamhuri",
             "eng": "Republic or holiday",
@@ -310,44 +271,6 @@
                 {
                     "kln": "Machei Januari nguno.",
                     "eng": "He wants january (loan - eng) now."
-                }
-            ]
-        },
-        {
-            "id": "dict_jaribu",
-            "kln": "Jaribu",
-            "eng": "To try or attempt",
-            "phon": "Ja-ri-bu",
-            "pos": "verb",
-            "lvl": 1,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_juisi",
-                "dict_jini"
-            ],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_actions"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Kigeero Jaribu amut.",
-                    "eng": "We saw try / attempt (loan - swa) yesterday."
-                },
-                {
-                    "kln": "Machei Jaribu nguno.",
-                    "eng": "He wants try / attempt (loan - swa) now."
-                },
-                {
-                    "kln": "Miite Jaribu eng' yuto.",
-                    "eng": "There is try / attempt (loan - swa) over there."
                 }
             ]
         },
@@ -547,82 +470,6 @@
             ]
         },
         {
-            "id": "dict_jesu",
-            "kln": "Jesu",
-            "eng": "Jesus",
-            "phon": "Je-su",
-            "pos": "noun",
-            "lvl": 1,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_juisi",
-                "dict_jini"
-            ],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_religion"
-            ],
-            "cult_id": "cult_religion_christianity",
-            "ex": [
-                {
-                    "kln": "Miite Jesu eng' yuto.",
-                    "eng": "There is jesus (loan - biblical) over there."
-                },
-                {
-                    "kln": "Kagibun Jesu missing.",
-                    "eng": "The jesus (loan - biblical) was greatly needed."
-                },
-                {
-                    "kln": "Tos igoochech Jesu.",
-                    "eng": "Please give us the jesus (loan - biblical)."
-                }
-            ]
-        },
-        {
-            "id": "dict_jibu",
-            "kln": "Jibu",
-            "eng": "To answer or reply",
-            "phon": "Ji-bu",
-            "pos": "verb",
-            "lvl": 1,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_juisi",
-                "dict_jini"
-            ],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_communication"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Machei Jibu nguno.",
-                    "eng": "He wants answer / reply (loan - swa) now."
-                },
-                {
-                    "kln": "Miite Jibu eng' yuto.",
-                    "eng": "There is answer / reply (loan - swa) over there."
-                },
-                {
-                    "kln": "Kagibun Jibu missing.",
-                    "eng": "The answer / reply (loan - swa) was greatly needed."
-                }
-            ]
-        },
-        {
             "id": "dict_jiko",
             "kln": "Jiko",
             "eng": "Kitchen or stove",
@@ -662,82 +509,6 @@
             ]
         },
         {
-            "id": "dict_jina",
-            "kln": "Jina",
-            "eng": "Name",
-            "phon": "Ji-na",
-            "pos": "noun",
-            "lvl": 1,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": "Jinas",
-            "syn_ids": [
-                "dict_juisi",
-                "dict_jini"
-            ],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_names"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Kigeero Jina amut.",
-                    "eng": "We saw name (loan - swa) yesterday."
-                },
-                {
-                    "kln": "Tos igoochech Jina.",
-                    "eng": "Please give us the name (loan - swa)."
-                },
-                {
-                    "kln": "Miite Jina eng' yuto.",
-                    "eng": "There is name (loan - swa) over there."
-                }
-            ]
-        },
-        {
-            "id": "dict_jini",
-            "kln": "Jini",
-            "eng": "Spirit or demon",
-            "phon": "Ji-ni",
-            "pos": "noun",
-            "lvl": 2,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": "Jinis",
-            "syn_ids": [
-                "dict_juisi",
-                "dict_jaji"
-            ],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_supernatural"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Machei Jini nguno.",
-                    "eng": "He wants spirit / demon (loan - swa) now."
-                },
-                {
-                    "kln": "Miite Jini eng' yuto.",
-                    "eng": "There is spirit / demon (loan - swa) over there."
-                },
-                {
-                    "kln": "Tos igoochech Jini.",
-                    "eng": "Please give us the spirit / demon (loan - swa)."
-                }
-            ]
-        },
-        {
             "id": "dict_jip",
             "kln": "Jip",
             "eng": "Jeep",
@@ -772,45 +543,6 @@
                 {
                     "kln": "Miite Jip eng' yuto.",
                     "eng": "There is jeep (loan - eng) over there."
-                }
-            ]
-        },
-        {
-            "id": "dict_jirani",
-            "kln": "Jirani",
-            "eng": "Neighbor",
-            "phon": "Ji-ra-ni",
-            "pos": "noun",
-            "lvl": 1,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": "Jiranis",
-            "syn_ids": [
-                "dict_juisi",
-                "dict_jini"
-            ],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_community",
-                "topic_people"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Kigeero Jirani amut.",
-                    "eng": "We saw neighbor (loan - swa) yesterday."
-                },
-                {
-                    "kln": "Kagibun Jirani missing.",
-                    "eng": "The neighbor (loan - swa) was greatly needed."
-                },
-                {
-                    "kln": "Machei Jirani nguno.",
-                    "eng": "He wants neighbor (loan - swa) now."
                 }
             ]
         },

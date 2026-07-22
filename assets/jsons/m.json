@@ -1,7 +1,7 @@
 {
     "module_id": "core_dictionary_v1",
-    "version": 3.5,
-    "total_words": 670,
+    "version": 3.6,
+    "total_words": 667,
     "entries": [
         {
             "id": "dict_ma",
@@ -14992,66 +14992,6 @@
             ]
         },
         {
-            "id": "dict_mapit",
-            "kln": "Mapit",
-            "eng": "Map",
-            "phon": "Mapit",
-            "pos": "noun",
-            "lvl": 1,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "Nandi"
-            ],
-            "plural": null,
-            "syn_ids": [],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_education"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Miite Mapit eng' yuto.",
-                    "eng": "There is map over there."
-                },
-                {
-                    "kln": "Kagibun Mapit missing.",
-                    "eng": "The map was greatly needed."
-                }
-            ]
-        },
-        {
-            "id": "dict_melit",
-            "kln": "Melit",
-            "eng": "Ship",
-            "phon": "Melit",
-            "pos": "noun",
-            "lvl": 1,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "Nandi"
-            ],
-            "plural": null,
-            "syn_ids": [],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_transport"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Miite Melit eng' yuto.",
-                    "eng": "There is ship over there."
-                },
-                {
-                    "kln": "Kagibun Melit missing.",
-                    "eng": "The ship was greatly needed."
-                }
-            ]
-        },
-        {
             "id": "dict_mangu_2",
             "kln": "Mangu",
             "eng": "To enter, come in",
@@ -20201,28 +20141,6 @@
             "root_id": null,
             "dialects": [
                 "Nandi",
-                "General"
-            ],
-            "plural": null,
-            "syn_ids": [],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_numbers",
-                "topic_math"
-            ],
-            "cult_id": null,
-            "ex": []
-        },
-        {
-            "id": "dict_miliyon",
-            "kln": "Miliyon",
-            "eng": "Million",
-            "phon": "Mi-li-yon",
-            "pos": "noun",
-            "lvl": 2,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
                 "General"
             ],
             "plural": null,

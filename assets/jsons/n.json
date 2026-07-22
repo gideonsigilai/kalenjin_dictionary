@@ -1,7 +1,7 @@
 {
     "module_id": "core_dictionary_v1",
-    "version": 3.6,
-    "total_words": 483,
+    "version": 3.7,
+    "total_words": 482,
     "entries": [
         {
             "id": "dict_nai",
@@ -12907,36 +12907,6 @@
                 {
                     "kln": "Kagibun Ngalalchi missing.",
                     "eng": "The tell was greatly needed."
-                }
-            ]
-        },
-        {
-            "id": "dict_nyumbut",
-            "kln": "Nyumbut",
-            "eng": "Horse / mule",
-            "phon": "Nyumbut",
-            "pos": "noun",
-            "lvl": 2,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "Kipsigis, Nandi"
-            ],
-            "plural": "Nyumbuik",
-            "syn_ids": [],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_animals"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Miite Nyumbut eng' yuto.",
-                    "eng": "There is horse over there."
-                },
-                {
-                    "kln": "Kagibun Nyumbut missing.",
-                    "eng": "The horse was greatly needed."
                 }
             ]
         },

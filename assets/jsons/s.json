@@ -1,7 +1,7 @@
 {
     "module_id": "core_dictionary_v1",
-    "version": 3.5,
-    "total_words": 660,
+    "version": 3.6,
+    "total_words": 654,
     "entries": [
         {
             "id": "dict_sa",
@@ -154,35 +154,6 @@
                 {
                     "kln": "Sakit ab met.",
                     "eng": "Headache medicine."
-                }
-            ]
-        },
-        {
-            "id": "dict_samak",
-            "kln": "Samak",
-            "eng": "Fish (Loan word)",
-            "phon": "Sa-mak",
-            "pos": "noun",
-            "lvl": 2,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "General"
-            ],
-            "plural": "Samakis",
-            "syn_ids": [
-                "dict_rechet"
-            ],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_food",
-                "topic_animals"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Al samak.",
-                    "eng": "Buy fish."
                 }
             ]
         },
@@ -1438,47 +1409,6 @@
             ]
         },
         {
-            "id": "dict_safi",
-            "kln": "Safi",
-            "eng": "Clean (Loan - Swa)",
-            "phon": "Sa-fi",
-            "pos": "adjective",
-            "lvl": 1,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "General"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_ti",
-                "dict_lany"
-            ],
-            "ant_ids": [
-                "dict_sim",
-                "dict_ngoror"
-            ],
-            "topic_ids": [
-                "topic_cleaning",
-                "topic_desc"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Safi mising.",
-                    "eng": "Very clean."
-                },
-                {
-                    "kln": "Ko ne safi.",
-                    "eng": "A clean house."
-                },
-                {
-                    "kln": "Karik che safi.",
-                    "eng": "Clean weapons/things."
-                }
-            ]
-        },
-        {
             "id": "dict_sakut",
             "kln": "Sakut",
             "eng": "Pelican",
@@ -1836,37 +1766,6 @@
                 {
                     "kln": "Sat ab koldet.",
                     "eng": "Blue shirt."
-                }
-            ]
-        },
-        {
-            "id": "dict_satade",
-            "kln": "Satade",
-            "eng": "Saturday (Loan - Eng)",
-            "phon": "Sa-ta-de",
-            "pos": "noun",
-            "lvl": 1,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "General"
-            ],
-            "plural": null,
-            "syn_ids": [],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_time",
-                "topic_days"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Betut ab Satade.",
-                    "eng": "Saturday day."
-                },
-                {
-                    "kln": "Kwo Satade.",
-                    "eng": "Go on Saturday."
                 }
             ]
         },
@@ -2407,38 +2306,6 @@
             ]
         },
         {
-            "id": "dict_simba",
-            "kln": "Simba",
-            "eng": "Lion (Loan - Swa)",
-            "phon": "Sim-ba",
-            "pos": "noun",
-            "lvl": 1,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "General"
-            ],
-            "plural": "Simbas",
-            "syn_ids": [
-                "dict_ngetuny"
-            ],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_animals"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Keer simba.",
-                    "eng": "See the lion."
-                },
-                {
-                    "kln": "Simba ne o.",
-                    "eng": "Big lion."
-                }
-            ]
-        },
-        {
             "id": "dict_simbi",
             "kln": "Simbi",
             "eng": "Cowrie Shell",
@@ -2558,38 +2425,6 @@
                 {
                     "kln": "Kasinda.",
                     "eng": "He won."
-                }
-            ]
-        },
-        {
-            "id": "dict_sisto",
-            "kln": "Sisto",
-            "eng": "Sister (Loan - Eng)",
-            "phon": "Si-sto",
-            "pos": "noun",
-            "lvl": 1,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "General"
-            ],
-            "plural": "Sistos",
-            "syn_ids": [
-                "dict_chepto"
-            ],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_family"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Sisto ne o.",
-                    "eng": "Big sister."
-                },
-                {
-                    "kln": "Sisto yung.",
-                    "eng": "My sister."
                 }
             ]
         },
@@ -17925,27 +17760,6 @@
             "ant_ids": [],
             "topic_ids": [
                 "topic_plants",
-                "topic_food"
-            ],
-            "cult_id": null,
-            "ex": []
-        },
-        {
-            "id": "dict_samaki",
-            "kln": "Samaki",
-            "eng": "Fish",
-            "phon": "Sa-ma-ki",
-            "pos": "noun",
-            "lvl": 1,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "General"
-            ],
-            "plural": null,
-            "syn_ids": [],
-            "ant_ids": [],
-            "topic_ids": [
                 "topic_food"
             ],
             "cult_id": null,

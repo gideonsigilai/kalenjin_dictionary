@@ -1,7 +1,7 @@
 {
     "module_id": "core_dictionary_v1",
-    "version": 3.5,
-    "total_words": 248,
+    "version": 3.6,
+    "total_words": 247,
     "entries": [
         {
             "id": "dict_ra",
@@ -1597,45 +1597,6 @@
                 {
                     "kln": "Machei Rum nguno.",
                     "eng": "He wants spear / stab / kill (ritual) now."
-                }
-            ]
-        },
-        {
-            "id": "dict_rumba",
-            "kln": "Rumba",
-            "eng": "dance style (loan)",
-            "phon": "Rum-ba",
-            "pos": "noun",
-            "lvl": 2,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_rech",
-                "dict_rara"
-            ],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_music",
-                "topic_culture"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Kagibun Rumba missing.",
-                    "eng": "The dance style (loan) was greatly needed."
-                },
-                {
-                    "kln": "Miite Rumba eng' yuto.",
-                    "eng": "There is dance style (loan) over there."
-                },
-                {
-                    "kln": "Tos igoochech Rumba.",
-                    "eng": "Please give us the dance style (loan)."
                 }
             ]
         },

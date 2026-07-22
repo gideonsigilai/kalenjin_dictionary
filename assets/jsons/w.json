@@ -1,7 +1,7 @@
 {
     "module_id": "core_dictionary_v1",
-    "version": 3.0,
-    "total_words": 142,
+    "version": 3.1,
+    "total_words": 140,
     "entries": [
         {
             "id": "dict_wa",
@@ -111,83 +111,6 @@
                 {
                     "kln": "Miite Wae eng' yuto.",
                     "eng": "There is answer (call) over there."
-                }
-            ]
-        },
-        {
-            "id": "dict_wakat",
-            "kln": "Wakat",
-            "eng": "time (loan - swa)",
-            "phon": "Wa-kat",
-            "pos": "noun",
-            "lvl": 2,
-            "root_id": "dict_waka",
-            "is_loan": true,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_wali",
-                "dict_waya"
-            ],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_time"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Kigeero Wakat amut.",
-                    "eng": "We saw time (loan - swa) yesterday."
-                },
-                {
-                    "kln": "Kagibun Wakat missing.",
-                    "eng": "The time (loan - swa) was greatly needed."
-                },
-                {
-                    "kln": "Miite Wakat eng' yuto.",
-                    "eng": "There is time (loan - swa) over there."
-                }
-            ]
-        },
-        {
-            "id": "dict_waki",
-            "kln": "Waki",
-            "eng": "builder / mason (loan - swa)",
-            "phon": "Wa-ki",
-            "pos": "noun",
-            "lvl": 2,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_wakat",
-                "dict_wali"
-            ],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_jobs",
-                "topic_construction"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Machei Waki nguno.",
-                    "eng": "He wants builder / mason (loan - swa) now."
-                },
-                {
-                    "kln": "Kigeero Waki amut.",
-                    "eng": "We saw builder / mason (loan - swa) yesterday."
-                },
-                {
-                    "kln": "Kagibun Waki missing.",
-                    "eng": "The builder / mason (loan - swa) was greatly needed."
                 }
             ]
         },

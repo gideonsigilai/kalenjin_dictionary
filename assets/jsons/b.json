@@ -1,7 +1,7 @@
 {
     "module_id": "core_dictionary_v1",
-    "version": 2.7,
-    "total_words": 410,
+    "version": 2.8,
+    "total_words": 408,
     "entries": [
         {
             "id": "dict_baa",
@@ -12021,53 +12021,6 @@
             ],
             "cult_id": null,
             "ex": []
-        },
-        {
-            "id": "dict_biashara",
-            "kln": "Biashara",
-            "eng": "business, trade",
-            "phon": "Bi-a-sha-ra",
-            "pos": "noun",
-            "lvl": 1,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "General"
-            ],
-            "plural": null,
-            "syn_ids": [],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_commerce"
-            ],
-            "cult_id": null,
-            "ex": []
-        },
-        {
-            "id": "dict_bei",
-            "kln": "Bei",
-            "eng": "price, cost",
-            "phon": "Bei",
-            "pos": "noun",
-            "lvl": 1,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "General"
-            ],
-            "plural": null,
-            "syn_ids": [],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_commerce"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Ne bei ne?",
-                    "eng": "What is the price?"
-                }
-            ]
         },
         {
             "id": "dict_barakab",

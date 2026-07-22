@@ -1,7 +1,7 @@
 {
     "module_id": "core_dictionary_v1",
-    "version": 3.4,
-    "total_words": 187,
+    "version": 3.5,
+    "total_words": 184,
     "entries": [
         {
             "id": "dict_pach",
@@ -655,44 +655,6 @@
             ]
         },
         {
-            "id": "dict_pendat",
-            "kln": "Pendat",
-            "eng": "Vest",
-            "phon": "Pen-dat",
-            "pos": "noun",
-            "lvl": 1,
-            "root_id": "dict_penda",
-            "is_loan": true,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": "Pendas",
-            "syn_ids": [
-                "dict_panga",
-                "dict_paka"
-            ],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_clothing"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Tos igoochech Pendat.",
-                    "eng": "Please give us the vest."
-                },
-                {
-                    "kln": "Kigeero Pendat amut.",
-                    "eng": "We saw vest yesterday."
-                },
-                {
-                    "kln": "Miite Pendat eng' yuto.",
-                    "eng": "There is vest over there."
-                }
-            ]
-        },
-        {
             "id": "dict_pesa",
             "kln": "Pesa",
             "eng": "Money",
@@ -1305,44 +1267,6 @@
                 {
                     "kln": "Miite Pol eng' yuto.",
                     "eng": "There is quarrel / noise over there."
-                }
-            ]
-        },
-        {
-            "id": "dict_polisi",
-            "kln": "Polisi",
-            "eng": "Police",
-            "phon": "Po-li-si",
-            "pos": "noun",
-            "lvl": 1,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": "Polisis",
-            "syn_ids": [
-                "dict_pendat",
-                "dict_pili"
-            ],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_law"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Miite Polisi eng' yuto.",
-                    "eng": "There is police over there."
-                },
-                {
-                    "kln": "Kigeero Polisi amut.",
-                    "eng": "We saw police yesterday."
-                },
-                {
-                    "kln": "Kagibun Polisi missing.",
-                    "eng": "The police was greatly needed."
                 }
             ]
         },
@@ -2101,44 +2025,6 @@
                 {
                     "kln": "Kagibun Per missing.",
                     "eng": "The red (variant) was greatly needed."
-                }
-            ]
-        },
-        {
-            "id": "dict_pes",
-            "kln": "Pes",
-            "eng": "Money (loan)",
-            "phon": "Pes",
-            "pos": "noun",
-            "lvl": 1,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": "Pesas",
-            "syn_ids": [
-                "dict_poi",
-                "dict_posta"
-            ],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_commerce"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Kagibun Pes missing.",
-                    "eng": "The money (loan) was greatly needed."
-                },
-                {
-                    "kln": "Machei Pes nguno.",
-                    "eng": "He wants money (loan) now."
-                },
-                {
-                    "kln": "Tos igoochech Pes.",
-                    "eng": "Please give us the money (loan)."
                 }
             ]
         },

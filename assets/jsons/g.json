@@ -1,7 +1,7 @@
 {
     "module_id": "core_dictionary_v1",
-    "version": 2.4,
-    "total_words": 34,
+    "version": 2.5,
+    "total_words": 27,
     "entries": [
         {
             "id": "dict_galon",
@@ -38,45 +38,6 @@
                 {
                     "kln": "Kagibun Galon missing.",
                     "eng": "The gallon (loan - eng) was greatly needed."
-                }
-            ]
-        },
-        {
-            "id": "dict_gam",
-            "kln": "Gam",
-            "eng": "Gum; glue",
-            "phon": "Gam",
-            "pos": "noun",
-            "lvl": 2,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_gasi",
-                "dict_gan"
-            ],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_school",
-                "topic_objects"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Miite Gam eng' yuto.",
-                    "eng": "There is gum / glue (loan - eng) over there."
-                },
-                {
-                    "kln": "Tos igoochech Gam.",
-                    "eng": "Please give us the gum / glue (loan - eng)."
-                },
-                {
-                    "kln": "Machei Gam nguno.",
-                    "eng": "He wants gum / glue (loan - eng) now."
                 }
             ]
         },
@@ -157,44 +118,6 @@
                 {
                     "kln": "Kagibun Gari missing.",
                     "eng": "The car / vehicle (loan - swa) was greatly needed."
-                }
-            ]
-        },
-        {
-            "id": "dict_gaseti",
-            "kln": "Gaseti",
-            "eng": "Gazette; newspaper",
-            "phon": "Ga-se-ti",
-            "pos": "noun",
-            "lvl": 2,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": "Gasetis",
-            "syn_ids": [
-                "dict_gasi",
-                "dict_gan"
-            ],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_media"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Miite Gaseti eng' yuto.",
-                    "eng": "There is gazette / newspaper (loan - eng) over there."
-                },
-                {
-                    "kln": "Tos igoochech Gaseti.",
-                    "eng": "Please give us the gazette / newspaper (loan - eng)."
-                },
-                {
-                    "kln": "Machei Gaseti nguno.",
-                    "eng": "He wants gazette / newspaper (loan - eng) now."
                 }
             ]
         },
@@ -348,44 +271,6 @@
                 {
                     "kln": "Tos igoochech Gavana.",
                     "eng": "Please give us the governor (loan - eng)."
-                }
-            ]
-        },
-        {
-            "id": "dict_gere",
-            "kln": "Gere",
-            "eng": "Garage",
-            "phon": "Ge-re",
-            "pos": "noun",
-            "lvl": 2,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_gasi",
-                "dict_gan"
-            ],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_transport"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Machei Gere nguno.",
-                    "eng": "He wants garage (loan - eng) now."
-                },
-                {
-                    "kln": "Miite Gere eng' yuto.",
-                    "eng": "There is garage (loan - eng) over there."
-                },
-                {
-                    "kln": "Kigeero Gere amut.",
-                    "eng": "We saw garage (loan - eng) yesterday."
                 }
             ]
         },
@@ -581,83 +466,6 @@
             ]
         },
         {
-            "id": "dict_gomen",
-            "kln": "Gomen",
-            "eng": "Government",
-            "phon": "Go-men",
-            "pos": "noun",
-            "lvl": 2,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_gasi",
-                "dict_kogo"
-            ],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_politics",
-                "topic_law"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Kagibun Gomen missing.",
-                    "eng": "The government (loan - eng) was greatly needed."
-                },
-                {
-                    "kln": "Tos igoochech Gomen.",
-                    "eng": "Please give us the government (loan - eng)."
-                },
-                {
-                    "kln": "Machei Gomen nguno.",
-                    "eng": "He wants government (loan - eng) now."
-                }
-            ]
-        },
-        {
-            "id": "dict_gona",
-            "kln": "Gona",
-            "eng": "Corner",
-            "phon": "Go-na",
-            "pos": "noun",
-            "lvl": 2,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": "Gonas",
-            "syn_ids": [
-                "dict_gasi",
-                "dict_kogo"
-            ],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_places"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Kagibun Gona missing.",
-                    "eng": "The corner (loan - eng) was greatly needed."
-                },
-                {
-                    "kln": "Miite Gona eng' yuto.",
-                    "eng": "There is corner (loan - eng) over there."
-                },
-                {
-                    "kln": "Kigeero Gona amut.",
-                    "eng": "We saw corner (loan - eng) yesterday."
-                }
-            ]
-        },
-        {
             "id": "dict_goochi",
             "kln": "Goochi",
             "eng": "To give (variant of koochi)",
@@ -692,84 +500,6 @@
                 {
                     "kln": "Tos igoochech Goochi.",
                     "eng": "Please give us the give (variant of koochi)."
-                }
-            ]
-        },
-        {
-            "id": "dict_goro",
-            "kln": "Goro",
-            "eng": "Expensive",
-            "phon": "Go-ro",
-            "pos": "adjective",
-            "lvl": 2,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_gasi",
-                "dict_kogo"
-            ],
-            "ant_ids": [
-                "dict_b"
-            ],
-            "topic_ids": [
-                "topic_money"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Kagibun Goro missing.",
-                    "eng": "The expensive (loan/slang) was greatly needed."
-                },
-                {
-                    "kln": "Kigeero Goro amut.",
-                    "eng": "We saw expensive (loan/slang) yesterday."
-                },
-                {
-                    "kln": "Tos igoochech Goro.",
-                    "eng": "Please give us the expensive (loan/slang)."
-                }
-            ]
-        },
-        {
-            "id": "dict_gost",
-            "kln": "Gost",
-            "eng": "Cost",
-            "phon": "Gost",
-            "pos": "noun",
-            "lvl": 2,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_gasi",
-                "dict_kogo"
-            ],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_money"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Kigeero Gost amut.",
-                    "eng": "We saw cost (loan - eng) yesterday."
-                },
-                {
-                    "kln": "Miite Gost eng' yuto.",
-                    "eng": "There is cost (loan - eng) over there."
-                },
-                {
-                    "kln": "Machei Gost nguno.",
-                    "eng": "He wants cost (loan - eng) now."
                 }
             ]
         },

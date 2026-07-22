@@ -1,7 +1,7 @@
 {
     "module_id": "core_dictionary_v1",
-    "version": 3.4,
-    "total_words": 653,
+    "version": 3.5,
+    "total_words": 650,
     "entries": [
         {
             "id": "dict_ta",
@@ -2418,45 +2418,6 @@
             ]
         },
         {
-            "id": "dict_tugel",
-            "kln": "Tugel",
-            "eng": "Shop (loan - swa/eng)",
-            "phon": "Tu-gel",
-            "pos": "noun",
-            "lvl": 2,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": "Tugelik",
-            "syn_ids": [
-                "dict_taban",
-                "dict_tak"
-            ],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_places",
-                "topic_trade"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Miite Tugel eng' yuto.",
-                    "eng": "There is shop (loan - swa/eng) over there."
-                },
-                {
-                    "kln": "Kagibun Tugel missing.",
-                    "eng": "The shop (loan - swa/eng) was greatly needed."
-                },
-                {
-                    "kln": "Kigeero Tugel amut.",
-                    "eng": "We saw shop (loan - swa/eng) yesterday."
-                }
-            ]
-        },
-        {
             "id": "dict_tugen",
             "kln": "Tugen",
             "eng": "Tugen (sub-tribe)",
@@ -3019,44 +2980,6 @@
                 {
                     "kln": "Tos igoochech Tur.",
                     "eng": "Please give us the break (stick/bone)."
-                }
-            ]
-        },
-        {
-            "id": "dict_tus",
-            "kln": "Tus",
-            "eng": "Thousands (loan - eng)",
-            "phon": "Tus",
-            "pos": "noun",
-            "lvl": 1,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_taban",
-                "dict_tak"
-            ],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_numbers"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Miite Tus eng' yuto.",
-                    "eng": "There is thousands (loan - eng) over there."
-                },
-                {
-                    "kln": "Tos igoochech Tus.",
-                    "eng": "Please give us the thousands (loan - eng)."
-                },
-                {
-                    "kln": "Kigeero Tus amut.",
-                    "eng": "We saw thousands (loan - eng) yesterday."
                 }
             ]
         },
@@ -15056,36 +14979,6 @@
                 {
                     "kln": "Kagibun Taai missing.",
                     "eng": "The right was greatly needed."
-                }
-            ]
-        },
-        {
-            "id": "dict_takitari",
-            "kln": "Takitari",
-            "eng": "Doctor",
-            "phon": "Takitari",
-            "pos": "noun",
-            "lvl": 2,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "Nandi"
-            ],
-            "plural": null,
-            "syn_ids": [],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_general"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Miite Takitari eng' yuto.",
-                    "eng": "There is doctor over there."
-                },
-                {
-                    "kln": "Kagibun Takitari missing.",
-                    "eng": "The doctor was greatly needed."
                 }
             ]
         },

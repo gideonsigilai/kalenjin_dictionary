@@ -1,7 +1,7 @@
 {
     "module_id": "core_dictionary_v1",
-    "version": 1.7,
-    "total_words": 8,
+    "version": 1.8,
+    "total_words": 5,
     "entries": [
         {
             "id": "dict_video",
@@ -153,121 +153,6 @@
                 {
                     "kln": "Kigeero Visa amut.",
                     "eng": "We saw visa yesterday."
-                }
-            ]
-        },
-        {
-            "id": "dict_viwalo",
-            "kln": "Viwalo",
-            "eng": "Clothes",
-            "phon": "Vi-wa-lo",
-            "pos": "noun",
-            "lvl": 3,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_vile",
-                "dict_vitu"
-            ],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_clothing"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Kigeero Viwalo amut.",
-                    "eng": "We saw clothes (sheng) yesterday."
-                },
-                {
-                    "kln": "Miite Viwalo eng' yuto.",
-                    "eng": "There is clothes (sheng) over there."
-                },
-                {
-                    "kln": "Kagibun Viwalo missing.",
-                    "eng": "The clothes (sheng) was greatly needed."
-                }
-            ]
-        },
-        {
-            "id": "dict_vokali",
-            "kln": "Vokali",
-            "eng": "Vowel",
-            "phon": "Vo-ka-li",
-            "pos": "noun",
-            "lvl": 2,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": "Vokalis",
-            "syn_ids": [
-                "dict_virusi",
-                "dict_vesti"
-            ],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_grammar"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Kagibun Vokali missing.",
-                    "eng": "The vowel was greatly needed."
-                },
-                {
-                    "kln": "Tos igoochech Vokali.",
-                    "eng": "Please give us the vowel."
-                },
-                {
-                    "kln": "Miite Vokali eng' yuto.",
-                    "eng": "There is vowel over there."
-                }
-            ]
-        },
-        {
-            "id": "dict_volium",
-            "kln": "Volium",
-            "eng": "Volume",
-            "phon": "Vo-li-um",
-            "pos": "noun",
-            "lvl": 2,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_virusi",
-                "dict_vesti"
-            ],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_measurement",
-                "topic_technology"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Tos igoochech Volium.",
-                    "eng": "Please give us the volume."
-                },
-                {
-                    "kln": "Kigeero Volium amut.",
-                    "eng": "We saw volume yesterday."
-                },
-                {
-                    "kln": "Kagibun Volium missing.",
-                    "eng": "The volume was greatly needed."
                 }
             ]
         },

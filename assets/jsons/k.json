@@ -1,7 +1,7 @@
 {
     "module_id": "core_dictionary_v1",
-    "version": 3.4,
-    "total_words": 2138,
+    "version": 3.5,
+    "total_words": 2131,
     "entries": [
         {
             "id": "dict_kaa",
@@ -249,37 +249,6 @@
                 {
                     "kln": "Kakaitit.",
                     "eng": "It has become cold."
-                }
-            ]
-        },
-        {
-            "id": "dict_kalam",
-            "kln": "Kalam",
-            "eng": "Pen (Loan - Swa)",
-            "phon": "Ka-lam",
-            "pos": "noun",
-            "lvl": 1,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "General"
-            ],
-            "plural": "Kalams",
-            "syn_ids": [],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_school",
-                "topic_objects"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Kone kalam.",
-                    "eng": "Give me a pen."
-                },
-                {
-                    "kln": "Sir eng kalam.",
-                    "eng": "Write with a pen."
                 }
             ]
         },
@@ -548,38 +517,6 @@
                 {
                     "kln": "Chepto ne kararan.",
                     "eng": "A beautiful girl."
-                }
-            ]
-        },
-        {
-            "id": "dict_karas",
-            "kln": "Karas",
-            "eng": "Class (Loan - Eng)",
-            "phon": "Ka-ras",
-            "pos": "noun",
-            "lvl": 1,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "General"
-            ],
-            "plural": "Karasik",
-            "syn_ids": [
-                "dict_darasiet"
-            ],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_school"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Mi karas.",
-                    "eng": "He is in class."
-                },
-                {
-                    "kln": "Karas ab oeng.",
-                    "eng": "Class two."
                 }
             ]
         },
@@ -1142,66 +1079,6 @@
             ]
         },
         {
-            "id": "dict_kijana",
-            "kln": "Kijana",
-            "eng": "Youth (Loan - Swa)",
-            "phon": "Ki-ja-na",
-            "pos": "noun",
-            "lvl": 1,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "General"
-            ],
-            "plural": "Vijana",
-            "syn_ids": [
-                "dict_murenet"
-            ],
-            "ant_ids": [
-                "dict_boiyot"
-            ],
-            "topic_ids": [
-                "topic_people"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Kijana ne kim.",
-                    "eng": "A strong youth."
-                }
-            ]
-        },
-        {
-            "id": "dict_kijiko",
-            "kln": "Kijiko",
-            "eng": "Spoon (Loan - Swa)",
-            "phon": "Ki-ji-ko",
-            "pos": "noun",
-            "lvl": 1,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "General"
-            ],
-            "plural": "Vijikos",
-            "syn_ids": [],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_kitchen"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Am eng kijiko.",
-                    "eng": "Eat with a spoon."
-                },
-                {
-                    "kln": "Kijiko ne mingin.",
-                    "eng": "Small spoon."
-                }
-            ]
-        },
-        {
             "id": "dict_kikombet",
             "kln": "Kikombet",
             "eng": "Cup",
@@ -1497,66 +1374,6 @@
                 {
                     "kln": "Kirwogindet ab goti.",
                     "eng": "Court judge."
-                }
-            ]
-        },
-        {
-            "id": "dict_kiso",
-            "kln": "Kiso",
-            "eng": "Needle (Loan - Swa)",
-            "phon": "Ki-so",
-            "pos": "noun",
-            "lvl": 2,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "General"
-            ],
-            "plural": "Kisos",
-            "syn_ids": [],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_tools",
-                "topic_clothing"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Kiso ab ng'oroik.",
-                    "eng": "Needle for clothes."
-                }
-            ]
-        },
-        {
-            "id": "dict_kisu",
-            "kln": "Kisu",
-            "eng": "Knife (Loan - Swa)",
-            "phon": "Ki-su",
-            "pos": "noun",
-            "lvl": 1,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "General"
-            ],
-            "plural": "Kisus",
-            "syn_ids": [
-                "dict_rotwet"
-            ],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_kitchen",
-                "topic_tools"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Kisu ne ng'atib.",
-                    "eng": "Sharp knife."
-                },
-                {
-                    "kln": "But eng kisu.",
-                    "eng": "Cut with a knife."
                 }
             ]
         },
@@ -46733,27 +46550,6 @@
             "dialects": [
                 "Nandi",
                 "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_greetings"
-            ],
-            "cult_id": null,
-            "ex": []
-        },
-        {
-            "id": "dict_karibu",
-            "kln": "Karibu",
-            "eng": "Welcome",
-            "phon": "Ka-ri-bu",
-            "pos": "greeting",
-            "lvl": 1,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "General"
             ],
             "plural": null,
             "syn_ids": [],

@@ -1,7 +1,7 @@
 {
     "module_id": "core_dictionary_v1",
-    "version": 2.0,
-    "total_words": 20,
+    "version": 2.1,
+    "total_words": 14,
     "entries": [
         {
             "id": "dict_dagit",
@@ -235,45 +235,6 @@
             ]
         },
         {
-            "id": "dict_dawati",
-            "kln": "Dawati",
-            "eng": "Desk",
-            "phon": "Da-wa-ti",
-            "pos": "noun",
-            "lvl": 1,
-            "root_id": "dict_dawa",
-            "is_loan": true,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": "Dawatinik",
-            "syn_ids": [
-                "dict_dada",
-                "dict_dirishait"
-            ],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_education",
-                "topic_household"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Kagibun Dawati missing.",
-                    "eng": "The desk (loan - swa) was greatly needed."
-                },
-                {
-                    "kln": "Kigeero Dawati amut.",
-                    "eng": "We saw desk (loan - swa) yesterday."
-                },
-                {
-                    "kln": "Tos igoochech Dawati.",
-                    "eng": "Please give us the desk (loan - swa)."
-                }
-            ]
-        },
-        {
             "id": "dict_debe",
             "kln": "Debe",
             "eng": "Tin/can",
@@ -308,44 +269,6 @@
                 {
                     "kln": "Kigeero Debe amut.",
                     "eng": "We saw tin / can (loan - swa) yesterday."
-                }
-            ]
-        },
-        {
-            "id": "dict_densi",
-            "kln": "Densi",
-            "eng": "Dance",
-            "phon": "Den-si",
-            "pos": "noun",
-            "lvl": 1,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": "Densinik",
-            "syn_ids": [
-                "dict_dada",
-                "dict_dirishait"
-            ],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_entertainment"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Tos igoochech Densi.",
-                    "eng": "Please give us the dance (loan - eng)."
-                },
-                {
-                    "kln": "Machei Densi nguno.",
-                    "eng": "He wants dance (loan - eng) now."
-                },
-                {
-                    "kln": "Miite Densi eng' yuto.",
-                    "eng": "There is dance (loan - eng) over there."
                 }
             ]
         },
@@ -423,45 +346,6 @@
                 {
                     "kln": "Miite Desi eng' yuto.",
                     "eng": "There is diesel (loan - eng) over there."
-                }
-            ]
-        },
-        {
-            "id": "dict_dhahabu",
-            "kln": "Dhahabu",
-            "eng": "Gold",
-            "phon": "Dha-ha-bu",
-            "pos": "noun",
-            "lvl": 2,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_dada",
-                "dict_dirishait"
-            ],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_commerce",
-                "topic_nature"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Kigeero Dhahabu amut.",
-                    "eng": "We saw gold (loan - swa) yesterday."
-                },
-                {
-                    "kln": "Tos igoochech Dhahabu.",
-                    "eng": "Please give us the gold (loan - swa)."
-                },
-                {
-                    "kln": "Machei Dhahabu nguno.",
-                    "eng": "He wants gold (loan - swa) now."
                 }
             ]
         },
@@ -582,44 +466,6 @@
             ]
         },
         {
-            "id": "dict_dola",
-            "kln": "Dola",
-            "eng": "Dollar",
-            "phon": "Do-la",
-            "pos": "noun",
-            "lvl": 1,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": "Dolanik",
-            "syn_ids": [
-                "dict_dirishait",
-                "dict_dunia"
-            ],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_commerce"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Miite Dola eng' yuto.",
-                    "eng": "There is dollar (loan - eng) over there."
-                },
-                {
-                    "kln": "Machei Dola nguno.",
-                    "eng": "He wants dollar (loan - eng) now."
-                },
-                {
-                    "kln": "Kigeero Dola amut.",
-                    "eng": "We saw dollar (loan - eng) yesterday."
-                }
-            ]
-        },
-        {
             "id": "dict_duka",
             "kln": "Duka",
             "eng": "Shop",
@@ -659,45 +505,6 @@
             ]
         },
         {
-            "id": "dict_dunia",
-            "kln": "Dunia",
-            "eng": "World",
-            "phon": "Du-ni-a",
-            "pos": "noun",
-            "lvl": 1,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "Nandi",
-                "Kipsigis"
-            ],
-            "plural": null,
-            "syn_ids": [
-                "dict_dirishait",
-                "dict_debe"
-            ],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_nature",
-                "topic_location"
-            ],
-            "cult_id": null,
-            "ex": [
-                {
-                    "kln": "Kigeero Dunia amut.",
-                    "eng": "We saw world (loan - swa) yesterday."
-                },
-                {
-                    "kln": "Tos igoochech Dunia.",
-                    "eng": "Please give us the world (loan - swa)."
-                },
-                {
-                    "kln": "Machei Dunia nguno.",
-                    "eng": "He wants world (loan - swa) now."
-                }
-            ]
-        },
-        {
             "id": "dict_desemba",
             "kln": "Desemba",
             "eng": "December",
@@ -715,27 +522,6 @@
             "topic_ids": [
                 "topic_time",
                 "topic_calendar"
-            ],
-            "cult_id": null,
-            "ex": []
-        },
-        {
-            "id": "dict_deni",
-            "kln": "Deni",
-            "eng": "debt",
-            "phon": "De-ni",
-            "pos": "noun",
-            "lvl": 1,
-            "root_id": null,
-            "is_loan": true,
-            "dialects": [
-                "General"
-            ],
-            "plural": null,
-            "syn_ids": [],
-            "ant_ids": [],
-            "topic_ids": [
-                "topic_commerce"
             ],
             "cult_id": null,
             "ex": []
